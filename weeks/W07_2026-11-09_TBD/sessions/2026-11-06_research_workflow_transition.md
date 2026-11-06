@@ -38,5 +38,9 @@ Observed at source commit `70d99d747d0125d7e26845ad0222a30eb16bfd62`:
 - `/start` equivalent: PASS. Context restored from `CLAUDE.md` + `STATE.md` alone; no additional explanation by Ruby was required.
 - Scope held: `STATE.md` and `DECISIONS.md` untouched — this smoke test produced no new approved research information. No scientific conclusions altered. No code modified. No destructive git operations.
 
-## Chat-side final verification — pending
-Re-fetch this session and W07 README after Work's actual push; verify the ACK and new remote commit. This is the final acceptance gate for end-to-end sync.
+## Chat-side final verification — VERIFIED (2026-11-06)
+- GitHub connector re-fetched this session, the W07 README, and Work's separate `2026-11-06_workflow_smoke_test.md` on the default branch.
+- Confirmed Work ACK plus pushed commit `421c10a930b1af4b2406170596dae3290de01296`; subsequent Work closeout commit `b3951a8014e11533768244a58fbc941e565f6369` is visible on remote.
+- W07 README links both sessions; STATE and TIMELINE blob SHAs remained unchanged in the remote recheck. Chat → GitHub → Work → GitHub → Chat **sync roundtrip PASS**.
+- Limitation: this verifies repository sync and documented Work execution; it does not independently execute VS Code commands or establish correctness of future experiments.
+- Follow-up (not blocking this acceptance): Work reported `.claude/commands/end.md` uses `git add -A` and `.claude/commands/start.md` lacks a pre-pull status check; reconcile these with `CONTEXT/WORKFLOW.md` before relying on the shortcuts for routine changes.
