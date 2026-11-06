@@ -15,10 +15,10 @@ None (context cleared).
 ## Produced
 - CONTEXT/STATE.md rewritten; CONTEXT/TIMELINE.md W07 line; CONTEXT/DECISIONS.md +3 lines; weeks/W07_2026-11-09_from-tidying-to-helping/README.md
 - plan.md relocation committed with this /end: old weeks/W07_2026-11-09_TBD/plan.md deleted, docs/plan.md added. [verified] diff vs HEAD shows only blank lines and table column padding (170 -> 151 lines), no wording change.
-- Stale old-path references left UNCHANGED: CONTEXT/WORKFLOW.md:104; sessions/2026-11-06_research_workflow_transition.md:17 and :35 (Chat-written historical record).
+- Follow-up commit: old W07_2026-11-09_TBD path references updated to the new folder in CONTEXT/WORKFLOW.md:104 and sessions/2026-11-06_research_workflow_transition.md (:17, :35). The only remaining mention is the line above, which names the deleted plan.md location on purpose.
 
 ## Open / next
-- [missing evidence] Tom/Yixuan Nov 2 follow-up feedback is not in any file on record; ask Ruby.
+- [resolved] Tom/Yixuan Nov 2 feedback = meeting/Discussions_this_week_in_Slack.md (Ruby confirmed 2026-11-06); STATE, README and plan.md updated so this is not re-raised.
 - Workspace-maintenance audit (sessions/2026-11-06_handoff_workspace-maintenance.md, READY_FOR_SPEC) not yet specced or run.
 - No bounded spec approved yet for E0-A (KinDER/TAMP read-only audit), D2 (validity then public-history test) or any paid run.
 - Lab server pro6000 under maintenance; server-only commits ebf0709f / 64263de8 still unrecovered.

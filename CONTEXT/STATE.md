@@ -17,7 +17,7 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 ## Open questions
 - One interpretable cost metric (Greg) vs 4-vector? Preference = single place vs multimodal / reach-cost?
 - Compelling scenario/video; non-home data (hospital/restaurant/warehouse)? Greg/Ridwan collaboration scope
-- Tom/Yixuan Nov 2 22:30 feedback not on file - ask Ruby (Slack W07: Tom wants WHEN+WHERE on a real robot, more engineering; Yixuan: KinDER TAMP, Shelf3D, TiPToP)
+- [settled, Ruby 2026-11-06] Tom/Yixuan Nov 2 feedback of record = weeks/W07_2026-11-09_from-tidying-to-helping/meeting/Discussions_this_week_in_Slack.md; no separate transcript expected, do not re-ask. Tom: build a real robot that puts objects away WHEN+WHERE a human wants, learned from limited observation/interaction; shift focus to engineering + robot-realistic sim; imagine the most compelling real user study and make it 'real'. Yixuan: Shelf3D in PrplLab3D; study KinDER bilevel TAMP; remove privileged object-centric input (wrist/base partial views, base rotate pi, TiPToP map); replace TAMP solver only if it is the bottleneck
 ## Blockers
 - pro6000 under maintenance (2026-11-06); server-only commits ebf0709f, 64263de8 missing locally -> final baseline scripts, frozen Pure Agent dataset, Exp W resolved configs/scripts/csvs missing (no exact rerun)
 - Workspace-maintenance audit (code backup + SOP commands) READY_FOR_SPEC, not run; /start pulls before checking dirty tree

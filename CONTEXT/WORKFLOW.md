@@ -101,7 +101,7 @@ Never promote brainstorming into a decision or run risky/paid operations without
 If GitHub access fails, state precisely which files were unavailable and request a safe alternative. Creating a ChatGPT Project or editing Project instructions must be done in the app UI; repository writes alone do not change those settings.
 
 ## 8. One-time acceptance test (not automatic)
-**Chat → GitHub**: Chat creates `weeks/W07_2026-11-09_TBD/sessions/2026-11-06_research_workflow_transition.md`, re-fetches exact path, verifies content and reports commit SHA.
+**Chat → GitHub**: Chat creates `weeks/W07_2026-11-09_from-tidying-to-helping/sessions/2026-11-06_research_workflow_transition.md`, re-fetches exact path, verifies content and reports commit SHA.
 **Work `/start → /end`**: In VS Code, inspect clean git status and pull; verify both this SOP and the session; append a short timestamped ACK + observed commit to the same transition session, *only if no conflict*; update W07 README with one pointer, not scientific claims; commit/push; avoid touching STATE/DECISIONS unless research facts changed.
 **GitHub → Chat review**: Chat re-fetches the changed session and W07 README, verifies Work's ACK and remote commit. Only then mark end-to-end sync VERIFIED.
 Do not claim the Work side is tested until its actual pushed commit has been observed.

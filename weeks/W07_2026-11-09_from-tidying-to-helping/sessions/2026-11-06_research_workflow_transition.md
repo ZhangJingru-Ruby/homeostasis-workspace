@@ -14,7 +14,7 @@ Ruby wants to keep the existing VS Code Homeostasis Workspace as the comfortable
 
 ## Active W07 scientific context (source pointers, not new conclusions)
 - `CONTEXT/STATE.md` (2026-11-06)
-- `weeks/W07_2026-11-09_TBD/meeting/Discussions_this_week_in_Slack.md`
+- `weeks/W07_2026-11-09_from-tidying-to-helping/meeting/Discussions_this_week_in_Slack.md`
 - `weeks/W06_2026-11-02_collaboration-presentation/README.md`
 - Research tensions to investigate: real-user value vs a scalar cost proxy; WHEN/WHERE learning vs perception–TAMP engineering; realistic scenario grounded in evidence.
 
@@ -32,7 +32,7 @@ In VS Code at the Workspace root:
 Work ACK: 2026-11-06 17:42 CST | branch `main` | working tree clean before pull (no uncommitted work at risk, no stashes) | `git pull --ff-only` fast-forward `70fd2cd..70d99d7` | /start read PASS | /end push SHA: see Chat-side verification below (recorded by Chat after observing the remote commit).
 
 Observed at source commit `70d99d747d0125d7e26845ad0222a30eb16bfd62`:
-- Files read: `CLAUDE.md`, `CONTEXT/WORKFLOW.md`, this session, `weeks/W07_2026-11-09_TBD/README.md`, `CONTEXT/STATE.md`, `CONTEXT/TIMELINE.md`, `.claude/commands/{start,end,spec}.md`.
+- Files read: `CLAUDE.md`, `CONTEXT/WORKFLOW.md`, this session, `weeks/W07_2026-11-09_from-tidying-to-helping/README.md`, `CONTEXT/STATE.md`, `CONTEXT/TIMELINE.md`, `.claude/commands/{start,end,spec}.md`.
 - SOP/structure consistency: PASS. `CONTEXT/WORKFLOW.md` is the only new directory-level artifact and sits inside the existing `CONTEXT/`. Its §2 file-ownership table matches the live layout: `CLAUDE.md`, `CONTEXT/{WORKFLOW,STATE,TIMELINE,DECISIONS}.md`, `weeks/Wnn_*/{README.md,meeting,slides,docs,experiments,sessions}` all exist for W01–W07. No new workflow directories were created.
 - Size limits: STATE.md **38/40** lines, W07 README **7/15**, WORKFLOW.md 110 (SOP has no stated limit). §1/session-checkpoint limit is a soft target.
 - `/start` equivalent: PASS. Context restored from `CLAUDE.md` + `STATE.md` alone; no additional explanation by Ruby was required.
