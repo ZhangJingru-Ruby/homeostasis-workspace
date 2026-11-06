@@ -28,5 +28,15 @@ In VS Code at the Workspace root:
 3. Append `Work ACK: <date/time> | source commit <SHA> | /start read PASS/FAIL | /end push <SHA>` once you have real evidence (the push SHA can be added to a follow-up report if necessary). Add a short pointer to this file in W07 README, respecting <=15 lines.
 4. `/end`: stage only intended files; commit and push without force. If blocked, record error and do not claim success.
 
+## Work-side smoke test — result
+Work ACK: 2026-11-06 17:42 CST | branch `main` | working tree clean before pull (no uncommitted work at risk, no stashes) | `git pull --ff-only` fast-forward `70fd2cd..70d99d7` | /start read PASS | /end push SHA: see Chat-side verification below (recorded by Chat after observing the remote commit).
+
+Observed at source commit `70d99d747d0125d7e26845ad0222a30eb16bfd62`:
+- Files read: `CLAUDE.md`, `CONTEXT/WORKFLOW.md`, this session, `weeks/W07_2026-11-09_TBD/README.md`, `CONTEXT/STATE.md`, `CONTEXT/TIMELINE.md`, `.claude/commands/{start,end,spec}.md`.
+- SOP/structure consistency: PASS. `CONTEXT/WORKFLOW.md` is the only new directory-level artifact and sits inside the existing `CONTEXT/`. Its §2 file-ownership table matches the live layout: `CLAUDE.md`, `CONTEXT/{WORKFLOW,STATE,TIMELINE,DECISIONS}.md`, `weeks/Wnn_*/{README.md,meeting,slides,docs,experiments,sessions}` all exist for W01–W07. No new workflow directories were created.
+- Size limits: STATE.md **38/40** lines, W07 README **7/15**, WORKFLOW.md 110 (SOP has no stated limit). §1/session-checkpoint limit is a soft target.
+- `/start` equivalent: PASS. Context restored from `CLAUDE.md` + `STATE.md` alone; no additional explanation by Ruby was required.
+- Scope held: `STATE.md` and `DECISIONS.md` untouched — this smoke test produced no new approved research information. No scientific conclusions altered. No code modified. No destructive git operations.
+
 ## Chat-side final verification — pending
 Re-fetch this session and W07 README after Work's actual push; verify the ACK and new remote commit. This is the final acceptance gate for end-to-end sync.
