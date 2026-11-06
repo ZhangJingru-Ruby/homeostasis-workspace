@@ -1,7 +1,7 @@
-# W07 · 2026-11-09 (assumed) · TBD
-**Goal:** TBD (after Nov 2 feedback: single metric, compelling scenario, public-information-value test).
-**Done:** none yet
-**Meeting feedback (Tom/Yixuan/Greg):** n/a
-**Outcome / decisions:** n/a
-**Key files:** `sessions/2026-11-06_research_workflow_transition.md` (cross-interface SOP handoff + Work-side ACK); `sessions/2026-11-06_workflow_smoke_test.md` (Work `/start`–`/end` smoke test, CLOSED); `CONTEXT/WORKFLOW.md` (unified research SOP v2.0)
+# W07 · 2026-11-09 (assumed) · From Tidying to Helping
+**Goal:** Ground Homeostasis in human effort and robot action: concrete scenario, candidate human-cost outcome, public-information-value test, KinDER/TAMP readiness (docs/plan.md; PROPOSED except as working plan).
+**Done:** SOP v2.0 workflow handoff + smoke test (CLOSED); folder renamed; plan.md approved as working plan. No experiments run.
+**Meeting feedback (Tom/Yixuan/Greg):** Greg summary in docs/; Tom/Yixuan Nov 2 part not on file; Slack: Tom wants WHEN+WHERE on a real robot, Yixuan KinDER/Shelf3D/TiPToP.
+**Outcome / decisions:** none scientific; see DECISIONS 2026-11-06.
+**Key files:** `docs/plan.md`; `docs/2026-11-06_Greg_meeting_summary.md`; `docs/2026-11-06_MEDOC.md`; `sessions/2026-11-06_*.md`; `meeting/Discussions_this_week_in_Slack.md`; `CONTEXT/WORKFLOW.md`
 Note: meeting date 2026-11-09 is ASSUMED (weekly Monday cadence), not confirmed in sources.

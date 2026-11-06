@@ -5,4 +5,4 @@ W03 | 2026-09-21 | VLM activity generation | VLM sequences work; Tom: separate f
 W04 | 2026-10-19 | problem formulation | Object-centric HELD/PARKED/RELEASED, 4 metrics; NoOp vs Random shows SR alone insufficient (no meeting 09-28/10-05/10-12 transcripts; IROS)
 W05 | 2026-10-26 | formulation examination | Engine+baselines: little WHEN headroom (Wait60 ~ oracle); Tom proposes Greg Stein meeting
 W06 | 2026-11-02 | collaboration presentation | Exp W: Wait60 94->84% under broader pauses vs ~99.8% privileged; Pure Agent 98/100 valid; Greg: need ONE cost metric + compelling scenario
-W07 | 2026-11-09 (assumed) | TBD | not started
+W07 | 2026-11-09 (assumed) | from tidying to helping | Planning only: SOP v2.0 + proposed plan (human-effort scenario, D2 validity test, KinDER audit); no results yet

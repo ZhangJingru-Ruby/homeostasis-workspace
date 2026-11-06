@@ -24,3 +24,6 @@
 2026-10-31 | Pure Agent restricted files (hidden labels) never fed to Agent or put in public slides | weeks/W06_2026-11-02_collaboration-presentation/docs/Homeostasis_Nov2_Research_Freeze_README.md
 2026-10-31 | Next defensible experiment = public-information-value test on legal histories, held-out households; full paid Pure Agent deployment postponed | weeks/W06_2026-11-02_collaboration-presentation/docs/Homeostasis_Nov2_Slide_Claims_FROZEN.md
 2026-10-31 | First recovery request: server git objects ebf0709f, 64263de8, final baseline scripts, frozen Pure Agent dataset | weeks/W06_2026-11-02_collaboration-presentation/docs/C0R_LATEST_STATE.md
+2026-11-06 | Unified research SOP v2.0 approved for workflow mechanics only (single workspace; Work alone maintains STATE/TIMELINE/DECISIONS/README); no scientific decision implied | weeks/W07_2026-11-09_from-tidying-to-helping/sessions/2026-11-06_research_workflow_transition.md
+2026-11-06 | W07 docs/plan.md approved as WORKING weekly plan only; research direction, human-effort metric, D2 experiment and architecture remain PROPOSED | weeks/W07_2026-11-09_from-tidying-to-helping/docs/plan.md
+2026-11-06 | W07 folder renamed to from-tidying-to-helping (commit 4c32877); maintenance audit stays read-only until spec approved | weeks/W07_2026-11-09_from-tidying-to-helping/sessions/2026-11-06_handoff_workspace-maintenance.md
