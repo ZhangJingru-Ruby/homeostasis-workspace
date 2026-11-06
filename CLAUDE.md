@@ -49,3 +49,10 @@ Lab server: `ssh prpl-pro6000` (needs Princeton VPN; code lives in /project). Of
 4. Execute spec (subagent for heavy work). Never push to others' branches, never delete data, never run paid API calls without explicit approval.
 5. Review results critically (Stage G) before declaring anything.
 6. `/end` — session note, rewrite STATE.md, append DECISIONS.md / update week README, git commit + push.
+
+## Unified Research SOP (Chat + Work)
+- Canonical process: `CONTEXT/WORKFLOW.md` (read when planning cross-interface work, research checkpoints, specs, or /end). Existing research rules and short context budget remain in force.
+- ChatGPT and Work are both valid research discussion interfaces; open exploration does NOT require `/spec` or implementation. Mark hypotheses as proposed until Ruby explicitly approves a decision.
+- Research checkpoints: `weeks/<current>/sessions/YYYY-MM-DD_research_<topic>.md`. Originating interface writes its own session notes; **Work alone** maintains STATE, TIMELINE, DECISIONS and week README. Avoid concurrent same-file edits.
+- Handoff: approved research decision → versioned `/spec` → execution evidence → critical scientific review → Work `/end` to index, commit and push. A conversational Claude prompt becomes an executable task only after its approved spec is recorded.
+- Cross-interface safety: check Git status before pull, verify remote commit/branch before trusting files, never force push. Failed subagents/links are blockers, not successful work.
