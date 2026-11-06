@@ -1,0 +1,31 @@
+{
+  "case_a_source_timeline": "../case_a/demo/timeline.json",
+  "case_b_source_timeline": "../case_b/demo/timeline.json",
+  "central_annotation": {
+    "end_seconds": 7.0,
+    "start_seconds": 4.0,
+    "text": "Same object placement, different activity semantics"
+  },
+  "matched_comparison": {
+    "case_a": {
+      "activity_id": "read_book",
+      "latent_activity_phase": "SUSPENDED",
+      "physical_placement": "book_01 ON table_01",
+      "step_index": 1,
+      "t_rel_min": 20
+    },
+    "case_b": {
+      "activity_id": "read_book",
+      "latent_activity_phase": "COMPLETED",
+      "physical_placement": "book_01 ON table_01",
+      "step_index": 1,
+      "t_rel_min": 30
+    }
+  },
+  "offline_render": true,
+  "paired_encoded_intervals_before_optimization": 49,
+  "paired_timeline_ticks": 192,
+  "schema": "homeostasis.activity_awareness_pair.timeline/v1",
+  "tick_ms": 100,
+  "vlm_api_calls": 0
+}

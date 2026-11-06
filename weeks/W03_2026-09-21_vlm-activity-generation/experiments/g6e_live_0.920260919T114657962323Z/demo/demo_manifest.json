@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "animation": "open_activity_demo.gif",
+    "rendered_frames": "rendered_frames",
+    "timeline": "timeline.json"
+  },
+  "duration_seconds": 23.0,
+  "encoded_frame_count": 38,
+  "frame_duration_ms": 100,
+  "offline_render": true,
+  "physical_effect_count": 3,
+  "rendered_timeline_ticks": 230,
+  "representative_frame_indices": [
+    0,
+    25,
+    60,
+    85,
+    120,
+    145,
+    180,
+    205
+  ],
+  "resolution": [
+    1400,
+    788
+  ],
+  "schema": "homeostasis.open_activity.demo/v1",
+  "semantic_duration_min": 60.0,
+  "semantic_step_count": 8,
+  "source_generation_run": "/home/jingru/projects/homeostasis-at-home/outputs/generated_activity/g6e_live_20260919T114657962323Z",
+  "source_plan_sha256": "9d1806796303c65c9ae88a6b5f23f407081cf6912c1af677e5e15d980bd46f39",
+  "vlm_api_calls": 0
+}

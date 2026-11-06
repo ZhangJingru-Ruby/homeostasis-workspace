@@ -1,0 +1,562 @@
+{
+ "seed": 2010,
+ "object": "book_1",
+ "activity": "reading.d10.s0",
+ "fail_minute": 15765,
+ "park_minute": 15690,
+ "release": {
+  "cause": "end_in_place",
+  "class": "PREEMPTED",
+  "intention_id": "reading.d10.s0#8",
+  "minute": 15960,
+  "object": "book_1",
+  "reference": true,
+  "release_id": "reading.d10.s0#8:book_1",
+  "resolved_minute": null,
+  "sub_outcome": null
+ },
+ "timelines": {
+  "RememberInitial-Immediate": [
+   {
+    "minute": 15690,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#2",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "placement_change",
+    "data": {
+     "actor": "robot",
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": "ON(bookshelf)"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#5",
+     "keep": null,
+     "kind": "ACCESS",
+     "object": "book_1",
+     "place": null,
+     "zone": "desk_area"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "access",
+    "data": {
+     "activity": "reading.d10.s0",
+     "actual": "ON(bookshelf)",
+     "expected": [
+      "ON(kitchen_counter)"
+     ],
+     "intention_id": "reading.d10.s0#5",
+     "kind": "RESUME",
+     "object": "book_1",
+     "ok": false
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "ON(bookshelf)",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "memory_change",
+    "data": {
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": null
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "status_change",
+    "data": {
+     "cause": "access",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#6",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "placement_change",
+    "data": {
+     "actor": "robot",
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": "ON(bookshelf)"
+    }
+   },
+   {
+    "minute": 15960,
+    "type": "status_change",
+    "data": {
+     "cause": "end_in_place",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#8",
+     "object": "book_1",
+     "release_id": "reading.d10.s0#8:book_1",
+     "to": "RELEASED"
+    }
+   }
+  ],
+  "RememberInitial-Timeout60": [
+   {
+    "minute": 15690,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#2",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15750,
+    "type": "placement_change",
+    "data": {
+     "actor": "robot",
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": "ON(bookshelf)"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#5",
+     "keep": null,
+     "kind": "ACCESS",
+     "object": "book_1",
+     "place": null,
+     "zone": "desk_area"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "access",
+    "data": {
+     "activity": "reading.d10.s0",
+     "actual": "ON(bookshelf)",
+     "expected": [
+      "ON(kitchen_counter)"
+     ],
+     "intention_id": "reading.d10.s0#5",
+     "kind": "RESUME",
+     "object": "book_1",
+     "ok": false
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "ON(bookshelf)",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "memory_change",
+    "data": {
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": null
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "status_change",
+    "data": {
+     "cause": "access",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#6",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15915,
+    "type": "placement_change",
+    "data": {
+     "actor": "robot",
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": "ON(bookshelf)"
+    }
+   },
+   {
+    "minute": 15960,
+    "type": "status_change",
+    "data": {
+     "cause": "end_in_place",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#8",
+     "object": "book_1",
+     "release_id": "reading.d10.s0#8:book_1",
+     "to": "RELEASED"
+    }
+   }
+  ],
+  "OracleWhen-RememberInitial": [
+   {
+    "minute": 15690,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#2",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15690,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#2",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#5",
+     "keep": null,
+     "kind": "ACCESS",
+     "object": "book_1",
+     "place": null,
+     "zone": "desk_area"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "access",
+    "data": {
+     "activity": "reading.d10.s0",
+     "actual": "ON(kitchen_counter)",
+     "expected": [
+      "ON(kitchen_counter)"
+     ],
+     "intention_id": "reading.d10.s0#5",
+     "kind": "RESUME",
+     "object": "book_1",
+     "ok": true
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "ON(kitchen_counter)",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "memory_change",
+    "data": {
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": null
+    }
+   },
+   {
+    "minute": 15765,
+    "type": "status_change",
+    "data": {
+     "cause": "access",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#5",
+     "object": "book_1",
+     "to": "HELD"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "intention",
+    "data": {
+     "activity": "reading.d10.s0",
+     "activity_type": null,
+     "intention_id": "reading.d10.s0#6",
+     "keep": true,
+     "kind": "PUT",
+     "object": "book_1",
+     "place": "ON(kitchen_counter)",
+     "zone": null
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "placement_change",
+    "data": {
+     "actor": "resident",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "memory_change",
+    "data": {
+     "from": null,
+     "object": "book_1",
+     "to": "ON(kitchen_counter)"
+    }
+   },
+   {
+    "minute": 15855,
+    "type": "status_change",
+    "data": {
+     "cause": "put_keep",
+     "from": "HELD",
+     "intention_id": "reading.d10.s0#6",
+     "object": "book_1",
+     "to": "PARKED"
+    }
+   },
+   {
+    "minute": 15960,
+    "type": "status_change",
+    "data": {
+     "cause": "end_in_place",
+     "from": "PARKED",
+     "intention_id": "reading.d10.s0#8",
+     "object": "book_1",
+     "release_id": "reading.d10.s0#8:book_1",
+     "to": "RELEASED"
+    }
+   },
+   {
+    "minute": 15960,
+    "type": "placement_change",
+    "data": {
+     "actor": "robot",
+     "from": "ON(kitchen_counter)",
+     "object": "book_1",
+     "to": "ON(bookshelf)"
+    }
+   }
+  ]
+ }
+}

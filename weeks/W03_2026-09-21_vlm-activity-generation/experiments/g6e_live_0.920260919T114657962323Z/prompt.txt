@@ -1,0 +1,155 @@
+You are modeling a resident spending part of their day in this household.
+
+Imagine what a real person might naturally do in this environment during the given time horizon.
+
+Do not optimize for tidiness, object movement, or robot convenience. Model ordinary human life.
+Choose plausible activities and ordering freely. Ordinary object use, leisure, retrieval, temporary use, putting things down, returning things, task switching, interruptions, and periods of inactivity are all possible when natural. Use realistic relative timing and keep any physical effects coherent with their activity labels. Do not clean everything, use every object, maximize actions, use every affordance, or try to demonstrate relation coverage. No particular activity pattern is required.
+Some activities may have no modeled physical effects. Only include object-placement effects when they naturally follow from the chosen human activity. You may leave any available object or affordance unused.
+
+BEHAVIORAL CONDITIONING: routine_conformity is a continuous value in [0, 1]. Higher values mean the resident's activity choices, sequencing, object-use patterns, and transitions tend to follow broadly common household routines. Lower values allow more household-specific, idiosyncratic, personally convenient, or less stereotyped routines. Apply it to the OVERALL BEHAVIOR PATTERN, not merely timing or duration. High conformity does NOT mean tidy or clean. Low conformity does NOT mean messy or careless. Either resident may leave objects out, return them, interrupt activities, switch tasks, or remain inactive when plausible. The variable does not override the PHYSICAL CONTRACT. The model is still free to choose activities. No specific activity, object, relation, or sequence is required.
+
+Return exactly one open_activity_plan.v1 JSON object and nothing else (no markdown or commentary). The top-level object has exactly these fields: schema, seed, activities, timeline, physical_effects. schema must be "open_activity_plan.v1" and seed must equal the supplied integer. activities is a nonempty array whose entries have exactly activity_id and a free-form human-readable label. timeline is a nonempty array whose entries have exactly step_id, t_rel_min, activity_id, and phase. phase is one of start, suspend, resume, or complete. Times are finite nonnegative minutes, nondecreasing, and no later than horizon_min. Every declared activity must follow a valid lifecycle and be complete by the end; a one-step activity may use complete directly. physical_effects is an array whose entries have exactly at_step_id, order, subject, from, and to. from and to each have exactly relation and anchor; relation is lowercase "on" or "inside". at_step_id references a timeline step. order is a unique nonnegative integer within that step.
+Do not output roles, semantic types, template identifiers, outcome probabilities, MoveEvents, or simulator commands; those are compiler responsibilities.
+
+PHYSICAL CONTRACT: The symbolic state and exact legal destination catalog below are authoritative. The scene image is supplementary visual evidence. Each entity lists its ID, kind, and semantic type. Each current placement is the source truth at time zero. Each legal destination is an exact subject-specific authorization such as ON an_anchor or INSIDE an_anchor; the JSON effects still use lowercase relations. A physical effect's from placement must exactly match the evolving state after all earlier ordered effects. You may choose not to use an available object or affordance. You may not invent an entity, destination, relation, or physical capability. Do not emit unsupported object-state changes.
+
+{
+  "behavioral_context": {
+    "horizon_min": 90,
+    "routine_conformity": 0.9,
+    "time_of_day": "afternoon"
+  },
+  "limits": {
+    "max_physical_effects": 20,
+    "max_timeline_steps": 20
+  },
+  "seed": 42,
+  "symbolic_scene": {
+    "current_placements": [
+      {
+        "anchor": "shelf_01",
+        "relation": "on",
+        "subject": "book_01"
+      },
+      {
+        "anchor": "counter_01",
+        "relation": "on",
+        "subject": "bowl_01"
+      },
+      {
+        "anchor": "cupboard_01",
+        "relation": "inside",
+        "subject": "mug_01"
+      }
+    ],
+    "entities": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "bowl_01",
+        "kind": "movable_object",
+        "semantic_type": "bowl"
+      },
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "cupboard_01",
+        "kind": "fixture",
+        "semantic_type": "cupboard"
+      },
+      {
+        "id": "dishwasher_01",
+        "kind": "fixture",
+        "semantic_type": "dishwasher"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "exact_legal_destinations": {
+      "book_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ],
+      "bowl_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ],
+      "mug_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ]
+    },
+    "fixture_inventory": [
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "cupboard_01",
+        "kind": "fixture",
+        "semantic_type": "cupboard"
+      },
+      {
+        "id": "dishwasher_01",
+        "kind": "fixture",
+        "semantic_type": "dishwasher"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "movable_object_inventory": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "bowl_01",
+        "kind": "movable_object",
+        "semantic_type": "bowl"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      }
+    ]
+  }
+}

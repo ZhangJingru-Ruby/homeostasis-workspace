@@ -1,0 +1,11 @@
+# own git repos / re-clonable
+/code/
+/references/*
+!/references/README.md
+# local machine stuff
+.DS_Store
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.venv/
+~$*

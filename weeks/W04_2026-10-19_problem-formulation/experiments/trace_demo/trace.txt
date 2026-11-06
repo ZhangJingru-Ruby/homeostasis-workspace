@@ -1,0 +1,104 @@
+# MiniWorld-v0 trace demo (git 4eb3afc, python 3.12.3)
+# params: {'days': 14, 'observation_days': 7, 'dt_minutes': 15, 'tidy_window_minutes': 60, 'p_release_at_theta': 0.7, 'p_afternoon_session': 0.5, 'afternoon_start': (840, 1005), 'evening_start': (1140, 1305), 'reading_steps': (2, 8), 'pause_steps': (1, 12), 'p_park_weekday_evening': 0.7, 'p_park_weekend_evening': 0.3, 'p_park_afternoon': 0.5, 'zone_while_parked': (0.2, 0.2, 0.6), 'zone_while_released': (0.2, 0.4, 0.4), 'p_corr': 0.0, 'p_comp': 0.0, 'p_good': 0.0}
+# household: theta=ON(bookshelf) x0=ON(bookshelf)
+# Only steps where something happens are listed. Columns: decision time |
+# robot action (valid) | events seen in y_{t+1} | public x, zone | HIDDEN
+# status, memory, open opportunity | running mess h, failures, moves
+
+d9  19:15 | WAIT                            (True ) | d9  19:30 resident ON(bookshelf)->HELD                     | x=HELD                       zone=desk_area | HIDDEN HELD     mem=None                       opp=- | mess=0.00h fail=0 moves=0
+d9  20:45 | WAIT                            (True ) | d9  21:00 resident HELD->ON(desk)                          | x=ON(desk)                   zone=OUTSIDE   | HIDDEN PARKED   mem=ON(desk)                   opp=- | mess=0.00h fail=0 moves=0
+d9  21:00 | MOVE->INSIDE(under_bed_storage) (True ) | d9  21:00 robot ON(desk)->INSIDE(under_bed_storage)        | x=INSIDE(under_bed_storage)  zone=OUTSIDE   | HIDDEN PARKED   mem=ON(desk)                   opp=- | mess=0.00h fail=0 moves=1
+
+-- y_(t+1) after the decision at d9  21:00 --
+####################
+#..........sssssss.#
+#.ddddd............#
+#.ddddd............#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................+
+#..................#
+#...........======.#
+#...........======.#
+#...........======.#
+#...........======.#
+#...........uuBuuu.#
+#..................#
+#..................#
+####################
+day 9 Tue (workday) 21:15 | book_1: INSIDE(under_bed_storage) | resident: OUTSIDE
+last robot action: MOVE(book_1, INSIDE(under_bed_storage)) (valid=True)
+event: (12780, 'book_1', 'ON(desk)', 'INSIDE(under_bed_storage)', 'robot')
+DEBUG theta=ON(bookshelf) | status=PARKED | memory=ON(desk) | open_opportunity=None
+
+d9  22:45 | WAIT                            (True ) | d9  23:00 resident INSIDE(under_bed_storage)->HELD         | x=HELD                       zone=bed_area  | HIDDEN HELD     mem=None                       opp=- | mess=0.00h fail=1 moves=1
+d9  23:30 | WAIT                            (True ) | d9  23:45 resident HELD->ON(desk)                          | x=ON(desk)                   zone=bed_area  | HIDDEN RELEASED mem=ON(desk)                   opp=[d9  23:45..d10 00:45] | mess=0.00h fail=1 moves=1
+
+-- y_(t+1) after the decision at d9  23:30 --
+####################
+#..........sssssss.#
+#.ddddd............#
+#.ddBdd............#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................+
+#..................#
+#...........======.#
+#...........======.#
+#.........@.======.#
+#...........======.#
+#...........uuuuuu.#
+#..................#
+#..................#
+####################
+day 9 Tue (workday) 23:45 | book_1: ON(desk) | resident: bed_area
+last robot action: WAIT (valid=True)
+event: (12945, 'book_1', 'HELD', 'ON(desk)', 'resident')
+DEBUG theta=ON(bookshelf) | status=RELEASED | memory=ON(desk) | open_opportunity=(12945, 13005)
+
+d10 00:45 | MOVE->ON(bookshelf)             (True ) | d10 00:45 robot ON(desk)->ON(bookshelf)                    | x=ON(bookshelf)              zone=bed_area  | HIDDEN RELEASED mem=ON(desk)                   opp=- | mess=1.00h fail=1 moves=2  <- opportunity HIT at d10 00:45
+
+-- y_(t+1) after the decision at d10 00:45 --
+####################
+#..........sssBsss.#
+#.ddddd............#
+#.ddddd............#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+#..................+
+#..................#
+#...........======.#
+#...........======.#
+#.........@.======.#
+#...........======.#
+#...........uuuuuu.#
+#..................#
+#..................#
+####################
+day 10 Wed (workday) 01:00 | book_1: ON(bookshelf) | resident: bed_area
+last robot action: MOVE(book_1, ON(bookshelf)) (valid=True)
+event: (13005, 'book_1', 'ON(desk)', 'ON(bookshelf)', 'robot')
+DEBUG theta=ON(bookshelf) | status=RELEASED | memory=ON(desk) | open_opportunity=None
+
+d10 14:45 | WAIT                            (True ) | d10 15:00 resident ON(bookshelf)->HELD                     | x=HELD                       zone=desk_area | HIDDEN HELD     mem=None                       opp=- | mess=1.00h fail=1 moves=2
+d10 16:15 | WAIT                            (True ) | d10 16:30 resident HELD->ON(desk)                          | x=ON(desk)                   zone=OUTSIDE   | HIDDEN RELEASED mem=ON(desk)                   opp=[d10 16:30..d10 17:30] | mess=1.00h fail=1 moves=2
+d10 17:30 | WAIT                            (True ) |                                                            | x=ON(desk)                   zone=OUTSIDE   | HIDDEN RELEASED mem=ON(desk)                   opp=- | mess=2.25h fail=1 moves=2  <- opportunity MISS at d10 17:30
+d10 19:15 | WAIT                            (True ) | d10 19:30 resident ON(desk)->HELD                          | x=HELD                       zone=bed_area  | HIDDEN HELD     mem=None                       opp=- | mess=4.00h fail=1 moves=2
+d10 20:45 | WAIT                            (True ) | d10 21:00 resident HELD->ON(bookshelf)                     | x=ON(bookshelf)              zone=OUTSIDE   | HIDDEN RELEASED mem=ON(bookshelf)              opp=- | mess=4.00h fail=1 moves=2
+
+metrics:  Metrics(success_rate=0.5, mess_object_hours=4.0, access_failures=1, robot_moves=2, hits=1, misses=1, censored=0, truncated=0)
+expected: Metrics(success_rate=0.5, mess_object_hours=4.0, access_failures=1, robot_moves=2, hits=1, misses=1, censored=0, truncated=0)
+diagnostics: {'invalid_actions': 0, 'robot_displacements': 0, 'fresh_failures': 0, 'resumption_failures': 1, 'observation_mess_minutes': 0, 'observation_access_failures': 0}
+ledger: open d9  23:45 deadline d10 00:45 scored=True -> hit; open d10 16:30 deadline d10 17:30 scored=True -> miss

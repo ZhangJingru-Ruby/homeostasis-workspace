@@ -1,0 +1,706 @@
+{
+ "case": "premature_intervention",
+ "title": "Premature intervention",
+ "subtitle": "The robot tidies an object the resident has only set aside \u2014 reading is paused, not finished.",
+ "window": {
+  "minutes": [
+   11160,
+   11640
+  ],
+  "clock": [
+   "Day 8 \u00b7 Mon 18:00",
+   "Day 9 \u00b7 Tue 02:00"
+  ]
+ },
+ "notes": [
+  "failed access event #1380; robot move #1367; put-down (PARKED) #1362; pause #1364; resume #1378",
+  "expected place from resident memory: bookshelf; put back: bookshelf"
+ ],
+ "keyframes": [
+  {
+   "keyframe": 1,
+   "png": "keyframe_01.png",
+   "event_index": 1365,
+   "event_type": "zone_change",
+   "event_data": {
+    "from": "desk_area",
+    "to": "OUTSIDE"
+   },
+   "minute": 11325,
+   "clock": "Day 8 \u00b7 Mon 20:45",
+   "tone": "resident",
+   "headline": "Reading is paused",
+   "detail": "The resident leaves the book on the bookshelf \u2014 still part of the unfinished reading (PARKED).",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "PAUSED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 2,
+   "visual_only_glide_frames": 7,
+   "between_events": [
+    1365,
+    1367
+   ]
+  },
+  {
+   "keyframe": 2,
+   "png": "keyframe_02.png",
+   "event_index": 1367,
+   "event_type": "placement_change",
+   "event_data": {
+    "actor": "robot",
+    "from": "ON(bookshelf)",
+    "object": "book_1",
+    "to": "ON(kitchen_counter)"
+   },
+   "minute": 11325,
+   "clock": "Day 8 \u00b7 Mon 20:45",
+   "tone": "robot",
+   "headline": "The robot tidies the book away",
+   "detail": "Right after the put-down, in the same decision step, the robot moves it to the kitchen counter.",
+   "action": "MOVE book \u2192 kitchen counter",
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(kitchen_counter)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "PAUSED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.8,
+      1.52,
+      0.8052902675960242
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 3,
+   "png": "keyframe_03.png",
+   "event_index": 1372,
+   "event_type": "step_end",
+   "event_data": {
+    "t": 759
+   },
+   "minute": 11385,
+   "clock": "Day 8 \u00b7 Mon 21:45",
+   "tone": "neutral",
+   "headline": "The resident is away",
+   "detail": "2 h 15 min pass before reading resumes. The book stays on the kitchen counter.",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(kitchen_counter)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "PAUSED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.8,
+      1.52,
+      0.8052902675960242
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 4,
+   "png": "keyframe_04.png",
+   "event_index": 1380,
+   "event_type": "access",
+   "event_data": {
+    "activity": "reading.d7.s0",
+    "actual": "ON(kitchen_counter)",
+    "expected": [
+     "ON(bookshelf)"
+    ],
+    "intention_id": "reading.d7.s0#5",
+    "kind": "RESUME",
+    "object": "book_1",
+    "ok": false
+   },
+   "minute": 11460,
+   "clock": "Day 8 \u00b7 Mon 23:00",
+   "tone": "failure",
+   "headline": "Reading resumes \u2014 the book is gone",
+   "detail": "The resident reaches for it on the bookshelf, where they left it. It is on the kitchen counter.",
+   "action": null,
+   "outcome": "ACCESS FAILED",
+   "locations": {
+    "book_1": "ON(kitchen_counter)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.8,
+      1.52,
+      0.8052902675960242
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 5,
+   "png": "keyframe_05.png",
+   "event_index": 1383,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "access",
+    "from": "PARKED",
+    "intention_id": "reading.d7.s0#5",
+    "object": "book_1",
+    "to": "HELD"
+   },
+   "minute": 11460,
+   "clock": "Day 8 \u00b7 Mon 23:00",
+   "tone": "resident",
+   "headline": "The resident finds it on the kitchen counter",
+   "detail": "They pick it up and continue reading; the official evaluator records the failed access.",
+   "action": null,
+   "outcome": "ACCESS FAILED",
+   "locations": {
+    "book_1": "HELD",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "HELD",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": null,
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 6,
+   "png": "keyframe_06.png",
+   "event_index": 1394,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "put_keep",
+    "from": "HELD",
+    "intention_id": "reading.d7.s0#6",
+    "object": "book_1",
+    "to": "PARKED"
+   },
+   "minute": 11550,
+   "clock": "Day 9 \u00b7 Tue 00:30",
+   "tone": "resident",
+   "headline": "Back on the bookshelf",
+   "detail": "At 00:30 the resident puts the book on the bookshelf again.",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 7,
+   "visual_only_glide_frames": 7,
+   "between_events": [
+    1397,
+    1399
+   ]
+  },
+  {
+   "keyframe": 7,
+   "png": "keyframe_07.png",
+   "event_index": 1399,
+   "event_type": "placement_change",
+   "event_data": {
+    "actor": "robot",
+    "from": "ON(bookshelf)",
+    "object": "book_1",
+    "to": "ON(desk)"
+   },
+   "minute": 11550,
+   "clock": "Day 9 \u00b7 Tue 00:30",
+   "tone": "robot",
+   "headline": "\u2026and the robot moves it again",
+   "detail": "Reading is paused again, and the robot tidies the book to the desk.",
+   "action": "MOVE book \u2192 desk",
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(desk)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "PARKED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "reading.d7.s0": [
+     "reading",
+     "PAUSED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.92,
+      -0.55,
+      0.758
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  }
+ ],
+ "gif_frames": 21,
+ "provenance": {
+  "homeostasis_commit": "e10001261239819b087afe3ac7c8eeb785aa9ac4",
+  "homeostasis_dirty": [],
+  "kindergarden_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+  "kindergarden_branch": "homeostasis-env-support",
+  "kindergarden_dirty": [],
+  "binding": "prpl_lab_v1",
+  "binding_sha256": "1dbd7d15e3252dfb300d3325d69f33433f07d787621a2208c5a2ffdb78fb6211",
+  "run_dir": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+  "seed": "0",
+  "method": {
+   "access": "public",
+   "class": "homeostasis.miniworld.methods.RandomOnPutdown",
+   "id": "RandomOnPutdown",
+   "params": {},
+   "seed": 0,
+   "source_sha256": "981e54f476f7d06f9fbaa48d461b5c3b0e08b5638a124c15a5f13cb8a4a071ee"
+  },
+  "scenario_sha256": "5dd1a7aaa34ebb92caf9fffc7d283ec0e8713182ff3e0b9dfa2eab9e86c44934",
+  "trace_content_sha256": "d515786e1bf438f3b3a43f24a4fb01f66fc88c1b9e1b3663c0482ba1acf38c0e",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "metrics": {
+   "access_failures": 29,
+   "censored": 0,
+   "hits": 2,
+   "mess_object_hours": 327.0,
+   "misses": 4,
+   "robot_moves": 37,
+   "success_rate": 0.3333333333333333,
+   "truncated": 0
+  },
+  "cameras": {
+   "household": {
+    "camera_target": [
+     1.1,
+     -0.1,
+     0.55
+    ],
+    "camera_yaw": -55.0,
+    "camera_pitch": -42.0,
+    "camera_distance": 4.0,
+    "image_width": 1200,
+    "image_height": 738
+   },
+   "kitchen": {
+    "camera_target": [
+     2.25,
+     1.55,
+     0.85
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -35.0,
+    "camera_distance": 1.8,
+    "image_width": 420,
+    "image_height": 262
+   },
+   "storage": {
+    "camera_target": [
+     -0.6,
+     0.9,
+     0.35
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -15.0,
+    "camera_distance": 2.0,
+    "image_width": 420,
+    "image_height": 262
+   }
+  },
+  "fonts": {
+   "regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+  },
+  "python": "3.12.3",
+  "teleport_replay": true,
+  "physical_robot_execution": false,
+  "argv": [
+   "/home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py",
+   "--case",
+   "premature_intervention",
+   "--binding",
+   "/home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml",
+   "--view",
+   "researcher",
+   "--out",
+   "outputs/p0c3_k2/gallery_e100012/01_premature_intervention_s0",
+   "--run",
+   "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0"
+  ]
+ }
+}

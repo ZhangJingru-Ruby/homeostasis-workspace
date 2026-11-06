@@ -1,0 +1,67 @@
+{
+  "benchmark": "multi-v1-example",
+  "code": {
+    "git_commit": "7cd22a4919bf1d6dd90558d15b81aff34e7e585e",
+    "git_dirty": [
+      "M scripts/run_benchmark.py",
+      " M src/homeostasis/benchmark/oracle.py",
+      " M src/homeostasis/methods/baselines.py"
+    ],
+    "homeostasis_path": "/home/jingru/projects/homeostasis-at-home/src/homeostasis",
+    "kindergarden": null
+  },
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "content_sha256": "2a8c15902d95d35b5cab81a7fbb17281c04934c643a9db3e61e00be649e31805",
+  "engine_semantics": "1",
+  "env": {
+    "packages": {
+      "homeostasis-at-home": "0.0.0",
+      "kindergarden": "0.2.4",
+      "matplotlib": "3.11.1",
+      "numpy": "1.26.4",
+      "pytest": "9.1.1"
+    },
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "files": {
+    "ground_truth.jsonl": {
+      "bytes": 279890,
+      "records": 2407,
+      "sha256": "717bb3548e86ba5583f694d0def1dd20d5fcc9e5f0a85ebeae3b0129a7ba828c"
+    },
+    "public.jsonl": {
+      "bytes": 413363,
+      "records": 2690,
+      "sha256": "e1f8bfba6854642bf1a1084774424df31df5a8c76911272115deff7eb606200f"
+    },
+    "result.json": {
+      "bytes": 17464,
+      "records": 1,
+      "sha256": "cc30e6d05e244be2d3c2d9332638cebd5ef671c2326194594efc5424060d0952"
+    },
+    "scenario.json": {
+      "bytes": 51895,
+      "records": 1,
+      "sha256": "3b7fb0a08abb148b8cdc0c6f084bd562d3a2ed122af6dcd572eb4f081bbe5c63"
+    }
+  },
+  "method": {
+    "access": "privileged",
+    "class": "homeostasis.benchmark.oracle.PartialOracle",
+    "id": "OracleWhere-Timeout30",
+    "params": {
+      "when": 30,
+      "where": "theta"
+    },
+    "seed": null,
+    "source_sha256": "645a2aef1622bbca91161df6c6b2c63960f9173e476d4ab9eb8b6741fd24b70e"
+  },
+  "provider": {
+    "id": "program",
+    "version": "1"
+  },
+  "scenario_seed": "1518",
+  "scenario_sha256": "3b7fb0a08abb148b8cdc0c6f084bd562d3a2ed122af6dcd572eb4f081bbe5c63",
+  "schema": "homeostasis.trace/v1"
+}

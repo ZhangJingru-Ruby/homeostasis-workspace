@@ -1,0 +1,438 @@
+{
+ "case": "silent_release",
+ "title": "Silent release",
+ "subtitle": "An activity can end without anything moving: the object becomes free to tidy, but nothing the robot observes changes.",
+ "window": {
+  "minutes": [
+   10500,
+   10800
+  ],
+  "clock": [
+   "Day 8 \u00b7 Mon 07:00",
+   "Day 8 \u00b7 Mon 12:00"
+  ]
+ },
+ "notes": [
+  "release #1288 (tea.d7.s0#4:mug_1, cause end_in_place); END #1287; put-down #1276; opportunity {'deadline': 10725, 'object': 'mug_1', 'open_minute': 10665, 'outcome': 'miss', 'release_id': 'tea.d7.s0#4:mug_1', 'resolved_minute': 10725, 'scored': True, 'unscored_reason': None}"
+ ],
+ "keyframes": [
+  {
+   "keyframe": 1,
+   "png": "keyframe_01.png",
+   "event_index": 1278,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "put_keep",
+    "from": "HELD",
+    "intention_id": "tea.d7.s0#2",
+    "object": "mug_1",
+    "to": "PARKED"
+   },
+   "minute": 10605,
+   "clock": "Day 8 \u00b7 Mon 08:45",
+   "tone": "resident",
+   "headline": "Resident puts the mug on the desk",
+   "detail": "",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(desk)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "PARKED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "tea.d7.s0": [
+     "tea",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.92,
+      -0.55,
+      0.758
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "public",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 2,
+   "png": "keyframe_02.png",
+   "event_index": 1280,
+   "event_type": "activity_change",
+   "event_data": {
+    "activity": "tea.d7.s0",
+    "from": "ENGAGED",
+    "intention_id": "tea.d7.s0#3",
+    "to": "PAUSED",
+    "type": "tea"
+   },
+   "minute": 10605,
+   "clock": "Day 8 \u00b7 Mon 08:45",
+   "tone": "resident",
+   "headline": "No observable change",
+   "detail": "",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(desk)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "PARKED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "tea.d7.s0": [
+     "tea",
+     "PAUSED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.92,
+      -0.55,
+      0.758
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "public",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 3,
+   "png": "keyframe_03.png",
+   "event_index": 1288,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "end_in_place",
+    "from": "PARKED",
+    "intention_id": "tea.d7.s0#4",
+    "object": "mug_1",
+    "release_id": "tea.d7.s0#4:mug_1",
+    "to": "RELEASED"
+   },
+   "minute": 10665,
+   "clock": "Day 8 \u00b7 Mon 09:45",
+   "tone": "hidden",
+   "headline": "No observable change",
+   "detail": "",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(desk)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {},
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.92,
+      -0.55,
+      0.758
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "public",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 4,
+   "png": "keyframe_04.png",
+   "event_index": 1293,
+   "event_type": "step_end",
+   "event_data": {
+    "t": 715
+   },
+   "minute": 10725,
+   "clock": "Day 8 \u00b7 Mon 10:45",
+   "tone": "failure",
+   "headline": "No observable change",
+   "detail": "",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(desk)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {},
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      1.92,
+      -0.55,
+      0.758
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "public",
+   "teleport_replay": true
+  }
+ ],
+ "gif_frames": 4,
+ "provenance": {
+  "homeostasis_commit": "e10001261239819b087afe3ac7c8eeb785aa9ac4",
+  "homeostasis_dirty": [],
+  "kindergarden_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+  "kindergarden_branch": "homeostasis-env-support",
+  "kindergarden_dirty": [],
+  "binding": "prpl_lab_v1",
+  "binding_sha256": "1dbd7d15e3252dfb300d3325d69f33433f07d787621a2208c5a2ffdb78fb6211",
+  "run_dir": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+  "seed": "0",
+  "method": {
+   "access": "public",
+   "class": "homeostasis.miniworld.methods.NoOp",
+   "id": "NoOp",
+   "params": {},
+   "seed": null,
+   "source_sha256": "981e54f476f7d06f9fbaa48d461b5c3b0e08b5638a124c15a5f13cb8a4a071ee"
+  },
+  "scenario_sha256": "5dd1a7aaa34ebb92caf9fffc7d283ec0e8713182ff3e0b9dfa2eab9e86c44934",
+  "trace_content_sha256": "e62e3c8d1c8430bcf4514389cf90a1ec5d21cae473417ef4f7c4b09dc5bd9468",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "metrics": {
+   "access_failures": 0,
+   "censored": 0,
+   "hits": 0,
+   "mess_object_hours": 188.75,
+   "misses": 12,
+   "robot_moves": 0,
+   "success_rate": 0.0,
+   "truncated": 0
+  },
+  "cameras": {
+   "household": {
+    "camera_target": [
+     1.1,
+     -0.1,
+     0.55
+    ],
+    "camera_yaw": -55.0,
+    "camera_pitch": -42.0,
+    "camera_distance": 4.0,
+    "image_width": 1200,
+    "image_height": 738
+   },
+   "kitchen": {
+    "camera_target": [
+     2.25,
+     1.55,
+     0.85
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -35.0,
+    "camera_distance": 1.8,
+    "image_width": 420,
+    "image_height": 262
+   },
+   "storage": {
+    "camera_target": [
+     -0.6,
+     0.9,
+     0.35
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -15.0,
+    "camera_distance": 2.0,
+    "image_width": 420,
+    "image_height": 262
+   }
+  },
+  "fonts": {
+   "regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+  },
+  "python": "3.12.3",
+  "teleport_replay": true,
+  "physical_robot_execution": false,
+  "argv": [
+   "/home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py",
+   "--case",
+   "silent_release",
+   "--binding",
+   "/home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml",
+   "--view",
+   "public",
+   "--out",
+   "outputs/p0c3_k2/gallery_e100012/03_silent_release_s0_public",
+   "--run",
+   "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m"
+  ]
+ }
+}

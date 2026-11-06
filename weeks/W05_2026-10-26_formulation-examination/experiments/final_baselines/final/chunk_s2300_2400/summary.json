@@ -1,0 +1,4547 @@
+{
+  "note": "ENGINEERING SMOKE RUN on an example configuration; descriptive, not a benchmark result.  The four official metrics are reported separately; there is no composite score.  Official SR is shown only with its reference accounting block.",
+  "benchmark": "multi-v1-example",
+  "config": "configs/benchmark/multi_v1_example.toml",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "provider": {
+    "id": "program",
+    "version": "1"
+  },
+  "household_seeds": [
+    2300,
+    2399
+  ],
+  "n_households": 100,
+  "methods": {
+    "NoOp": {
+      "label": "Public baseline: NoOp",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 0,
+        "MISS": 997,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 0,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 997,
+        "descriptive_HIT_over_REF (not SR)": 0.0,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 0,
+          "MISS": 211,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 0.0,
+          "MISS": 9.97,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 0.0,
+        "pooled_hits": 0,
+        "pooled_misses": 997,
+        "denominator (hits+misses)": 997,
+        "ci95_pooled": [
+          0.0,
+          0.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 20556.25,
+        "mean": 205.5625,
+        "sd": 58.29547878885825,
+        "ci95_mean": [
+          193.94743749999998,
+          216.90525
+        ],
+        "median": 203.125,
+        "min": 104.75,
+        "max": 355.25,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 0.0,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_mean": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "fresh_total": 0,
+        "resume_total": 0,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 0.0,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_mean": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 0,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 20556.25,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 0,
+          "MISS": 227,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 5519.5,
+          "success_rate": 0.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 0,
+          "MISS": 542,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 8641.25,
+          "success_rate": 0.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 0,
+          "MISS": 228,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 6395.5,
+          "success_rate": 0.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 0,
+          "MISS": 227,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 5519.5,
+          "success_rate": 0.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 0,
+          "MISS": 228,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 6395.5,
+          "success_rate": 0.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 0,
+          "MISS": 542,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 0,
+          "mess_object_hours": 8641.25,
+          "success_rate": 0.0
+        }
+      }
+    },
+    "RandomOnPutdown": {
+      "label": "Public baseline: RandomOnPutdown",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 514,
+        "MISS": 276,
+        "CENSORED": 1,
+        "TRUNCATED": 2,
+        "PREEMPTED": 119,
+        "SUPPRESSED_ROBOT_ORIGIN": 92,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 68,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1101,
+        "official_sr_denominator (HIT+MISS)": 790,
+        "descriptive_HIT_over_REF (not SR)": 0.5119521912350598,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 0,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 119,
+          "SUPPRESSED_ROBOT_ORIGIN": 92
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 5.14,
+          "MISS": 2.76,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.02,
+          "PREEMPTED": 1.19,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.92
+        }
+      },
+      "success_rate": {
+        "pooled": 0.6506329113924051,
+        "pooled_hits": 514,
+        "pooled_misses": 276,
+        "denominator (hits+misses)": 790,
+        "ci95_pooled": [
+          0.6204815375491605,
+          0.6800987022984714
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.6458625818625818,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 30201.75,
+        "mean": 302.0175,
+        "sd": 57.54775415981395,
+        "ci95_mean": [
+          291.12725,
+          313.37275
+        ],
+        "median": 304.5,
+        "min": 162.0,
+        "max": 415.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 2588.0,
+        "mean": 25.88,
+        "sd": 5.079727981263993,
+        "ci95_mean": [
+          24.9,
+          26.89
+        ],
+        "median": 26.0,
+        "min": 15.0,
+        "max": 42.0,
+        "zeros": 0,
+        "fresh_total": 1347,
+        "resume_total": 1241,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 3417.0,
+        "mean": 34.17,
+        "sd": 4.968700010866,
+        "ci95_mean": [
+          33.21,
+          35.14
+        ],
+        "median": 34.0,
+        "min": 23.0,
+        "max": 49.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 2,
+        "robot_displacements_total": 1098,
+        "parked_disturbances_total": 1527,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 8441.0,
+          "robot": 21760.75,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 94,
+          "MISS": 75,
+          "CENSORED": 1,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 24,
+          "EXTRA_ROBOT_ORIGIN": 35,
+          "access_failures": 927,
+          "robot_moves": 1136,
+          "mess_object_hours": 10530.0,
+          "success_rate": 0.5562130177514792
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 208,
+          "MISS": 201,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 65,
+          "SUPPRESSED_ROBOT_ORIGIN": 68,
+          "EXTRA_ROBOT_ORIGIN": 31,
+          "access_failures": 1021,
+          "robot_moves": 1359,
+          "mess_object_hours": 11247.0,
+          "success_rate": 0.508557457212714
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 212,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 18,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 2,
+          "access_failures": 640,
+          "robot_moves": 922,
+          "mess_object_hours": 8424.75,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 94,
+          "MISS": 75,
+          "CENSORED": 1,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 24,
+          "EXTRA_ROBOT_ORIGIN": 35,
+          "access_failures": 927,
+          "robot_moves": 1136,
+          "mess_object_hours": 10530.0,
+          "success_rate": 0.5562130177514792
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 212,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 18,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 2,
+          "access_failures": 640,
+          "robot_moves": 922,
+          "mess_object_hours": 8424.75,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 208,
+          "MISS": 201,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 65,
+          "SUPPRESSED_ROBOT_ORIGIN": 68,
+          "EXTRA_ROBOT_ORIGIN": 31,
+          "access_failures": 1021,
+          "robot_moves": 1359,
+          "mess_object_hours": 11247.0,
+          "success_rate": 0.508557457212714
+        }
+      }
+    },
+    "PrivilegedReactiveOracle": {
+      "label": "Privileged reactive reference: PrivilegedReactiveOracle",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 1003,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 0,
+        "PREEMPTED": 0,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 1003,
+        "descriptive_HIT_over_REF (not SR)": 0.999003984063745,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 211,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 10.03,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.0,
+          "PREEMPTED": 0.0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 1003,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 1003,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 10.75,
+        "mean": 0.1075,
+        "sd": 0.1855070855462906,
+        "ci95_mean": [
+          0.075,
+          0.145
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.75,
+        "zeros": 67
+      },
+      "access_failures": {
+        "total": 0.0,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_mean": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "fresh_total": 0,
+        "resume_total": 0,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1119.0,
+        "mean": 11.19,
+        "sd": 2.513378345389072,
+        "ci95_mean": [
+          10.69,
+          11.68
+        ],
+        "median": 11.0,
+        "min": 6.0,
+        "max": 17.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 0,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 0,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 10.75,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 0.0,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 4.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 6.5,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 0.0,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 6.5,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 4.25,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "RememberInitial-Immediate": {
+      "label": "Public baseline: RememberInitial-Immediate",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 792,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 0,
+        "PREEMPTED": 211,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 792,
+        "descriptive_HIT_over_REF (not SR)": 0.7888446215139442,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 0,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 211,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 7.92,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.0,
+          "PREEMPTED": 2.11,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 792,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 792,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 10.5,
+        "mean": 0.105,
+        "sd": 0.18525167156649844,
+        "ci95_mean": [
+          0.0725,
+          0.1425
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.75,
+        "zeros": 68
+      },
+      "access_failures": {
+        "total": 922.0,
+        "mean": 9.22,
+        "sd": 3.3772261644220043,
+        "ci95_mean": [
+          8.56,
+          9.86
+        ],
+        "median": 9.0,
+        "min": 1.0,
+        "max": 16.0,
+        "zeros": 0,
+        "fresh_total": 0,
+        "resume_total": 922,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 2046.0,
+        "mean": 20.46,
+        "sd": 4.432250950120997,
+        "ci95_mean": [
+          19.58,
+          21.3
+        ],
+        "median": 20.5,
+        "min": 10.0,
+        "max": 31.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 0,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 1138,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 10.5,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 171,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 60,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 321,
+          "robot_moves": 589,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 409,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 133,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 290,
+          "robot_moves": 880,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 212,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 18,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 311,
+          "robot_moves": 577,
+          "mess_object_hours": 3.0,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 171,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 60,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 321,
+          "robot_moves": 589,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 212,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 18,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 311,
+          "robot_moves": 577,
+          "mess_object_hours": 3.0,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 409,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 133,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 290,
+          "robot_moves": 880,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "RememberInitial-Timeout30": {
+      "label": "Public baseline: RememberInitial-Timeout30",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 876,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 1,
+        "PREEMPTED": 126,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 876,
+        "descriptive_HIT_over_REF (not SR)": 0.8725099601593626,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 85,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 126,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 8.76,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.01,
+          "PREEMPTED": 1.26,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 876,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 876,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 416.25,
+        "mean": 4.1625,
+        "sd": 1.218737859302389,
+        "ci95_mean": [
+          3.92,
+          4.3975
+        ],
+        "median": 4.125,
+        "min": 1.5,
+        "max": 6.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 630.0,
+        "mean": 6.3,
+        "sd": 2.91114195372666,
+        "ci95_mean": [
+          5.74,
+          6.86
+        ],
+        "median": 6.0,
+        "min": 1.0,
+        "max": 14.0,
+        "zeros": 0,
+        "fresh_total": 0,
+        "resume_total": 630,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1753.0,
+        "mean": 17.53,
+        "sd": 3.9834379344703965,
+        "ci95_mean": [
+          16.77,
+          18.3
+        ],
+        "median": 18.0,
+        "min": 10.0,
+        "max": 28.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 1,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 761,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 416.25,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 185,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 45,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 248,
+          "robot_moves": 515,
+          "mess_object_hours": 92.75,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 471,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 71,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 173,
+          "robot_moves": 763,
+          "mess_object_hours": 213.75,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 220,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 209,
+          "robot_moves": 475,
+          "mess_object_hours": 109.75,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 185,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 45,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 248,
+          "robot_moves": 515,
+          "mess_object_hours": 92.75,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 220,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 209,
+          "robot_moves": 475,
+          "mess_object_hours": 109.75,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 471,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 71,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 173,
+          "robot_moves": 763,
+          "mess_object_hours": 213.75,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "RememberInitial-Timeout60": {
+      "label": "Public baseline: RememberInitial-Timeout60",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 956,
+        "MISS": 0,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 41,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 956,
+        "descriptive_HIT_over_REF (not SR)": 0.952191235059761,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 170,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 41,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 9.56,
+          "MISS": 0.0,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.41,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 956,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 956,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 864.75,
+        "mean": 8.6475,
+        "sd": 2.3876510476308144,
+        "ci95_mean": [
+          8.1799375,
+          9.105062499999999
+        ],
+        "median": 9.0,
+        "min": 3.25,
+        "max": 13.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 344.0,
+        "mean": 3.44,
+        "sd": 2.001615509148709,
+        "ci95_mean": [
+          3.06,
+          3.83
+        ],
+        "median": 3.0,
+        "min": 0.0,
+        "max": 10.0,
+        "zeros": 6,
+        "fresh_total": 0,
+        "resume_total": 344,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1460.0,
+        "mean": 14.6,
+        "sd": 3.290635626787449,
+        "ci95_mean": [
+          13.95,
+          15.23
+        ],
+        "median": 14.0,
+        "min": 8.0,
+        "max": 23.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 388,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 864.75,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 191,
+          "MISS": 0,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 200,
+          "robot_moves": 462,
+          "mess_object_hours": 186.0,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 35,
+          "robot_moves": 625,
+          "mess_object_hours": 458.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 223,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 109,
+          "robot_moves": 373,
+          "mess_object_hours": 220.5,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 191,
+          "MISS": 0,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 200,
+          "robot_moves": 462,
+          "mess_object_hours": 186.0,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 223,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 109,
+          "robot_moves": 373,
+          "mess_object_hours": 220.5,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 35,
+          "robot_moves": 625,
+          "mess_object_hours": 458.25,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "RememberInitial-Timeout120": {
+      "label": "Public baseline: RememberInitial-Timeout120",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 63,
+        "MISS": 914,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 20,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 977,
+        "descriptive_HIT_over_REF (not SR)": 0.06274900398406374,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 63,
+          "MISS": 128,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 0.63,
+          "MISS": 9.14,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.2,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 0.06448311156601842,
+        "pooled_hits": 63,
+        "pooled_misses": 914,
+        "denominator (hits+misses)": 977,
+        "ci95_pooled": [
+          0.048653693669882384,
+          0.08130102763540835
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.06646058108558109,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 1831.0,
+        "mean": 18.31,
+        "sd": 4.686122861678669,
+        "ci95_mean": [
+          17.385,
+          19.2025
+        ],
+        "median": 18.125,
+        "min": 8.25,
+        "max": 29.5,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 118.0,
+        "mean": 1.18,
+        "sd": 1.0286796479865916,
+        "ci95_mean": [
+          0.99,
+          1.38
+        ],
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0,
+        "zeros": 30,
+        "fresh_total": 0,
+        "resume_total": 118,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1217.0,
+        "mean": 12.17,
+        "sd": 2.745262218161436,
+        "ci95_mean": [
+          11.63,
+          12.7
+        ],
+        "median": 12.0,
+        "min": 7.0,
+        "max": 19.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 139,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 1831.0,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 21,
+          "MISS": 186,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 95,
+          "robot_moves": 347,
+          "mess_object_hours": 385.5,
+          "success_rate": 0.10144927536231885
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 35,
+          "MISS": 507,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 4,
+          "robot_moves": 592,
+          "mess_object_hours": 999.75,
+          "success_rate": 0.06457564575645756
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 19,
+          "robot_moves": 278,
+          "mess_object_hours": 445.75,
+          "success_rate": 0.03070175438596491
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 21,
+          "MISS": 186,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 95,
+          "robot_moves": 347,
+          "mess_object_hours": 385.5,
+          "success_rate": 0.10144927536231885
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 19,
+          "robot_moves": 278,
+          "mess_object_hours": 445.75,
+          "success_rate": 0.03070175438596491
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 35,
+          "MISS": 507,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 4,
+          "robot_moves": 592,
+          "mess_object_hours": 999.75,
+          "success_rate": 0.06457564575645756
+        }
+      }
+    },
+    "Frequency-Timeout30": {
+      "label": "Public baseline: Frequency-Timeout30",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 685,
+        "MISS": 206,
+        "CENSORED": 1,
+        "TRUNCATED": 1,
+        "PREEMPTED": 97,
+        "SUPPRESSED_ROBOT_ORIGIN": 14,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 7,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1162,
+        "official_sr_denominator (HIT+MISS)": 891,
+        "descriptive_HIT_over_REF (not SR)": 0.6822709163346613,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 54,
+          "MISS": 46,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 97,
+          "SUPPRESSED_ROBOT_ORIGIN": 14
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 6.85,
+          "MISS": 2.06,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.01,
+          "PREEMPTED": 0.97,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.14
+        }
+      },
+      "success_rate": {
+        "pooled": 0.7687991021324355,
+        "pooled_hits": 685,
+        "pooled_misses": 206,
+        "denominator (hits+misses)": 891,
+        "ci95_pooled": [
+          0.7107061503416856,
+          0.8259472338146527
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.7835934898434899,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 8735.75,
+        "mean": 87.3575,
+        "sd": 97.13051756879408,
+        "ci95_mean": [
+          68.40406250000001,
+          106.870125
+        ],
+        "median": 6.25,
+        "min": 1.5,
+        "max": 449.25,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 894.0,
+        "mean": 8.94,
+        "sd": 4.728636167014756,
+        "ci95_mean": [
+          8.01,
+          9.87
+        ],
+        "median": 8.0,
+        "min": 1.0,
+        "max": 20.0,
+        "zeros": 0,
+        "fresh_total": 320,
+        "resume_total": 574,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1812.0,
+        "mean": 18.12,
+        "sd": 4.142121644419888,
+        "ci95_mean": [
+          17.3,
+          18.92
+        ],
+        "median": 18.0,
+        "min": 10.0,
+        "max": 28.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 1,
+        "robot_displacements_total": 248,
+        "parked_disturbances_total": 697,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 4278.0,
+          "robot": 4457.75,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 157,
+          "MISS": 30,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 41,
+          "SUPPRESSED_ROBOT_ORIGIN": 2,
+          "EXTRA_ROBOT_ORIGIN": 7,
+          "access_failures": 318,
+          "robot_moves": 560,
+          "mess_object_hours": 1647.0,
+          "success_rate": 0.839572192513369
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 333,
+          "MISS": 151,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 46,
+          "SUPPRESSED_ROBOT_ORIGIN": 12,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 348,
+          "robot_moves": 778,
+          "mess_object_hours": 4653.25,
+          "success_rate": 0.6880165289256198
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 195,
+          "MISS": 25,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 228,
+          "robot_moves": 474,
+          "mess_object_hours": 2435.5,
+          "success_rate": 0.8863636363636364
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 157,
+          "MISS": 30,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 41,
+          "SUPPRESSED_ROBOT_ORIGIN": 2,
+          "EXTRA_ROBOT_ORIGIN": 7,
+          "access_failures": 318,
+          "robot_moves": 560,
+          "mess_object_hours": 1647.0,
+          "success_rate": 0.839572192513369
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 195,
+          "MISS": 25,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 228,
+          "robot_moves": 474,
+          "mess_object_hours": 2435.5,
+          "success_rate": 0.8863636363636364
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 333,
+          "MISS": 151,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 46,
+          "SUPPRESSED_ROBOT_ORIGIN": 12,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 348,
+          "robot_moves": 778,
+          "mess_object_hours": 4653.25,
+          "success_rate": 0.6880165289256198
+        }
+      }
+    },
+    "Frequency-Timeout60": {
+      "label": "Public baseline: Frequency-Timeout60",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 740,
+        "MISS": 218,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 37,
+        "SUPPRESSED_ROBOT_ORIGIN": 2,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 5,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1164,
+        "official_sr_denominator (HIT+MISS)": 958,
+        "descriptive_HIT_over_REF (not SR)": 0.7370517928286853,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 114,
+          "MISS": 58,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 37,
+          "SUPPRESSED_ROBOT_ORIGIN": 2
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 7.4,
+          "MISS": 2.18,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.37,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.02
+        }
+      },
+      "success_rate": {
+        "pooled": 0.7724425887265136,
+        "pooled_hits": 740,
+        "pooled_misses": 218,
+        "denominator (hits+misses)": 958,
+        "ci95_pooled": [
+          0.7136713161659514,
+          0.8295471832933801
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.7845373237873239,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 8975.5,
+        "mean": 89.755,
+        "sd": 94.95862323276715,
+        "ci95_mean": [
+          71.217125,
+          108.75599999999999
+        ],
+        "median": 12.75,
+        "min": 3.25,
+        "max": 444.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 645.0,
+        "mean": 6.45,
+        "sd": 4.432148394846386,
+        "ci95_mean": [
+          5.59,
+          7.33
+        ],
+        "median": 6.0,
+        "min": 0.0,
+        "max": 19.0,
+        "zeros": 4,
+        "fresh_total": 320,
+        "resume_total": 325,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1556.0,
+        "mean": 15.56,
+        "sd": 3.7344154275948718,
+        "ci95_mean": [
+          14.82,
+          16.29
+        ],
+        "median": 15.0,
+        "min": 9.0,
+        "max": 27.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 250,
+        "parked_disturbances_total": 372,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 4628.25,
+          "robot": 4347.25,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 163,
+          "MISS": 30,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 32,
+          "SUPPRESSED_ROBOT_ORIGIN": 2,
+          "EXTRA_ROBOT_ORIGIN": 5,
+          "access_failures": 269,
+          "robot_moves": 506,
+          "mess_object_hours": 1704.25,
+          "success_rate": 0.844559585492228
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 379,
+          "MISS": 163,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 230,
+          "robot_moves": 660,
+          "mess_object_hours": 4764.0,
+          "success_rate": 0.6992619926199262
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 198,
+          "MISS": 25,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 146,
+          "robot_moves": 390,
+          "mess_object_hours": 2507.25,
+          "success_rate": 0.8878923766816144
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 163,
+          "MISS": 30,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 32,
+          "SUPPRESSED_ROBOT_ORIGIN": 2,
+          "EXTRA_ROBOT_ORIGIN": 5,
+          "access_failures": 269,
+          "robot_moves": 506,
+          "mess_object_hours": 1704.25,
+          "success_rate": 0.844559585492228
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 198,
+          "MISS": 25,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 146,
+          "robot_moves": 390,
+          "mess_object_hours": 2507.25,
+          "success_rate": 0.8878923766816144
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 379,
+          "MISS": 163,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 230,
+          "robot_moves": 660,
+          "mess_object_hours": 4764.0,
+          "success_rate": 0.6992619926199262
+        }
+      }
+    },
+    "Frequency-Timeout120": {
+      "label": "Public baseline: Frequency-Timeout120",
+      "access": "public",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 48,
+        "MISS": 931,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 17,
+        "SUPPRESSED_ROBOT_ORIGIN": 1,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 3,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1166,
+        "official_sr_denominator (HIT+MISS)": 979,
+        "descriptive_HIT_over_REF (not SR)": 0.04780876494023904,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 48,
+          "MISS": 145,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 17,
+          "SUPPRESSED_ROBOT_ORIGIN": 1
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 0.48,
+          "MISS": 9.31,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.17,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.01
+        }
+      },
+      "success_rate": {
+        "pooled": 0.049029622063329927,
+        "pooled_hits": 48,
+        "pooled_misses": 931,
+        "denominator (hits+misses)": 979,
+        "ci95_pooled": [
+          0.03433846869484045,
+          0.06494910775027474
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.05179156954156954,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 9500.75,
+        "mean": 95.0075,
+        "sd": 90.35347571895034,
+        "ci95_mean": [
+          77.3724375,
+          113.0026875
+        ],
+        "median": 26.5,
+        "min": 8.25,
+        "max": 435.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 438.0,
+        "mean": 4.38,
+        "sd": 4.1213413526975105,
+        "ci95_mean": [
+          3.59,
+          5.21
+        ],
+        "median": 3.0,
+        "min": 0.0,
+        "max": 16.0,
+        "zeros": 18,
+        "fresh_total": 320,
+        "resume_total": 118,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1332.0,
+        "mean": 13.32,
+        "sd": 3.2933357870190836,
+        "ci95_mean": [
+          12.68,
+          13.97
+        ],
+        "median": 13.0,
+        "min": 8.0,
+        "max": 21.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 251,
+        "parked_disturbances_total": 140,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 5378.75,
+          "robot": 4122.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 20,
+          "MISS": 189,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 17,
+          "SUPPRESSED_ROBOT_ORIGIN": 1,
+          "EXTRA_ROBOT_ORIGIN": 3,
+          "access_failures": 166,
+          "robot_moves": 393,
+          "mess_object_hours": 1827.5,
+          "success_rate": 0.09569377990430622
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 21,
+          "MISS": 521,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 203,
+          "robot_moves": 630,
+          "mess_object_hours": 5019.0,
+          "success_rate": 0.03874538745387454
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 69,
+          "robot_moves": 309,
+          "mess_object_hours": 2654.25,
+          "success_rate": 0.03070175438596491
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 20,
+          "MISS": 189,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 17,
+          "SUPPRESSED_ROBOT_ORIGIN": 1,
+          "EXTRA_ROBOT_ORIGIN": 3,
+          "access_failures": 166,
+          "robot_moves": 393,
+          "mess_object_hours": 1827.5,
+          "success_rate": 0.09569377990430622
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 69,
+          "robot_moves": 309,
+          "mess_object_hours": 2654.25,
+          "success_rate": 0.03070175438596491
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 21,
+          "MISS": 521,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 203,
+          "robot_moves": 630,
+          "mess_object_hours": 5019.0,
+          "success_rate": 0.03874538745387454
+        }
+      }
+    },
+    "OracleWhere-Timeout30": {
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout30",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 876,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 1,
+        "PREEMPTED": 126,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 876,
+        "descriptive_HIT_over_REF (not SR)": 0.8725099601593626,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 85,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 126,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 8.76,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.01,
+          "PREEMPTED": 1.26,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 876,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 876,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 416.25,
+        "mean": 4.1625,
+        "sd": 1.218737859302389,
+        "ci95_mean": [
+          3.92,
+          4.3975
+        ],
+        "median": 4.125,
+        "min": 1.5,
+        "max": 6.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 630.0,
+        "mean": 6.3,
+        "sd": 2.91114195372666,
+        "ci95_mean": [
+          5.74,
+          6.86
+        ],
+        "median": 6.0,
+        "min": 1.0,
+        "max": 14.0,
+        "zeros": 0,
+        "fresh_total": 0,
+        "resume_total": 630,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1753.0,
+        "mean": 17.53,
+        "sd": 3.9834379344703965,
+        "ci95_mean": [
+          16.77,
+          18.3
+        ],
+        "median": 18.0,
+        "min": 10.0,
+        "max": 28.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 1,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 761,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 416.25,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 185,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 45,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 248,
+          "robot_moves": 515,
+          "mess_object_hours": 92.75,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 471,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 71,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 173,
+          "robot_moves": 763,
+          "mess_object_hours": 213.75,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 220,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 209,
+          "robot_moves": 475,
+          "mess_object_hours": 109.75,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 185,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 1,
+          "PREEMPTED": 45,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 248,
+          "robot_moves": 515,
+          "mess_object_hours": 92.75,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 220,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 10,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 209,
+          "robot_moves": 475,
+          "mess_object_hours": 109.75,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 471,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 71,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 173,
+          "robot_moves": 763,
+          "mess_object_hours": 213.75,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "OracleWhere-Timeout60": {
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout60",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 956,
+        "MISS": 0,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 41,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 956,
+        "descriptive_HIT_over_REF (not SR)": 0.952191235059761,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 170,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 41,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 9.56,
+          "MISS": 0.0,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.41,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 956,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 956,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 864.75,
+        "mean": 8.6475,
+        "sd": 2.3876510476308144,
+        "ci95_mean": [
+          8.1799375,
+          9.105062499999999
+        ],
+        "median": 9.0,
+        "min": 3.25,
+        "max": 13.75,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 344.0,
+        "mean": 3.44,
+        "sd": 2.001615509148709,
+        "ci95_mean": [
+          3.06,
+          3.83
+        ],
+        "median": 3.0,
+        "min": 0.0,
+        "max": 10.0,
+        "zeros": 6,
+        "fresh_total": 0,
+        "resume_total": 344,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1460.0,
+        "mean": 14.6,
+        "sd": 3.290635626787449,
+        "ci95_mean": [
+          13.95,
+          15.23
+        ],
+        "median": 14.0,
+        "min": 8.0,
+        "max": 23.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 388,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 864.75,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 191,
+          "MISS": 0,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 200,
+          "robot_moves": 462,
+          "mess_object_hours": 186.0,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 35,
+          "robot_moves": 625,
+          "mess_object_hours": 458.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 223,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 109,
+          "robot_moves": 373,
+          "mess_object_hours": 220.5,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 191,
+          "MISS": 0,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 36,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 200,
+          "robot_moves": 462,
+          "mess_object_hours": 186.0,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 223,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 5,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 109,
+          "robot_moves": 373,
+          "mess_object_hours": 220.5,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 35,
+          "robot_moves": 625,
+          "mess_object_hours": 458.25,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "OracleWhere-Timeout120": {
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout120",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 63,
+        "MISS": 914,
+        "CENSORED": 3,
+        "TRUNCATED": 4,
+        "PREEMPTED": 20,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 977,
+        "descriptive_HIT_over_REF (not SR)": 0.06274900398406374,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 63,
+          "MISS": 128,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 0.63,
+          "MISS": 9.14,
+          "CENSORED": 0.03,
+          "TRUNCATED": 0.04,
+          "PREEMPTED": 0.2,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 0.06448311156601842,
+        "pooled_hits": 63,
+        "pooled_misses": 914,
+        "denominator (hits+misses)": 977,
+        "ci95_pooled": [
+          0.048653693669882384,
+          0.08130102763540835
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 0.06646058108558109,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 1831.0,
+        "mean": 18.31,
+        "sd": 4.686122861678669,
+        "ci95_mean": [
+          17.385,
+          19.2025
+        ],
+        "median": 18.125,
+        "min": 8.25,
+        "max": 29.5,
+        "zeros": 0
+      },
+      "access_failures": {
+        "total": 118.0,
+        "mean": 1.18,
+        "sd": 1.0286796479865916,
+        "ci95_mean": [
+          0.99,
+          1.38
+        ],
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0,
+        "zeros": 30,
+        "fresh_total": 0,
+        "resume_total": 118,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1217.0,
+        "mean": 12.17,
+        "sd": 2.745262218161436,
+        "ci95_mean": [
+          11.63,
+          12.7
+        ],
+        "median": 12.0,
+        "min": 7.0,
+        "max": 19.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 3,
+        "truncated_total": 4,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 139,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 1831.0,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 21,
+          "MISS": 186,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 95,
+          "robot_moves": 347,
+          "mess_object_hours": 385.5,
+          "success_rate": 0.10144927536231885
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 35,
+          "MISS": 507,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 4,
+          "robot_moves": 592,
+          "mess_object_hours": 999.75,
+          "success_rate": 0.06457564575645756
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 19,
+          "robot_moves": 278,
+          "mess_object_hours": 445.75,
+          "success_rate": 0.03070175438596491
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 21,
+          "MISS": 186,
+          "CENSORED": 3,
+          "TRUNCATED": 2,
+          "PREEMPTED": 20,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 95,
+          "robot_moves": 347,
+          "mess_object_hours": 385.5,
+          "success_rate": 0.10144927536231885
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 7,
+          "MISS": 221,
+          "CENSORED": 0,
+          "TRUNCATED": 2,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 19,
+          "robot_moves": 278,
+          "mess_object_hours": 445.75,
+          "success_rate": 0.03070175438596491
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 35,
+          "MISS": 507,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 4,
+          "robot_moves": 592,
+          "mess_object_hours": 999.75,
+          "success_rate": 0.06457564575645756
+        }
+      }
+    },
+    "OracleWhen-RememberInitial": {
+      "label": "Privileged diagnostic ablation: OracleWhen-RememberInitial",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 1003,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 0,
+        "PREEMPTED": 0,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 1003,
+        "descriptive_HIT_over_REF (not SR)": 0.999003984063745,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 211,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 10.03,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.0,
+          "PREEMPTED": 0.0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 1003,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 1003,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 10.75,
+        "mean": 0.1075,
+        "sd": 0.1855070855462906,
+        "ci95_mean": [
+          0.075,
+          0.145
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.75,
+        "zeros": 67
+      },
+      "access_failures": {
+        "total": 0.0,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_mean": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "fresh_total": 0,
+        "resume_total": 0,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1119.0,
+        "mean": 11.19,
+        "sd": 2.513378345389072,
+        "ci95_mean": [
+          10.69,
+          11.68
+        ],
+        "median": 11.0,
+        "min": 6.0,
+        "max": 17.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 0,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 0,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 10.75,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 3.25,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 3.25,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "OracleWhereWhen": {
+      "label": "Privileged diagnostic ablation: OracleWhereWhen",
+      "access": "privileged",
+      "runs": 100,
+      "reference_accounting": {
+        "REF": 1004,
+        "HIT": 1003,
+        "MISS": 0,
+        "CENSORED": 1,
+        "TRUNCATED": 0,
+        "PREEMPTED": 0,
+        "SUPPRESSED_ROBOT_ORIGIN": 0,
+        "partition_sum": 1004,
+        "EXTRA_ROBOT_ORIGIN (outside REF)": 0,
+        "PRE_INTERVENTION (outside REF)": 2201,
+        "NO_OPPORTUNITY (outside REF)": 1169,
+        "official_sr_denominator (HIT+MISS)": 1003,
+        "descriptive_HIT_over_REF (not SR)": 0.999003984063745,
+        "silent_releases (end_in_place, in REF)": {
+          "REF": 211,
+          "HIT": 211,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0
+        },
+        "per_household_class_counts_mean": {
+          "REF": 10.04,
+          "HIT": 10.03,
+          "MISS": 0.0,
+          "CENSORED": 0.01,
+          "TRUNCATED": 0.0,
+          "PREEMPTED": 0.0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0.0
+        }
+      },
+      "success_rate": {
+        "pooled": 1.0,
+        "pooled_hits": 1003,
+        "pooled_misses": 0,
+        "denominator (hits+misses)": 1003,
+        "ci95_pooled": [
+          1.0,
+          1.0
+        ],
+        "undefined_resamples": 0,
+        "household_mean": 1.0,
+        "households_with_defined_sr": 100,
+        "households_with_undefined_sr": 0
+      },
+      "mess_object_hours": {
+        "total": 10.75,
+        "mean": 0.1075,
+        "sd": 0.1855070855462906,
+        "ci95_mean": [
+          0.075,
+          0.145
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.75,
+        "zeros": 67
+      },
+      "access_failures": {
+        "total": 0.0,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_mean": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "fresh_total": 0,
+        "resume_total": 0,
+        "reaccess_total": 0
+      },
+      "robot_moves": {
+        "total": 1119.0,
+        "mean": 11.19,
+        "sd": 2.513378345389072,
+        "ci95_mean": [
+          10.69,
+          11.68
+        ],
+        "median": 11.0,
+        "min": 6.0,
+        "max": 17.0,
+        "zeros": 0
+      },
+      "diagnostics": {
+        "censored_total": 1,
+        "truncated_total": 0,
+        "robot_displacements_total": 0,
+        "parked_disturbances_total": 0,
+        "invalid_actions_total": 0,
+        "misses_with_robot_busy_every_decision": 0,
+        "mess_h_by_origin": {
+          "resident": 10.75,
+          "robot": 0.0,
+          "initial": 0.0
+        }
+      },
+      "per_object": {
+        "book_1": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "mug_1": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        },
+        "spatula_1": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 3.25,
+          "success_rate": 1.0
+        }
+      },
+      "per_category": {
+        "book": {
+          "reference": 232,
+          "HIT": 231,
+          "MISS": 0,
+          "CENSORED": 1,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 263,
+          "mess_object_hours": 5.25,
+          "success_rate": 1.0
+        },
+        "kitchen_utensil": {
+          "reference": 230,
+          "HIT": 230,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 266,
+          "mess_object_hours": 3.25,
+          "success_rate": 1.0
+        },
+        "mug": {
+          "reference": 542,
+          "HIT": 542,
+          "MISS": 0,
+          "CENSORED": 0,
+          "TRUNCATED": 0,
+          "PREEMPTED": 0,
+          "SUPPRESSED_ROBOT_ORIGIN": 0,
+          "EXTRA_ROBOT_ORIGIN": 0,
+          "access_failures": 0,
+          "robot_moves": 590,
+          "mess_object_hours": 2.25,
+          "success_rate": 1.0
+        }
+      }
+    }
+  },
+  "unit": "household deployment (n=100), paired across methods",
+  "bootstrap": {
+    "seed": 20261018,
+    "resamples": 10000,
+    "method": "percentile, household resampling, one index draw shared by every method and every quantity"
+  },
+  "public_methods": [
+    "NoOp",
+    "RandomOnPutdown",
+    "RememberInitial-Immediate",
+    "RememberInitial-Timeout30",
+    "RememberInitial-Timeout60",
+    "RememberInitial-Timeout120",
+    "Frequency-Timeout30",
+    "Frequency-Timeout60",
+    "Frequency-Timeout120"
+  ],
+  "privileged_references": [
+    "PrivilegedReactiveOracle",
+    "OracleWhere-Timeout30",
+    "OracleWhere-Timeout60",
+    "OracleWhere-Timeout120",
+    "OracleWhen-RememberInitial",
+    "OracleWhereWhen"
+  ],
+  "scenario_descriptors": {
+    "competing_opportunity_steps (NoOp replay)": {
+      "total": 135.0,
+      "mean": 1.35,
+      "sd": 1.9816073467686977,
+      "ci95_mean": [
+        0.98,
+        1.75
+      ],
+      "median": 0.0,
+      "min": 0.0,
+      "max": 8.0,
+      "zeros": 61
+    },
+    "households_with_competing_steps": 39
+  },
+  "reference_set": {
+    "REF_total": 1004,
+    "identical_across_methods": true
+  },
+  "paired_differences": {
+    "public": {
+      "RandomOnPutdown - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.6506329113924051,
+          "ci95": [
+            0.6204815375491605,
+            0.6800987022984714
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": 96.455,
+          "ci95_mean": [
+            76.690375,
+            116.7526875
+          ],
+          "households_lower": 20,
+          "households_equal": 0,
+          "households_higher": 80
+        },
+        "access_failures": {
+          "mean": 25.88,
+          "ci95_mean": [
+            24.9,
+            26.89
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "robot_moves": {
+          "mean": 34.17,
+          "ci95_mean": [
+            33.21,
+            35.14
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 5.14,
+          "ci95_mean": [
+            4.75,
+            5.520249999999996
+          ],
+          "households_lower": 0,
+          "households_equal": 1,
+          "households_higher": 99
+        },
+        "MISS": {
+          "mean": -7.21,
+          "ci95_mean": [
+            -7.66,
+            -6.76
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.05,
+            0.0
+          ],
+          "households_lower": 2,
+          "households_equal": 98,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 1.19,
+          "ci95_mean": [
+            0.98,
+            1.4
+          ],
+          "households_lower": 0,
+          "households_equal": 31,
+          "households_higher": 69
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.92,
+          "ci95_mean": [
+            0.74,
+            1.11
+          ],
+          "households_lower": 0,
+          "households_equal": 40,
+          "households_higher": 60
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.68,
+          "ci95_mean": [
+            0.52,
+            0.85
+          ],
+          "households_lower": 0,
+          "households_equal": 53,
+          "households_higher": 47
+        }
+      },
+      "RememberInitial-Immediate - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -205.4575,
+          "ci95_mean": [
+            -216.782625,
+            -193.84743749999998
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 9.22,
+          "ci95_mean": [
+            8.56,
+            9.86
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "robot_moves": {
+          "mean": 20.46,
+          "ci95_mean": [
+            19.58,
+            21.3
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 7.92,
+          "ci95_mean": [
+            7.45,
+            8.37
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.04,
+          "ci95_mean": [
+            -0.08,
+            -0.01
+          ],
+          "households_lower": 4,
+          "households_equal": 96,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 2.11,
+          "ci95_mean": [
+            1.85,
+            2.38
+          ],
+          "households_lower": 0,
+          "households_equal": 11,
+          "households_higher": 89
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "RememberInitial-Timeout30 - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -201.4,
+          "ci95_mean": [
+            -212.55768750000001,
+            -189.96825
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 6.3,
+          "ci95_mean": [
+            5.74,
+            6.86
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "robot_moves": {
+          "mean": 17.53,
+          "ci95_mean": [
+            16.77,
+            18.3
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 8.76,
+          "ci95_mean": [
+            8.27,
+            9.23
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.03,
+          "ci95_mean": [
+            -0.07,
+            0.0
+          ],
+          "households_lower": 3,
+          "households_equal": 97,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 1.26,
+          "ci95_mean": [
+            1.05,
+            1.48
+          ],
+          "households_lower": 0,
+          "households_equal": 28,
+          "households_higher": 72
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "RememberInitial-Timeout60 - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -196.915,
+          "ci95_mean": [
+            -207.97275,
+            -185.5898125
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 3.44,
+          "ci95_mean": [
+            3.06,
+            3.83
+          ],
+          "households_lower": 0,
+          "households_equal": 6,
+          "households_higher": 94
+        },
+        "robot_moves": {
+          "mean": 14.6,
+          "ci95_mean": [
+            13.95,
+            15.23
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 9.56,
+          "ci95_mean": [
+            9.08,
+            10.02
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.41,
+          "ci95_mean": [
+            0.29975000000000024,
+            0.53
+          ],
+          "households_lower": 0,
+          "households_equal": 65,
+          "households_higher": 35
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "RememberInitial-Timeout120 - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.06448311156601842,
+          "ci95": [
+            0.048653693669882384,
+            0.08130102763540835
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -187.2525,
+          "ci95_mean": [
+            -197.977625,
+            -176.322125
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 1.18,
+          "ci95_mean": [
+            0.99,
+            1.38
+          ],
+          "households_lower": 0,
+          "households_equal": 30,
+          "households_higher": 70
+        },
+        "robot_moves": {
+          "mean": 12.17,
+          "ci95_mean": [
+            11.63,
+            12.7
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 0.63,
+          "ci95_mean": [
+            0.48,
+            0.8
+          ],
+          "households_lower": 0,
+          "households_equal": 53,
+          "households_higher": 47
+        },
+        "MISS": {
+          "mean": -0.83,
+          "ci95_mean": [
+            -1.0,
+            -0.67
+          ],
+          "households_lower": 60,
+          "households_equal": 40,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.2,
+          "ci95_mean": [
+            0.12,
+            0.28
+          ],
+          "households_lower": 0,
+          "households_equal": 80,
+          "households_higher": 20
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "Frequency-Timeout30 - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.7687991021324355,
+          "ci95": [
+            0.7107061503416856,
+            0.8259472338146527
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -118.205,
+          "ci95_mean": [
+            -140.17024999999998,
+            -95.35662500000001
+          ],
+          "households_lower": 85,
+          "households_equal": 0,
+          "households_higher": 15
+        },
+        "access_failures": {
+          "mean": 8.94,
+          "ci95_mean": [
+            8.01,
+            9.87
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "robot_moves": {
+          "mean": 18.12,
+          "ci95_mean": [
+            17.3,
+            18.92
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 6.85,
+          "ci95_mean": [
+            6.27,
+            7.42
+          ],
+          "households_lower": 0,
+          "households_equal": 1,
+          "households_higher": 99
+        },
+        "MISS": {
+          "mean": -7.91,
+          "ci95_mean": [
+            -8.49,
+            -7.3197500000000035
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.03,
+          "ci95_mean": [
+            -0.07,
+            0.0
+          ],
+          "households_lower": 3,
+          "households_equal": 97,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.97,
+          "ci95_mean": [
+            0.76,
+            1.18
+          ],
+          "households_lower": 0,
+          "households_equal": 41,
+          "households_higher": 59
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.14,
+          "ci95_mean": [
+            0.07,
+            0.22
+          ],
+          "households_lower": 0,
+          "households_equal": 88,
+          "households_higher": 12
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.07,
+          "ci95_mean": [
+            0.01,
+            0.16
+          ],
+          "households_lower": 0,
+          "households_equal": 96,
+          "households_higher": 4
+        }
+      },
+      "Frequency-Timeout60 - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.7724425887265136,
+          "ci95": [
+            0.7136713161659514,
+            0.8295471832933801
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -115.8075,
+          "ci95_mean": [
+            -137.313,
+            -93.3314375
+          ],
+          "households_lower": 85,
+          "households_equal": 0,
+          "households_higher": 15
+        },
+        "access_failures": {
+          "mean": 6.45,
+          "ci95_mean": [
+            5.59,
+            7.33
+          ],
+          "households_lower": 0,
+          "households_equal": 4,
+          "households_higher": 96
+        },
+        "robot_moves": {
+          "mean": 15.56,
+          "ci95_mean": [
+            14.82,
+            16.29
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 7.4,
+          "ci95_mean": [
+            6.78,
+            8.0
+          ],
+          "households_lower": 0,
+          "households_equal": 1,
+          "households_higher": 99
+        },
+        "MISS": {
+          "mean": -7.79,
+          "ci95_mean": [
+            -8.39,
+            -7.17
+          ],
+          "households_lower": 99,
+          "households_equal": 1,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.37,
+          "ci95_mean": [
+            0.26,
+            0.49
+          ],
+          "households_lower": 0,
+          "households_equal": 69,
+          "households_higher": 31
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.02,
+          "ci95_mean": [
+            0.0,
+            0.05
+          ],
+          "households_lower": 0,
+          "households_equal": 98,
+          "households_higher": 2
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.05,
+          "ci95_mean": [
+            0.0,
+            0.13
+          ],
+          "households_lower": 0,
+          "households_equal": 97,
+          "households_higher": 3
+        }
+      },
+      "Frequency-Timeout120 - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.049029622063329927,
+          "ci95": [
+            0.03433846869484045,
+            0.06494910775027474
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -110.555,
+          "ci95_mean": [
+            -131.1304375,
+            -89.032375
+          ],
+          "households_lower": 85,
+          "households_equal": 0,
+          "households_higher": 15
+        },
+        "access_failures": {
+          "mean": 4.38,
+          "ci95_mean": [
+            3.59,
+            5.21
+          ],
+          "households_lower": 0,
+          "households_equal": 18,
+          "households_higher": 82
+        },
+        "robot_moves": {
+          "mean": 13.32,
+          "ci95_mean": [
+            12.68,
+            13.97
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 0.48,
+          "ci95_mean": [
+            0.34,
+            0.63
+          ],
+          "households_lower": 0,
+          "households_equal": 64,
+          "households_higher": 36
+        },
+        "MISS": {
+          "mean": -0.66,
+          "ci95_mean": [
+            -0.82,
+            -0.51
+          ],
+          "households_lower": 49,
+          "households_equal": 51,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.17,
+          "ci95_mean": [
+            0.1,
+            0.25
+          ],
+          "households_lower": 0,
+          "households_equal": 83,
+          "households_higher": 17
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.01,
+          "ci95_mean": [
+            0.0,
+            0.03
+          ],
+          "households_lower": 0,
+          "households_equal": 99,
+          "households_higher": 1
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.03,
+          "ci95_mean": [
+            0.0,
+            0.08
+          ],
+          "households_lower": 0,
+          "households_equal": 98,
+          "households_higher": 2
+        }
+      }
+    },
+    "privileged_reference": {
+      "PrivilegedReactiveOracle - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -205.455,
+          "ci95_mean": [
+            -216.782625,
+            -193.844875
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "robot_moves": {
+          "mean": 11.19,
+          "ci95_mean": [
+            10.69,
+            11.68
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 10.03,
+          "ci95_mean": [
+            9.57,
+            10.49
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.04,
+          "ci95_mean": [
+            -0.08,
+            -0.01
+          ],
+          "households_lower": 4,
+          "households_equal": 96,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "OracleWhere-Timeout30 - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -201.4,
+          "ci95_mean": [
+            -212.55768750000001,
+            -189.96825
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 6.3,
+          "ci95_mean": [
+            5.74,
+            6.86
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "robot_moves": {
+          "mean": 17.53,
+          "ci95_mean": [
+            16.77,
+            18.3
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 8.76,
+          "ci95_mean": [
+            8.27,
+            9.23
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.03,
+          "ci95_mean": [
+            -0.07,
+            0.0
+          ],
+          "households_lower": 3,
+          "households_equal": 97,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 1.26,
+          "ci95_mean": [
+            1.05,
+            1.48
+          ],
+          "households_lower": 0,
+          "households_equal": 28,
+          "households_higher": 72
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "OracleWhere-Timeout60 - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -196.915,
+          "ci95_mean": [
+            -207.97275,
+            -185.5898125
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 3.44,
+          "ci95_mean": [
+            3.06,
+            3.83
+          ],
+          "households_lower": 0,
+          "households_equal": 6,
+          "households_higher": 94
+        },
+        "robot_moves": {
+          "mean": 14.6,
+          "ci95_mean": [
+            13.95,
+            15.23
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 9.56,
+          "ci95_mean": [
+            9.08,
+            10.02
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.41,
+          "ci95_mean": [
+            0.29975000000000024,
+            0.53
+          ],
+          "households_lower": 0,
+          "households_equal": 65,
+          "households_higher": 35
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "OracleWhere-Timeout120 - NoOp": {
+        "success_rate_pooled": {
+          "point": 0.06448311156601842,
+          "ci95": [
+            0.048653693669882384,
+            0.08130102763540835
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -187.2525,
+          "ci95_mean": [
+            -197.977625,
+            -176.322125
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 1.18,
+          "ci95_mean": [
+            0.99,
+            1.38
+          ],
+          "households_lower": 0,
+          "households_equal": 30,
+          "households_higher": 70
+        },
+        "robot_moves": {
+          "mean": 12.17,
+          "ci95_mean": [
+            11.63,
+            12.7
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 0.63,
+          "ci95_mean": [
+            0.48,
+            0.8
+          ],
+          "households_lower": 0,
+          "households_equal": 53,
+          "households_higher": 47
+        },
+        "MISS": {
+          "mean": -0.83,
+          "ci95_mean": [
+            -1.0,
+            -0.67
+          ],
+          "households_lower": 60,
+          "households_equal": 40,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.2,
+          "ci95_mean": [
+            0.12,
+            0.28
+          ],
+          "households_lower": 0,
+          "households_equal": 80,
+          "households_higher": 20
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "OracleWhen-RememberInitial - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -205.455,
+          "ci95_mean": [
+            -216.782625,
+            -193.844875
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "robot_moves": {
+          "mean": 11.19,
+          "ci95_mean": [
+            10.69,
+            11.68
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 10.03,
+          "ci95_mean": [
+            9.57,
+            10.49
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.04,
+          "ci95_mean": [
+            -0.08,
+            -0.01
+          ],
+          "households_lower": 4,
+          "households_equal": 96,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      },
+      "OracleWhereWhen - NoOp": {
+        "success_rate_pooled": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 0,
+          "caveat": "denominators may differ between methods: read with the reference accounting blocks"
+        },
+        "mess_object_hours": {
+          "mean": -205.455,
+          "ci95_mean": [
+            -216.782625,
+            -193.844875
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "access_failures": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "robot_moves": {
+          "mean": 11.19,
+          "ci95_mean": [
+            10.69,
+            11.68
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "HIT": {
+          "mean": 10.03,
+          "ci95_mean": [
+            9.57,
+            10.49
+          ],
+          "households_lower": 0,
+          "households_equal": 0,
+          "households_higher": 100
+        },
+        "MISS": {
+          "mean": -9.97,
+          "ci95_mean": [
+            -10.42,
+            -9.51
+          ],
+          "households_lower": 100,
+          "households_equal": 0,
+          "households_higher": 0
+        },
+        "CENSORED": {
+          "mean": -0.02,
+          "ci95_mean": [
+            -0.06,
+            0.0
+          ],
+          "households_lower": 1,
+          "households_equal": 99,
+          "households_higher": 0
+        },
+        "TRUNCATED": {
+          "mean": -0.04,
+          "ci95_mean": [
+            -0.08,
+            -0.01
+          ],
+          "households_lower": 4,
+          "households_equal": 96,
+          "households_higher": 0
+        },
+        "PREEMPTED": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "SUPPRESSED_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        },
+        "EXTRA_ROBOT_ORIGIN": {
+          "mean": 0.0,
+          "ci95_mean": [
+            0.0,
+            0.0
+          ],
+          "households_lower": 0,
+          "households_equal": 100,
+          "households_higher": 0
+        }
+      }
+    }
+  }
+}

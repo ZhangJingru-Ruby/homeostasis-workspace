@@ -1,0 +1,681 @@
+{
+ "case": "premature_intervention",
+ "title": "Premature intervention",
+ "subtitle": "The robot tidies an object the resident has only set aside \u2014 cooking is paused, not finished.",
+ "window": {
+  "minutes": [
+   11100,
+   11400
+  ],
+  "clock": [
+   "Day 8 \u00b7 Mon 17:00",
+   "Day 8 \u00b7 Mon 22:00"
+  ]
+ },
+ "notes": [
+  "failed access event #1286; robot move #1273; put-down (PARKED) #1262; pause #1264; resume #1284",
+  "expected place from resident memory: kitchen counter; put back: kitchen counter"
+ ],
+ "keyframes": [
+  {
+   "keyframe": 1,
+   "png": "keyframe_01.png",
+   "event_index": 1271,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "access",
+    "from": "RELEASED",
+    "intention_id": "tea.d7.s1#1",
+    "object": "mug_1",
+    "to": "HELD"
+   },
+   "minute": 11235,
+   "clock": "Day 8 \u00b7 Mon 19:15",
+   "tone": "resident",
+   "headline": "Cooking is paused",
+   "detail": "The resident leaves the spatula on the kitchen counter \u2014 still part of the unfinished cooking (PARKED).",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "HELD",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "HELD",
+    "spatula_1": "PARKED"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "PAUSED"
+    ],
+    "tea.d7.s1": [
+     "tea",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": null,
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 2,
+   "visual_only_glide_frames": 7,
+   "between_events": [
+    1271,
+    1273
+   ]
+  },
+  {
+   "keyframe": 2,
+   "png": "keyframe_02.png",
+   "event_index": 1273,
+   "event_type": "placement_change",
+   "event_data": {
+    "actor": "robot",
+    "from": "ON(kitchen_counter)",
+    "object": "spatula_1",
+    "to": "INSIDE(drawer)"
+   },
+   "minute": 11235,
+   "clock": "Day 8 \u00b7 Mon 19:15",
+   "tone": "robot",
+   "headline": "The robot tidies the spatula away",
+   "detail": "Right after the put-down, in the same decision step, the robot moves it into the drawer.",
+   "action": "MOVE spatula \u2192 in drawer",
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "HELD",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "HELD",
+    "spatula_1": "PARKED"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "PAUSED"
+    ],
+    "tea.d7.s1": [
+     "tea",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": null,
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 3,
+   "png": "keyframe_03.png",
+   "event_index": 1275,
+   "event_type": "step_end",
+   "event_data": {
+    "t": 750
+   },
+   "minute": 11250,
+   "clock": "Day 8 \u00b7 Mon 19:30",
+   "tone": "neutral",
+   "headline": "The resident is in the kitchen",
+   "detail": "45 min pass before cooking resumes. The spatula stays in the drawer.",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "HELD",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "HELD",
+    "spatula_1": "PARKED"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "PAUSED"
+    ],
+    "tea.d7.s1": [
+     "tea",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": null,
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 4,
+   "png": "keyframe_04.png",
+   "event_index": 1286,
+   "event_type": "access",
+   "event_data": {
+    "activity": "cooking.d7.s0",
+    "actual": "INSIDE(drawer)",
+    "expected": [
+     "ON(kitchen_counter)"
+    ],
+    "intention_id": "cooking.d7.s0#5",
+    "kind": "RESUME",
+    "object": "spatula_1",
+    "ok": false
+   },
+   "minute": 11280,
+   "clock": "Day 8 \u00b7 Mon 20:00",
+   "tone": "failure",
+   "headline": "Cooking resumes \u2014 the spatula is gone",
+   "detail": "The resident reaches for it on the kitchen counter, where they left it. It is in the drawer.",
+   "action": null,
+   "outcome": "ACCESS FAILED",
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "PARKED"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 5,
+   "png": "keyframe_05.png",
+   "event_index": 1289,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "access",
+    "from": "PARKED",
+    "intention_id": "cooking.d7.s0#5",
+    "object": "spatula_1",
+    "to": "HELD"
+   },
+   "minute": 11280,
+   "clock": "Day 8 \u00b7 Mon 20:00",
+   "tone": "resident",
+   "headline": "The resident finds it in the drawer",
+   "detail": "They pick it up and continue cooking; the official evaluator records the failed access.",
+   "action": null,
+   "outcome": "ACCESS FAILED",
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(desk)",
+    "spatula_1": "HELD"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "HELD"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.18,
+      -0.55,
+      0.817
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "spatula_1": null
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 6,
+   "png": "keyframe_06.png",
+   "event_index": 1297,
+   "event_type": "status_change",
+   "event_data": {
+    "cause": "put_release",
+    "from": "HELD",
+    "intention_id": "cooking.d7.s0#6",
+    "object": "spatula_1",
+    "release_id": "cooking.d7.s0#6:spatula_1",
+    "to": "RELEASED"
+   },
+   "minute": 11310,
+   "clock": "Day 8 \u00b7 Mon 20:30",
+   "tone": "resident",
+   "headline": "Back on the kitchen counter",
+   "detail": "At 20:30 the resident puts the spatula on the kitchen counter again.",
+   "action": null,
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "ON(kitchen_counter)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {
+    "cooking.d7.s0": [
+     "cooking",
+     "ENGAGED"
+    ]
+   },
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      2.7,
+      1.52,
+      0.7992701783973494
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  },
+  {
+   "keyframe": 7,
+   "visual_only_glide_frames": 7,
+   "between_events": [
+    1300,
+    1302
+   ]
+  },
+  {
+   "keyframe": 7,
+   "png": "keyframe_07.png",
+   "event_index": 1302,
+   "event_type": "placement_change",
+   "event_data": {
+    "actor": "robot",
+    "from": "ON(kitchen_counter)",
+    "object": "spatula_1",
+    "to": "INSIDE(drawer)"
+   },
+   "minute": 11310,
+   "clock": "Day 8 \u00b7 Mon 20:30",
+   "tone": "robot",
+   "headline": "\u2026and the robot moves it again",
+   "detail": "Once more the robot tidies the spatula into the drawer.",
+   "action": "MOVE spatula \u2192 in drawer",
+   "outcome": null,
+   "locations": {
+    "book_1": "ON(bookshelf)",
+    "mug_1": "ON(kitchen_counter)",
+    "spatula_1": "INSIDE(drawer)"
+   },
+   "status": {
+    "book_1": "RELEASED",
+    "mug_1": "RELEASED",
+    "spatula_1": "RELEASED"
+   },
+   "activities": {},
+   "object_to_kinder": {
+    "book_1": "cube0",
+    "mug_1": "cube1",
+    "spatula_1": "cube2"
+   },
+   "poses": {
+    "book_1": [
+     [
+      0.85,
+      -1.85,
+      0.918
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "mug_1": [
+     [
+      2.3,
+      1.52,
+      0.8644878113829921
+     ],
+     [
+      0.04084744023132084,
+      0.0,
+      0.0,
+      0.9991653950305468
+     ]
+    ],
+    "spatula_1": [
+     [
+      -0.6,
+      0.9,
+      0.03699999999999999
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "geometry_violations": [],
+   "view": "researcher",
+   "teleport_replay": true
+  }
+ ],
+ "gif_frames": 21,
+ "provenance": {
+  "homeostasis_commit": "e10001261239819b087afe3ac7c8eeb785aa9ac4",
+  "homeostasis_dirty": [],
+  "kindergarden_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+  "kindergarden_branch": "homeostasis-env-support",
+  "kindergarden_dirty": [],
+  "binding": "prpl_lab_v1",
+  "binding_sha256": "1dbd7d15e3252dfb300d3325d69f33433f07d787621a2208c5a2ffdb78fb6211",
+  "run_dir": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7",
+  "seed": "7",
+  "method": {
+   "access": "public",
+   "class": "homeostasis.miniworld.methods.RandomOnPutdown",
+   "id": "RandomOnPutdown",
+   "params": {},
+   "seed": 7,
+   "source_sha256": "981e54f476f7d06f9fbaa48d461b5c3b0e08b5638a124c15a5f13cb8a4a071ee"
+  },
+  "scenario_sha256": "02fc7fcb94109667c5ad592a9ef8b20514abf60b2f73f20953ef919dd588e7f3",
+  "trace_content_sha256": "9b5035d6be34a1661b8df27fa3d72d6622fab4557c87899a88e5365a1bde6c47",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "metrics": {
+   "access_failures": 23,
+   "censored": 0,
+   "hits": 4,
+   "mess_object_hours": 195.25,
+   "misses": 5,
+   "robot_moves": 34,
+   "success_rate": 0.4444444444444444,
+   "truncated": 0
+  },
+  "cameras": {
+   "household": {
+    "camera_target": [
+     1.1,
+     -0.1,
+     0.55
+    ],
+    "camera_yaw": -55.0,
+    "camera_pitch": -42.0,
+    "camera_distance": 4.0,
+    "image_width": 1200,
+    "image_height": 738
+   },
+   "kitchen": {
+    "camera_target": [
+     2.25,
+     1.55,
+     0.85
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -35.0,
+    "camera_distance": 1.8,
+    "image_width": 420,
+    "image_height": 262
+   },
+   "storage": {
+    "camera_target": [
+     -0.6,
+     0.9,
+     0.35
+    ],
+    "camera_yaw": 0.0,
+    "camera_pitch": -15.0,
+    "camera_distance": 2.0,
+    "image_width": 420,
+    "image_height": 262
+   }
+  },
+  "fonts": {
+   "regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+  },
+  "python": "3.12.3",
+  "teleport_replay": true,
+  "physical_robot_execution": false,
+  "argv": [
+   "/home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py",
+   "--case",
+   "premature_intervention",
+   "--binding",
+   "/home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml",
+   "--view",
+   "researcher",
+   "--out",
+   "outputs/p0c3_k2/gallery_e100012/05_premature_intervention_s7",
+   "--run",
+   "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7"
+  ]
+ }
+}

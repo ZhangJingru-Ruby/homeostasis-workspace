@@ -1,0 +1,48 @@
+{
+  "accepted_attempt_index": 0,
+  "canonical_seed_selection": {
+    "base_seed_realized_state_mismatch": false,
+    "mismatch_classification": null,
+    "procedure": "Starting at shared_base_seed, test consecutive integer seeds through canonical Case B replay and select the first whose read_book_finish outcome is LEAVE.",
+    "selected_seed": 42,
+    "shared_base_seed": 42,
+    "trials": [
+      {
+        "book_placement_after_reading": "book_01 ON table_01",
+        "read_book_finish_outcome": "LEAVE",
+        "realizes_required_leave": true,
+        "seed": 42
+      }
+    ]
+  },
+  "homeostasis_git_commit": "820fc21ab3f6da0d2589f7ee47e3acb28b808384",
+  "hyperparameters": {
+    "temperature": 0.0
+  },
+  "image_hash": "83417eadf1b76c7fdd209501bdd765e7f305899d38455d1950cc001d82e9b8dd",
+  "live": true,
+  "model": "gpt-5.6-luna:responses",
+  "model_id": "gpt-5.6-luna:responses",
+  "model_provider_class": "prpl_llm_utils.models.OpenAIResponsesModel",
+  "number_of_attempts": 1,
+  "pair_role": "case_b",
+  "prompt_hash": "473f8deeb533e42ffbfdaa194e10206ddc3abe4cbe01f9ab435cc8ca6752acc7",
+  "provider": "openai",
+  "prpl_package_version": "0.1.0",
+  "response_metadata": {
+    "input_tokens": 1755,
+    "input_tokens_details": {
+      "cache_write_tokens": 1752,
+      "cached_tokens": 0
+    },
+    "output_tokens": 406,
+    "output_tokens_details": {
+      "reasoning_tokens": 239
+    },
+    "response_index": 0,
+    "total_tokens": 2161
+  },
+  "schema_version": "activity_episode.v1",
+  "seed": 42,
+  "shared_base_seed": 42
+}

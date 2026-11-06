@@ -1,0 +1,9 @@
+---
+description: End a session — archive, update state, commit & push
+---
+1. Write `weeks/<current>/sessions/YYYY-MM-DD_<topic>.md` (≤30 lines): Goal · Discussed · Decided · Produced (paths) · Open / next. Facts only, tag uncertain claims.
+2. **Rewrite** `CONTEXT/STATE.md` to reflect the new state (hard limit 40 lines; drop stale items — they live in the archive now).
+3. Append any new decisions to `CONTEXT/DECISIONS.md` (one line: `YYYY-MM-DD | decision | source path`).
+4. If the week's goal/outcome changed, update that week's `README.md` (≤15 lines) and its line in `CONTEXT/TIMELINE.md`.
+5. `git add -A && git commit -m "session YYYY-MM-DD: <topic>" && git push`. Report any skipped files (>100MB) or push errors.
+6. Reply in ≤4 lines: what was saved, and remind me to start a fresh conversation for the next topic. $ARGUMENTS

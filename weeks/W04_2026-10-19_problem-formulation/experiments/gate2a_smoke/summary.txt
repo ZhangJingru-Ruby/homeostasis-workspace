@@ -1,0 +1,15 @@
+# Gate 2A smoke | git 4eb3afc (+uncommitted changes) | python 3.12.3
+# household seeds (0, 1, 2, 3, 4); RandomOnPutdown method seed = household seed
+# params: {'days': 14, 'observation_days': 7, 'dt_minutes': 15, 'tidy_window_minutes': 60, 'p_release_at_theta': 0.7, 'p_afternoon_session': 0.5, 'afternoon_start': (840, 1005), 'evening_start': (1140, 1305), 'reading_steps': (2, 8), 'pause_steps': (1, 12), 'p_park_weekday_evening': 0.7, 'p_park_weekend_evening': 0.3, 'p_park_afternoon': 0.5, 'zone_while_parked': (0.2, 0.2, 0.6), 'zone_while_released': (0.2, 0.4, 0.4), 'p_corr': 0.0, 'p_comp': 0.0, 'p_good': 0.0}
+
+seed |          method | theta[EVAL] |     puts |     acts |      hit |     miss |     cens |    trunc |       SR |   mess_h |     fail |    moves | inval[E] | displ[E] |  resF[E] | freshF[E]
+   0 |            NoOp |      desk |       18 |        0 |        0 |        2 |        1 |        0 |    0.000 |    31.75 |        0 |        0 |        0 |        0 |        0 |        0
+   0 | RandomOnPutdown |      desk |       18 |       18 |        1 |        2 |        0 |        0 |    0.333 |   107.75 |       16 |       18 |        0 |        7 |        8 |        8
+   1 |            NoOp |     shelf |       13 |        0 |        0 |        4 |        0 |        0 |    0.000 |    43.25 |        0 |        0 |        0 |        0 |        0 |        0
+   1 | RandomOnPutdown |     shelf |       13 |       13 |        2 |        2 |        0 |        0 |    0.500 |   128.25 |       10 |       13 |        0 |        5 |        3 |        7
+   2 |            NoOp |      desk |       15 |        0 |        0 |        1 |        0 |        0 |    0.000 |    18.75 |        0 |        0 |        0 |        0 |        0 |        0
+   2 | RandomOnPutdown |      desk |       15 |       15 |        0 |        1 |        0 |        0 |    0.000 |   136.75 |       15 |       15 |        0 |        8 |        6 |        9
+   3 |            NoOp |      desk |       15 |        0 |        0 |        5 |        0 |        0 |    0.000 |    97.50 |        0 |        0 |        0 |        0 |        0 |        0
+   3 | RandomOnPutdown |      desk |       15 |       15 |        3 |        2 |        0 |        0 |    0.600 |    65.00 |       11 |       15 |        0 |        4 |        6 |        5
+   4 |            NoOp |     shelf |       15 |        0 |        0 |        5 |        1 |        0 |    0.000 |    74.75 |        0 |        0 |        0 |        0 |        0 |        0
+   4 | RandomOnPutdown |     shelf |       15 |       15 |        4 |        2 |        0 |        0 |    0.667 |    70.50 |       10 |       15 |        0 |        3 |        5 |        5

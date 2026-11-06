@@ -1,0 +1,126 @@
+2026-09-21 22:24:53 CST|36min 51s
+
+Keywords:
+厕所、教授、different activities、会议室、activity awareness、activity states、human activities、activity world、activity centric、current activity、activity context、activity sequences、lifelike activities、activity reading、certain activities、reading activity、limited activities、activities instance、many different activities、activity awareness model、activity generation pipeline
+
+Transcript:
+Speaker 2 01:01 
+深呼吸。
+
+Speaker 1 02:39 
+加油，开完这个会就可以休息了。
+
+Speaker 1 04:40 
+The host 为什么 end this meeting 了？
+
+Speaker 1 05:20 
+哦，我可能是不小心进了人家上一个会议了，因为他都在一个会议室里。
+
+Speaker 1 05:32 
+哇，天呐，早上 10 点钟就开始开会，开完 10 点钟的这个，再开 10 点半这个，这教授也不好当啊。
+
+Speaker 3 05:44 
+这不是他们早上开的吗？
+
+Speaker 1 05:46 
+对，你早上 10 点钟开会也挺累的。
+
+Speaker 3 05:50 
+他们教授早上要来上班的吧，不跟我们似的。确实啊。我们那是研究生随意了。
+
+Speaker 1 06:01 
+你说的好有道理。
+
+Speaker 3 06:03 
+人家要当个班上的，又不像李老师那种，已经德高望重的。
+
+Speaker 1 06:08 
+确实。
+
+Speaker 3 06:09 
+天天在天上飞来飞去的。
+
+Speaker 1 06:12 
+确实。
+
+Speaker 1 06:54 
+他是不是去上厕所了？开完一场得上个厕所，再开下一场。
+
+Speaker 1 07:25 
+哦，hi。
+
+Speaker 1 07:30 
+It's been a busy week. I'm actually a bit slow right now, I think. No, I'm not. Just it's been a long day. Oh, yeah, it's always so late for you. Sorry that the time works out that way. It is okay. How was your. How's your two, how are your teeth? Are you feeling better? Your surgery? Yeah, I'm actually feeling better. I will go to another dentist appointment like the day after tomorrow, and that will be done for all. Good. Got it. Anything else new in life?
+
+Speaker 1 08:11 
+Well, I think this week, this, besides our work, I have been busy preparing my I rose presentation. And I was like, I'm actually a bit nervous because this is my first time going to a meeting and it's so far away and I will be on my own. So I'm a bit nervous I guess.
+
+Speaker 4 08:34 
+I'm sure you'll be great. Do we have anybody from our lab who's gonna stay for the main conference? I'm not sure, but if we do, I'd be happy to make sure you have friends from the lab who are there with you. But I know like Yishuan and I think are both going just for the first workshop today. But other people might, maybe you can one of our Slack channels to see who else might be there. Oh, that's nice. Is it a talk or a poster? A poster, but it came with a 3 minutes advertisement. Talk. Nice.
+
+Speaker 1 09:14 
+Nice. Oh, I'm sure you'll do great. Oh, thank you. Okay. How about I start going on my work now? Okay, a bit. I think I'm gonna share my. Can you see it now? Okay, I think the connectivity a bit is a bit slow, but okay for so the last week I did mostly the VM Action Generation integration and after which I did some problem formulation because as you might recall, like the last Thursday, I got. I just got so confused by the whole thing because I spend a lot of time try to model this activity awareness self, but it just feels so wrong and so complicated and so messy. Then I discovered maybe we need to integrate VRM first to have some real actual see real activity sequences. Sequences, maybe it will help. Then after actually integrating the VM system, I got, I just feel so relieved and everything just seemed going really great. Then I did some thinking and some for problem formulation.
+
+Speaker 4 10:42 
+Okay, images that like from the internet or is this a what? What is that? Is it a bunny or what is it? I think it's a cat. Is it? Okay. It's an ugly cat, but it really captured my emotion at the time.
+
+Speaker 1 11:04 
+Very good. Okay, so we can start. I started with the VM integration. Before that, we got the activity sequence pool and we call the activities from those sequence pool and we bind them according to different templates. Then we got the activities instance and we move. Objects around according to those instance.
+
+Speaker 1 11:28 
+And what we did this week is essentially to may let the VLM generate these activity sequences to make them more lifelike and more diversified. So I started with model, like, could you review the motivation a bit about why we need to use? We're going to generate this activity. Okay, very capable or like what we discussed last week.
+
+Speaker 1 11:56 
+Okay, because right now we can have some limited activities, whether it's from hand modulated or we can draw some from the data set we find. But they cannot fit quite well into our own environment. Because what we actually need is not just the object moves around, but also the activity states, like whether or not it's completed or it's suspended or it's resume and things like that. So. If we don't integrate the VLM into this process, the activity sequence might be very limited and we don't have enough or real life like simulation environment for our models to infer the whole environment. And that's why we need to. We need to integrate this VRM to let it understand the environment and make some lifelike activities. Does that make sense? Could I understand your VRM as generating like more diverse environments for your simulation? I don't think it's gen. It generates the environment, but more like a. Activity sequence, like what kind of activity I am now doing and what kind of object is this activity moving around and how long this activities sustains or what kind of activity states is actually in, whether it's completed or suspended or. Ongoing. Okay, sounds good. Okay, so I started with manifesting the prompt. I told him that you're like a resident that you need to do something to spend like your afternoon for like 90 minutes. And I would tell him what kind of world right now we're in and what kind of entity, entities available in this environments and their legal destinations. And with that prompt and some integration, it generated some. Very good or very authentic activity sequence. For example, it's decided to settle in and bring the book and mug to the table and it read quietly. But during which it took a short break with the mug. Then it, after everything is ended, it put the book and mug back. So it's like a really lifelike and authentic. Activity sequence that we don't have to handcraft ourselves then to make things a little bit more fun, I did a naughty pair in case a, the, the, like in case a, the VM decided to suspend the reading activity to drink coffee. But in case b, the, the VRM decided to take the coffee after the reading is completed, even though the object placements are in exactly the same order, the activity sequence are very different and the expected behavior from the robots are very different. So I think this is a perfectly good example for our activity awareness model to to not just to not just like objectify to not just identify what kind of mo objects is in this environment, but also what kind of activities is going on. And I think that is important. That is the core of our activity awareness model s. And I also added a parameter called routine conformative, because I would tell him, I would tell the VM that the routine conformative is a continuous value in from the 0 to 1. And the higher the value it goes, the more the VLM's activity should follow common household routines and the LA, the less value it has. It should have some less stereotype routines. It will be more whimsical or more casual. And with that, I tried out two different values of routines. Con routine, conformative. First of all, is like a high value of routine conformative. So it should be more normal. So he decided to set in and get comfortable and then read a book and drink some tea, then put the bowl in the dishwasher. So it's like a just act really normal activity flow. However, when I turn down the routine conformative, it just decided to read a book at the table. Then for the rest of time, it just decided to rest, rest, relax quietly for a while. And I, I somehow I find it very interesting to observe what kind of activity will I'm choose to spend their afternoons. Because of, yeah, it's really adorable and like it decide to relax quietly. Yeah, so right now we have. Like a functioning activity generation pipeline, then it come back to our previous question, like how is this change or how is this integration into our pipeline change our perspective to this whole problem we're facing? Because before we integrated the VRM, the all the activities we have are very limited and predefined. For example, read book is just you need to read book, then coffee break and clear table. So what would be expected is maybe we classify different activities and. Expect they have some typical duration and some time out, and it will be very limited. And yeah, just very, it will be very limited and just limited. So, and after VM, we have many different activities. Settle in, relax quietly. And put the used ball in the dishwater and prepare and drink tea. So right now, these activities are mostly unseen and very somatic, even a more, even a bit chaotic. And sometimes they have no physical effect. For example, if I decide to settle in and get comfortable, there is no objects that need to be moved around. So right now, we have a pool of more lifelike activities, but these activities are very messy. And if we divide our problem into physical world state, activity state, then we have a robot intervention. We have to go through a very messy period. However, we need to notice that the physical world state is actually still very stable. Because no matter you need to prepare and drink tea or drink coffee or drink water, all the all that happened in the physical world is that the mug moves from the table to the counter. So even though the activity state is very messy, the physical world state is still very stable. So that's where it hit me. We should skip the messy activity state and link the physical world state to the robot intervention. That means we need to make this problem object centric instead of activity centric. And with that in mind, previously we were asking the problem, like, what is he doing? Is the app, is the activity right now complete, but with the object centric set of mind, we actually is asking, is this object still occupied by the current activity? And I think that is kind of a game changer when we. Look at things from this perspective, and everything is getting clearer and much easier. And with that question in mind, we can have the preference model to tell us where and we can have the activity awareness model to tell us when. So we can, with that in mind, we can have some startup problem formulations. For example, the house, physical, household, physical world would be like the entities and their placements and their relations. For example, the book should be on the table, the mug should be inside a cupboard. And that is what we currently already have. And for the human activities, we can have three different t definitives. For example, the ZTK defines whether or not this activity is active or suspended or completed. And OK indicates whether or not. And. OK. Indicates what object this activity is actually held holding up right now, whether it's a mug or a book or things like that. And CK indicates like it's a semantic context, like reading quietly or drink coffee. And then because it's object centric. For each object, we can give it a value CT to indicate whether or not this object is claimed by a certain activities. If it, and we can define a RT to indicate whether or not this object is released so that we can have an activity awareness probability. That is, given the current obje observation history, what are the probability or possibility of this proj object currently being released? So then we can even have our preference model defined. That is given our current observation history where this. Where this object is right now preferred. So now with now we now we, our robot just scan the room and identify what objects are currently misplaced. And we identify what object is currently released by a certain activity and then combine those. Or we find the middle ground in them, then we have the candidate intervention objects. And with activity awareness in mind, we can actually deter, define a little. Sorry. Okay. Could you go back to explain a bit about the concept you mention about object release list? What does this mean? It's like. Object release. Okay, I will give an example. For example, I am right now reading a book. So right now this object book is being claimed by my activity reading. And when my then when then I decided to drink a coffee. So I place the book on the. On the table. But right now, this book is still not released by my activity reading because I'm not done with it. And only if after only when I decided, okay, I'm done reading, I don't need to use this book right now, is this book is released by Current Activity Reading. And that is the time when the robot is, when it is acceptable for the robot to retrieve this book back to the bookshelf.
+
+Speaker 5 24:20 
+Then why r t plus r? Why c t plus r t equals to 1? What does 1 mean? I, it's like a ball. Is the object claimed like 1 means claimed 0 means not claimed like that. Oh, I say there one is. Then can I, is there discrete? Okay, yes, yes. So it's great to. Okay, the activity awareness means which history should make one object release time to be true. And HT is your data set, like your observation history. Yes.
+
+Speaker 1 25:07 
+Okay, okay. What is the L L in the preference model? Oh, it's the, it's the where this object is preferred, the location, the preferred location of the object. O. Okay, so I'm gonna keep going. With that in mind, we can have a have two loss functions. First is the intervene loss, then is the weight loss. These two function is to, this is to let the robot decide. Whether it should intervene or it should wait.
+
+Speaker 1 25:56 
+And right now, is this C interrupt in means intervention tolerance. For intervention tolerance, if it's very high, means that we can have a strong tolerance for intervention. For example, in a hotel where everything is expected back there, back to their old places once the residents leave. However, in our normal household, we expect this intervention tolerance to be rather lower because sometimes we don't want our things to be moved around by the robots. And with this L weight, it means C delay means how long it is tolerable. For the household to, for the robot to realized it needs to be intervened and or how long it should be waited. It should be clearer with the next function. So when they loss, intervene is smaller than loss weight, we can intervene. And in that's, and if we move this equation around, we can actually guess the, get the quality or guess, get the value of QT when the robots need to intervene with different stuffs.
+
+Speaker 4 27:24 
+Does that make sense? I think so. So whenever we're making these problem formulations, a difficult thing to figure out is what belongs in the problem formulation and what belongs in our approach. And I think some of the things here may be better understood as part of our approach. Oh, for example, so one way to think about this is. Like, imagine all of the baselines that you want to include in your final table of results, you would want to make sure that each baseline made sense in the problem formulation. So for example, one baseline that I think we should definitely evaluate is a baseline that never rearranges. Anything, right? So like the a dumb robot that doesn't do anything. Another baseline would be some kind of like random rearrangement that, you know, at any time step just decides with some probability that it's going to move something to some random location. That would be another very dumb baseline. But both those baselines should make sense. In the problem formulation, and I think some of the details on this slide would actually make it impossible for us to implement those baselines as approaches to this problem formulation. Does that make sense? Yes, I totally understand. I think I just mixed up the pro approach from the problem formulation.
+
+Speaker 1 28:55 
+Because I think this part is more like how our model should behave, not like how this problem should be formulated. Yeah, I think that I mixed up that part, right? Okay. So yeah, that's something that everybody needs practice with. Like senior PhD students need practice with this all the time. So good that we're doing this practice. Okay.
+
+Speaker 5 29:18 
+That's good to know. Okay, so I'm gonna keep going and I sign on that. Or Tom has a very good blog about what's the different between problem formulation and how to write a good problem, especially in the agentic time. So it's definitely worth and reading if you're like getting this. As your very early stage. So if you get it correct, it will be very helpful for you. Okay, I will definitely look into it.
+
+Speaker 1 29:48 
+Okay, so now I'm gonna keep going. So now we have the whole pipeline and as we know now is not problem formulation is our approach. So we go from the human activity generator to an activity world with ta activities timeline and their physical effects. Then we project these activity world to our observation where we accumulate the observation as a history. So then we put all those histories to our activity awareness model to decide whether or not the object is released. Then we go to the preference model to decide where this released object should go. Then we have our intervention decision.
+
+Speaker 1 30:39 
+And now that we have, so now this is our pretty basic or very ideal pipeline. So I got a little more digging into this pipeline and I found. One thing that I found is particularly interesting or worth digging into, that is the observation history, meaning the input of our activity awareness model. Because I think that it is very big important because it des, it decides whether or not our model is good.
+
+Speaker 1 31:15 
+So I asked myself this question, like, what do I want to know if I were the robots that need to maintain this place? Because I actually think about when I was younger, my mother always barged into my room and moved objects around to tidy up this place and. Each time, like, like most of time, she would misplace a few object and we ended up having some big arguments. So I thought like, as intelligent as my mother, she would still make mistakes. But anyway, I don't know, maybe she misplaced those objects on purpose just to annoy me.
+
+Speaker 1 31:55 
+But we can see this is a difficult problem even for humans to do. So that's why I think we need, when you give a talk about this project later, you should start your talk with that. Oh, okay. Of course. Yeah, I think this is very, it's very interesting. So we need to carefully curate this object observation history to make our robot's life easier.
+
+Speaker 1 32:25 
+Here's a few things that I have in mind, like object state history, observation and activity context. That's that is for sure. And I think maybe the time since changes. And I think the most important one that we didn't think about before is the human presence. Because whether or not the human is in the room right now or the human is near the object being claimed by a, supposedly being claimed by activity right now is very important for us to indicate. To or to infer whether or not we should intervene. I think so. I think human presence is a very important thing that where the robot should know because no one, maybe a lot of people don't like the robots to move around stuff when they're currently in the room or things like that. Or I don't want or of obviously I'm drinking a water well when the water bottle is in my hand. So I think human presence is a very important indicator.
+
+Speaker 1 33:30 
+But right now it might be a little bit difficult for us to push a real human into our purple lab 3D environment. So maybe I think in the Oracle stage, we can add a, just a ball effect into the pipeline to. Determine whether or to indicate whether or not the human is presence. I think that is very important.
+
+Speaker 1 33:54 
+And then I that's all about another thing is about the data set, because I think, yeah, at the end, we might need to use some, we might need to do some training. I think maybe with like 50 diversified VM plans, once we added more object into the environment with some diversifying, we can have like a small data set with like hundreds and thousands of rollout. I think that can be a problem solved a little. So that pretty much sums up all my work for the for last week. And I thought, what next? Maybe to build up a small working pipeline, like the smallest possible. But now that I think about it, I might need to dig it and I might need to.
+
+Speaker 4 34:51 
+Invest a few more time to do a real problem formulation and to determine like metrics or baselines or the problem itself. Excellent. Yes, I think that's great. So of course, another great week of excellent progress. But yeah, I think let's focus on the problem formulation. Next and maybe since we're not going to meet next week because of IRAs, yeah, if you have time and want to write a problem formulation, like a short problem formulation and like a, you know, a latex document that we can all look at and think about that would be good for us to. Spend some time thinking about it, I think it'll be good for us to absorb it too. So like each one said, you can take a look at my blog post about it. There's two different blog posts. Let me know if you can't find it. And then what I'm gonna say, oh, and also think about maybe like the sort of dumb baselines that we want to try. And make sure that those baselines make sense with the problem formulation that you have.
+
+Speaker 4 35:57 
+Yeah, I think we're in fantastic shape. And I sent a message on Slack. It looks like there's gonna be a bunch of people from our lab and Irish. So I'll make sure that you get connected with them and hopefully you can all get together at the conference. Okay. Thank you.
+
+Speaker 1 36:13 
+Alright, anything else for today? I think not from now, so we skip the, so we skip our meeting next week. Yeah, because you'll be at the conference, right? Okay. Yes. Yeah.
+
+Speaker 4 36:32 
+Okay, good. Alright, well, good luck preparing and we'll see you soon. Bye bye. Okay, goodbye bye.
+

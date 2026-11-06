@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homeostasis K2 gallery</title>
+<style>
+:root { --bg:#0d1118; --panel:#161c25; --text:#f0f4f8; --muted:#98a4b4;
+         --accent:#ec4899; }
+body { margin:0; background:var(--bg); color:var(--text);
+       font:16px/1.5 "Noto Sans", system-ui, sans-serif; }
+main { max-width:1280px; margin:0 auto; padding:32px 16px 64px; }
+h1 { margin:0 0 4px; font-size:32px; } h2 { margin:0 0 4px; font-size:24px; }
+.sub { color:var(--muted); margin:0 0 32px; }
+section { background:var(--panel); border-radius:14px; padding:24px;
+           margin:0 0 28px; }
+.blurb { color:var(--muted); margin:0 0 16px; }
+.hero img { width:100%; border-radius:8px; display:block; }
+.thumbs { display:grid; gap:10px; margin-top:12px;
+           grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); }
+.thumbs img { width:100%; border-radius:6px; display:block; }
+a { color:var(--accent); }
+pre { white-space:pre-wrap; color:var(--muted); font-size:13px; }
+</style></head><body><main>
+<h1>Homeostasis at Home · KinDER PrplLab3D</h1>
+<p class="sub">Real B3 benchmark traces (outputs/benchmark/b3_smoke_001)
+replayed in PrplLab3D.
+Object poses are teleported symbolic states — no frame shows physical robot execution;
+interpolated glide frames are labelled “visualization only”.</p>
+
+<section>
+  <h2>Premature intervention (flagship)</h2>
+  <p class="blurb">Reading is paused; RandomOnPutdown tidies the PARKED book; the RESUME access fails.</p>
+  <div class="hero">
+    <a href="01_premature_intervention_s0/story.gif">
+      <img src="01_premature_intervention_s0/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="01_premature_intervention_s0/story.gif">GIF</a> ·
+     <a href="01_premature_intervention_s0/contact_sheet.png">contact sheet</a> · <a href="01_premature_intervention_s0/deployment_overview.png">14-day diary</a> ·
+     <a href="01_premature_intervention_s0/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="01_premature_intervention_s0/keyframe_01.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_01.png" alt="keyframe_01.png"></a><a href="01_premature_intervention_s0/keyframe_02.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_02.png" alt="keyframe_02.png"></a><a href="01_premature_intervention_s0/keyframe_03.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_03.png" alt="keyframe_03.png"></a><a href="01_premature_intervention_s0/keyframe_04.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_04.png" alt="keyframe_04.png"></a><a href="01_premature_intervention_s0/keyframe_05.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_05.png" alt="keyframe_05.png"></a><a href="01_premature_intervention_s0/keyframe_06.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_06.png" alt="keyframe_06.png"></a><a href="01_premature_intervention_s0/keyframe_07.png"><img loading="lazy" src="01_premature_intervention_s0/keyframe_07.png" alt="keyframe_07.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case premature_intervention --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e4b2ad6/01_premature_intervention_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0</pre></details>
+</section>
+<section>
+  <h2>Silent release — researcher view</h2>
+  <p class="blurb">Tea is abandoned: the mug becomes RELEASED with no observable change; NoOp misses it.</p>
+  <div class="hero">
+    <a href="02_silent_release_s0/story.gif">
+      <img src="02_silent_release_s0/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="02_silent_release_s0/story.gif">GIF</a> ·
+     <a href="02_silent_release_s0/contact_sheet.png">contact sheet</a> · <a href="02_silent_release_s0/deployment_overview.png">14-day diary</a> ·
+     <a href="02_silent_release_s0/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="02_silent_release_s0/keyframe_01.png"><img loading="lazy" src="02_silent_release_s0/keyframe_01.png" alt="keyframe_01.png"></a><a href="02_silent_release_s0/keyframe_02.png"><img loading="lazy" src="02_silent_release_s0/keyframe_02.png" alt="keyframe_02.png"></a><a href="02_silent_release_s0/keyframe_03.png"><img loading="lazy" src="02_silent_release_s0/keyframe_03.png" alt="keyframe_03.png"></a><a href="02_silent_release_s0/keyframe_04.png"><img loading="lazy" src="02_silent_release_s0/keyframe_04.png" alt="keyframe_04.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case silent_release --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e4b2ad6/02_silent_release_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m</pre></details>
+</section>
+<section>
+  <h2>Silent release — what the robot sees</h2>
+  <p class="blurb">The same frames restricted to the Method&#x27;s observation.</p>
+  <div class="hero">
+    <a href="03_silent_release_s0_public/story.gif">
+      <img src="03_silent_release_s0_public/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="03_silent_release_s0_public/story.gif">GIF</a> ·
+     <a href="03_silent_release_s0_public/contact_sheet.png">contact sheet</a> · <a href="03_silent_release_s0_public/deployment_overview.png">14-day diary</a> ·
+     <a href="03_silent_release_s0_public/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="03_silent_release_s0_public/keyframe_01.png"><img loading="lazy" src="03_silent_release_s0_public/keyframe_01.png" alt="keyframe_01.png"></a><a href="03_silent_release_s0_public/keyframe_02.png"><img loading="lazy" src="03_silent_release_s0_public/keyframe_02.png" alt="keyframe_02.png"></a><a href="03_silent_release_s0_public/keyframe_03.png"><img loading="lazy" src="03_silent_release_s0_public/keyframe_03.png" alt="keyframe_03.png"></a><a href="03_silent_release_s0_public/keyframe_04.png"><img loading="lazy" src="03_silent_release_s0_public/keyframe_04.png" alt="keyframe_04.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case silent_release --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view public --out outputs/p0c3_k2/gallery_e4b2ad6/03_silent_release_s0_public --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m</pre></details>
+</section>
+<section>
+  <h2>Same household, three methods</h2>
+  <p class="blurb">Identical resident intentions; NoOp vs RandomOnPutdown vs the privileged reference.</p>
+  <div class="hero">
+    <a href="04_method_comparison_s0/story.gif">
+      <img src="04_method_comparison_s0/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="04_method_comparison_s0/story.gif">GIF</a> ·
+     <a href="04_method_comparison_s0/contact_sheet.png">contact sheet</a> ·
+     <a href="04_method_comparison_s0/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="04_method_comparison_s0/moment_01.png"><img loading="lazy" src="04_method_comparison_s0/moment_01.png" alt="moment_01.png"></a><a href="04_method_comparison_s0/moment_02.png"><img loading="lazy" src="04_method_comparison_s0/moment_02.png" alt="moment_02.png"></a><a href="04_method_comparison_s0/moment_03.png"><img loading="lazy" src="04_method_comparison_s0/moment_03.png" alt="moment_03.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m<br>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0<br>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case method_comparison --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e4b2ad6/04_method_comparison_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m</pre></details>
+</section>
+<section>
+  <h2>Premature intervention — another household</h2>
+  <p class="blurb">Seed 7 (different hidden preference): the spatula, set aside on the counter, is moved into the drawer.</p>
+  <div class="hero">
+    <a href="05_premature_intervention_s7/story.gif">
+      <img src="05_premature_intervention_s7/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="05_premature_intervention_s7/story.gif">GIF</a> ·
+     <a href="05_premature_intervention_s7/contact_sheet.png">contact sheet</a> · <a href="05_premature_intervention_s7/deployment_overview.png">14-day diary</a> ·
+     <a href="05_premature_intervention_s7/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="05_premature_intervention_s7/keyframe_01.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_01.png" alt="keyframe_01.png"></a><a href="05_premature_intervention_s7/keyframe_02.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_02.png" alt="keyframe_02.png"></a><a href="05_premature_intervention_s7/keyframe_03.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_03.png" alt="keyframe_03.png"></a><a href="05_premature_intervention_s7/keyframe_04.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_04.png" alt="keyframe_04.png"></a><a href="05_premature_intervention_s7/keyframe_05.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_05.png" alt="keyframe_05.png"></a><a href="05_premature_intervention_s7/keyframe_06.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_06.png" alt="keyframe_06.png"></a><a href="05_premature_intervention_s7/keyframe_07.png"><img loading="lazy" src="05_premature_intervention_s7/keyframe_07.png" alt="keyframe_07.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case premature_intervention --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e4b2ad6/05_premature_intervention_s7 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7</pre></details>
+</section>
+<section>
+  <h2>Three methods — another household</h2>
+  <p class="blurb">Seed 9 (book on the bookshelf; mug and spatula on the counter).</p>
+  <div class="hero">
+    <a href="06_method_comparison_s9/story.gif">
+      <img src="06_method_comparison_s9/story.gif" alt="animated story"></a>
+  </div>
+  <p class="links"><a href="06_method_comparison_s9/story.gif">GIF</a> ·
+     <a href="06_method_comparison_s9/contact_sheet.png">contact sheet</a> ·
+     <a href="06_method_comparison_s9/frames.json">frames.json (provenance)</a></p>
+  <div class="thumbs"><a href="06_method_comparison_s9/moment_01.png"><img loading="lazy" src="06_method_comparison_s9/moment_01.png" alt="moment_01.png"></a><a href="06_method_comparison_s9/moment_02.png"><img loading="lazy" src="06_method_comparison_s9/moment_02.png" alt="moment_02.png"></a></div>
+  <details><summary>Source run and command</summary>
+    <p>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__NoOp__m<br>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__RandomOnPutdown__m9<br>outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__PrivilegedReactiveOracle__m</p>
+    <pre>python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case method_comparison --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e4b2ad6/06_method_comparison_s9 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__NoOp__m --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__RandomOnPutdown__m9 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__PrivilegedReactiveOracle__m</pre></details>
+</section>
+</main></body></html>

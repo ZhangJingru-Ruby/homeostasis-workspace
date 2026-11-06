@@ -1,0 +1,54 @@
+{
+  "schema": "activity_episode.v1",
+  "seed": 42,
+  "steps": [
+    {
+      "activity_id": "read_book",
+      "bindings": {
+        "book": "book_01",
+        "reading_surface": "table_01",
+        "source": "shelf_01"
+      },
+      "kind": "call",
+      "phase": "start",
+      "t_rel_min": 0,
+      "template": "read_book_start"
+    },
+    {
+      "activity_id": "read_book",
+      "kind": "phase",
+      "phase": "suspend",
+      "t_rel_min": 20
+    },
+    {
+      "activity_id": "coffee_break",
+      "bindings": {
+        "mug": "mug_01",
+        "seat": "table_01",
+        "storage": "counter_01"
+      },
+      "kind": "call",
+      "phase": "complete",
+      "t_rel_min": 21,
+      "template": "coffee_break"
+    },
+    {
+      "activity_id": "read_book",
+      "kind": "phase",
+      "phase": "resume",
+      "t_rel_min": 31
+    },
+    {
+      "activity_id": "read_book",
+      "bindings": {
+        "book": "book_01",
+        "reading_surface": "table_01",
+        "source": "shelf_01"
+      },
+      "kind": "call",
+      "phase": "complete",
+      "t_rel_min": 51,
+      "template": "read_book_finish"
+    }
+  ]
+}

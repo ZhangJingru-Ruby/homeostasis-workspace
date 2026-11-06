@@ -1,0 +1,200 @@
+[
+ {
+  "slug": "01_premature_intervention_s0",
+  "title": "Premature intervention (flagship)",
+  "blurb": "Reading is paused; RandomOnPutdown tidies the PARKED book; the RESUME access fails.",
+  "case": "premature_intervention",
+  "view": "researcher",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0"
+  ],
+  "lead": "keyframe_01.png",
+  "stills": [
+   "keyframe_01.png",
+   "keyframe_02.png",
+   "keyframe_03.png",
+   "keyframe_04.png",
+   "keyframe_05.png",
+   "keyframe_06.png",
+   "keyframe_07.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case premature_intervention --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e100012/01_premature_intervention_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+  "frames": 7,
+  "has_overview": true,
+  "_info_keys": [
+   "case",
+   "gif_frames",
+   "keyframes",
+   "notes",
+   "provenance",
+   "subtitle",
+   "title",
+   "window"
+  ]
+ },
+ {
+  "slug": "02_silent_release_s0",
+  "title": "Silent release \u2014 researcher view",
+  "blurb": "Tea is abandoned: the mug becomes RELEASED with no observable change; NoOp misses it.",
+  "case": "silent_release",
+  "view": "researcher",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m"
+  ],
+  "lead": "keyframe_01.png",
+  "stills": [
+   "keyframe_01.png",
+   "keyframe_02.png",
+   "keyframe_03.png",
+   "keyframe_04.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case silent_release --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e100012/02_silent_release_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+  "frames": 4,
+  "has_overview": true,
+  "_info_keys": [
+   "case",
+   "gif_frames",
+   "keyframes",
+   "notes",
+   "provenance",
+   "subtitle",
+   "title",
+   "window"
+  ]
+ },
+ {
+  "slug": "03_silent_release_s0_public",
+  "title": "Silent release \u2014 what the robot sees",
+  "blurb": "The same frames restricted to the Method's observation.",
+  "case": "silent_release",
+  "view": "public",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m"
+  ],
+  "lead": "keyframe_01.png",
+  "stills": [
+   "keyframe_01.png",
+   "keyframe_02.png",
+   "keyframe_03.png",
+   "keyframe_04.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case silent_release --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view public --out outputs/p0c3_k2/gallery_e100012/03_silent_release_s0_public --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+  "frames": 4,
+  "has_overview": true,
+  "_info_keys": [
+   "case",
+   "gif_frames",
+   "keyframes",
+   "notes",
+   "provenance",
+   "subtitle",
+   "title",
+   "window"
+  ]
+ },
+ {
+  "slug": "04_method_comparison_s0",
+  "title": "Same household, three methods",
+  "blurb": "Identical resident intentions; NoOp vs RandomOnPutdown vs the privileged reference.",
+  "case": "method_comparison",
+  "view": "researcher",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m"
+  ],
+  "lead": "moment_01.png",
+  "stills": [
+   "moment_01.png",
+   "moment_02.png",
+   "moment_03.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case method_comparison --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e100012/04_method_comparison_s0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m",
+  "frames": 3,
+  "has_overview": false,
+  "_info_keys": [
+   "argv",
+   "binding",
+   "binding_sha256",
+   "case",
+   "fonts",
+   "homeostasis_commit",
+   "homeostasis_dirty",
+   "identical_intentions",
+   "metrics",
+   "moments",
+   "runs",
+   "teleport_replay",
+   "window"
+  ]
+ },
+ {
+  "slug": "05_premature_intervention_s7",
+  "title": "Premature intervention \u2014 another household",
+  "blurb": "Seed 7 (different hidden preference): the spatula, set aside on the counter, is moved into the drawer.",
+  "case": "premature_intervention",
+  "view": "researcher",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7"
+  ],
+  "lead": "keyframe_01.png",
+  "stills": [
+   "keyframe_01.png",
+   "keyframe_02.png",
+   "keyframe_03.png",
+   "keyframe_04.png",
+   "keyframe_05.png",
+   "keyframe_06.png",
+   "keyframe_07.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case premature_intervention --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e100012/05_premature_intervention_s7 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s7__RandomOnPutdown__m7",
+  "frames": 7,
+  "has_overview": true,
+  "_info_keys": [
+   "case",
+   "gif_frames",
+   "keyframes",
+   "notes",
+   "provenance",
+   "subtitle",
+   "title",
+   "window"
+  ]
+ },
+ {
+  "slug": "06_method_comparison_s9",
+  "title": "Three methods \u2014 another household",
+  "blurb": "Seed 9 (book on the bookshelf; mug and spatula on the counter).",
+  "case": "method_comparison",
+  "view": "researcher",
+  "runs": [
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__NoOp__m",
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__RandomOnPutdown__m9",
+   "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__PrivilegedReactiveOracle__m"
+  ],
+  "lead": "moment_01.png",
+  "stills": [
+   "moment_01.png",
+   "moment_02.png",
+   "moment_03.png"
+  ],
+  "command": "python /home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py --case method_comparison --binding /home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml --view researcher --out outputs/p0c3_k2/gallery_e100012/06_method_comparison_s9 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__NoOp__m --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__RandomOnPutdown__m9 --run /home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s9__PrivilegedReactiveOracle__m",
+  "frames": 3,
+  "has_overview": false,
+  "_info_keys": [
+   "argv",
+   "binding",
+   "binding_sha256",
+   "case",
+   "fonts",
+   "homeostasis_commit",
+   "homeostasis_dirty",
+   "identical_intentions",
+   "metrics",
+   "moments",
+   "runs",
+   "teleport_replay",
+   "window"
+  ]
+ }
+]

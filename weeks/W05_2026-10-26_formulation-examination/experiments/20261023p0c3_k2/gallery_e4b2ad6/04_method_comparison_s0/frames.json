@@ -1,0 +1,257 @@
+{
+ "case": "method_comparison",
+ "moments": [
+  {
+   "moment": 1,
+   "minute": 10665,
+   "clock": "Day 8 \u00b7 Mon 09:45",
+   "title": "Tea ends \u2014 the mug is silently released",
+   "focus": "mug_1",
+   "methods": {
+    "NoOp": {
+     "index": 1288,
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "desk",
+     "access": null,
+     "robot": [],
+     "trace_content_sha256": "e62e3c8d1c8430bcf4514389cf90a1ec5d21cae473417ef4f7c4b09dc5bd9468"
+    },
+    "RandomOnPutdown": {
+     "index": 1290,
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "kitchen counter",
+     "access": null,
+     "robot": [],
+     "trace_content_sha256": "d515786e1bf438f3b3a43f24a4fb01f66fc88c1b9e1b3663c0482ba1acf38c0e"
+    },
+    "PrivilegedReactiveOracle": {
+     "index": 1290,
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "desk",
+     "access": null,
+     "robot": [
+      "MOVE mug \u2192 in cupboard"
+     ],
+     "trace_content_sha256": "26d6db02325b66362e0772c2d0aa389c669c47f07214d6b9108f186ab2c407c2"
+    }
+   }
+  },
+  {
+   "moment": 2,
+   "minute": 11325,
+   "clock": "Day 8 \u00b7 Mon 20:45",
+   "title": "Reading pauses \u2014 the book is set aside",
+   "focus": "book_1",
+   "methods": {
+    "NoOp": {
+     "index": 1361,
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "bookshelf",
+     "access": null,
+     "robot": [],
+     "trace_content_sha256": "e62e3c8d1c8430bcf4514389cf90a1ec5d21cae473417ef4f7c4b09dc5bd9468"
+    },
+    "RandomOnPutdown": {
+     "index": 1365,
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "bookshelf",
+     "access": null,
+     "robot": [
+      "MOVE book \u2192 kitchen counter"
+     ],
+     "trace_content_sha256": "d515786e1bf438f3b3a43f24a4fb01f66fc88c1b9e1b3663c0482ba1acf38c0e"
+    },
+    "PrivilegedReactiveOracle": {
+     "index": 1365,
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "bookshelf",
+     "access": null,
+     "robot": [],
+     "trace_content_sha256": "26d6db02325b66362e0772c2d0aa389c669c47f07214d6b9108f186ab2c407c2"
+    }
+   }
+  },
+  {
+   "moment": 3,
+   "minute": 11460,
+   "clock": "Day 8 \u00b7 Mon 23:00",
+   "title": "Reading resumes \u2014 the resident reaches for the book",
+   "focus": "book_1",
+   "methods": {
+    "NoOp": {
+     "index": 1374,
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "bookshelf",
+     "access": "ACCESS OK",
+     "robot": [],
+     "trace_content_sha256": "e62e3c8d1c8430bcf4514389cf90a1ec5d21cae473417ef4f7c4b09dc5bd9468"
+    },
+    "RandomOnPutdown": {
+     "index": 1380,
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "kitchen counter",
+     "access": "ACCESS FAILED",
+     "robot": [],
+     "trace_content_sha256": "d515786e1bf438f3b3a43f24a4fb01f66fc88c1b9e1b3663c0482ba1acf38c0e"
+    },
+    "PrivilegedReactiveOracle": {
+     "index": 1378,
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "place": "bookshelf",
+     "access": "ACCESS OK",
+     "robot": [],
+     "trace_content_sha256": "26d6db02325b66362e0772c2d0aa389c669c47f07214d6b9108f186ab2c407c2"
+    }
+   }
+  }
+ ],
+ "window": [
+  10440,
+  11640
+ ],
+ "identical_intentions": 311,
+ "runs": {
+  "NoOp": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+  "RandomOnPutdown": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+  "PrivilegedReactiveOracle": "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m"
+ },
+ "metrics": {
+  "NoOp": {
+   "access_failures": 0,
+   "censored": 0,
+   "hits": 0,
+   "mess_object_hours": 188.75,
+   "misses": 12,
+   "robot_moves": 0,
+   "success_rate": 0.0,
+   "truncated": 0
+  },
+  "RandomOnPutdown": {
+   "access_failures": 29,
+   "censored": 0,
+   "hits": 2,
+   "mess_object_hours": 327.0,
+   "misses": 4,
+   "robot_moves": 37,
+   "success_rate": 0.3333333333333333,
+   "truncated": 0
+  },
+  "PrivilegedReactiveOracle": {
+   "access_failures": 0,
+   "censored": 0,
+   "hits": 12,
+   "mess_object_hours": 0.0,
+   "misses": 0,
+   "robot_moves": 13,
+   "success_rate": 1.0,
+   "truncated": 0
+  }
+ },
+ "binding": "prpl_lab_v1",
+ "binding_sha256": "1dbd7d15e3252dfb300d3325d69f33433f07d787621a2208c5a2ffdb78fb6211",
+ "homeostasis_commit": "e4b2ad6bd87d2c7c386850185ff949b94475c835",
+ "homeostasis_dirty": [],
+ "fonts": {
+  "regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+  "bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+ },
+ "teleport_replay": true,
+ "argv": [
+  "/home/jingru/projects/homeostasis-at-home/scripts/render_k2_household.py",
+  "--case",
+  "method_comparison",
+  "--binding",
+  "/home/jingru/projects/homeostasis-at-home/configs/kinder/prpl_lab_v1.toml",
+  "--view",
+  "researcher",
+  "--out",
+  "outputs/p0c3_k2/gallery_e4b2ad6/04_method_comparison_s0",
+  "--run",
+  "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__NoOp__m",
+  "--run",
+  "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+  "--run",
+  "/home/jingru/projects/homeostasis-at-home/outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__PrivilegedReactiveOracle__m"
+ ]
+}

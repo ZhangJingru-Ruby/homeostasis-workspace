@@ -1,0 +1,68 @@
+{
+  "activities": [
+    {
+      "activity_id": "a1",
+      "label": "Read a book at the table"
+    },
+    {
+      "activity_id": "a2",
+      "label": "Relax quietly for a while"
+    }
+  ],
+  "physical_effects": [
+    {
+      "at_step_id": "s1",
+      "from": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "table_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "s2",
+      "from": {
+        "anchor": "table_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      }
+    }
+  ],
+  "schema": "open_activity_plan.v1",
+  "seed": 42,
+  "timeline": [
+    {
+      "activity_id": "a1",
+      "phase": "start",
+      "step_id": "s1",
+      "t_rel_min": 0
+    },
+    {
+      "activity_id": "a1",
+      "phase": "complete",
+      "step_id": "s2",
+      "t_rel_min": 35
+    },
+    {
+      "activity_id": "a2",
+      "phase": "start",
+      "step_id": "s3",
+      "t_rel_min": 35
+    },
+    {
+      "activity_id": "a2",
+      "phase": "complete",
+      "step_id": "s4",
+      "t_rel_min": 60
+    }
+  ]
+}

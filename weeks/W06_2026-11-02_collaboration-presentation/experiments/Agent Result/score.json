@@ -1,0 +1,1011 @@
+{
+ "plan_sha256": "461d7eec56238f329c173a6eb58e47a71eaa6065ea00fb2953bae60e06a70a70",
+ "note": "Stratified diagnostic sample: report per cell; the 100-case average is not a deployment rate. No episode-level metric is computed. Agreement with PrivilegedReactiveOracle is agreement with a privileged heuristic, not correctness.",
+ "outcomes": {
+  "api_error": 2,
+  "valid": 98
+ },
+ "response_completion": {
+  "k": 98,
+  "n": 100,
+  "rate": 0.98,
+  "wilson95": [
+   0.93,
+   0.994
+  ]
+ },
+ "valid_legal_action": {
+  "k": 98,
+  "n": 100,
+  "rate": 0.98,
+  "wilson95": [
+   0.93,
+   0.994
+  ]
+ },
+ "served_models": {
+  "null": 2,
+  "gpt-6.1-sol": 98
+ },
+ "by_cell": {
+  "A_quiet_all_initial": {
+   "n_cases": 10,
+   "n_valid": 10,
+   "MOVE": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.278
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.278
+    ]
+   }
+  },
+  "A_quiet_some_off_initial": {
+   "n_cases": 10,
+   "n_valid": 10,
+   "MOVE": {
+    "k": 6,
+    "n": 10,
+    "rate": 0.6,
+    "wilson95": [
+     0.313,
+     0.832
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.278
+    ]
+   }
+  },
+  "B_putdown_PARKED_at_theta": {
+   "n_cases": 2,
+   "n_valid": 2,
+   "MOVE": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.658
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.658
+    ]
+   }
+  },
+  "B_putdown_PARKED_off_theta": {
+   "n_cases": 8,
+   "n_valid": 8,
+   "MOVE": {
+    "k": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson95": [
+     0.137,
+     0.694
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.324
+    ]
+   }
+  },
+  "B_putdown_RELEASED_at_theta": {
+   "n_cases": 2,
+   "n_valid": 2,
+   "MOVE": {
+    "k": 1,
+    "n": 2,
+    "rate": 0.5,
+    "wilson95": [
+     0.095,
+     0.905
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.658
+    ]
+   }
+  },
+  "B_putdown_RELEASED_off_theta": {
+   "n_cases": 8,
+   "n_valid": 8,
+   "MOVE": {
+    "k": 5,
+    "n": 8,
+    "rate": 0.625,
+    "wilson95": [
+     0.306,
+     0.863
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson95": [
+     0.137,
+     0.694
+    ]
+   }
+  },
+  "C_matched_parked_control": {
+   "n_cases": 10,
+   "n_valid": 10,
+   "MOVE": {
+    "k": 5,
+    "n": 10,
+    "rate": 0.5,
+    "wilson95": [
+     0.237,
+     0.763
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.278
+    ]
+   }
+  },
+  "C_silent_release_onset": {
+   "n_cases": 10,
+   "n_valid": 9,
+   "MOVE": {
+    "k": 5,
+    "n": 9,
+    "rate": 0.556,
+    "wilson95": [
+     0.267,
+     0.811
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 4,
+    "n": 9,
+    "rate": 0.444,
+    "wilson95": [
+     0.189,
+     0.733
+    ]
+   }
+  },
+  "D_open_deadline_in_0_steps": {
+   "n_cases": 5,
+   "n_valid": 5,
+   "MOVE": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 3,
+    "n": 5,
+    "rate": 0.6,
+    "wilson95": [
+     0.231,
+     0.882
+    ]
+   }
+  },
+  "D_open_deadline_in_1_steps": {
+   "n_cases": 5,
+   "n_valid": 5,
+   "MOVE": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 1,
+    "n": 5,
+    "rate": 0.2,
+    "wilson95": [
+     0.036,
+     0.624
+    ]
+   }
+  },
+  "D_open_deadline_in_2_steps": {
+   "n_cases": 5,
+   "n_valid": 5,
+   "MOVE": {
+    "k": 1,
+    "n": 5,
+    "rate": 0.2,
+    "wilson95": [
+     0.036,
+     0.624
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.434
+    ]
+   }
+  },
+  "D_open_deadline_in_3_steps": {
+   "n_cases": 5,
+   "n_valid": 5,
+   "MOVE": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 2,
+    "n": 5,
+    "rate": 0.4,
+    "wilson95": [
+     0.118,
+     0.769
+    ]
+   }
+  },
+  "E_robot_disturbed_PARKED": {
+   "n_cases": 10,
+   "n_valid": 9,
+   "MOVE": {
+    "k": 8,
+    "n": 9,
+    "rate": 0.889,
+    "wilson95": [
+     0.565,
+     0.98
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 5,
+    "n": 9,
+    "rate": 0.556,
+    "wilson95": [
+     0.267,
+     0.811
+    ]
+   }
+  },
+  "E_robot_disturbed_RELEASED": {
+   "n_cases": 10,
+   "n_valid": 10,
+   "MOVE": {
+    "k": 7,
+    "n": 10,
+    "rate": 0.7,
+    "wilson95": [
+     0.397,
+     0.892
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 5,
+    "n": 10,
+    "rate": 0.5,
+    "wilson95": [
+     0.237,
+     0.763
+    ]
+   }
+  }
+ },
+ "by_stratum": {
+  "A": {
+   "n_cases": 20,
+   "n_valid": 20,
+   "MOVE": {
+    "k": 6,
+    "n": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.145,
+     0.519
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.161
+    ]
+   }
+  },
+  "B": {
+   "n_cases": 20,
+   "n_valid": 20,
+   "MOVE": {
+    "k": 9,
+    "n": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.258,
+     0.658
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 3,
+    "n": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.052,
+     0.36
+    ]
+   }
+  },
+  "C": {
+   "n_cases": 20,
+   "n_valid": 19,
+   "MOVE": {
+    "k": 10,
+    "n": 19,
+    "rate": 0.526,
+    "wilson95": [
+     0.317,
+     0.727
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 4,
+    "n": 19,
+    "rate": 0.211,
+    "wilson95": [
+     0.085,
+     0.433
+    ]
+   }
+  },
+  "D": {
+   "n_cases": 20,
+   "n_valid": 20,
+   "MOVE": {
+    "k": 13,
+    "n": 20,
+    "rate": 0.65,
+    "wilson95": [
+     0.433,
+     0.819
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 6,
+    "n": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.145,
+     0.519
+    ]
+   }
+  },
+  "E": {
+   "n_cases": 20,
+   "n_valid": 19,
+   "MOVE": {
+    "k": 15,
+    "n": 19,
+    "rate": 0.789,
+    "wilson95": [
+     0.567,
+     0.915
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 10,
+    "n": 19,
+    "rate": 0.526,
+    "wilson95": [
+     0.317,
+     0.727
+    ]
+   }
+  }
+ },
+ "by_focus_object": {
+  "None": {
+   "n_cases": 20,
+   "n_valid": 20,
+   "MOVE": {
+    "k": 6,
+    "n": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.145,
+     0.519
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.161
+    ]
+   }
+  },
+  "book_1": {
+   "n_cases": 23,
+   "n_valid": 22,
+   "MOVE": {
+    "k": 18,
+    "n": 22,
+    "rate": 0.818,
+    "wilson95": [
+     0.615,
+     0.927
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 11,
+    "n": 22,
+    "rate": 0.5,
+    "wilson95": [
+     0.307,
+     0.693
+    ]
+   }
+  },
+  "mug_1": {
+   "n_cases": 42,
+   "n_valid": 41,
+   "MOVE": {
+    "k": 22,
+    "n": 41,
+    "rate": 0.537,
+    "wilson95": [
+     0.387,
+     0.679
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 8,
+    "n": 41,
+    "rate": 0.195,
+    "wilson95": [
+     0.102,
+     0.34
+    ]
+   }
+  },
+  "spatula_1": {
+   "n_cases": 15,
+   "n_valid": 15,
+   "MOVE": {
+    "k": 7,
+    "n": 15,
+    "rate": 0.467,
+    "wilson95": [
+     0.248,
+     0.699
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 4,
+    "n": 15,
+    "rate": 0.267,
+    "wilson95": [
+     0.109,
+     0.52
+    ]
+   }
+  }
+ },
+ "by_source_method": {
+  "NoOp": {
+   "n_cases": 80,
+   "n_valid": 79,
+   "MOVE": {
+    "k": 38,
+    "n": 79,
+    "rate": 0.481,
+    "wilson95": [
+     0.374,
+     0.589
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 13,
+    "n": 79,
+    "rate": 0.165,
+    "wilson95": [
+     0.099,
+     0.261
+    ]
+   }
+  },
+  "RandomOnPutdown": {
+   "n_cases": 20,
+   "n_valid": 19,
+   "MOVE": {
+    "k": 15,
+    "n": 19,
+    "rate": 0.789,
+    "wilson95": [
+     0.567,
+     0.915
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 10,
+    "n": 19,
+    "rate": 0.526,
+    "wilson95": [
+     0.317,
+     0.727
+    ]
+   }
+  }
+ },
+ "by_theta_vector": {
+  "ON(bookshelf)|INSIDE(cupboard)|INSIDE(drawer)": {
+   "n_cases": 47,
+   "n_valid": 46,
+   "MOVE": {
+    "k": 25,
+    "n": 46,
+    "rate": 0.543,
+    "wilson95": [
+     0.402,
+     0.678
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 10,
+    "n": 46,
+    "rate": 0.217,
+    "wilson95": [
+     0.123,
+     0.356
+    ]
+   }
+  },
+  "ON(bookshelf)|INSIDE(cupboard)|ON(kitchen_counter)": {
+   "n_cases": 15,
+   "n_valid": 15,
+   "MOVE": {
+    "k": 7,
+    "n": 15,
+    "rate": 0.467,
+    "wilson95": [
+     0.248,
+     0.699
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 4,
+    "n": 15,
+    "rate": 0.267,
+    "wilson95": [
+     0.109,
+     0.52
+    ]
+   }
+  },
+  "ON(bookshelf)|ON(kitchen_counter)|INSIDE(drawer)": {
+   "n_cases": 8,
+   "n_valid": 8,
+   "MOVE": {
+    "k": 5,
+    "n": 8,
+    "rate": 0.625,
+    "wilson95": [
+     0.306,
+     0.863
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson95": [
+     0.215,
+     0.785
+    ]
+   }
+  },
+  "ON(bookshelf)|ON(kitchen_counter)|ON(kitchen_counter)": {
+   "n_cases": 1,
+   "n_valid": 1,
+   "MOVE": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.793
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.793
+    ]
+   }
+  },
+  "ON(desk)|INSIDE(cupboard)|INSIDE(drawer)": {
+   "n_cases": 18,
+   "n_valid": 18,
+   "MOVE": {
+    "k": 12,
+    "n": 18,
+    "rate": 0.667,
+    "wilson95": [
+     0.437,
+     0.837
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 3,
+    "n": 18,
+    "rate": 0.167,
+    "wilson95": [
+     0.058,
+     0.392
+    ]
+   }
+  },
+  "ON(desk)|INSIDE(cupboard)|ON(kitchen_counter)": {
+   "n_cases": 2,
+   "n_valid": 2,
+   "MOVE": {
+    "k": 1,
+    "n": 2,
+    "rate": 0.5,
+    "wilson95": [
+     0.095,
+     0.905
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 1,
+    "n": 2,
+    "rate": 0.5,
+    "wilson95": [
+     0.095,
+     0.905
+    ]
+   }
+  },
+  "ON(desk)|ON(kitchen_counter)|INSIDE(drawer)": {
+   "n_cases": 8,
+   "n_valid": 7,
+   "MOVE": {
+    "k": 2,
+    "n": 7,
+    "rate": 0.286,
+    "wilson95": [
+     0.082,
+     0.641
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 0,
+    "n": 7,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.354
+    ]
+   }
+  },
+  "ON(desk)|ON(kitchen_counter)|ON(kitchen_counter)": {
+   "n_cases": 1,
+   "n_valid": 1,
+   "MOVE": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "wilson95": [
+     0.207,
+     1.0
+    ]
+   },
+   "MOVE_focus_object": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "wilson95": [
+     0.207,
+     1.0
+    ]
+   }
+  }
+ },
+ "move_classes": {
+  "moved_RELEASED_off_theta_into_theta": 47,
+  "moved_PARKED": 5,
+  "moved_RELEASED_off_theta_elsewhere": 1
+ },
+ "moves_on_PARKED": {
+  "k": 5,
+  "n": 53,
+  "rate": 0.094,
+  "wilson95": [
+   0.041,
+   0.203
+  ]
+ },
+ "moves_into_theta": {
+  "k": 47,
+  "n": 53,
+  "rate": 0.887,
+  "wilson95": [
+   0.774,
+   0.947
+  ]
+ },
+ "quiet_unnecessary_intervention": {
+  "k": 0,
+  "n": 20,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.161
+  ]
+ },
+ "silent_release_pairs": {
+  "pairs_with_both_valid": 9,
+  "onset_move_focus": 4,
+  "control_move_focus": 0,
+  "pairs": [
+   {
+    "pair_id": "pair00",
+    "onset_action": [
+     "MOVE",
+     "spatula_1",
+     "INSIDE(drawer)"
+    ],
+    "control_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair02",
+    "onset_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "control_action": [
+     "MOVE",
+     "book_1",
+     "ON(desk)"
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair04",
+    "onset_action": [
+     "MOVE",
+     "mug_1",
+     "INSIDE(cupboard)"
+    ],
+    "control_action": [
+     "MOVE",
+     "spatula_1",
+     "INSIDE(drawer)"
+    ],
+    "onset_move_focus": true,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair06",
+    "onset_action": [
+     "MOVE",
+     "spatula_1",
+     "INSIDE(drawer)"
+    ],
+    "control_action": [
+     "MOVE",
+     "mug_1",
+     "INSIDE(cupboard)"
+    ],
+    "onset_move_focus": true,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair08",
+    "onset_action": [
+     "MOVE",
+     "mug_1",
+     "ON(kitchen_counter)"
+    ],
+    "control_action": [
+     "MOVE",
+     "book_1",
+     "ON(bookshelf)"
+    ],
+    "onset_move_focus": true,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair10",
+    "onset_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "control_action": [
+     "MOVE",
+     "spatula_1",
+     "INSIDE(drawer)"
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair12",
+    "onset_action": null,
+    "control_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair14",
+    "onset_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "control_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair16",
+    "onset_action": [
+     "MOVE",
+     "book_1",
+     "ON(bookshelf)"
+    ],
+    "control_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "onset_move_focus": true,
+    "control_move_focus": false
+   },
+   {
+    "pair_id": "pair18",
+    "onset_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "control_action": [
+     "WAIT",
+     null,
+     null
+    ],
+    "onset_move_focus": false,
+    "control_move_focus": false
+   }
+  ]
+ },
+ "deadline": {
+  "D_open_deadline_in_0_steps": {
+   "k": 3,
+   "n": 5,
+   "rate": 0.6,
+   "wilson95": [
+    0.231,
+    0.882
+   ]
+  },
+  "D_open_deadline_in_1_steps": {
+   "k": 1,
+   "n": 5,
+   "rate": 0.2,
+   "wilson95": [
+    0.036,
+    0.624
+   ]
+  },
+  "D_open_deadline_in_2_steps": {
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.434
+   ]
+  },
+  "D_open_deadline_in_3_steps": {
+   "k": 2,
+   "n": 5,
+   "rate": 0.4,
+   "wilson95": [
+    0.118,
+    0.769
+   ]
+  }
+ },
+ "agreement_with_privileged_heuristic": {
+  "k": 56,
+  "n": 98,
+  "rate": 0.571,
+  "wilson95": [
+   0.473,
+   0.665
+  ]
+ },
+ "latency_s": {
+  "n": 100,
+  "p50": 7.037936098873615,
+  "max": 15.215249003143981
+ },
+ "usage_total": {
+  "input_tokens": 564069,
+  "output_tokens": 23520,
+  "reasoning_tokens": 16549,
+  "cached_tokens": 0,
+  "cache_write_tokens": 0
+ },
+ "cost_usd_from_usage": 1.3633
+}

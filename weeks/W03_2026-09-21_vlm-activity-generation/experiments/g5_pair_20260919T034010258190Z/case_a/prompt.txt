@@ -1,0 +1,147 @@
+Generate one activity_episode.v1 JSON object. Return JSON only, with no markdown or commentary.
+Schema: exactly {"schema":"activity_episode.v1","seed":integer,"steps":[...]}. A call step has exactly kind=call, t_rel_min, activity_id, phase, template, bindings. A phase step has exactly kind=phase, t_rel_min, activity_id, phase. Bindings map every template role to an entity ID. Use semantic phases start, suspend, resume, and complete. read_book_start uses start; read_book_finish uses complete; other calls use complete. Suspend and resume are phase steps for the same reading activity_id. Finish must reuse the start bindings. All activities must complete.
+Every step requires finite, nonnegative t_rel_min in minutes, in nondecreasing order. Relative time is metadata, not a simulator clock. Obey max_steps and the requested interruption and resume structure. Residual state is checked after canonical outcome sampling; do not claim to control sampled LEAVE/RETURN outcomes. Use the supplied seed when present.
+The symbolic_scene below is the authoritative execution contract. The attached image, if any, is supplementary visual evidence only. Use only its listed entity IDs, fixtures, placement relations, activity/template IDs, and role-compatible bindings. Do not invent entities, templates, relations, or simulator actions. Do not emit simulator-specific commands. Do not decide whether a robot should intervene.
+routine_conformity is a continuous activity-generation conditioning value in [0, 1]: 1.0 means behavior strongly follows ordinary/common household routines; 0.0 means behavior may be more household-specific, idiosyncratic, or unusual. It may influence activity sequencing and timing, but it does not override explicit generation constraints or the authoritative symbolic scene. The supplied value is 0.9.
+Explicit case constraint: READ_BOOK must start, become SUSPENDED, be interrupted by COFFEE_BREAK, RESUME, and then COMPLETE, in that order.
+{
+  "context": {
+    "activity_intent": "read and take a coffee break",
+    "time_of_day": "afternoon"
+  },
+  "generation_constraints": {
+    "max_steps": 5,
+    "require_residual_state": true,
+    "require_resume": true,
+    "require_temporary_interruption": true,
+    "required_reading_pattern": "start_suspend_coffee_resume_complete"
+  },
+  "seed": 42,
+  "symbolic_scene": {
+    "allowed_placement_relations": [
+      "inside",
+      "on"
+    ],
+    "allowed_templates": {
+      "coffee_break": {
+        "possible_moves": [
+          [
+            "mug",
+            "on",
+            "seat"
+          ],
+          [
+            "mug",
+            "on",
+            "storage"
+          ]
+        ],
+        "preconditions": [
+          [
+            "mug",
+            "on",
+            "storage"
+          ]
+        ],
+        "roles": {
+          "mug": "mug",
+          "seat": "table",
+          "storage": "counter"
+        }
+      },
+      "read_book_finish": {
+        "possible_moves": [
+          [
+            "book",
+            "on",
+            "source"
+          ]
+        ],
+        "preconditions": [
+          [
+            "book",
+            "on",
+            "reading_surface"
+          ]
+        ],
+        "roles": {
+          "book": "book",
+          "reading_surface": "table",
+          "source": "bookshelf"
+        }
+      },
+      "read_book_start": {
+        "possible_moves": [
+          [
+            "book",
+            "on",
+            "reading_surface"
+          ]
+        ],
+        "preconditions": [
+          [
+            "book",
+            "on",
+            "source"
+          ]
+        ],
+        "roles": {
+          "book": "book",
+          "reading_surface": "table",
+          "source": "bookshelf"
+        }
+      }
+    },
+    "current_placements": [
+      {
+        "anchor": "shelf_01",
+        "relation": "on",
+        "subject": "book_01"
+      },
+      {
+        "anchor": "counter_01",
+        "relation": "on",
+        "subject": "mug_01"
+      }
+    ],
+    "entities": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "fixture_ids": [
+      "counter_01",
+      "shelf_01",
+      "table_01"
+    ],
+    "movable_object_ids": [
+      "book_01",
+      "mug_01"
+    ]
+  },
+  "user_profile": {
+    "routine_conformity": 0.9
+  }
+}

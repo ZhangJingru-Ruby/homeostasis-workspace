@@ -1,0 +1,35 @@
+{
+  "artifacts": {
+    "case_a": "case_a.gif",
+    "case_b": "case_b.gif",
+    "comparison_timeline": "comparison_timeline.json",
+    "paired_comparison": "paired_comparison.gif"
+  },
+  "case_a": {
+    "duration_seconds": 19.2,
+    "encoded_frame_count": 48,
+    "resolution": [
+      1400,
+      750
+    ]
+  },
+  "case_b": {
+    "duration_seconds": 11.7,
+    "encoded_frame_count": 46,
+    "resolution": [
+      1400,
+      750
+    ]
+  },
+  "offline_render": true,
+  "paired_comparison": {
+    "duration_seconds": 19.2,
+    "encoded_frame_count": 49,
+    "resolution": [
+      1400,
+      439
+    ]
+  },
+  "schema": "homeostasis.activity_awareness_pair.demo/v1",
+  "vlm_api_calls": 0
+}

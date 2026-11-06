@@ -1,0 +1,571 @@
+{
+  "activities": [
+    {
+      "activity_id": "activity_01",
+      "label": "Settle in and bring the book and mug to the table",
+      "segments": [
+        {
+          "end_min": 5.0,
+          "start_min": 0.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 70.0,
+          "start_min": 5.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "activity_02",
+      "label": "Read quietly at the table",
+      "segments": [
+        {
+          "end_min": 30.0,
+          "start_min": 5.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 38.0,
+          "start_min": 30.0,
+          "status": "SUSPENDED"
+        },
+        {
+          "end_min": 65.0,
+          "start_min": 38.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 70.0,
+          "start_min": 65.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "activity_03",
+      "label": "Take a short break with the mug",
+      "segments": [
+        {
+          "end_min": 38.0,
+          "start_min": 30.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 70.0,
+          "start_min": 38.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "activity_04",
+      "label": "Put the book and mug back",
+      "segments": [
+        {
+          "end_min": 70.0,
+          "start_min": 65.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 70.0,
+          "start_min": 70.0,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "physical_effect_count": 4,
+  "schema": "homeostasis.open_activity.timeline/v1",
+  "semantic_duration_min": 70.0,
+  "semantic_step_count": 10,
+  "source": {
+    "canonical_replay": "../canonical_replay.json",
+    "manifest": "../manifest.json",
+    "plan": "../open_activity_plan.json",
+    "request": "../request.json",
+    "validation": "../validation.json"
+  },
+  "steps": [
+    {
+      "activity_label": "Settle in and bring the book and mug to the table",
+      "activity_statuses": {
+        "activity_01": "ACTIVE",
+        "activity_02": "NOT_STARTED",
+        "activity_03": "NOT_STARTED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "STARTED",
+      "index": 0,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_01",
+        "phase": "start",
+        "step_id": "step_01",
+        "t_rel_min": 0
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Settle in and bring the book and mug to the table",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "NOT_STARTED",
+        "activity_03": "NOT_STARTED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "COMPLETED",
+      "index": 1,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 0,
+          "from": {
+            "anchor": "shelf_01",
+            "relation": "on"
+          },
+          "subject": "book_01",
+          "to": {
+            "anchor": "table_01",
+            "relation": "on"
+          }
+        },
+        {
+          "canonical_call_index": 1,
+          "from": {
+            "anchor": "counter_01",
+            "relation": "on"
+          },
+          "subject": "mug_01",
+          "to": {
+            "anchor": "table_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "activity_01",
+        "phase": "complete",
+        "step_id": "step_02",
+        "t_rel_min": 5
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read quietly at the table",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "ACTIVE",
+        "activity_03": "NOT_STARTED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "STARTED",
+      "index": 2,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_02",
+        "phase": "start",
+        "step_id": "step_03",
+        "t_rel_min": 5
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read quietly at the table",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "SUSPENDED",
+        "activity_03": "NOT_STARTED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "SUSPENDED",
+      "index": 3,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_02",
+        "phase": "suspend",
+        "step_id": "step_04",
+        "t_rel_min": 30
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Take a short break with the mug",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "SUSPENDED",
+        "activity_03": "ACTIVE",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "STARTED",
+      "index": 4,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_03",
+        "phase": "start",
+        "step_id": "step_05",
+        "t_rel_min": 30
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Take a short break with the mug",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "SUSPENDED",
+        "activity_03": "COMPLETED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "COMPLETED",
+      "index": 5,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_03",
+        "phase": "complete",
+        "step_id": "step_06",
+        "t_rel_min": 38
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read quietly at the table",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "ACTIVE",
+        "activity_03": "COMPLETED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "RESUMED",
+      "index": 6,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_02",
+        "phase": "resume",
+        "step_id": "step_07",
+        "t_rel_min": 38
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read quietly at the table",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "COMPLETED",
+        "activity_03": "COMPLETED",
+        "activity_04": "NOT_STARTED"
+      },
+      "event": "COMPLETED",
+      "index": 7,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_02",
+        "phase": "complete",
+        "step_id": "step_08",
+        "t_rel_min": 65
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Put the book and mug back",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "COMPLETED",
+        "activity_03": "COMPLETED",
+        "activity_04": "ACTIVE"
+      },
+      "event": "STARTED",
+      "index": 8,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "activity_04",
+        "phase": "start",
+        "step_id": "step_09",
+        "t_rel_min": 65
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Put the book and mug back",
+      "activity_statuses": {
+        "activity_01": "COMPLETED",
+        "activity_02": "COMPLETED",
+        "activity_03": "COMPLETED",
+        "activity_04": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 9,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 2,
+          "from": {
+            "anchor": "table_01",
+            "relation": "on"
+          },
+          "subject": "book_01",
+          "to": {
+            "anchor": "shelf_01",
+            "relation": "on"
+          }
+        },
+        {
+          "canonical_call_index": 3,
+          "from": {
+            "anchor": "table_01",
+            "relation": "on"
+          },
+          "subject": "mug_01",
+          "to": {
+            "anchor": "counter_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "activity_04",
+        "phase": "complete",
+        "step_id": "step_10",
+        "t_rel_min": 70
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ]
+}

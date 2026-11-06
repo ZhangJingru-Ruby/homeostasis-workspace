@@ -1,0 +1,56 @@
+[
+  {
+    "check": "1 matched household + intentions + observation phase",
+    "passed": true,
+    "detail": "household == sample_household(Params(), seed) for both methods; 672 observation-phase observations identical"
+  },
+  {
+    "check": "10 repeat run with same seeds is identical",
+    "passed": true,
+    "detail": "all 200 episode records re-run in-process"
+  },
+  {
+    "check": "10b bootstrap repeat with same seed is identical",
+    "passed": true
+  },
+  {
+    "check": "2 method RNG independent of household sampling",
+    "passed": true,
+    "detail": "seeds (100, 101, 102, 103, 104) rerun with method seed+1000: household and observation phase identical in all; actions differ in 5/5"
+  },
+  {
+    "check": "3 NoOp executes zero robot moves",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "4 RandomOnPutdown moves only after eligible public resident put-downs",
+    "passed": true,
+    "detail": "each MOVE at minute m follows a resident HELD->place event at m in y_t, from that place; moves == observed put-downs; 0 invalid actions"
+  },
+  {
+    "check": "5 methods cannot access hidden state",
+    "passed": true,
+    "detail": "methods.py/runner.py import only miniworld.api; method state holds only seed/spec/rng/handled"
+  },
+  {
+    "check": "6 opportunity counts and outcomes consistent",
+    "passed": true,
+    "detail": "outcomes sum to scored opportunities == intervention resident releases outside theta (identical across methods); NoOp hits == 0"
+  },
+  {
+    "check": "7 per-episode metrics match evaluator records",
+    "passed": true,
+    "detail": "hit/miss/censored/truncated == ledger; failures == fresh+resumption (0 in observation phase); mess == sum of attributed mess; moves == MOVE actions; SR undefined iff hits+misses == 0"
+  },
+  {
+    "check": "8 aggregates reconstruct from episodes.csv",
+    "passed": true,
+    "detail": "pooled hits/misses, censored/truncated totals, three means"
+  },
+  {
+    "check": "9 all 100 seeds, both methods, no filtering",
+    "passed": true,
+    "detail": ""
+  }
+]

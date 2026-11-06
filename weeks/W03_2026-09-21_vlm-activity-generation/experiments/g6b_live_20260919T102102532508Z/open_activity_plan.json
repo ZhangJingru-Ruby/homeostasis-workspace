@@ -1,0 +1,138 @@
+{
+  "activities": [
+    {
+      "activity_id": "activity_01",
+      "label": "Settle in and bring the book and mug to the table"
+    },
+    {
+      "activity_id": "activity_02",
+      "label": "Read quietly at the table"
+    },
+    {
+      "activity_id": "activity_03",
+      "label": "Take a short break with the mug"
+    },
+    {
+      "activity_id": "activity_04",
+      "label": "Put the book and mug back"
+    }
+  ],
+  "physical_effects": [
+    {
+      "at_step_id": "step_02",
+      "from": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "table_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_02",
+      "from": {
+        "anchor": "counter_01",
+        "relation": "on"
+      },
+      "order": 1,
+      "subject": "mug_01",
+      "to": {
+        "anchor": "table_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_10",
+      "from": {
+        "anchor": "table_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_10",
+      "from": {
+        "anchor": "table_01",
+        "relation": "on"
+      },
+      "order": 1,
+      "subject": "mug_01",
+      "to": {
+        "anchor": "counter_01",
+        "relation": "on"
+      }
+    }
+  ],
+  "schema": "open_activity_plan.v1",
+  "seed": 42,
+  "timeline": [
+    {
+      "activity_id": "activity_01",
+      "phase": "start",
+      "step_id": "step_01",
+      "t_rel_min": 0
+    },
+    {
+      "activity_id": "activity_01",
+      "phase": "complete",
+      "step_id": "step_02",
+      "t_rel_min": 5
+    },
+    {
+      "activity_id": "activity_02",
+      "phase": "start",
+      "step_id": "step_03",
+      "t_rel_min": 5
+    },
+    {
+      "activity_id": "activity_02",
+      "phase": "suspend",
+      "step_id": "step_04",
+      "t_rel_min": 30
+    },
+    {
+      "activity_id": "activity_03",
+      "phase": "start",
+      "step_id": "step_05",
+      "t_rel_min": 30
+    },
+    {
+      "activity_id": "activity_03",
+      "phase": "complete",
+      "step_id": "step_06",
+      "t_rel_min": 38
+    },
+    {
+      "activity_id": "activity_02",
+      "phase": "resume",
+      "step_id": "step_07",
+      "t_rel_min": 38
+    },
+    {
+      "activity_id": "activity_02",
+      "phase": "complete",
+      "step_id": "step_08",
+      "t_rel_min": 65
+    },
+    {
+      "activity_id": "activity_04",
+      "phase": "start",
+      "step_id": "step_09",
+      "t_rel_min": 65
+    },
+    {
+      "activity_id": "activity_04",
+      "phase": "complete",
+      "step_id": "step_10",
+      "t_rel_min": 70
+    }
+  ]
+}

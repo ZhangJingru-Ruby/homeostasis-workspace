@@ -1,0 +1,121 @@
+{
+  "calls": [
+    {
+      "bindings": {
+        "destination": "table_01",
+        "source": "shelf_01",
+        "subject": "book_01"
+      },
+      "dynamic_template": "open_effect:s1:0",
+      "index": 0,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "bindings": {
+        "destination": "shelf_01",
+        "source": "table_01",
+        "subject": "book_01"
+      },
+      "dynamic_template": "open_effect:s2:0",
+      "index": 1,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ],
+  "final_placements": [
+    {
+      "anchor": "shelf_01",
+      "relation": "on",
+      "subject": "book_01"
+    },
+    {
+      "anchor": "counter_01",
+      "relation": "on",
+      "subject": "bowl_01"
+    },
+    {
+      "anchor": "cupboard_01",
+      "relation": "inside",
+      "subject": "mug_01"
+    }
+  ],
+  "schema": "open_activity_canonical_replay.v1",
+  "seed": 42,
+  "timeline_calls": {
+    "s1": [
+      "open_effect:s1:0"
+    ],
+    "s2": [
+      "open_effect:s2:0"
+    ],
+    "s3": [],
+    "s4": []
+  }
+}

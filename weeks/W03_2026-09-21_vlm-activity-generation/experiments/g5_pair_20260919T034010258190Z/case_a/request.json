@@ -1,0 +1,147 @@
+{
+  "context": {
+    "activity_intent": "read and take a coffee break",
+    "time_of_day": "afternoon"
+  },
+  "generation_constraints": {
+    "max_steps": 5,
+    "require_residual_state": true,
+    "require_resume": true,
+    "require_temporary_interruption": true,
+    "required_reading_pattern": "start_suspend_coffee_resume_complete"
+  },
+  "hyperparameters": {
+    "temperature": 0.0
+  },
+  "scene_image": "scene_image.png",
+  "schema": "activity_episode.v1",
+  "seed": 42,
+  "symbolic_scene": {
+    "allowed_placement_relations": [
+      "inside",
+      "on"
+    ],
+    "allowed_templates": {
+      "coffee_break": {
+        "possible_moves": [
+          [
+            "mug",
+            "on",
+            "seat"
+          ],
+          [
+            "mug",
+            "on",
+            "storage"
+          ]
+        ],
+        "preconditions": [
+          [
+            "mug",
+            "on",
+            "storage"
+          ]
+        ],
+        "roles": {
+          "mug": "mug",
+          "seat": "table",
+          "storage": "counter"
+        }
+      },
+      "read_book_finish": {
+        "possible_moves": [
+          [
+            "book",
+            "on",
+            "source"
+          ]
+        ],
+        "preconditions": [
+          [
+            "book",
+            "on",
+            "reading_surface"
+          ]
+        ],
+        "roles": {
+          "book": "book",
+          "reading_surface": "table",
+          "source": "bookshelf"
+        }
+      },
+      "read_book_start": {
+        "possible_moves": [
+          [
+            "book",
+            "on",
+            "reading_surface"
+          ]
+        ],
+        "preconditions": [
+          [
+            "book",
+            "on",
+            "source"
+          ]
+        ],
+        "roles": {
+          "book": "book",
+          "reading_surface": "table",
+          "source": "bookshelf"
+        }
+      }
+    },
+    "current_placements": [
+      {
+        "anchor": "shelf_01",
+        "relation": "on",
+        "subject": "book_01"
+      },
+      {
+        "anchor": "counter_01",
+        "relation": "on",
+        "subject": "mug_01"
+      }
+    ],
+    "entities": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "fixture_ids": [
+      "counter_01",
+      "shelf_01",
+      "table_01"
+    ],
+    "movable_object_ids": [
+      "book_01",
+      "mug_01"
+    ]
+  },
+  "user_profile": {
+    "intervention_tolerance": null,
+    "routine_conformity": 0.9
+  }
+}

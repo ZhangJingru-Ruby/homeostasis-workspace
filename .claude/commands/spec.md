@@ -1,0 +1,17 @@
+---
+description: Turn the current discussion into an execution spec
+argument-hint: <short-name>
+---
+Write an execution spec from our discussion to `weeks/<current week>/sessions/YYYY-MM-DD_spec_<name>.md` (name: $ARGUMENTS, kebab-case; today's date).
+
+Format (English, ≤60 lines, self-contained — an agent with no chat context must be able to run it):
+- **Goal** (1–2 lines) and **scientific question it serves**
+- **Mode**: READ-ONLY audit | IMPLEMENTATION (state which repo/branch/worktree; never main or others' branches without approval)
+- **Inputs**: exact paths, refs/commits, configs, seeds
+- **Tasks**: numbered steps
+- **Constraints**: no paid API calls unless stated with a cost cap; no data deletion; keep experiments comparable (frozen config/seeds)
+- **Acceptance criteria**: checkable
+- **Outputs**: exact paths (inside the current week's experiments/ or the code repo), plus a ≤40-line `REPORT.md` with: what was run (commands), results, deviations, what is [verified] vs not
+- **Stop conditions**: when to halt and report instead of improvising
+
+Then show me a 3-line summary and wait for "go". Do not execute.

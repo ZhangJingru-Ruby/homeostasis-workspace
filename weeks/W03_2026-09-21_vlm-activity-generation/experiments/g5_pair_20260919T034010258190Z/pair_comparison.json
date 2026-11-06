@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "case_a_start_suspend_resume_complete": true,
+    "case_b_start_complete_without_suspend_resume": true,
+    "coffee_after_reading_case_b": true,
+    "coffee_during_interruption_case_a": true,
+    "same_book_placement_different_reading_phase": true,
+    "same_initial_symbolic_world": true,
+    "same_relevant_entity_identities": true
+  },
+  "comparison_snapshots": {
+    "case_a": {
+      "activity_id": "read_book",
+      "latent_activity_phase": "SUSPENDED",
+      "physical_placement": "book_01 ON table_01",
+      "step_index": 1,
+      "t_rel_min": 20
+    },
+    "case_b": {
+      "activity_id": "read_book",
+      "latent_activity_phase": "COMPLETED",
+      "physical_placement": "book_01 ON table_01",
+      "step_index": 1,
+      "t_rel_min": 30
+    }
+  },
+  "comparison_timestamps": {
+    "case_a_t_rel_min": 20,
+    "case_b_t_rel_min": 30
+  },
+  "physical_placement_summary": "book_01 ON table_01",
+  "relevant_entity_ids": {
+    "book": "book_01",
+    "reading_surface": "table_01",
+    "source": "shelf_01"
+  },
+  "schema": "homeostasis.activity_awareness_pair/v1",
+  "validation_result": "passed"
+}

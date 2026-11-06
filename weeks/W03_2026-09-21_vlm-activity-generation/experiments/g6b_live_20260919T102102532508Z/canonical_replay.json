@@ -1,0 +1,172 @@
+{
+  "calls": [
+    {
+      "bindings": {
+        "destination": "table_01",
+        "source": "shelf_01",
+        "subject": "book_01"
+      },
+      "dynamic_template": "open_effect:step_02:0",
+      "index": 0,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "bindings": {
+        "destination": "table_01",
+        "source": "counter_01",
+        "subject": "mug_01"
+      },
+      "dynamic_template": "open_effect:step_02:1",
+      "index": 1,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "bindings": {
+        "destination": "shelf_01",
+        "source": "table_01",
+        "subject": "book_01"
+      },
+      "dynamic_template": "open_effect:step_10:0",
+      "index": 2,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "bindings": {
+        "destination": "counter_01",
+        "source": "table_01",
+        "subject": "mug_01"
+      },
+      "dynamic_template": "open_effect:step_10:1",
+      "index": 3,
+      "outcome": "DONE",
+      "state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ],
+  "final_placements": [
+    {
+      "anchor": "shelf_01",
+      "relation": "on",
+      "subject": "book_01"
+    },
+    {
+      "anchor": "counter_01",
+      "relation": "on",
+      "subject": "mug_01"
+    }
+  ],
+  "schema": "open_activity_canonical_replay.v1",
+  "seed": 42,
+  "timeline_calls": {
+    "step_01": [],
+    "step_02": [
+      "open_effect:step_02:0",
+      "open_effect:step_02:1"
+    ],
+    "step_03": [],
+    "step_04": [],
+    "step_05": [],
+    "step_06": [],
+    "step_07": [],
+    "step_08": [],
+    "step_09": [],
+    "step_10": [
+      "open_effect:step_10:0",
+      "open_effect:step_10:1"
+    ]
+  }
+}

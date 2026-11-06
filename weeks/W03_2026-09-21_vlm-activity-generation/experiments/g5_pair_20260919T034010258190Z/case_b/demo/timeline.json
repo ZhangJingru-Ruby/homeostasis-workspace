@@ -1,0 +1,186 @@
+{
+  "canonical_call_count": 3,
+  "schema": "homeostasis.generated_activity.timeline/v1",
+  "semantic_duration_min": 35,
+  "semantic_step_count": 3,
+  "source": {
+    "accepted_attempt_index": 0,
+    "episode": "../episode.json",
+    "manifest": "../manifest.json",
+    "request": "../request.json",
+    "validation": "../validation.json"
+  },
+  "steps": [
+    {
+      "canonical_call_index": 0,
+      "canonical_events": [
+        {
+          "destination": {
+            "anchor": "table_01",
+            "relation": "on",
+            "subject": "book_01"
+          },
+          "entity_id": "book_01"
+        }
+      ],
+      "current_activity": "READ_BOOK",
+      "display_phase": "START",
+      "generated_step": {
+        "activity_id": "read_book",
+        "bindings": {
+          "book": "book_01",
+          "reading_surface": "table_01",
+          "source": "shelf_01"
+        },
+        "kind": "call",
+        "phase": "start",
+        "t_rel_min": 0,
+        "template": "read_book_start"
+      },
+      "index": 0,
+      "physical_state_changed": true,
+      "resulting_activity_phases": {
+        "read_book": "ACTIVE"
+      },
+      "t_rel_min": 0,
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "canonical_call_index": 1,
+      "canonical_events": [],
+      "current_activity": "READ_BOOK",
+      "display_phase": "COMPLETE",
+      "generated_step": {
+        "activity_id": "read_book",
+        "bindings": {
+          "book": "book_01",
+          "reading_surface": "table_01",
+          "source": "shelf_01"
+        },
+        "kind": "call",
+        "phase": "complete",
+        "t_rel_min": 30,
+        "template": "read_book_finish"
+      },
+      "index": 1,
+      "physical_state_changed": false,
+      "resulting_activity_phases": {
+        "read_book": "COMPLETE"
+      },
+      "t_rel_min": 30,
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "canonical_call_index": 2,
+      "canonical_events": [
+        {
+          "destination": {
+            "anchor": "table_01",
+            "relation": "on",
+            "subject": "mug_01"
+          },
+          "entity_id": "mug_01"
+        },
+        {
+          "destination": {
+            "anchor": "counter_01",
+            "relation": "on",
+            "subject": "mug_01"
+          },
+          "entity_id": "mug_01"
+        }
+      ],
+      "current_activity": "COFFEE_BREAK",
+      "display_phase": "COMPLETE",
+      "generated_step": {
+        "activity_id": "coffee_break",
+        "bindings": {
+          "mug": "mug_01",
+          "seat": "table_01",
+          "storage": "counter_01"
+        },
+        "kind": "call",
+        "phase": "complete",
+        "t_rel_min": 35,
+        "template": "coffee_break"
+      },
+      "index": 2,
+      "physical_state_changed": false,
+      "resulting_activity_phases": {
+        "coffee_break": "COMPLETE",
+        "read_book": "COMPLETE"
+      },
+      "t_rel_min": 35,
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ]
+}

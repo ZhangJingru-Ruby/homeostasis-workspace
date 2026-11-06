@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "animation": "generated_activity_demo.gif",
+    "rendered_frames": "rendered_frames",
+    "timeline": "timeline.json"
+  },
+  "canonical_calls": 3,
+  "demo_duration_seconds": 11.7,
+  "encoded_frame_count": 46,
+  "offline_render": true,
+  "rendered_timeline_ticks": 117,
+  "representative_frame_indices": [
+    16,
+    40,
+    103
+  ],
+  "schema": "homeostasis.generated_activity.demo/v1",
+  "semantic_duration_min": 35,
+  "semantic_steps": 3,
+  "source_run": "..",
+  "timeline_tick_ms": 100,
+  "vlm_api_calls": 0
+}

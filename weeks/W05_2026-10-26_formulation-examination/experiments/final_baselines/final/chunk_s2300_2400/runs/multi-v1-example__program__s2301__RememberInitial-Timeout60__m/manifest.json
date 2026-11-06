@@ -1,0 +1,63 @@
+{
+  "benchmark": "multi-v1-example",
+  "code": {
+    "git_commit": "ebf0709feb72891fc1c3df73cc6636d6260f6003",
+    "git_dirty": [],
+    "homeostasis_path": "/home/jingru/projects/homeostasis-at-home/src/homeostasis",
+    "kindergarden": null
+  },
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "content_sha256": "9eb1d443d8bc78119b5ea76499d40cdcc19c9e775f823ee2ab7ad602a34db416",
+  "engine_semantics": "1",
+  "env": {
+    "packages": {
+      "homeostasis-at-home": "0.0.0",
+      "kindergarden": "0.2.4",
+      "matplotlib": "3.11.1",
+      "numpy": "1.26.4",
+      "pytest": "9.1.1"
+    },
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "files": {
+    "ground_truth.jsonl": {
+      "bytes": 293781,
+      "records": 2492,
+      "sha256": "7005a855e991a2716a3fe55a0500b611e6bed19d49737a12892baae81e40a342"
+    },
+    "public.jsonl": {
+      "bytes": 415822,
+      "records": 2690,
+      "sha256": "647e783659c70e4eca2a4371d7b2feff1201e482eba50b4f777ff5f3a070863f"
+    },
+    "result.json": {
+      "bytes": 18151,
+      "records": 1,
+      "sha256": "11e2f1351db97d9238eec9ea0c79acf031ee6cf43cf0e46824fc7065bba057e0"
+    },
+    "scenario.json": {
+      "bytes": 55258,
+      "records": 1,
+      "sha256": "dd2a89e66ca01f14da753f37f4ff74121a0ad613d1b5eef6429c7049e450aac1"
+    }
+  },
+  "method": {
+    "access": "public",
+    "class": "homeostasis.methods.baselines.TimedReturn",
+    "id": "RememberInitial-Timeout60",
+    "params": {
+      "target": "initial",
+      "timeout_minutes": 60
+    },
+    "seed": null,
+    "source_sha256": "1e0947c02233495634626453622cd451d32f960b87e14eb0b241a301c89ac1e3"
+  },
+  "provider": {
+    "id": "program",
+    "version": "1"
+  },
+  "scenario_seed": "2301",
+  "scenario_sha256": "dd2a89e66ca01f14da753f37f4ff74121a0ad613d1b5eef6429c7049e450aac1",
+  "schema": "homeostasis.trace/v1"
+}

@@ -1,0 +1,544 @@
+{
+  "activities": [
+    {
+      "activity_id": "settle_in",
+      "label": "Settle in and get comfortable",
+      "segments": [
+        {
+          "end_min": 2.0,
+          "start_min": 0.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 2.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "read_book",
+      "label": "Read a book at the table",
+      "segments": [
+        {
+          "end_min": 35.0,
+          "start_min": 3.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 35.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "make_tea",
+      "label": "Prepare and drink tea",
+      "segments": [
+        {
+          "end_min": 50.0,
+          "start_min": 36.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 50.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "load_bowl",
+      "label": "Put the used bowl in the dishwasher",
+      "segments": [
+        {
+          "end_min": 60.0,
+          "start_min": 55.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 60.0,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "physical_effect_count": 3,
+  "schema": "homeostasis.open_activity.timeline/v1",
+  "semantic_duration_min": 60.0,
+  "semantic_step_count": 8,
+  "source": {
+    "canonical_replay": "../canonical_replay.json",
+    "manifest": "../manifest.json",
+    "plan": "../open_activity_plan.json",
+    "request": "../request.json",
+    "validation": "../validation.json"
+  },
+  "steps": [
+    {
+      "activity_label": "Settle in and get comfortable",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "NOT_STARTED",
+        "read_book": "NOT_STARTED",
+        "settle_in": "ACTIVE"
+      },
+      "event": "STARTED",
+      "index": 0,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "settle_in",
+        "phase": "start",
+        "step_id": "step_01",
+        "t_rel_min": 0
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Settle in and get comfortable",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "NOT_STARTED",
+        "read_book": "NOT_STARTED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 1,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "settle_in",
+        "phase": "complete",
+        "step_id": "step_02",
+        "t_rel_min": 2
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read a book at the table",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "NOT_STARTED",
+        "read_book": "ACTIVE",
+        "settle_in": "COMPLETED"
+      },
+      "event": "STARTED",
+      "index": 2,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 0,
+          "from": {
+            "anchor": "shelf_01",
+            "relation": "on"
+          },
+          "subject": "book_01",
+          "to": {
+            "anchor": "table_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "read_book",
+        "phase": "start",
+        "step_id": "step_03",
+        "t_rel_min": 3
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read a book at the table",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "NOT_STARTED",
+        "read_book": "COMPLETED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 3,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "read_book",
+        "phase": "complete",
+        "step_id": "step_04",
+        "t_rel_min": 35
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Prepare and drink tea",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "ACTIVE",
+        "read_book": "COMPLETED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "STARTED",
+      "index": 4,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 1,
+          "from": {
+            "anchor": "cupboard_01",
+            "relation": "inside"
+          },
+          "subject": "mug_01",
+          "to": {
+            "anchor": "counter_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "make_tea",
+        "phase": "start",
+        "step_id": "step_05",
+        "t_rel_min": 36
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Prepare and drink tea",
+      "activity_statuses": {
+        "load_bowl": "NOT_STARTED",
+        "make_tea": "COMPLETED",
+        "read_book": "COMPLETED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 5,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "make_tea",
+        "phase": "complete",
+        "step_id": "step_06",
+        "t_rel_min": 50
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Put the used bowl in the dishwasher",
+      "activity_statuses": {
+        "load_bowl": "ACTIVE",
+        "make_tea": "COMPLETED",
+        "read_book": "COMPLETED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "STARTED",
+      "index": 6,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 2,
+          "from": {
+            "anchor": "counter_01",
+            "relation": "on"
+          },
+          "subject": "bowl_01",
+          "to": {
+            "anchor": "dishwasher_01",
+            "relation": "inside"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "load_bowl",
+        "phase": "start",
+        "step_id": "step_07",
+        "t_rel_min": 55
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "dishwasher_01",
+          "relation": "inside",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Put the used bowl in the dishwasher",
+      "activity_statuses": {
+        "load_bowl": "COMPLETED",
+        "make_tea": "COMPLETED",
+        "read_book": "COMPLETED",
+        "settle_in": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 7,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "load_bowl",
+        "phase": "complete",
+        "step_id": "step_08",
+        "t_rel_min": 60
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "dishwasher_01",
+          "relation": "inside",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "dishwasher_01",
+          "relation": "inside",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ]
+}

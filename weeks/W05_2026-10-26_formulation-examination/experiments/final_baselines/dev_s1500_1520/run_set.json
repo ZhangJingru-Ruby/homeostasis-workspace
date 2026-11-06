@@ -1,0 +1,141 @@
+{
+  "benchmark": "multi-v1-example",
+  "config": "configs/benchmark/multi_v1_example.toml",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "provider": {
+    "id": "program",
+    "version": "1"
+  },
+  "household_seeds": [
+    1500,
+    1519
+  ],
+  "n_households": 20,
+  "methods": {
+    "NoOp": {
+      "access": "public",
+      "label": "Public baseline: NoOp",
+      "method_seed": null
+    },
+    "RandomOnPutdown": {
+      "access": "public",
+      "label": "Public baseline: RandomOnPutdown",
+      "method_seed": "household seed"
+    },
+    "PrivilegedReactiveOracle": {
+      "access": "privileged",
+      "label": "Privileged reactive reference: PrivilegedReactiveOracle",
+      "method_seed": null
+    },
+    "RememberInitial-Immediate": {
+      "access": "public",
+      "label": "Public baseline: RememberInitial-Immediate",
+      "method_seed": null
+    },
+    "RememberInitial-Timeout30": {
+      "access": "public",
+      "label": "Public baseline: RememberInitial-Timeout30",
+      "method_seed": null
+    },
+    "RememberInitial-Timeout60": {
+      "access": "public",
+      "label": "Public baseline: RememberInitial-Timeout60",
+      "method_seed": null
+    },
+    "RememberInitial-Timeout120": {
+      "access": "public",
+      "label": "Public baseline: RememberInitial-Timeout120",
+      "method_seed": null
+    },
+    "Frequency-Timeout30": {
+      "access": "public",
+      "label": "Public baseline: Frequency-Timeout30",
+      "method_seed": null
+    },
+    "Frequency-Timeout60": {
+      "access": "public",
+      "label": "Public baseline: Frequency-Timeout60",
+      "method_seed": null
+    },
+    "Frequency-Timeout120": {
+      "access": "public",
+      "label": "Public baseline: Frequency-Timeout120",
+      "method_seed": null
+    },
+    "OracleWhere-Timeout30": {
+      "access": "privileged",
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout30",
+      "method_seed": null
+    },
+    "OracleWhere-Timeout60": {
+      "access": "privileged",
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout60",
+      "method_seed": null
+    },
+    "OracleWhere-Timeout120": {
+      "access": "privileged",
+      "label": "Privileged diagnostic ablation: OracleWhere-Timeout120",
+      "method_seed": null
+    },
+    "OracleWhen-RememberInitial": {
+      "access": "privileged",
+      "label": "Privileged diagnostic ablation: OracleWhen-RememberInitial",
+      "method_seed": null
+    },
+    "OracleWhereWhen": {
+      "access": "privileged",
+      "label": "Privileged diagnostic ablation: OracleWhereWhen",
+      "method_seed": null
+    }
+  },
+  "argv": [
+    "scripts/run_benchmark.py",
+    "--config",
+    "configs/benchmark/multi_v1_example.toml",
+    "--methods",
+    "NoOp",
+    "RandomOnPutdown",
+    "PrivilegedReactiveOracle",
+    "RememberInitial-Immediate",
+    "RememberInitial-Timeout30",
+    "RememberInitial-Timeout60",
+    "RememberInitial-Timeout120",
+    "Frequency-Timeout30",
+    "Frequency-Timeout60",
+    "Frequency-Timeout120",
+    "OracleWhere-Timeout30",
+    "OracleWhere-Timeout60",
+    "OracleWhere-Timeout120",
+    "OracleWhen-RememberInitial",
+    "OracleWhereWhen",
+    "--seeds",
+    "1500:1520",
+    "--out",
+    "outputs/final_baselines/dev_s1500_1520"
+  ],
+  "bootstrap": {
+    "seed": 20261018,
+    "resamples": 10000
+  },
+  "code": {
+    "git_commit": "7cd22a4919bf1d6dd90558d15b81aff34e7e585e",
+    "git_dirty": [
+      "M scripts/run_benchmark.py",
+      " M src/homeostasis/benchmark/oracle.py",
+      " M src/homeostasis/methods/baselines.py"
+    ],
+    "homeostasis_path": "/home/jingru/projects/homeostasis-at-home/src/homeostasis",
+    "kindergarden": null
+  },
+  "env": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "homeostasis-at-home": "0.0.0",
+      "kindergarden": "0.2.4",
+      "numpy": "1.26.4",
+      "matplotlib": "3.11.1",
+      "pytest": "9.1.1"
+    }
+  }
+}

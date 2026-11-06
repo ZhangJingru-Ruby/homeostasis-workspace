@@ -1,0 +1,123 @@
+2026-09-14 22:27:33 CST|34min 0s
+
+Keywords:
+different activities、activity world、different household activities、human activity、different objects、activity world model、activity sequence、activity instance、activity pool、interesting differences、activity context、activity aware、activity template、handwritten activities、daily activities、different users、real life activities、different layer
+
+Transcript:
+Speaker 1 00:03 
+我感觉他们每次都会迟到三四分钟，我每次都早到三四分钟。
+
+Speaker 1 01:45 
+哎呀，人为什么要开会？
+
+Speaker 1 03:03 
+唉，好想死。
+
+Speaker 1 04:13 
+Hello. Good morning. How are you? Yeah, it's very good. Would you prefer that I call you Ruby or jingru? I see that you call yourself Ruby on Slack. So it's wonderful. It's all okay. I'm acceptable for all of them. Sometimes the people find jingru is a bit hard to pronounce.
+
+Speaker 2 04:33 
+So I just called him to tell, call me Jing, call me Ruby, whatever you prefer. I feel like jingru is, I mean, tell me if I'm saying it wrong, but I feel like I can say, yeah, it's right. Okay. All right, good. Call me. I'm very good at pronouncing Chinese names. No? Oh, I'm definitely not a text.
+
+Speaker 1 04:55 
+How's your week for ginger? Okay, I think I had a rather productive week and I think I had made some really exciting revelations. Great. Everything outside of work going okay too?
+
+Speaker 1 05:09 
+Yeah, it's a bit my tooth is getting matter. I accept my roots, root surgery and I got really good at. And everything is got smoother after I treat my teeth. Yeah, that can be really painful. Are you, do you have any pain still or is it all, is it all resolved? It's all resolved, yeah. It just some residual procedures and it can be fine. Good. Okay.
+
+Speaker 1 05:41 
+Okay, I'm gonna share my screen now. Okay, here. Can you see? Okay, last week I focused on the one thing that is modeling household activities for realistic extendable pro object centric disturbances in our simulation environments. So last week we ended as may finish at our first closed loop from starting from like simple synthetic disturbance and the robots observe for several days and Learned some preferences before it regulates on misplaced objects. Then we came to the problem that's the disturbance process can be too simple or too artificial. So that's why we chose to focus on this problem to better represent the household activities. So we thought about three different resources that the realistic disturbance can come from. The first one is hand designed, like simple and collectible. The second that we can find some real data sets, evidence that it can be real realistic and more grounded into our real life events, then we thought about LLM or VM generation because it's more scalable and can be better adapted to our environment. But it can be a little to lose loosen. Because it can, is really, it can up to its imagination or some hallucination.
+
+Speaker 1 07:19 
+So I made up a strategy to start with data set. Through the data set, I want to accomplish two things. The first one is we can learn the realistic structure from them. We can see how the other data sets chose to represents different household activities and what's they chose to do with it. Then we can like collect some evidence, some real life activities that we can reuse in our experiments. Then through these two found findings, we can define a con. Canonical representation. And this representation can later help our VLM or m LM generated activities to make them more grounded, more realistic.
+
+Speaker 1 08:09 
+So I still like how you organize your thoughts with these diagrams. Is this something you came up with or did somebody teach you that? I feel like other people should do it. Oh, I, I just personally, I really like some structure thoughts. So I just talk with AI and tell him to generate some structure and I would keep talking with him until I get my thoughts clear and I would like scribble it down into some simple text box so it can be really. So it can be really quick without some trivial, like trivial structure work, but it can be presented very clearly. Nice. I really like it.
+
+Speaker 1 08:48 
+Oh, thank you. So I started my get data set hunting, but I just, I don't want to just browse through the web, internet and look for whatever. I think our.
+
+Speaker 1 09:00 
+Our data set should at least achieve these three things. First of all is to have a good representation, like it can tell or we can learn from it how our household of activities can be described so it can be more scalable and more standardized, then it should at least have some like real activity patterns that we can sample or reused. And maybe it can help our future generation, like it can tell us what's manic we're currently missing, or how can this data ground or evaluate our future VM output.
+
+Speaker 1 09:36 
+And with that in mind, I found two data sets that I think are kind of helpful. First one is Stanford Behavior. The second one is HD Epic. So I'm gonna turn on their websites now. The first one is the HD Epic that I think is the closest one to our objections because it has many like many house. Let's see, eh? Yes, it has many rgbd cameras or events that can describe it really. Real time and daily activities. That happens all the time. And with Stanford behavior is a like a enormous model that has many full length household tasks and it can happen in many different scenarios with different objects. That I think we, we, of course, we're not going to use all of them, but with this kind of data set, I think they, however they chose to represent their activities or objects can be really useful to us. So I just one caveat for the.
+
+Speaker 3 10:56 
+For the behavior, of course, they use all the simulation assets. For the another one, you share HD Epic, and you take a quick look. Okay, seem like it has lots of the real object. So that's maybe a main difference. We want to use either one or another one. It's based on whether you use same asset or use the real world object. But it's very accurate, like localization.
+
+Speaker 1 11:17 
+And with human centric vision. Okay, I'm gonna, I agree. I'm gonna share the I haven't seen his HG Epic 1. It looks really interesting. Yeah, it's a good find. Okay, I'll share it into our chat box. So in the future, if we want to reference it.
+
+Speaker 2 11:38 
+I also have a couple of questions. So we've looked at behavior before a little bit, but mostly as like a simulation benchmark, not as a data set. So do they also have like data of people doing these tasks? No, they don't have those, but I do think they have a clear representation of those activities. Got it. Okay. So that's why I think these two data sets are really complementary.
+
+Speaker 1 12:03 
+Because behavior provides structures and representatives and HD Epic provides some like real observed transition. And we in temporal order, because I found out that in the behavior, those task has to only initial and go initial relationship in initial relations and go relations. So it doesn't process the order in which the object move around that we wanted. However, in HD Epic, it provides a like a better structure or a better activity sequences in it. So one moment for the behavior as the initial release, it does not have any data set, but it has multiple challenge like the.
+
+Speaker 3 12:51 
+There are many challenges in the New Orleans. And then, so during challenge, they already collect like open source like 1,10,000 demotion over 50 task and then people have train all different kinds of policies like VOA, DP over the demotion. So should also have some roll out. So that's an different compared to the initial we need. So now it does have lots of the rollouts in the website and share one and with the RGB depth and segmentation ID. Yeah, I really thought, okay, yeah, they'll be useful and at least we can see some real world trajectory instead of just learn from object, we can learn from how human can you operate the object to interact with the environment.
+
+Speaker 1 13:36 
+Okay, yeah, so with that in mind, I haven't gone to the stage where we need some like trajectories or such. The first thing I s the first thing I did was to build an activity world that can transfer the activity sequence into our kinder environments. First of all, we have our. Activity sequence that can come from our handwritten activities or a small data pool that come from the data set or some VM generated datas, then it turn into the activity template, then we bind them with activity instance so that we can have a move events. That, for example, we can have the mug move from inside the cupboard to on the counter, things like that. And then we have a real, and then we have a new world state that can be transformed from semantic world into some more similar grounding world. For example, in Kinder. See, then in first, now I only transform those activities into simulator grounding sequences, for example, in our purple lab 3D. But in the future, I think we can like project those state, world state into our observation for the preference models.
+
+Speaker 1 15:09 
+Okay, this is just some simple examples. For example, the end entities can be like book or table, or the world state can be like book on table th. Since the very s, this is very simple examples, then we can have an example activity template. That's like, that is like the read a book or we can have a book and the sources on the bookshelf and reading surfaces on the table, then we can have some score had outcomes. For example, we might leave the book here or the book might be actually returned to the original source. Then we can have a read book instance. So I integrated this activity template into our purple lab 3D. So it can shows like this. I'm reading a book, so I  shelf, put the book from the shelf to the k table. Then I want a coffee break. Then maybe the mo, the preference model, detects the. Detest the residual states and put them back in places.
+
+Speaker 1 16:17 
+So I think for, so right now we have a like a pipeline can turn the AC action sequence into activity sequence into the purple lab 3 day simulation. And the next thing I wanna do is to expand our data pool a little bit. So I did a small data set audit to see what kind of activities they usually do in those two data sets, especially epic.
+
+Speaker 1 16:51 
+And I found like two candidates that I think is very, maybe it's suitable for our purple lab 3D environment. But I found out that there are 9 of them is expressable with on relation, but the rest of them are often require the containments, complete containment. So I added the semantic definition of inside. So now in the purple left 3D, we can have the something that is inside another object. Then w, I pick out those data, set those activities and turn them into a small data set backed to activity pool that we can pull from. There are 12 of them, most of them from the epic and the only two of them from behavior. But the behavior because they require a bed or a couch. So I. Couldn't integrated them into our purple lab 3D fully, but rest of them I can. I had them tested out in our lab environment and they work out pretty good. Still, I think there is now a small limitation is that right now we have only the activities. But. No, they're not actually qualified as activities. They're just different places. The object appears on or in a temporal order. However, in our more humanized activities, maybe we read the book longer, but we can retrieve the book real quick. So I think that's when the VRM can comes in to make these objects movements more real lifelike. I think that's where the VRM can come in. So now, right now is just a few example. For example, we clear the table or if we reverse it, make the table messy. And retrieve the ingredients, prepare coffee and reload dishwasher or things like that. These are just some simple examples, but. I think with BLM adding, but I think maybe in the future we, if we add BLM or LM into it, it can be more lifelike. So that is basically the things I've done this week. But that leads to my next thought, like what's missing right now? What I think if I wanna do is I would to. Bridge the activity world model and preference models through observation projection. At first I thought it can be really simple. I just did some mapping, turn some formats or things like that. But then I found out the more I think about it, the more interesting this thing gets, because it is not how we do it that matters. It is actually when it did is that matters. So actually, I just got really excited thinking about it because this is really interesting because previously in our twilight or in our previous preference model, we just ops left the robots observe for end days and on the end plus 1 days, magically there is something telling him, okay. It's good. Now you can go just RES, just change the environment. But if we integrate a human activity into it, this can be a bit more complicated because first the human activity starts, the objects move, the activity ends. Then we left him with a residual household state. For him to observe and to determine if either are there to wait or intervene. But the question is, when does the activity actually end? And for example, if I want to I if I want to read a book and I read it for 10 minutes, then I suddenly decide I want to get a cup of coffee or go to the restroom. And I don't want me coming home, coming back only to find out, oh, my God, my book is. Putting back, putting, put back in the shelves by the robots. So I think that is very interesting to let the robots decide when the activity actually ends. So I think this is where the things might gets really challenging because sometimes in this pipeline, I think when to intervene can become almost as important or even more important. As where the objects usually belong. So the more important thing is when let's the robots to tell when the activity actually ends. I think that is some really interesting question. So if I want to go to next week, maybe I can connect the two branches in some really fixed, simple way. Or I can scale the action sequence with LLM or BLM, or we can like probe into this interesting concept of activity aware. Adding some activity contexts or tense 10 temporal residual states or things like that. So I think that can be very interesting. Amazing. I'm so glad that we have these meetings on Monday morning cuz it's such a great way to start my week. I'm so excited and inspired by your work. So thank you. Oh, oh my God.
+
+Speaker 2 22:12 
+So I think you're absolutely right that the question of when is maybe even more important than the question of where. So I think that we should be our focus for this week. Do you have any initial thoughts about how we might do it? Well, I think first of all, we need to let the model to learn the. Activity context, maybe. Let's see. Oh my God, I have. I just got really excited about the question, but I never thought about the answer.
+
+Speaker 2 22:46 
+Well, I guess one 1 one sub question is, do how personal or like different between different users do we think this is or? Should we like, should we learn kind of one universal, you know, foundation model for detecting when an activity is over or should we try to learn it for different users in different houses? Okay, that is, I think the more universal one is can be correct, can be like more doable. And maybe we can start with categorizing different activities. For example, some activities takes very long, but some activities like drinking water can happens very quickly. So maybe we can start with characterizing. Yeah, I think there will be a lot that is universal and maybe a lot that we can, you know, build on from foundation models that already have some understanding of what is, you know.
+
+Speaker 2 23:46 
+When an activity might be over, like a VLN, but I, there may be interesting differences between users here too. Like, I don't know, I'm just thinking, you know, you know, some people might read books for longer periods of time. Some people might. You know, be forgetful about where they left things and would prefer that a robot put them back for them. But other people remember where they left things and, you know, want the robot to leave them alone. So I don't know, like when an activity is done may actually be different for different.
+
+Speaker 2 24:30 
+Users, but we should think of some other examples to see whether that's true. If it's true, I think it might be a slightly more interesting technical thing if we do like, you know, start in the same way that I think for the first question of like where object should go, we're thinking about this approach that comes in with some prior common sense knowledge about where objects go, but then learns. Based on top of that, common sense knowledge about, you know, your specific home and your specific routines, I think if we are able to take a similar approach where we have some common sense understanding of activities, but then we personalize our understanding of those activities and when they're done, then that would be cool. I'm also thinking maybe there is an idea about we have a tree.
+
+Speaker 3 25:23 
+Like a tree would be the higher level. We're in the tree, then we have more like shared abstract information and the lower we it will be, it will eventually go to like personalization and in between would be different layer.
+
+Speaker 3 25:36 
+How do you ground from like a more general, like from general human level until the more like the specific person preference. The top level can be a foundational model that can share across all the user. And the second level may share based on the age, based on their like some preference, for example, their meal preference, and then only ground more and more down to the lower layer will ground down to each person the tree structure of the preference model would give up some ability to go to each person. But at the same time, to.
+
+Speaker 1 26:08 
+Abstract away some shared common sense information as much as possible. Oh, and the lower or the more personalized the tree level guess, the more we rely on the observation and the more rule and the more common ground we can rely on our prior knowledges.
+
+Speaker 2 26:31 
+Yeah, it's a good way to describe the trip. Another way to think about this is I think our approach should be able to handle two extremes. One extreme is the user never wants the robot to like rearrange anything. It wants the robot for other reasons. Like the robot's gonna help it around the house in other ways, but. It doesn't actually want the robot to ever put anything back where it came from. That's one extreme. The other extreme will be a user who always wants the robot to put everything back. And maybe a good case to think about there is like maybe this is a robot that's actually in a hotel rather than a home. And. Every day or, you know, every week the people leave. And so the robot should always be putting things back where they belong because the users are gone. But anyway, the point is that would be the other extreme where the robot should always be putting everything back. But then we want to be able to handle those two extremes, but also everywhere in the middle where it really depends on what the activity is and the user preferences. And it can get very complicated in that middle.
+
+Speaker 1 27:40 
+But, so we should be able to sort of handle that entire space of preferences. So maybe not all of that is just about the one question, right? It's not about the where. Like, yes, so many. Next week I can try to whip a really quick and simple like a tree structure there and maybe run a few tests to see if this, if.
+
+Speaker 2 28:05 
+It can really be implemented. That's not great. And at the same time, it may be good to start thinking a little bit about how you would describe the model that you're building in sort of a formal mathematical sense, like what really is the. Definition of an activity and how that relates to, you know, your state space and your action space. What if we're gonna have some model that's detecting when an activity is done? What is actually the sort of mathematical form of that model? So I think this is a good point to make sure that we have like that kind of rigorous understanding of what's going on.
+
+Speaker 3 28:47 
+Okay, awesome. Okay, I think that can be really nice. Let me ask one more question. You have, yeah, we have mo, multiple Todos on your plate for the next week. How do you view all these todos related to the high level vision we have for this project? Can you ask that again? I couldn't quite catch that. Oh yeah, eh, I mean, we have several todos in your plate. Like, for example, you have the same todo. We also mention we want to implement a tree structure to understand how this related to our overall project. And then I just want to bring you one level up, which is when we view this todo, how should we view this todo that can related to our like high level vision of the project.
+
+Speaker 1 29:37 
+Because we have a goal for this project, right? And we want to get a connection between how would this specific to do related to our high level vision. Well, I think if I were, I would to arrange these todos, I would start maybe with the like the two branches connected two branches be. Because it is only after that we connect the two branches that we can have the whole idea of what our pipeline look like and we can decide where we should go next. But if on the other hand, the LM or VM integration can. I would like to put it's behind a little because right now we can some we can simulate the activities in the world may even in a simple way, but we can still simulate it. So maybe we can first build the pipeline, then we can expand the environments to see. What's more it can do and what limitation it can hit. I think most of all, the most important is still our preference model. And with that preference model, we can to expand the world and to see what kind of limits or what kind of things it can be really used to.
+
+Speaker 2 31:06 
+Sounds good to me. Okay, great. Yeah, looking forward to it. Oh, okay, good. Awesome. Do we have any other logistical things? So you're on Slack now. Do you need anything else from us on for onboarding or anything else? Well, there's just a small issue because I.
+
+Speaker 1 31:28 
+I used up all the. My tokens last week and I sure I don't think I can afford more of them. What do you use? I currently I use Codex because cloud can be more restricted to Chinese users. But if I were to use it on the. On the server because it's far away from China. If I can use it on server, I will prefer cloud because it has better coding qualities. Got it. Well, actually, I don't know, cortex is pretty good these days too. So we can definitely help you with that. I'm just thinking about whether.
+
+Speaker 2 32:11 
+We should get you as separate account or you should share one of our existing accounts. I think a separate account makes sense. So we can, so maybe we can give you like the 20 dollar a month one. Do you think that's enough or do you need more than that? Yeah, I think that is enough. Okay, great. In that case, what we need to do is I need to give you the credit card number, basically. Do we wanna do that right now? Quickly? No, I don't think we need to do that right now. Maybe we can run some logistic real quick because. It can have some server issues and things like that. Maybe I can discuss it with Yi Shan afterwards. Okay, sure. That's fine. At some point, you won't need me to give you the number. So just let me know when you're ready for that. Okay, thank you. Alright, okay, thank you so much.
+
+Speaker 2 33:12 
+Since you mentioned there's some issue in China about using the cloud, we can also just have an account already. And we can create a shared purple group account just for cloud usage. Yeah, I will only use it on the server so it won't like contaminate or taint the accounts or things like that. Okay, but yeah, we also have a shared account that you can use if you prefer. All of the accounts are completely dead right now because we've been using them for Echo, which is tomorrow.
+
+Speaker 1 33:42 
+But they will come back to life at the end of this week. Okay. Alright. Okay. Thanks again. Okay, thank you. Bye bye. I'm good, Diana.
+

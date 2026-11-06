@@ -1,0 +1,113 @@
+{
+  "activities": [
+    {
+      "activity_id": "settle_in",
+      "label": "Settle in and get comfortable"
+    },
+    {
+      "activity_id": "read_book",
+      "label": "Read a book at the table"
+    },
+    {
+      "activity_id": "make_tea",
+      "label": "Prepare and drink tea"
+    },
+    {
+      "activity_id": "load_bowl",
+      "label": "Put the used bowl in the dishwasher"
+    }
+  ],
+  "physical_effects": [
+    {
+      "at_step_id": "step_03",
+      "from": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "table_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_05",
+      "from": {
+        "anchor": "cupboard_01",
+        "relation": "inside"
+      },
+      "order": 0,
+      "subject": "mug_01",
+      "to": {
+        "anchor": "counter_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_07",
+      "from": {
+        "anchor": "counter_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "bowl_01",
+      "to": {
+        "anchor": "dishwasher_01",
+        "relation": "inside"
+      }
+    }
+  ],
+  "schema": "open_activity_plan.v1",
+  "seed": 42,
+  "timeline": [
+    {
+      "activity_id": "settle_in",
+      "phase": "start",
+      "step_id": "step_01",
+      "t_rel_min": 0
+    },
+    {
+      "activity_id": "settle_in",
+      "phase": "complete",
+      "step_id": "step_02",
+      "t_rel_min": 2
+    },
+    {
+      "activity_id": "read_book",
+      "phase": "start",
+      "step_id": "step_03",
+      "t_rel_min": 3
+    },
+    {
+      "activity_id": "read_book",
+      "phase": "complete",
+      "step_id": "step_04",
+      "t_rel_min": 35
+    },
+    {
+      "activity_id": "make_tea",
+      "phase": "start",
+      "step_id": "step_05",
+      "t_rel_min": 36
+    },
+    {
+      "activity_id": "make_tea",
+      "phase": "complete",
+      "step_id": "step_06",
+      "t_rel_min": 50
+    },
+    {
+      "activity_id": "load_bowl",
+      "phase": "start",
+      "step_id": "step_07",
+      "t_rel_min": 55
+    },
+    {
+      "activity_id": "load_bowl",
+      "phase": "complete",
+      "step_id": "step_08",
+      "t_rel_min": 60
+    }
+  ]
+}

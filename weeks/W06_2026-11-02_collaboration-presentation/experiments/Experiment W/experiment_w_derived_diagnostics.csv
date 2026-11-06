@@ -1,0 +1,4 @@
+regime,households,reference_releases,wait60_hits,releaseaware_hits,wait60_preempted,wait60_miss,wait60_sr_percent,oracle_sr_percent,oracle_gap_pp,pct_households_with_oracle_hit_advantage,pct_households_with_access_failure_wait60,retrospective_per_household_best_fixed_sr_percent,retrospective_gain_over_wait60_pp,pct_households_where_wait60_ties_retrospective_best
+r0,500,5082,4780,5078,270,0,94.0575,99.9213,5.8638,44.6,94.8,94.2542,0.1968,98.2
+r1,500,5034,4255,5021,743,0,84.5252,99.7418,15.2165,77.8,99.4,84.9027,0.3774,96.4
+r2,500,5106,4289,5094,773,0,83.9992,99.765,15.7658,75.2,98.4,84.4301,0.4309,95.6

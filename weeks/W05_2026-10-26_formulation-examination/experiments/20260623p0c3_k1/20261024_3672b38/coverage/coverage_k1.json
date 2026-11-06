@@ -1,0 +1,1304 @@
+{
+ "k0_coverage": "outputs/20261023p0c3_k0_audit/coverage/coverage.json",
+ "n_configurations": 39,
+ "n_with_held": 21,
+ "bindings": {
+  "prpl_lab_v1": {
+   "binding_sha256": "f6e7196551f31f41be507834f5d4c0100364ab90e25efcd676613f1966f63c43",
+   "semantic": 39,
+   "geometric": 39,
+   "rendered": 39,
+   "kinder_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+   "fixture_check": {
+    "support_rays": {
+     "ON(desk)[0]": {
+      "hit": "table",
+      "z": 0.74
+     },
+     "ON(desk)[1]": {
+      "hit": "table",
+      "z": 0.74
+     },
+     "ON(bookshelf)[0]": {
+      "hit": "bookshelf",
+      "z": 0.9
+     },
+     "ON(bookshelf)[1]": {
+      "hit": "bookshelf",
+      "z": 0.9
+     },
+     "ON(kitchen_counter)[0]": {
+      "hit": "lab",
+      "z": 0.78727
+     },
+     "ON(kitchen_counter)[1]": {
+      "hit": "lab",
+      "z": 0.7872
+     },
+     "ON(kitchen_counter)[2]": {
+      "hit": "lab",
+      "z": 0.7872
+     }
+    },
+    "proxy_penetrations": []
+   },
+   "rows": [
+    {
+     "i": 0,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 1,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 2,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 3,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 4,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 5,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 6,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 7,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 8,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 9,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 10,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 11,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 12,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 13,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 14,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 15,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 16,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 17,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 18,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 19,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 20,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 21,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 22,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 23,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 24,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 25,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 26,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 27,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 28,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 29,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 30,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 31,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 32,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 33,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 34,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 35,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 36,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 37,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 38,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    }
+   ]
+  },
+  "prpl_lab_v1_alt": {
+   "binding_sha256": "391b129295141254c8e35b6947b5026513df2d14175fb868896b3d6023e8f500",
+   "semantic": 39,
+   "geometric": 39,
+   "rendered": 39,
+   "kinder_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+   "fixture_check": {
+    "support_rays": {
+     "ON(desk)[0]": {
+      "hit": "table",
+      "z": 0.74
+     },
+     "ON(desk)[1]": {
+      "hit": "table",
+      "z": 0.74
+     },
+     "ON(bookshelf)[0]": {
+      "hit": "bookshelf",
+      "z": 0.465
+     },
+     "ON(bookshelf)[1]": {
+      "hit": "bookshelf",
+      "z": 0.465
+     },
+     "ON(kitchen_counter)[0]": {
+      "hit": "lab",
+      "z": 0.78563
+     },
+     "ON(kitchen_counter)[1]": {
+      "hit": "lab",
+      "z": 0.78557
+     },
+     "ON(kitchen_counter)[2]": {
+      "hit": "lab",
+      "z": 0.78557
+     }
+    },
+    "proxy_penetrations": []
+   },
+   "rows": [
+    {
+     "i": 0,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 1,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 2,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 3,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 4,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 5,
+     "config": {
+      "book_1": "HELD",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": [
+      "book_1"
+     ]
+    },
+    {
+     "i": 6,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 7,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 8,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 9,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 10,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 11,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 12,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 13,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 14,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 15,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 16,
+     "config": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 17,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 18,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 19,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 20,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 21,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 22,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 23,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 24,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 25,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 26,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 27,
+     "config": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 28,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 0
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 29,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "HELD",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "spatula_1": 2
+     },
+     "held": [
+      "mug_1"
+     ]
+    },
+    {
+     "i": 30,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 31,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 32,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 33,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 34,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 35,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(desk)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    },
+    {
+     "i": 36,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "HELD"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1
+     },
+     "held": [
+      "spatula_1"
+     ]
+    },
+    {
+     "i": 37,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "held": []
+    },
+    {
+     "i": 38,
+     "config": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "ok": true,
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "held": []
+    }
+   ]
+  }
+ },
+ "b3_smoke_001_runs_reverified": "60/60"
+}

@@ -1,0 +1,2390 @@
+{
+ "script": "scripts/render_k1_scene_bridge.py",
+ "homeostasis_commit": "3672b3894523138233a17edba7cb69bb0cf9bc0d",
+ "homeostasis_dirty": [],
+ "run": "outputs/benchmark/b3_smoke_001/runs/multi-v1-example__program__s0__RandomOnPutdown__m0",
+ "run_manifest": {
+  "content_sha256": "d515786e1bf438f3b3a43f24a4fb01f66fc88c1b9e1b3663c0482ba1acf38c0e",
+  "scenario_sha256": "5dd1a7aaa34ebb92caf9fffc7d283ec0e8713182ff3e0b9dfa2eab9e86c44934",
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "benchmark": "multi-v1-example"
+ },
+ "seed": "0",
+ "method": {
+  "access": "public",
+  "class": "homeostasis.miniworld.methods.RandomOnPutdown",
+  "id": "RandomOnPutdown",
+  "params": {},
+  "seed": 0,
+  "source_sha256": "981e54f476f7d06f9fbaa48d461b5c3b0e08b5638a124c15a5f13cb8a4a071ee"
+ },
+ "result_metrics": {
+  "access_failures": 29,
+  "censored": 0,
+  "hits": 2,
+  "mess_object_hours": 327.0,
+  "misses": 4,
+  "robot_moves": 37,
+  "success_rate": 0.3333333333333333,
+  "truncated": 0
+ },
+ "selection": {
+  "resting": {
+   "event_index": -1,
+   "minute": 0,
+   "event": "x0 (initial state)"
+  },
+  "held": {
+   "event_index": 1269,
+   "minute": 10575,
+   "event": "resident moved mug_1: ON(kitchen_counter) -> HELD"
+  },
+  "robot_move": {
+   "event_index": 1283,
+   "minute": 10605,
+   "event": "robot moved mug_1: ON(desk) -> ON(kitchen_counter)"
+  },
+  "inside": {
+   "event_index": 1462,
+   "minute": 12000,
+   "event": "robot moved mug_1: ON(kitchen_counter) -> INSIDE(cupboard)"
+  },
+  "failure_1_before_move": {
+   "event_index": 1366,
+   "minute": 11325,
+   "event": "robot decision: MOVE book_1 -> ON(kitchen_counter) (valid=True)"
+  },
+  "failure_2_after_move": {
+   "event_index": 1367,
+   "minute": 11325,
+   "event": "robot moved book_1: ON(bookshelf) -> ON(kitchen_counter)"
+  },
+  "failure_3_failed_access": {
+   "event_index": 1380,
+   "minute": 11460,
+   "event": "resident ACCESS book_1 (RESUME): found at ON(kitchen_counter), expected ['ON(bookshelf)'] -> FAILED"
+  }
+ },
+ "bindings": {
+  "prpl_lab_v1": {
+   "provenance": {
+    "binding": "prpl_lab_v1",
+    "binding_sha256": "f6e7196551f31f41be507834f5d4c0100364ab90e25efcd676613f1966f63c43",
+    "binding_source": "configs/kinder/prpl_lab_v1.toml",
+    "kindergarden_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+    "kindergarden_branch": "homeostasis-env-support",
+    "kindergarden_dirty": [],
+    "object_to_kinder": {
+     "book_1": "cube0",
+     "mug_1": "cube1",
+     "spatula_1": "cube2"
+    },
+    "assets": {
+     "book_1": "book",
+     "mug_1": "mug",
+     "spatula_1": "placeholder_box"
+    },
+    "placeholders": {
+     "kitchen_utensil": "PLACEHOLDER: thin 0.22 x 0.04 x 0.024 m box; KinDER has no spatula/utensil asset"
+    },
+    "held_policy": {
+     "policy": "offstage",
+     "label": "HELD BY RESIDENT"
+    },
+    "allocation": {
+     "ON(desk)": {
+      "capacity": 2,
+      "legal_objects": [
+       "book_1",
+       "mug_1"
+      ],
+      "pure": true
+     },
+     "ON(bookshelf)": {
+      "capacity": 2,
+      "legal_objects": [
+       "book_1"
+      ],
+      "pure": true
+     },
+     "ON(kitchen_counter)": {
+      "capacity": 3,
+      "legal_objects": [
+       "book_1",
+       "mug_1",
+       "spatula_1"
+      ],
+      "pure": true
+     },
+     "INSIDE(cupboard)": {
+      "capacity": 1,
+      "legal_objects": [
+       "mug_1"
+      ],
+      "pure": true
+     },
+     "INSIDE(drawer)": {
+      "capacity": 1,
+      "legal_objects": [
+       "spatula_1"
+      ],
+      "pure": true
+     }
+    },
+    "fixture_check": {
+     "support_rays": {
+      "ON(desk)[0]": {
+       "hit": "table",
+       "z": 0.74
+      },
+      "ON(desk)[1]": {
+       "hit": "table",
+       "z": 0.74
+      },
+      "ON(bookshelf)[0]": {
+       "hit": "bookshelf",
+       "z": 0.9
+      },
+      "ON(bookshelf)[1]": {
+       "hit": "bookshelf",
+       "z": 0.9
+      },
+      "ON(kitchen_counter)[0]": {
+       "hit": "lab",
+       "z": 0.78727
+      },
+      "ON(kitchen_counter)[1]": {
+       "hit": "lab",
+       "z": 0.7872
+      },
+      "ON(kitchen_counter)[2]": {
+       "hit": "lab",
+       "z": 0.7872
+      }
+     },
+     "proxy_penetrations": []
+    }
+   },
+   "frames": {
+    "resting": {
+     "event_index": -1,
+     "minute": 0,
+     "event": "x0 (initial state)",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {},
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -0.55,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        -0.6,
+        0.9,
+        0.352
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "spatula_1": [
+       [
+        -0.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "held": {
+     "event_index": 1269,
+     "minute": 10575,
+     "event": "resident moved mug_1: ON(kitchen_counter) -> HELD",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d7.s0": [
+       "tea",
+       "ENGAGED"
+      ]
+     },
+     "held": [
+      "mug_1"
+     ],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -0.55,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": null,
+      "spatula_1": [
+       [
+        -0.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": null,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "robot_move": {
+     "event_index": 1283,
+     "minute": 10605,
+     "event": "robot moved mug_1: ON(desk) -> ON(kitchen_counter)",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "PARKED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d7.s0": [
+       "tea",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -0.55,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        2.3,
+        1.52,
+        0.8644878113829921
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        -0.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "inside": {
+     "event_index": 1462,
+     "minute": 12000,
+     "event": "robot moved mug_1: ON(kitchen_counter) -> INSIDE(cupboard)",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "PARKED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d8.s0": [
+       "tea",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.8,
+        1.52,
+        0.8052902675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        -0.6,
+        0.9,
+        0.352
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.7,
+        1.52,
+        0.7992701783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_1_before_move": {
+     "event_index": 1366,
+     "minute": 11325,
+     "event": "robot decision: MOVE book_1 -> ON(kitchen_counter) (valid=True)",
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        0.85,
+        -1.85,
+        0.918
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        2.3,
+        1.52,
+        0.8644878113829921
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.7,
+        1.52,
+        0.7992701783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_2_after_move": {
+     "event_index": 1367,
+     "minute": 11325,
+     "event": "robot moved book_1: ON(bookshelf) -> ON(kitchen_counter)",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.8,
+        1.52,
+        0.8052902675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        2.3,
+        1.52,
+        0.8644878113829921
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.7,
+        1.52,
+        0.7992701783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_3_failed_access": {
+     "event_index": 1380,
+     "minute": 11460,
+     "event": "resident ACCESS book_1 (RESUME): found at ON(kitchen_counter), expected ['ON(bookshelf)'] -> FAILED",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "ENGAGED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.8,
+        1.52,
+        0.8052902675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        2.3,
+        1.52,
+        0.8644878113829921
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.7,
+        1.52,
+        0.7992701783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.55,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -0.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    }
+   },
+   "segment": {
+    "events": 11,
+    "first": 1329,
+    "last": 1381,
+    "statuses_seen": [
+     "HELD",
+     "PARKED",
+     "RELEASED"
+    ],
+    "robot_moves": 2,
+    "resident_moves": 5,
+    "correspondence_errors": 0,
+    "replay_reproduces_slots": true,
+    "log": [
+     {
+      "event_index": 1329,
+      "minute": 11175,
+      "event": "resident moved spatula_1: INSIDE(drawer) -> HELD",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "HELD"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": null
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1331,
+      "minute": 11175,
+      "event": "status spatula_1: RELEASED -> HELD (access)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "HELD"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "HELD"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": null
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1338,
+      "minute": 11235,
+      "event": "resident moved spatula_1: HELD -> INSIDE(drawer)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "HELD"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1340,
+      "minute": 11235,
+      "event": "status spatula_1: HELD -> RELEASED (put_release)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1347,
+      "minute": 11235,
+      "event": "resident moved book_1: ON(desk) -> HELD",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1349,
+      "minute": 11235,
+      "event": "status book_1: RELEASED -> HELD (access)",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1352,
+      "minute": 11235,
+      "event": "robot moved spatula_1: INSIDE(drawer) -> ON(kitchen_counter)",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1360,
+      "minute": 11325,
+      "event": "resident moved book_1: HELD -> ON(bookshelf)",
+      "locations": {
+       "book_1": "ON(bookshelf)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1362,
+      "minute": 11325,
+      "event": "status book_1: HELD -> PARKED (put_keep)",
+      "locations": {
+       "book_1": "ON(bookshelf)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1367,
+      "minute": 11325,
+      "event": "robot moved book_1: ON(bookshelf) -> ON(kitchen_counter)",
+      "locations": {
+       "book_1": "ON(kitchen_counter)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1381,
+      "minute": 11460,
+      "event": "resident moved book_1: ON(kitchen_counter) -> HELD",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     }
+    ]
+   }
+  },
+  "prpl_lab_v1_alt": {
+   "provenance": {
+    "binding": "prpl_lab_v1_alt",
+    "binding_sha256": "391b129295141254c8e35b6947b5026513df2d14175fb868896b3d6023e8f500",
+    "binding_source": "configs/kinder/prpl_lab_v1_alt.toml",
+    "kindergarden_commit": "ba37c7f812fbb440c26acbb8ed15c858d9b68ca5",
+    "kindergarden_branch": "homeostasis-env-support",
+    "kindergarden_dirty": [],
+    "object_to_kinder": {
+     "book_1": "cube0",
+     "mug_1": "cube1",
+     "spatula_1": "cube2"
+    },
+    "assets": {
+     "book_1": "book",
+     "mug_1": "mug",
+     "spatula_1": "placeholder_box"
+    },
+    "placeholders": {
+     "kitchen_utensil": "PLACEHOLDER: thin 0.22 x 0.04 x 0.024 m box; KinDER has no spatula/utensil asset"
+    },
+    "held_policy": {
+     "policy": "offstage",
+     "label": "HELD BY RESIDENT"
+    },
+    "allocation": {
+     "ON(desk)": {
+      "capacity": 2,
+      "legal_objects": [
+       "book_1",
+       "mug_1"
+      ],
+      "pure": true
+     },
+     "ON(bookshelf)": {
+      "capacity": 2,
+      "legal_objects": [
+       "book_1"
+      ],
+      "pure": true
+     },
+     "ON(kitchen_counter)": {
+      "capacity": 3,
+      "legal_objects": [
+       "book_1",
+       "mug_1",
+       "spatula_1"
+      ],
+      "pure": true
+     },
+     "INSIDE(cupboard)": {
+      "capacity": 1,
+      "legal_objects": [
+       "mug_1"
+      ],
+      "pure": true
+     },
+     "INSIDE(drawer)": {
+      "capacity": 1,
+      "legal_objects": [
+       "spatula_1"
+      ],
+      "pure": true
+     }
+    },
+    "fixture_check": {
+     "support_rays": {
+      "ON(desk)[0]": {
+       "hit": "table",
+       "z": 0.74
+      },
+      "ON(desk)[1]": {
+       "hit": "table",
+       "z": 0.74
+      },
+      "ON(bookshelf)[0]": {
+       "hit": "bookshelf",
+       "z": 0.465
+      },
+      "ON(bookshelf)[1]": {
+       "hit": "bookshelf",
+       "z": 0.465
+      },
+      "ON(kitchen_counter)[0]": {
+       "hit": "lab",
+       "z": 0.78563
+      },
+      "ON(kitchen_counter)[1]": {
+       "hit": "lab",
+       "z": 0.78557
+      },
+      "ON(kitchen_counter)[2]": {
+       "hit": "lab",
+       "z": 0.78557
+      }
+     },
+     "proxy_penetrations": []
+    }
+   },
+   "frames": {
+    "resting": {
+     "event_index": -1,
+     "minute": 0,
+     "event": "x0 (initial state)",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {},
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -1.15,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        -1.6,
+        0.9,
+        0.352
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "spatula_1": [
+       [
+        -1.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "held": {
+     "event_index": 1269,
+     "minute": 10575,
+     "event": "resident moved mug_1: ON(kitchen_counter) -> HELD",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "HELD",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d7.s0": [
+       "tea",
+       "ENGAGED"
+      ]
+     },
+     "held": [
+      "mug_1"
+     ],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -1.15,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": null,
+      "spatula_1": [
+       [
+        -1.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": null,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "robot_move": {
+     "event_index": 1283,
+     "minute": 10605,
+     "event": "robot moved mug_1: ON(desk) -> ON(kitchen_counter)",
+     "locations": {
+      "book_1": "ON(desk)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "INSIDE(drawer)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "PARKED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d7.s0": [
+       "tea",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.92,
+        -1.15,
+        0.758
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        2.32,
+        1.5,
+        0.8628478113829923
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        -1.6,
+        0.9,
+        0.03699999999999999
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 0
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "inside": {
+     "event_index": 1462,
+     "minute": 12000,
+     "event": "robot moved mug_1: ON(kitchen_counter) -> INSIDE(cupboard)",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "INSIDE(cupboard)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "RELEASED",
+      "mug_1": "PARKED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "tea.d8.s0": [
+       "tea",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.78,
+        1.5,
+        0.8036502675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        -1.6,
+        0.9,
+        0.352
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.75,
+        1.5,
+        0.7976301783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 0,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_1_before_move": {
+     "event_index": 1366,
+     "minute": 11325,
+     "event": "robot decision: MOVE book_1 -> ON(kitchen_counter) (valid=True)",
+     "locations": {
+      "book_1": "ON(bookshelf)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        0.85,
+        -1.85,
+        0.48300000000000004
+       ],
+       [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "mug_1": [
+       [
+        2.32,
+        1.5,
+        0.8628478113829923
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.75,
+        1.5,
+        0.7976301783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_2_after_move": {
+     "event_index": 1367,
+     "minute": 11325,
+     "event": "robot moved book_1: ON(bookshelf) -> ON(kitchen_counter)",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "PAUSED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.78,
+        1.5,
+        0.8036502675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        2.32,
+        1.5,
+        0.8628478113829923
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.75,
+        1.5,
+        0.7976301783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    },
+    "failure_3_failed_access": {
+     "event_index": 1380,
+     "minute": 11460,
+     "event": "resident ACCESS book_1 (RESUME): found at ON(kitchen_counter), expected ['ON(bookshelf)'] -> FAILED",
+     "locations": {
+      "book_1": "ON(kitchen_counter)",
+      "mug_1": "ON(kitchen_counter)",
+      "spatula_1": "ON(kitchen_counter)"
+     },
+     "status": {
+      "book_1": "PARKED",
+      "mug_1": "RELEASED",
+      "spatula_1": "RELEASED"
+     },
+     "activities": {
+      "reading.d7.s0": [
+       "reading",
+       "ENGAGED"
+      ]
+     },
+     "held": [],
+     "poses": {
+      "book_1": [
+       [
+        1.78,
+        1.5,
+        0.8036502675960242
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "mug_1": [
+       [
+        2.32,
+        1.5,
+        0.8628478113829923
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ],
+      "spatula_1": [
+       [
+        2.75,
+        1.5,
+        0.7976301783973494
+       ],
+       [
+        0.04084744023132084,
+        0.0,
+        0.0,
+        0.9991653950305468
+       ]
+      ]
+     },
+     "slots": {
+      "book_1": 0,
+      "mug_1": 1,
+      "spatula_1": 2
+     },
+     "geometry": {
+      "violations": []
+     },
+     "correspondence_errors": [],
+     "cameras": {
+      "overview": {
+       "camera_target": [
+        1.6,
+        -0.4,
+        0.85
+       ],
+       "camera_yaw": -100.0,
+       "camera_pitch": -22.0,
+       "camera_distance": 4.0,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "kitchen": {
+       "camera_target": [
+        2.25,
+        1.53,
+        0.85
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -35.0,
+       "camera_distance": 1.8,
+       "image_width": 720,
+       "image_height": 450
+      },
+      "storage": {
+       "camera_target": [
+        -1.6,
+        0.9,
+        0.35
+       ],
+       "camera_yaw": 0.0,
+       "camera_pitch": -15.0,
+       "camera_distance": 2.0,
+       "image_width": 720,
+       "image_height": 450
+      }
+     }
+    }
+   },
+   "segment": {
+    "events": 11,
+    "first": 1329,
+    "last": 1381,
+    "statuses_seen": [
+     "HELD",
+     "PARKED",
+     "RELEASED"
+    ],
+    "robot_moves": 2,
+    "resident_moves": 5,
+    "correspondence_errors": 0,
+    "replay_reproduces_slots": true,
+    "log": [
+     {
+      "event_index": 1329,
+      "minute": 11175,
+      "event": "resident moved spatula_1: INSIDE(drawer) -> HELD",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "HELD"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": null
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1331,
+      "minute": 11175,
+      "event": "status spatula_1: RELEASED -> HELD (access)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "HELD"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "HELD"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": null
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1338,
+      "minute": 11235,
+      "event": "resident moved spatula_1: HELD -> INSIDE(drawer)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "HELD"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1340,
+      "minute": 11235,
+      "event": "status spatula_1: HELD -> RELEASED (put_release)",
+      "locations": {
+       "book_1": "ON(desk)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1347,
+      "minute": 11235,
+      "event": "resident moved book_1: ON(desk) -> HELD",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "RELEASED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1349,
+      "minute": 11235,
+      "event": "status book_1: RELEASED -> HELD (access)",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "INSIDE(drawer)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 0
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1352,
+      "minute": 11235,
+      "event": "robot moved spatula_1: INSIDE(drawer) -> ON(kitchen_counter)",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1360,
+      "minute": 11325,
+      "event": "resident moved book_1: HELD -> ON(bookshelf)",
+      "locations": {
+       "book_1": "ON(bookshelf)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "HELD",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1362,
+      "minute": 11325,
+      "event": "status book_1: HELD -> PARKED (put_keep)",
+      "locations": {
+       "book_1": "ON(bookshelf)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1367,
+      "minute": 11325,
+      "event": "robot moved book_1: ON(bookshelf) -> ON(kitchen_counter)",
+      "locations": {
+       "book_1": "ON(kitchen_counter)",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": 0,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     },
+     {
+      "event_index": 1381,
+      "minute": 11460,
+      "event": "resident moved book_1: ON(kitchen_counter) -> HELD",
+      "locations": {
+       "book_1": "HELD",
+       "mug_1": "ON(kitchen_counter)",
+       "spatula_1": "ON(kitchen_counter)"
+      },
+      "status": {
+       "book_1": "PARKED",
+       "mug_1": "RELEASED",
+       "spatula_1": "RELEASED"
+      },
+      "slots": {
+       "book_1": null,
+       "mug_1": 1,
+       "spatula_1": 2
+      },
+      "errors": []
+     }
+    ]
+   }
+  }
+ },
+ "two_instance_household": {
+  "objects": {
+   "book_1": "cube0",
+   "mug_1": "cube1",
+   "spatula_1": "cube2",
+   "book_2": "cube3"
+  },
+  "locations": {
+   "book_1": "ON(desk)",
+   "mug_1": "INSIDE(cupboard)",
+   "spatula_1": "INSIDE(drawer)",
+   "book_2": "ON(desk)"
+  },
+  "poses": {
+   "book_1": [
+    [
+     1.92,
+     -0.55,
+     0.758
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mug_1": [
+    [
+     -0.6,
+     0.9,
+     0.352
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "spatula_1": [
+    [
+     -0.6,
+     0.9,
+     0.03699999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "book_2": [
+    [
+     2.18,
+     -0.55,
+     0.758
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "violations": [],
+  "allocation": {
+   "ON(desk)": {
+    "capacity": 2,
+    "legal_objects": [
+     "book_1",
+     "mug_1",
+     "book_2"
+    ],
+    "pure": false
+   },
+   "ON(bookshelf)": {
+    "capacity": 2,
+    "legal_objects": [
+     "book_1",
+     "book_2"
+    ],
+    "pure": true
+   },
+   "ON(kitchen_counter)": {
+    "capacity": 3,
+    "legal_objects": [
+     "book_1",
+     "mug_1",
+     "spatula_1",
+     "book_2"
+    ],
+    "pure": false
+   },
+   "INSIDE(cupboard)": {
+    "capacity": 1,
+    "legal_objects": [
+     "mug_1"
+    ],
+    "pure": true
+   },
+   "INSIDE(drawer)": {
+    "capacity": 1,
+    "legal_objects": [
+     "spatula_1"
+    ],
+    "pure": true
+   }
+  }
+ }
+}

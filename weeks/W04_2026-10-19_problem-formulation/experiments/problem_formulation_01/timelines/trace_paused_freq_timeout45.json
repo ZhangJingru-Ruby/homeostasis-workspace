@@ -1,0 +1,6762 @@
+{
+ "scenario": "paused",
+ "policy": "freq_timeout45",
+ "seed": 0,
+ "config": {
+  "days": 3,
+  "observation_days": 1,
+  "tidy_window_minutes": 60,
+  "start_weekday": 0,
+  "p_corr": 1.0,
+  "p_comp": 1.0,
+  "p_good": 1.0,
+  "p_pause_weekday": 0.7,
+  "p_pause_weekend": 0.1,
+  "p_leave": 0.4
+ },
+ "theta": {
+  "book_1": [
+   "shelf"
+  ]
+ },
+ "metrics": {
+  "success_rate": 1.0,
+  "mess_object_hours": 0.75,
+  "access_failures": 1,
+  "robot_moves": 2
+ },
+ "summary": {
+  "hits": 1,
+  "misses": 0,
+  "censored": 0,
+  "access_failures": 1,
+  "accesses": 2,
+  "invalid_actions": 0
+ },
+ "events": [
+  [
+   1080,
+   "book_1",
+   "shelf",
+   "HELD",
+   "resident"
+  ],
+  [
+   1140,
+   "book_1",
+   "HELD",
+   "shelf",
+   "resident"
+  ],
+  [
+   2640,
+   "book_1",
+   "shelf",
+   "HELD",
+   "resident"
+  ],
+  [
+   2700,
+   "book_1",
+   "HELD",
+   "desk",
+   "resident"
+  ],
+  [
+   2745,
+   "book_1",
+   "desk",
+   "shelf",
+   "robot"
+  ],
+  [
+   2820,
+   "book_1",
+   "shelf",
+   "HELD",
+   "resident"
+  ],
+  [
+   2850,
+   "book_1",
+   "HELD",
+   "desk",
+   "resident"
+  ],
+  [
+   2895,
+   "book_1",
+   "desk",
+   "shelf",
+   "robot"
+  ]
+ ],
+ "accesses": [
+  {
+   "step": 72,
+   "kind": "FRESH",
+   "object": "book_1",
+   "ok": true,
+   "in_eval": false
+  },
+  {
+   "step": 176,
+   "kind": "FRESH",
+   "object": "book_1",
+   "ok": true,
+   "in_eval": true
+  },
+  {
+   "step": 188,
+   "kind": "RESUME",
+   "object": "book_1",
+   "ok": false,
+   "in_eval": true
+  }
+ ],
+ "opportunities": [
+  {
+   "obj": "book_1",
+   "open_step": 190,
+   "deadline": 194,
+   "outcome": "hit",
+   "close_step": 193
+  }
+ ],
+ "feedback": [
+  [
+   188,
+   [
+    "COMPLAINT",
+    "book_1",
+    null
+   ]
+  ]
+ ],
+ "trace": [
+  {
+   "step": 0,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 1,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 2,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 3,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 4,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 5,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 6,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 7,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 8,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 9,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 10,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 11,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 12,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 13,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 14,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 15,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 16,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 17,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 18,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 19,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 20,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 21,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 22,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 23,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 24,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 25,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 26,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 27,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 28,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 29,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 30,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 31,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 32,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 33,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 34,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 35,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 36,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 37,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 38,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 39,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 40,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 41,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 42,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 43,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 44,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 45,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 46,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 47,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 48,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 49,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 50,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 51,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 52,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 53,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 54,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 55,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 56,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 57,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 58,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 59,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 60,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 61,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 62,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 63,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 64,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 65,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 66,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 67,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 68,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 69,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 70,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 71,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 72,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 73,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 74,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 75,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 76,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 77,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 78,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 79,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 80,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 81,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 82,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 83,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 84,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 85,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 86,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 87,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 88,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 89,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 90,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 91,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 92,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 93,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 94,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 95,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 96,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 97,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 98,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 99,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 100,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 101,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 102,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 103,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 104,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 105,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 106,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 107,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 108,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 109,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 110,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 111,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 112,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 113,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 114,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 115,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 116,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 117,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 118,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 119,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 120,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 121,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 122,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 123,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 124,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 125,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 126,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 127,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 128,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 129,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 130,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 131,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 132,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 133,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 134,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 135,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 136,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 137,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 138,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 139,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 140,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 141,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 142,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 143,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 144,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 145,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 146,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 147,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 148,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 149,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 150,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 151,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 152,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 153,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 154,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 155,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 156,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 157,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 158,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 159,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 160,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 161,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 162,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 163,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 164,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 165,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 166,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 167,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 168,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 169,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 170,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 171,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 172,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 173,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 174,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 175,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "shelf"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 176,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 177,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 178,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 179,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 180,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 181,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 182,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 183,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "MOVE",
+    "object": "book_1",
+    "destination": "shelf"
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 184,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 185,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 186,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 187,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "PARKED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 188,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 189,
+   "zone": "desk_area",
+   "x": {
+    "book_1": "HELD"
+   },
+   "sigma": {
+    "book_1": "HELD"
+   },
+   "eps": {
+    "book_1": null
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "HELD"
+   }
+  },
+  {
+   "step": 190,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 191,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 192,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "desk"
+   }
+  },
+  {
+   "step": 193,
+   "zone": "kitchen",
+   "x": {
+    "book_1": "desk"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "MOVE",
+    "object": "book_1",
+    "destination": "shelf"
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 194,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 195,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 196,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 197,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 198,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 199,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 200,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 201,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 202,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 203,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 204,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 205,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 206,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 207,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 208,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 209,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 210,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 211,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 212,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 213,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 214,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 215,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 216,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 217,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 218,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 219,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 220,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 221,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 222,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 223,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 224,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 225,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 226,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 227,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 228,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 229,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 230,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 231,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 232,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 233,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 234,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 235,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 236,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 237,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 238,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 239,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 240,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 241,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 242,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 243,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 244,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 245,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 246,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 247,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 248,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 249,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 250,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 251,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 252,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 253,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 254,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 255,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 256,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 257,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 258,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 259,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 260,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 261,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 262,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 263,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 264,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 265,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 266,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 267,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 268,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 269,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 270,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 271,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 272,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 273,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 274,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 275,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 276,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 277,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 278,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 279,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 280,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 281,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 282,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 283,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 284,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 285,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 286,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  },
+  {
+   "step": 287,
+   "zone": "outside",
+   "x": {
+    "book_1": "shelf"
+   },
+   "sigma": {
+    "book_1": "RELEASED"
+   },
+   "eps": {
+    "book_1": "desk"
+   },
+   "action": {
+    "kind": "WAIT",
+    "object": null,
+    "destination": null
+   },
+   "coerced": false,
+   "valid": true,
+   "x_after": {
+    "book_1": "shelf"
+   }
+  }
+ ]
+}

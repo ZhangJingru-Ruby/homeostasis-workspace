@@ -1,0 +1,64 @@
+{
+  "benchmark": "multi-v1-example",
+  "code": {
+    "git_commit": "7cd22a4919bf1d6dd90558d15b81aff34e7e585e",
+    "git_dirty": [
+      "M scripts/run_benchmark.py",
+      " M src/homeostasis/benchmark/oracle.py",
+      " M src/homeostasis/methods/baselines.py"
+    ],
+    "homeostasis_path": "/home/jingru/projects/homeostasis-at-home/src/homeostasis",
+    "kindergarden": null
+  },
+  "config_sha256": "80da77268e28bbca867522cdc5fbd0bb118154567c97b7f3a6b0f7b7dde61f4e",
+  "content_sha256": "ccb403737c79d4c6b2276b73eef1a2dce4a4fe5952073bdef4a5f8b292a7e887",
+  "engine_semantics": "1",
+  "env": {
+    "packages": {
+      "homeostasis-at-home": "0.0.0",
+      "kindergarden": "0.2.4",
+      "matplotlib": "3.11.1",
+      "numpy": "1.26.4",
+      "pytest": "9.1.1"
+    },
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "files": {
+    "ground_truth.jsonl": {
+      "bytes": 278825,
+      "records": 2416,
+      "sha256": "1940f6a19185cc125ccf4befe2591d3146c3d963fb0bda46c063b5f8e5ef81a7"
+    },
+    "public.jsonl": {
+      "bytes": 412628,
+      "records": 2690,
+      "sha256": "42a68c5f8428ede09ffe9ad050e0a019174f73c3a2a47cf229b362b85386d0d6"
+    },
+    "result.json": {
+      "bytes": 17381,
+      "records": 1,
+      "sha256": "81283ae69583f8f28171e49d56965462b6e63f74cb76e5432e958b43f2e5f36b"
+    },
+    "scenario.json": {
+      "bytes": 49481,
+      "records": 1,
+      "sha256": "7f58f4081d693053877c233ce3b952acec0c7b15ed7ad899bffccce07bb0f35d"
+    }
+  },
+  "method": {
+    "access": "public",
+    "class": "homeostasis.miniworld.methods.RandomOnPutdown",
+    "id": "RandomOnPutdown",
+    "params": {},
+    "seed": 1517,
+    "source_sha256": "981e54f476f7d06f9fbaa48d461b5c3b0e08b5638a124c15a5f13cb8a4a071ee"
+  },
+  "provider": {
+    "id": "program",
+    "version": "1"
+  },
+  "scenario_seed": "1517",
+  "scenario_sha256": "7f58f4081d693053877c233ce3b952acec0c7b15ed7ad899bffccce07bb0f35d",
+  "schema": "homeostasis.trace/v1"
+}

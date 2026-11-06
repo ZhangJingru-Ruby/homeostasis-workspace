@@ -1,0 +1,279 @@
+{
+  "activities": [
+    {
+      "activity_id": "a1",
+      "label": "Read a book at the table",
+      "segments": [
+        {
+          "end_min": 35.0,
+          "start_min": 0.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 35.0,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "activity_id": "a2",
+      "label": "Relax quietly for a while",
+      "segments": [
+        {
+          "end_min": 60.0,
+          "start_min": 35.0,
+          "status": "ACTIVE"
+        },
+        {
+          "end_min": 60.0,
+          "start_min": 60.0,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "physical_effect_count": 2,
+  "schema": "homeostasis.open_activity.timeline/v1",
+  "semantic_duration_min": 60.0,
+  "semantic_step_count": 4,
+  "source": {
+    "canonical_replay": "../canonical_replay.json",
+    "manifest": "../manifest.json",
+    "plan": "../open_activity_plan.json",
+    "request": "../request.json",
+    "validation": "../validation.json"
+  },
+  "steps": [
+    {
+      "activity_label": "Read a book at the table",
+      "activity_statuses": {
+        "a1": "ACTIVE",
+        "a2": "NOT_STARTED"
+      },
+      "event": "STARTED",
+      "index": 0,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 0,
+          "from": {
+            "anchor": "shelf_01",
+            "relation": "on"
+          },
+          "subject": "book_01",
+          "to": {
+            "anchor": "table_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "a1",
+        "phase": "start",
+        "step_id": "s1",
+        "t_rel_min": 0
+      },
+      "world_state_after": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Read a book at the table",
+      "activity_statuses": {
+        "a1": "COMPLETED",
+        "a2": "NOT_STARTED"
+      },
+      "event": "COMPLETED",
+      "index": 1,
+      "phase_only": false,
+      "physical_effects": [
+        {
+          "canonical_call_index": 1,
+          "from": {
+            "anchor": "table_01",
+            "relation": "on"
+          },
+          "subject": "book_01",
+          "to": {
+            "anchor": "shelf_01",
+            "relation": "on"
+          }
+        }
+      ],
+      "step": {
+        "activity_id": "a1",
+        "phase": "complete",
+        "step_id": "s2",
+        "t_rel_min": 35
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "table_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Relax quietly for a while",
+      "activity_statuses": {
+        "a1": "COMPLETED",
+        "a2": "ACTIVE"
+      },
+      "event": "STARTED",
+      "index": 2,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "a2",
+        "phase": "start",
+        "step_id": "s3",
+        "t_rel_min": 35
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    },
+    {
+      "activity_label": "Relax quietly for a while",
+      "activity_statuses": {
+        "a1": "COMPLETED",
+        "a2": "COMPLETED"
+      },
+      "event": "COMPLETED",
+      "index": 3,
+      "phase_only": true,
+      "physical_effects": [],
+      "step": {
+        "activity_id": "a2",
+        "phase": "complete",
+        "step_id": "s4",
+        "t_rel_min": 60
+      },
+      "world_state_after": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ],
+      "world_state_before": [
+        {
+          "anchor": "shelf_01",
+          "relation": "on",
+          "subject": "book_01"
+        },
+        {
+          "anchor": "counter_01",
+          "relation": "on",
+          "subject": "bowl_01"
+        },
+        {
+          "anchor": "cupboard_01",
+          "relation": "inside",
+          "subject": "mug_01"
+        }
+      ]
+    }
+  ]
+}

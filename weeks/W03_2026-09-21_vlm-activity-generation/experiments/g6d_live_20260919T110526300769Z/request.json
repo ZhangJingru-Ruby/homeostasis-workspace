@@ -1,0 +1,138 @@
+{
+  "horizon_min": 90,
+  "hyperparameters": {},
+  "initial_world": {
+    "current_placements": [
+      {
+        "anchor": "shelf_01",
+        "relation": "on",
+        "subject": "book_01"
+      },
+      {
+        "anchor": "counter_01",
+        "relation": "on",
+        "subject": "bowl_01"
+      },
+      {
+        "anchor": "cupboard_01",
+        "relation": "inside",
+        "subject": "mug_01"
+      }
+    ],
+    "entities": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "bowl_01",
+        "kind": "movable_object",
+        "semantic_type": "bowl"
+      },
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "cupboard_01",
+        "kind": "fixture",
+        "semantic_type": "cupboard"
+      },
+      {
+        "id": "dishwasher_01",
+        "kind": "fixture",
+        "semantic_type": "dishwasher"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "exact_legal_destinations": {
+      "book_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ],
+      "bowl_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ],
+      "mug_01": [
+        "INSIDE cupboard_01",
+        "INSIDE dishwasher_01",
+        "ON counter_01",
+        "ON shelf_01",
+        "ON table_01"
+      ]
+    },
+    "fixture_inventory": [
+      {
+        "id": "counter_01",
+        "kind": "fixture",
+        "semantic_type": "counter"
+      },
+      {
+        "id": "cupboard_01",
+        "kind": "fixture",
+        "semantic_type": "cupboard"
+      },
+      {
+        "id": "dishwasher_01",
+        "kind": "fixture",
+        "semantic_type": "dishwasher"
+      },
+      {
+        "id": "shelf_01",
+        "kind": "fixture",
+        "semantic_type": "bookshelf"
+      },
+      {
+        "id": "table_01",
+        "kind": "fixture",
+        "semantic_type": "table"
+      }
+    ],
+    "movable_object_inventory": [
+      {
+        "id": "book_01",
+        "kind": "movable_object",
+        "semantic_type": "book"
+      },
+      {
+        "id": "bowl_01",
+        "kind": "movable_object",
+        "semantic_type": "bowl"
+      },
+      {
+        "id": "mug_01",
+        "kind": "movable_object",
+        "semantic_type": "mug"
+      }
+    ]
+  },
+  "max_physical_effects": 20,
+  "max_timeline_steps": 20,
+  "scene_image": "scene_image.png",
+  "schema": "open_ended_generation_request.v1",
+  "seed": 42,
+  "time_of_day": "afternoon"
+}

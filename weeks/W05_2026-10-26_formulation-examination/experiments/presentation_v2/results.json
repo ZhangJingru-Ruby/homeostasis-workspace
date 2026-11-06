@@ -1,0 +1,1604 @@
+{
+ "households": 500,
+ "seeds": [
+  2000,
+  2499
+ ],
+ "bootstrap": {
+  "seed": 20261018,
+  "resamples": 10000,
+  "method": "percentile; household resampling; one index draw shared by all methods and quantities"
+ },
+ "zero_REF_households": 0,
+ "methods": {
+  "NoOp": {
+   "label": "NoOp",
+   "access": "public",
+   "TTC": {
+    "hits": 0,
+    "REF": 5026,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "legacy_SR": {
+    "hits": 0,
+    "denominator": 4987,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 0,
+    "MISS": 4987,
+    "CENSORED": 17,
+    "TRUNCATED": 22,
+    "PREEMPTED": 0,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.0,
+   "access_failures": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "mess_object_hours": {
+    "mean": 206.321,
+    "ci95": [
+     201.27495000000002,
+     211.346625
+    ],
+    "total": 103160.5
+   },
+   "robot_moves": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "parked_disturbances": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "invalid_actions": 0
+  },
+  "RandomOnPutdown": {
+   "label": "Random",
+   "access": "public",
+   "TTC": {
+    "hits": 2523,
+    "REF": 5026,
+    "estimate": 0.5019896538002387,
+    "ci95": [
+     0.4885907801408384,
+     0.514988235837521
+    ]
+   },
+   "legacy_SR": {
+    "hits": 2523,
+    "denominator": 3949,
+    "estimate": 0.6388959230184857,
+    "ci95": [
+     0.6250954296465269,
+     0.652317063251825
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 2523,
+    "MISS": 1426,
+    "CENSORED": 7,
+    "TRUNCATED": 6,
+    "PREEMPTED": 577,
+    "SUPPRESSED_ROBOT_ORIGIN": 487,
+    "EXTRA_ROBOT_ORIGIN": 346
+   },
+   "PREEMPTED_over_REF": 0.11480302427377637,
+   "access_failures": {
+    "mean": 25.85,
+    "ci95": [
+     25.442,
+     26.27
+    ],
+    "total": 12925.0
+   },
+   "mess_object_hours": {
+    "mean": 304.914,
+    "ci95": [
+     300.427975,
+     309.5050125
+    ],
+    "total": 152457.0
+   },
+   "robot_moves": {
+    "mean": 34.11,
+    "ci95": [
+     33.71,
+     34.508050000000004
+    ],
+    "total": 17055.0
+   },
+   "parked_disturbances": {
+    "mean": 14.976,
+    "ci95": [
+     14.666,
+     15.288
+    ],
+    "total": 7488.0
+   },
+   "invalid_actions": 0
+  },
+  "Frequency-Immediate": {
+   "label": "Frequency \u00b7 immediate",
+   "access": "public",
+   "TTC": {
+    "hits": 2940,
+    "REF": 5026,
+    "estimate": 0.584958217270195,
+    "ci95": [
+     0.5616379565044254,
+     0.6078591089360911
+    ]
+   },
+   "legacy_SR": {
+    "hits": 2940,
+    "denominator": 4123,
+    "estimate": 0.7130730050933786,
+    "ci95": [
+     0.6854150040888694,
+     0.7405743388823971
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 2940,
+    "MISS": 1183,
+    "CENSORED": 6,
+    "TRUNCATED": 2,
+    "PREEMPTED": 760,
+    "SUPPRESSED_ROBOT_ORIGIN": 135,
+    "EXTRA_ROBOT_ORIGIN": 53
+   },
+   "PREEMPTED_over_REF": 0.15121368881814565,
+   "access_failures": {
+    "mean": 11.644,
+    "ci95": [
+     11.216,
+     12.082
+    ],
+    "total": 5822.0
+   },
+   "mess_object_hours": {
+    "mean": 102.059,
+    "ci95": [
+     93.0499875,
+     111.05902499999999
+    ],
+    "total": 51029.5
+   },
+   "robot_moves": {
+    "mean": 20.41,
+    "ci95": [
+     20.004,
+     20.816
+    ],
+    "total": 10205.0
+   },
+   "parked_disturbances": {
+    "mean": 9.916,
+    "ci95": [
+     9.592,
+     10.23805
+    ],
+    "total": 4958.0
+   },
+   "invalid_actions": 0
+  },
+  "Frequency-Timeout60": {
+   "label": "Frequency \u00b7 60 min",
+   "access": "public",
+   "TTC": {
+    "hits": 3459,
+    "REF": 5026,
+    "estimate": 0.6882212495025866,
+    "ci95": [
+     0.6621344823148823,
+     0.7141424621500576
+    ]
+   },
+   "legacy_SR": {
+    "hits": 3459,
+    "denominator": 4766,
+    "estimate": 0.7257658413764163,
+    "ci95": [
+     0.6984657392439776,
+     0.7527216073326664
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 3459,
+    "MISS": 1307,
+    "CENSORED": 14,
+    "TRUNCATED": 17,
+    "PREEMPTED": 218,
+    "SUPPRESSED_ROBOT_ORIGIN": 11,
+    "EXTRA_ROBOT_ORIGIN": 20
+   },
+   "PREEMPTED_over_REF": 0.043374452845204935,
+   "access_failures": {
+    "mean": 6.712,
+    "ci95": [
+     6.328,
+     7.096
+    ],
+    "total": 3356.0
+   },
+   "mess_object_hours": {
+    "mean": 105.707,
+    "ci95": [
+     97.1293125,
+     114.3157125
+    ],
+    "total": 52853.5
+   },
+   "robot_moves": {
+    "mean": 15.408,
+    "ci95": [
+     15.08195,
+     15.732
+    ],
+    "total": 7704.0
+   },
+   "parked_disturbances": {
+    "mean": 3.576,
+    "ci95": [
+     3.40395,
+     3.742
+    ],
+    "total": 1788.0
+   },
+   "invalid_actions": 0,
+   "where": "public frequency",
+   "when": "public 60-min timeout"
+  },
+  "OracleWhere-Timeout60": {
+   "label": "WHERE Oracle",
+   "access": "privileged",
+   "TTC": {
+    "hits": 4744,
+    "REF": 5026,
+    "estimate": 0.943891762833267,
+    "ci95": [
+     0.937255610638244,
+     0.9501782384946741
+    ]
+   },
+   "legacy_SR": {
+    "hits": 4744,
+    "denominator": 4744,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 4744,
+    "MISS": 0,
+    "CENSORED": 14,
+    "TRUNCATED": 17,
+    "PREEMPTED": 251,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.04994031038599284,
+   "access_failures": {
+    "mean": 3.314,
+    "ci95": [
+     3.144,
+     3.482
+    ],
+    "total": 1657.0
+   },
+   "mess_object_hours": {
+    "mean": 8.6235,
+    "ci95": [
+     8.4154875,
+     8.838
+    ],
+    "total": 4311.75
+   },
+   "robot_moves": {
+    "mean": 14.582,
+    "ci95": [
+     14.286,
+     14.87
+    ],
+    "total": 7291.0
+   },
+   "parked_disturbances": {
+    "mean": 3.854,
+    "ci95": [
+     3.676,
+     4.028
+    ],
+    "total": 1927.0
+   },
+   "invalid_actions": 0,
+   "where": "true \u03b8",
+   "when": "public 60-min timeout"
+  },
+  "OracleWhen-Frequency": {
+   "label": "WHEN Oracle",
+   "access": "privileged",
+   "TTC": {
+    "hits": 3699,
+    "REF": 5026,
+    "estimate": 0.7359729407083168,
+    "ci95": [
+     0.7097588566320501,
+     0.7616896864503454
+    ]
+   },
+   "legacy_SR": {
+    "hits": 3699,
+    "denominator": 5016,
+    "estimate": 0.7374401913875598,
+    "ci95": [
+     0.7113401555406548,
+     0.7630441156136303
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 3699,
+    "MISS": 1317,
+    "CENSORED": 8,
+    "TRUNCATED": 2,
+    "PREEMPTED": 0,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.0,
+   "access_failures": {
+    "mean": 3.676,
+    "ci95": [
+     3.318,
+     4.044
+    ],
+    "total": 1838.0
+   },
+   "mess_object_hours": {
+    "mean": 102.058,
+    "ci95": [
+     93.05035,
+     111.05854999999998
+    ],
+    "total": 51029.0
+   },
+   "robot_moves": {
+    "mean": 12.388,
+    "ci95": [
+     12.114,
+     12.666
+    ],
+    "total": 6194.0
+   },
+   "parked_disturbances": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "invalid_actions": 0,
+   "where": "public frequency",
+   "when": "true release status \u03c3"
+  },
+  "OracleWhereWhen": {
+   "label": "Full Oracle",
+   "access": "privileged",
+   "TTC": {
+    "hits": 5020,
+    "REF": 5026,
+    "estimate": 0.9988062077198567,
+    "ci95": [
+     0.9977920292168272,
+     0.9996069182389937
+    ]
+   },
+   "legacy_SR": {
+    "hits": 5020,
+    "denominator": 5020,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 5020,
+    "MISS": 0,
+    "CENSORED": 6,
+    "TRUNCATED": 0,
+    "PREEMPTED": 0,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.0,
+   "access_failures": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "mess_object_hours": {
+    "mean": 0.127,
+    "ci95": [
+     0.1095,
+     0.1445
+    ],
+    "total": 63.5
+   },
+   "robot_moves": {
+    "mean": 11.28,
+    "ci95": [
+     11.05,
+     11.51
+    ],
+    "total": 5640.0
+   },
+   "parked_disturbances": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "invalid_actions": 0,
+   "where": "true \u03b8",
+   "when": "true release status \u03c3"
+  },
+  "Frequency-Timeout30": {
+   "label": "Frequency \u00b7 30 min",
+   "access": "public",
+   "TTC": {
+    "hits": 3206,
+    "REF": 5026,
+    "estimate": 0.637883008356546,
+    "ci95": [
+     0.6129801125074509,
+     0.6623876476066027
+    ]
+   },
+   "legacy_SR": {
+    "hits": 3206,
+    "denominator": 4456,
+    "estimate": 0.7194793536804309,
+    "ci95": [
+     0.6923068358940102,
+     0.7465142885034526
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 3206,
+    "MISS": 1250,
+    "CENSORED": 8,
+    "TRUNCATED": 9,
+    "PREEMPTED": 485,
+    "SUPPRESSED_ROBOT_ORIGIN": 68,
+    "EXTRA_ROBOT_ORIGIN": 35
+   },
+   "PREEMPTED_over_REF": 0.09649820931157979,
+   "access_failures": {
+    "mean": 9.046,
+    "ci95": [
+     8.646,
+     9.454
+    ],
+    "total": 4523.0
+   },
+   "mess_object_hours": {
+    "mean": 103.755,
+    "ci95": [
+     94.9709375,
+     112.5713375
+    ],
+    "total": 51877.5
+   },
+   "robot_moves": {
+    "mean": 17.784,
+    "ci95": [
+     17.423949999999998,
+     18.142
+    ],
+    "total": 8892.0
+   },
+   "parked_disturbances": {
+    "mean": 6.596,
+    "ci95": [
+     6.34595,
+     6.846
+    ],
+    "total": 3298.0
+   },
+   "invalid_actions": 0
+  },
+  "Frequency-Timeout120": {
+   "label": "Frequency \u00b7 120 min",
+   "access": "public",
+   "TTC": {
+    "hits": 255,
+    "REF": 5026,
+    "estimate": 0.05073617190608834,
+    "ci95": [
+     0.04448977546930596,
+     0.057261739647315235
+    ]
+   },
+   "legacy_SR": {
+    "hits": 255,
+    "denominator": 4897,
+    "estimate": 0.05207269756994078,
+    "ci95": [
+     0.045649905214953046,
+     0.05877502193244317
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 255,
+    "MISS": 4642,
+    "CENSORED": 14,
+    "TRUNCATED": 19,
+    "PREEMPTED": 90,
+    "SUPPRESSED_ROBOT_ORIGIN": 6,
+    "EXTRA_ROBOT_ORIGIN": 8
+   },
+   "PREEMPTED_over_REF": 0.017906884202148827,
+   "access_failures": {
+    "mean": 4.86,
+    "ci95": [
+     4.49,
+     5.242
+    ],
+    "total": 2430.0
+   },
+   "mess_object_hours": {
+    "mean": 110.064,
+    "ci95": [
+     101.91775,
+     118.23944999999999
+    ],
+    "total": 55032.0
+   },
+   "robot_moves": {
+    "mean": 13.386,
+    "ci95": [
+     13.09,
+     13.684
+    ],
+    "total": 6693.0
+   },
+   "parked_disturbances": {
+    "mean": 1.418,
+    "ci95": [
+     1.312,
+     1.526
+    ],
+    "total": 709.0
+   },
+   "invalid_actions": 0
+  },
+  "RememberInitial-Immediate": {
+   "label": "Initial \u00b7 immediate",
+   "access": "public",
+   "TTC": {
+    "hits": 3954,
+    "REF": 5026,
+    "estimate": 0.7867091126144051,
+    "ci95": [
+     0.7745176848874598,
+     0.7986730271033057
+    ]
+   },
+   "legacy_SR": {
+    "hits": 3954,
+    "denominator": 3954,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 3954,
+    "MISS": 0,
+    "CENSORED": 5,
+    "TRUNCATED": 0,
+    "PREEMPTED": 1067,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.21229606048547553,
+   "access_failures": {
+    "mean": 9.026,
+    "ci95": [
+     8.73,
+     9.316
+    ],
+    "total": 4513.0
+   },
+   "mess_object_hours": {
+    "mean": 0.1235,
+    "ci95": [
+     0.1065,
+     0.141
+    ],
+    "total": 61.75
+   },
+   "robot_moves": {
+    "mean": 20.364,
+    "ci95": [
+     19.976,
+     20.744
+    ],
+    "total": 10182.0
+   },
+   "parked_disturbances": {
+    "mean": 11.216,
+    "ci95": [
+     10.894,
+     11.536
+    ],
+    "total": 5608.0
+   },
+   "invalid_actions": 0
+  },
+  "RememberInitial-Timeout30": {
+   "label": "Initial \u00b7 30 min",
+   "access": "public",
+   "TTC": {
+    "hits": 4350,
+    "REF": 5026,
+    "estimate": 0.86549940310386,
+    "ci95": [
+     0.8553544719377251,
+     0.8754765488393357
+    ]
+   },
+   "legacy_SR": {
+    "hits": 4350,
+    "denominator": 4350,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 4350,
+    "MISS": 0,
+    "CENSORED": 8,
+    "TRUNCATED": 7,
+    "PREEMPTED": 661,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.13151611619578193,
+   "access_failures": {
+    "mean": 6.048,
+    "ci95": [
+     5.81,
+     6.282
+    ],
+    "total": 3024.0
+   },
+   "mess_object_hours": {
+    "mean": 4.169,
+    "ci95": [
+     4.0635,
+     4.276012499999999
+    ],
+    "total": 2084.5
+   },
+   "robot_moves": {
+    "mean": 17.36,
+    "ci95": [
+     17.018,
+     17.698
+    ],
+    "total": 8680.0
+   },
+   "parked_disturbances": {
+    "mean": 7.42,
+    "ci95": [
+     7.166,
+     7.67
+    ],
+    "total": 3710.0
+   },
+   "invalid_actions": 0
+  },
+  "RememberInitial-Timeout60": {
+   "label": "Initial \u00b7 60 min",
+   "access": "public",
+   "TTC": {
+    "hits": 4744,
+    "REF": 5026,
+    "estimate": 0.943891762833267,
+    "ci95": [
+     0.937255610638244,
+     0.9501782384946741
+    ]
+   },
+   "legacy_SR": {
+    "hits": 4744,
+    "denominator": 4744,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 4744,
+    "MISS": 0,
+    "CENSORED": 14,
+    "TRUNCATED": 17,
+    "PREEMPTED": 251,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.04994031038599284,
+   "access_failures": {
+    "mean": 3.314,
+    "ci95": [
+     3.144,
+     3.482
+    ],
+    "total": 1657.0
+   },
+   "mess_object_hours": {
+    "mean": 8.6235,
+    "ci95": [
+     8.4154875,
+     8.838
+    ],
+    "total": 4311.75
+   },
+   "robot_moves": {
+    "mean": 14.582,
+    "ci95": [
+     14.286,
+     14.87
+    ],
+    "total": 7291.0
+   },
+   "parked_disturbances": {
+    "mean": 3.854,
+    "ci95": [
+     3.676,
+     4.028
+    ],
+    "total": 1927.0
+   },
+   "invalid_actions": 0
+  },
+  "RememberInitial-Timeout120": {
+   "label": "Initial \u00b7 120 min",
+   "access": "public",
+   "TTC": {
+    "hits": 340,
+    "REF": 5026,
+    "estimate": 0.06764822920811779,
+    "ci95": [
+     0.060684320175862214,
+     0.07481643183171265
+    ]
+   },
+   "legacy_SR": {
+    "hits": 340,
+    "denominator": 4887,
+    "estimate": 0.06957233476570493,
+    "ci95": [
+     0.06243490599837831,
+     0.07693881727030898
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 340,
+    "MISS": 4547,
+    "CENSORED": 14,
+    "TRUNCATED": 19,
+    "PREEMPTED": 106,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.02109033028253084,
+   "access_failures": {
+    "mean": 1.26,
+    "ci95": [
+     1.156,
+     1.366
+    ],
+    "total": 630.0
+   },
+   "mess_object_hours": {
+    "mean": 18.2445,
+    "ci95": [
+     17.8269875,
+     18.6645125
+    ],
+    "total": 9122.25
+   },
+   "robot_moves": {
+    "mean": 12.364,
+    "ci95": [
+     12.108,
+     12.626
+    ],
+    "total": 6182.0
+   },
+   "parked_disturbances": {
+    "mean": 1.484,
+    "ci95": [
+     1.374,
+     1.594
+    ],
+    "total": 742.0
+   },
+   "invalid_actions": 0
+  },
+  "PrivilegedReactiveOracle": {
+   "label": "Privileged reactive ref.",
+   "access": "privileged",
+   "TTC": {
+    "hits": 5020,
+    "REF": 5026,
+    "estimate": 0.9988062077198567,
+    "ci95": [
+     0.9977920292168272,
+     0.9996069182389937
+    ]
+   },
+   "legacy_SR": {
+    "hits": 5020,
+    "denominator": 5020,
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "accounting": {
+    "REF": 5026,
+    "HIT": 5020,
+    "MISS": 0,
+    "CENSORED": 6,
+    "TRUNCATED": 0,
+    "PREEMPTED": 0,
+    "SUPPRESSED_ROBOT_ORIGIN": 0,
+    "EXTRA_ROBOT_ORIGIN": 0
+   },
+   "PREEMPTED_over_REF": 0.0,
+   "access_failures": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "mess_object_hours": {
+    "mean": 0.127,
+    "ci95": [
+     0.1095,
+     0.1445
+    ],
+    "total": 63.5
+   },
+   "robot_moves": {
+    "mean": 11.28,
+    "ci95": [
+     11.05,
+     11.51
+    ],
+    "total": 5640.0
+   },
+   "parked_disturbances": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "total": 0.0
+   },
+   "invalid_actions": 0
+  }
+ },
+ "paired": {
+  "OracleWhere-Timeout60 - Frequency-Timeout60": {
+   "TTC_diff": {
+    "point": 0.25567051333068047,
+    "ci95": [
+     0.23036012063920927,
+     0.2812252922709382
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -3.398,
+    "ci95": [
+     -3.75005,
+     -3.054
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": -97.0835,
+    "ci95": [
+     -105.67845,
+     -88.5049375
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -0.826,
+    "ci95": [
+     -1.08,
+     -0.584
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": 0.278,
+    "ci95": [
+     0.188,
+     0.37
+    ]
+   }
+  },
+  "OracleWhen-Frequency - Frequency-Timeout60": {
+   "TTC_diff": {
+    "point": 0.047751691205730196,
+    "ci95": [
+     0.04182405954389763,
+     0.053958342139454996
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -3.036,
+    "ci95": [
+     -3.2,
+     -2.87
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": -3.649,
+    "ci95": [
+     -4.14,
+     -3.1529875
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -3.02,
+    "ci95": [
+     -3.18205,
+     -2.856
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.576,
+    "ci95": [
+     -3.742,
+     -3.4039500000000005
+    ]
+   }
+  },
+  "OracleWhereWhen - OracleWhere-Timeout60": {
+   "TTC_diff": {
+    "point": 0.0549144448865897,
+    "ci95": [
+     0.04860543824701193,
+     0.061544422328032845
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -3.314,
+    "ci95": [
+     -3.482,
+     -3.144
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": -8.4965,
+    "ci95": [
+     -8.709,
+     -8.289
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -3.302,
+    "ci95": [
+     -3.47,
+     -3.132
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.854,
+    "ci95": [
+     -4.028,
+     -3.676
+    ]
+   }
+  },
+  "OracleWhereWhen - OracleWhen-Frequency": {
+   "TTC_diff": {
+    "point": 0.26283326701154,
+    "ci95": [
+     0.2372333975759984,
+     0.28886216392758823
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -3.676,
+    "ci95": [
+     -4.044,
+     -3.318
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": -101.931,
+    "ci95": [
+     -110.943,
+     -92.91935000000001
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -1.108,
+    "ci95": [
+     -1.342,
+     -0.8819500000000008
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "OracleWhereWhen - Frequency-Timeout60": {
+   "TTC_diff": {
+    "point": 0.31058495821727017,
+    "ci95": [
+     0.284484263782776,
+     0.33678332691019347
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -6.712,
+    "ci95": [
+     -7.096,
+     -6.328
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": -105.58,
+    "ci95": [
+     -114.191525,
+     -97.0028625
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -4.128,
+    "ci95": [
+     -4.418,
+     -3.8499500000000006
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.576,
+    "ci95": [
+     -3.742,
+     -3.4039500000000005
+    ]
+   }
+  },
+  "Frequency-Timeout60 - Frequency-Immediate": {
+   "TTC_diff": {
+    "point": 0.10326303223239153,
+    "ci95": [
+     0.09270328012896432,
+     0.11395974506008809
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -4.932,
+    "ci95": [
+     -5.148,
+     -4.714
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 3.648,
+    "ci95": [
+     3.151,
+     4.1390125
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -5.002,
+    "ci95": [
+     -5.22,
+     -4.78
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -6.34,
+    "ci95": [
+     -6.592,
+     -6.086
+    ]
+   }
+  },
+  "Frequency-Timeout30 - Frequency-Immediate": {
+   "TTC_diff": {
+    "point": 0.05292479108635095,
+    "ci95": [
+     0.045834685041021936,
+     0.060245800683352856
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -2.598,
+    "ci95": [
+     -2.75,
+     -2.444
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 1.696,
+    "ci95": [
+     1.4525,
+     1.937
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -2.626,
+    "ci95": [
+     -2.78,
+     -2.47
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.32,
+    "ci95": [
+     -3.496,
+     -3.142
+    ]
+   }
+  },
+  "Frequency-Timeout60 - Frequency-Timeout30": {
+   "TTC_diff": {
+    "point": 0.050338241146040574,
+    "ci95": [
+     0.043478046098468226,
+     0.057395856576139576
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -2.334,
+    "ci95": [
+     -2.478,
+     -2.188
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 1.952,
+    "ci95": [
+     1.6979875,
+     2.203
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -2.376,
+    "ci95": [
+     -2.52405,
+     -2.228
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.02,
+    "ci95": [
+     -3.182,
+     -2.8579500000000007
+    ]
+   }
+  },
+  "Frequency-Timeout120 - Frequency-Timeout60": {
+   "TTC_diff": {
+    "point": -0.6374850775964982,
+    "ci95": [
+     -0.6636185118267095,
+     -0.6114278312361214
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -1.852,
+    "ci95": [
+     -1.98,
+     -1.726
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 4.357,
+    "ci95": [
+     3.833,
+     4.880012499999999
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -2.022,
+    "ci95": [
+     -2.152,
+     -1.894
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -2.158,
+    "ci95": [
+     -2.29,
+     -2.024
+    ]
+   }
+  },
+  "RememberInitial-Timeout30 - RememberInitial-Immediate": {
+   "TTC_diff": {
+    "point": 0.07879029048945485,
+    "ci95": [
+     0.07064450436509183,
+     0.08683553984646923
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -2.978,
+    "ci95": [
+     -3.138,
+     -2.814
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 4.0455,
+    "ci95": [
+     3.941,
+     4.1515
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -3.004,
+    "ci95": [
+     -3.166,
+     -2.842
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.796,
+    "ci95": [
+     -3.98,
+     -3.612
+    ]
+   }
+  },
+  "RememberInitial-Timeout60 - RememberInitial-Timeout30": {
+   "TTC_diff": {
+    "point": 0.07839235972940706,
+    "ci95": [
+     0.07052150661064317,
+     0.08632010789787177
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -2.734,
+    "ci95": [
+     -2.884,
+     -2.582
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 4.4545,
+    "ci95": [
+     4.348,
+     4.5635
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -2.778,
+    "ci95": [
+     -2.932,
+     -2.624
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -3.566,
+    "ci95": [
+     -3.732,
+     -3.396
+    ]
+   }
+  },
+  "RememberInitial-Timeout120 - RememberInitial-Timeout60": {
+   "TTC_diff": {
+    "point": -0.8762435336251493,
+    "ci95": [
+     -0.8877439733062805,
+     -0.864389176966071
+    ]
+   },
+   "access_failures": {
+    "mean_diff": -2.054,
+    "ci95": [
+     -2.184,
+     -1.924
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 9.621,
+    "ci95": [
+     9.405,
+     9.8395
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": -2.218,
+    "ci95": [
+     -2.352,
+     -2.084
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -2.37,
+    "ci95": [
+     -2.506,
+     -2.232
+    ]
+   }
+  },
+  "Frequency-Immediate - RememberInitial-Immediate": {
+   "TTC_diff": {
+    "point": -0.2017508953442101,
+    "ci95": [
+     -0.22237652641925695,
+     -0.18165385203643217
+    ]
+   },
+   "access_failures": {
+    "mean_diff": 2.618,
+    "ci95": [
+     2.284,
+     2.964
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 101.9355,
+    "ci95": [
+     92.925275,
+     110.94693749999999
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": 0.046,
+    "ci95": [
+     -0.26,
+     0.35604999999999926
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -1.3,
+    "ci95": [
+     -1.534,
+     -1.068
+    ]
+   }
+  },
+  "Frequency-Timeout30 - RememberInitial-Timeout30": {
+   "TTC_diff": {
+    "point": -0.227616394747314,
+    "ci95": [
+     -0.25063026566942886,
+     -0.2050970557547945
+    ]
+   },
+   "access_failures": {
+    "mean_diff": 2.998,
+    "ci95": [
+     2.666,
+     3.346
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 99.586,
+    "ci95": [
+     90.7864875,
+     108.41675
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": 0.424,
+    "ci95": [
+     0.156,
+     0.6960499999999992
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -0.824,
+    "ci95": [
+     -0.992,
+     -0.66
+    ]
+   }
+  },
+  "Frequency-Timeout60 - RememberInitial-Timeout60": {
+   "TTC_diff": {
+    "point": -0.25567051333068047,
+    "ci95": [
+     -0.2812252922709382,
+     -0.23036012063920927
+    ]
+   },
+   "access_failures": {
+    "mean_diff": 3.398,
+    "ci95": [
+     3.054,
+     3.7500499999999994
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 97.0835,
+    "ci95": [
+     88.5049375,
+     105.67844999999998
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": 0.826,
+    "ci95": [
+     0.584,
+     1.08
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -0.278,
+    "ci95": [
+     -0.37,
+     -0.188
+    ]
+   }
+  },
+  "Frequency-Timeout120 - RememberInitial-Timeout120": {
+   "TTC_diff": {
+    "point": -0.01691205730202945,
+    "ci95": [
+     -0.020837569201674053,
+     -0.013119233495620674
+    ]
+   },
+   "access_failures": {
+    "mean_diff": 3.6,
+    "ci95": [
+     3.24995,
+     3.9620499999999996
+    ]
+   },
+   "mess_object_hours": {
+    "mean_diff": 91.8195,
+    "ci95": [
+     83.6809875,
+     99.96301249999999
+    ]
+   },
+   "robot_moves": {
+    "mean_diff": 1.022,
+    "ci95": [
+     0.796,
+     1.26
+    ]
+   },
+   "parked_disturbances": {
+    "mean_diff": -0.066,
+    "ci95": [
+     -0.112,
+     -0.022
+    ]
+   }
+  }
+ },
+ "success_rate_definition": "SR = sum_h HIT_h / sum_h |REF_h|  (fixed_reference_ttc/v1)",
+ "where_estimate": {
+  "objects_correct": 1171,
+  "objects_total": 1500,
+  "households_all_correct": 228,
+  "households": 500,
+  "outcomes_by_estimate": {
+   "all 3 correct": {
+    "households": 228,
+    "Frequency-Timeout60": {
+     "SR": 0.9435127978817299,
+     "mess_object_hours": 8.527412280701755,
+     "access_failures": 3.31140350877193,
+     "robot_moves": 14.280701754385966
+    },
+    "OracleWhere-Timeout60": {
+     "SR": 0.9435127978817299,
+     "mess_object_hours": 8.527412280701755,
+     "access_failures": 3.31140350877193,
+     "robot_moves": 14.280701754385966
+    },
+    "OracleWhen-Frequency": {
+     "SR": 0.998676081200353,
+     "mess_object_hours": 0.09429824561403509,
+     "access_failures": 0.0,
+     "robot_moves": 11.00438596491228
+    },
+    "OracleWhereWhen": {
+     "SR": 0.998676081200353,
+     "mess_object_hours": 0.09429824561403509,
+     "access_failures": 0.0,
+     "robot_moves": 11.00438596491228
+    }
+   },
+   "1+ wrong": {
+    "households": 272,
+    "Frequency-Timeout60": {
+     "SR": 0.4786231884057971,
+     "mess_object_hours": 187.16636029411765,
+     "access_failures": 9.5625,
+     "robot_moves": 16.352941176470587
+    },
+    "OracleWhere-Timeout60": {
+     "SR": 0.9442028985507246,
+     "mess_object_hours": 8.704044117647058,
+     "access_failures": 3.3161764705882355,
+     "robot_moves": 14.834558823529411
+    },
+    "OracleWhen-Frequency": {
+     "SR": 0.5202898550724637,
+     "mess_object_hours": 187.52757352941177,
+     "access_failures": 6.757352941176471,
+     "robot_moves": 13.547794117647058
+    },
+    "OracleWhereWhen": {
+     "SR": 0.9989130434782608,
+     "mess_object_hours": 0.15441176470588236,
+     "access_failures": 0.0,
+     "robot_moves": 11.511029411764707
+    }
+   }
+  }
+ }
+}

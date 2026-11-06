@@ -1,0 +1,3 @@
+SUPERSEDED by outputs/p0c3_k2/gallery_e4b2ad6 (commit e4b2ad6).
+Entry 06 here spans six days because the only seed-9 silent release is on day 14;
+its axis labels overprint. Kept for the record; do not present.

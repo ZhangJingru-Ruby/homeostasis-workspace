@@ -1,0 +1,11 @@
+seed,method,theta_EVAL_ONLY,putdown_triggers,robot_actions,hits,misses,censored,truncated,success_rate,mess_object_hours,access_failures,robot_moves,invalid_actions_EVAL_ONLY,robot_displacements_EVAL_ONLY,resumption_failures_EVAL_ONLY,fresh_failures_EVAL_ONLY
+0,NoOp,ON(desk),18,0,0,2,1,0,0.000,31.75,0,0,0,0,0,0
+0,RandomOnPutdown,ON(desk),18,18,1,2,0,0,0.333,107.75,16,18,0,7,8,8
+1,NoOp,ON(bookshelf),13,0,0,4,0,0,0.000,43.25,0,0,0,0,0,0
+1,RandomOnPutdown,ON(bookshelf),13,13,2,2,0,0,0.500,128.25,10,13,0,5,3,7
+2,NoOp,ON(desk),15,0,0,1,0,0,0.000,18.75,0,0,0,0,0,0
+2,RandomOnPutdown,ON(desk),15,15,0,1,0,0,0.000,136.75,15,15,0,8,6,9
+3,NoOp,ON(desk),15,0,0,5,0,0,0.000,97.50,0,0,0,0,0,0
+3,RandomOnPutdown,ON(desk),15,15,3,2,0,0,0.600,65.00,11,15,0,4,6,5
+4,NoOp,ON(bookshelf),15,0,0,5,1,0,0.000,74.75,0,0,0,0,0,0
+4,RandomOnPutdown,ON(bookshelf),15,15,4,2,0,0,0.667,70.50,10,15,0,3,5,5

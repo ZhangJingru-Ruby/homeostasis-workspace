@@ -1,0 +1,160 @@
+2026-10-19 22:25:20 CST|40min 3s
+
+Keywords:
+厕所、Different objects、object placements、other objects、different time、object locations、objects metrics、certain object、object names、Pure Object、release object、object status、string object、mathematical objects、object o.、project object、U objects、hour time difference、many times
+
+Transcript:
+Speaker 1 00:42 
+加油，马上还有半个小时我就能解放了。哎呀，等就是最熬人的。26， join join the meeting，提前 4 分钟，这个 punctuality 还是很重要。
+
+Speaker 1 04:00 
+等待是最难的时候。
+
+
+Speaker 2 06:16 
+Oh, for sure. You would not be joining. Is it 7:30? To meet you. Good to see you. Can you guys hear me? Yeah, I can hear you. Okay. Can you hear us? Yeah, yeah, I can hear you. Good. Hey, Shawn, I'm surprised you're here. Isn't it 7:30 in the morning? Yeah, it's kind of 7:30 in the. Yeah, because I'm.
+
+Speaker 3 06:41 
+I'm in the West Coast today. That's very early. Yeah, when I spent my, try to keep healthy, keep the East Coast style. Otherwise, if I come back to Princeton, then I will wake up like at noon. That's sure.
+
+Speaker 1 07:01 
+Good. And how are you doing, RU? How's the rest of Iras and your travels and everything? Well, it went very smoothly. I feel like I know a lot of people and like Josh and how they're so super nice and the whole experience is just fantastic. That's great. Are you adjusted to the time zone again? It was brutal because there's like a 12 hour time difference. It took me like three or four days just to recover from the jet lag. And you said it was like 30 hours of travel. Yeah, it was a nightmare. That's so much. Cheers. Well, I'm glad you're back. Yeah. So I'm gonna get started. Oh, of course. Yeah, I do. How many flight do you take to go back to your home from Pittsburgh? Like 3 flights I took. First is from Pittsburgh to LA, then from LA to Hong Kong, then from Hong Kong to Chengdu.
+
+Speaker 2 08:09 
+Oh, my God. It's a lot.
+
+Speaker 1 08:19 
+Alright, so I'm gonna get started. I'm gonna share my screen. Okay, can you see it clearly? Yes. Okay. Yes. See, let's started. So this week I focus prime of mostly on the problem formulation. Previously, we discovered that in the question of preference analysis or this homeostasis, when to intervene actually becomes as important as where the U objects usually belong. So with that mindset, I develop a. VLM action sequence generator to generate like different human, like real life like action sequences. And with that in mind, we got a whole bunch of different action sequences and we, and we found out that these unseen activities can be really semantic and possibly no physical effect. So it will be really difficult and messy if we want to determine whether what kind of activity state is actually in. That's when I think since the physical world are actually more stable, why not to skip the whole activity state and link the physical world state to robot intervention?
+
+Speaker 1 09:48 
+From an object centric point of view, which means that instead of asking the question like what is he doing, is the activity complete, we actually ask, is this object still occupied by the current activity? So right now we ignore the all the activity messiness. We focus only on the objects. Then from the preference model, we can learn where should we tidy up this project object to. And from activity awareness model, we can see like when we should tidy up. That is like kind of a recap.
+
+Speaker 1 10:25 
+So without in mind, I formed my first problem formulation. It was actually more difficult than I imagined because I don't wanna to be. Very specific or very complicated, but I don't wanna leave any ambiguities. But I guess we can like irritated interact with integration through integration and we can like make it better and better. So starting from the problem setting. We can build a whole household. The household is actually like a background or the problem itself, then we can we denote it as H and drawn from like a distribution. The H includes the object's names and its category and a set of fixture, the placements like desk or cupboard. And within these fixture placements, they're a set of legal place, legal resting placement for an object o. But that is not the preferred place. Just legal resting places. Then there are room types like kitchen or living room or hotel room, things like that. And the places where a person or the resident can be within, which is a significant indicator for the robot to tell like whether or not. This object, it's still occupied. Then there is the preference. Right now, I defined the preference as the placement where the household wants, oh, to rest instead of the placements, the objects are mostly seen because I think in most of the cases, these two are completely different concept. Then there are activity sequences throughout the whole, like the whole period, and an optional indicator of tolerant or sensitive. I put it in optional because I don't want this pre, I don't want this problem to be overcomplicated, but.
+
+Speaker 2 12:26 
+I guess, is it's a good option to indicate whether or not this whole household is tolerant to the robot activity. Oh, thank you. Can I ask questions? Okay. So I wanna understand all of the different kinds of mathematical objects we have here. So. So object names and categories. So that's just like, so object names is a string or something. Category is, what is the category? Like an object name is book and oh no, the object name is like book 0,1, book 0,2 and category is book.
+
+Speaker 1 13:09 
+Or cup or kettle or things like that. Okay, I leave out a few details here. That's fine. Yeah, I want to make sure I, are you gonna follow, are you gonna give more details later and I should wait? Or can I ask questions now? Oh, you can ask questions now because the details are in the documents.
+
+Speaker 2 13:29 
+Okay, I got it. So, l set of fixture placements that is so it's a set of fixture placement. So should I think about this as.
+
+Speaker 1 13:47 
+Like what? What kind of object is this mathematically? Well, I guess it's a string object because like it's on desk or inside cupboard is predefined. Okay, but then also somewhere we have an association between those. Strings and the geometry of, yeah, placements and the objects. Yeah, I think it's predefined. So there wouldn't would there wouldn't be like some geometry relations like a cup goal is near the desk or things like that. We don't have those. We don't have those. We, we don't need them. Yeah, I think at least right now we don't need them because like we assume that's the robot can just put the place, put the object in the right places. I see. Okay, that's good. Okay, got it. So later on, we're gonna talk about the robot having some kind of.
+
+Speaker 2 14:51 
+Skills or some ability to make these placements true. Yeah, we don't need to say like what the definition of the placements is. We just need to say the robot has ability, like some ability to make these placements true. Yeah, yeah, I think that is the. Okay, okay, good. Alright, that sounds good.
+
+Speaker 2 15:11 
+Legal resting placements. That is like a subset of the placements. Yeah, that makes sense. Room type. So do we really need room type and the places where a person can, well, okay, let's start with room type. So why do we need room type?
+
+Speaker 1 15:32 
+Because I think a room type is more convenient for us to category to categorize this distribution. It's like more convenient for our problem builders. But this room type is completely invisible to the robot themselves. I guess it's just more convenient for us and.
+
+Speaker 2 15:54 
+It will be more convenient if we want to decide later we want to add like this sensitivity index. Okay, okay, fair enough. Okay. And room type is just some set of strings too, right? And then the places where a person can be within. So what is what kind of thing is that?
+
+Speaker 1 16:15 
+Set of rooms? Not rooms, just the identical. No, in separated area inside the room, like on the couch, in the bed or near the table, things like that. Because I think it is really important for the robots to know that where the resident is to infer like whether or not this. Object is still occupied by certain activity. I see. And is that another, is that similar to the set of fixture placements where it's like relations or like. No, it's I, I think it's similar with the set of fixture placements, still no geometry relations.
+
+Speaker 2 16:56 
+Okay, got it. So everything so far is like completely symbolic, right? Yeah, there's no numbers. Okay. And then reference placement. Yeah, that makes sense. That's a right. That's where it should rest. That makes sense. Okay. And activities.
+
+Speaker 1 17:17 
+And we're gonna define what an activity is. Yeah, an activity. I'm gonna define it a bit later. But right now it's like a, like, like a list or I'm gonna define it later because it have several properties like names times the status or things like that.
+
+Speaker 3 17:37 
+Okay, okay, cool. Okay, good. That's good. Thank you. Okay, so the activity is the only part that you will have time. Excuse me. And then all the other, like, I mean, the B activity is the only place that you will have continuous verbal, which is the time. Yeah, for the rest of the verbal is all discrete. Okay. Yeah.
+
+Speaker 1 17:59 
+And right now, we don't treat time as a continuous to continuous because yeah, we like separated in 15 minutes time stamps. Okay. Okay. So the whole problem setting is like this. A robot live in the home with one resident for a few days. And there is a preference, a hidden set of acceptable resting places for a set of objects. And the robots do not, are not told about these places. The residents can take the objects out and use them. Sometimes they leave it. Sometimes they will come back to it. And every 15 minutes, the robots either wait or move one object to maintain the place.
+
+Speaker 1 18:44 
+And here's the states includes household clock and calendar context, where every object is, wherever the residence is, and the resident internal state. Let's see them one by one. First of all, the household is like just like the previous. And the object locations here, we have two types of locations. One is when the object is actually like on a cupboard or in a shelf. And the other is like, it is actually right now held or occupied by the users. So there would be three times the three types of object status. One is held, which is observable. Oh, that is, means the, it is in the resident's hands right now. And it, when, and there is parked, meaning it's resting on, in, in the re, in the household, but it's still occupied by certain activities. It is hidden, then it's released, which means it's not occupied by any activities and it is time for the robots to. Put this release object back to where they belongs.
+
+Speaker 1 19:55 
+And then there's time and context. That is the date, weekday, and minutes. And the context here, context, we only have two types. That is weekends and weekdays, and the resident location, PT as in the household. Then there is the residence in internal states, including an unfinished activities and the residence location memories. The unfinished activities includes a set of activity and each activity has an activity name, a activity start time, and I is status to tell whether it's engage, currently engaged, or currently passed. And a set of objects is still, that is still occupied by these activities.
+
+Speaker 1 20:43 
+And this one. And the resident location memory is actually quite special because it tells where the resident expect to find the objects. Oh, when it returns or when they initiate a new activities. Is it is usually when the, it is usually the last place the residents leave the objects because for example, if I drink water and I leave the cup on the table, after a while, if I wanna drink again, I would obviously to reach the cup on the table again. And this is actually an important indicator to see whether or not the robot is.
+
+Speaker 3 21:24 
+Is being over intervene for your location memory. Do you imagine you have a constant chunk of the memory or you have a variable size of the memory because in different scenarios, memory can keep just a last frame like the example you mentioned, but it also can be a variable number of frame. Like science, for example, if you want to cook a meal.
+
+Speaker 1 21:46 
+You only remember a bunch of ingredient where it come from. So it needs to be a variable instead of a constant. Oh, right. Yeah, I haven't thought about that. We, I just thought about like cups, but if yeah, but before cooking, like there is a ton of objects. Oh, right. Yeah, yeah. That is the problem. Yeah. Okay, I'm gonna. Yeah, but can be a good point to think further. Yeah, yeah, I will definitely think further about it. Yes. Okay, then there is robot action. As for the robot action is actually quite simple. At each certain time step, it can decide whether to wait or to move a certain object to a certain locations. Is actually just wait or move. And there then comes the observations at each steps, the robots receive an observation, including the object placements. By this moment, we just assume that the object placements are. Like the Oracle one or like we just know we right now we don't consider like what are the noises or things like that and which zones are the resident currently in and the clock and calendar context. Then the time steps, last time steps, placement change event. And some feedbacks right now, each at each time step, these observations will be accumulated into a whole history for the model or for the robots to interfere, to infer with.
+
+Speaker 1 23:33 
+As for the deployment, I got two phases. One is the observation phase, where the robot is forced to wait and to observe the residents'behavior to like conclude a pattern of behavior. Then it comes to the intervention phases where the robot gets to pick what kind of action it takes. And there is a very important notion, accesses, to tell whether or not this robot does well, does something well. It means that when the residents reaches for an object, it will usually reaches for an object either when a new activity starts or when it returns to a paused activities. When a, like when a new activity starts, it will c, it will form a fresh access where the residents reaches the desired object at why either in their remembered location or in the object's preferred placement. Then if it's the reassumption access, it will just search for the object. In the remembered location. So if they, if the residents come back or if the residents want to start a new activity, if they fail to find the objects they desired, it would be a access failure. An access failure. That's interesting. So is it is one of the problems that you're interested in solving?
+
+Speaker 2 25:02 
+Figuring out when some, when the resident is going to start some new activity and making sure that objects are put back where they belong before that start. So like, would you hope that the robot prefers to put things back in their place that are more likely to be used soon.
+
+Speaker 1 25:23 
+And, and you know, if some other objects is not gonna be used anytime soon, it doesn't need to be put back anytime soon. Is that part of what you're thinking about? Wow, that is very. I didn't think about that, like the priority of the objects, but I think it's definitely part of concept because I think if it's, if the robot or if the model learns to put priority between. Different objects, it would definitely increase or increase their metrics. Yeah, I think it would be very important. Cool. Yeah, this is a sign of a good problem setting. Is that these kinds of things are coming from this. So that's good. That's nice.
+
+Speaker 1 26:04 
+Okay, then there are like five different failure modes. First one is neglect when the robots left a released object out of its preferred places. And then there is the other end, the destruction. If like it moved a parked object and the resident came back for it, but it doesn't. Find it. That is the failed access, the failure mode 1 and failure mode 2 is actually focusing on the when failure, while the Failure Mode 3 misplacement is focusing on where failure. If the robots move an object to a place outside its preference area, it would be a misplacement.
+
+Speaker 1 26:49 
+Then there are some like minor failure modes like over intervention, like the object got moved back and forth, or like an invalid action. With that, we go to the metrics and objective. So our objectives here is to achieve high timely tidying success while minimizing accumulated masses and residents access failures and maybe minimize intervention efforts.
+
+Speaker 1 27:20 
+So the first one, the first metric is the success rate. That is within G hours, within the tidy window. How many times or how many portion of times can the robots return the object to the preferred placements and within the timetable.
+
+Speaker 1 27:39 
+The second one is the accumulated messes. That is the total time that's the replaced objects remained outside their preferred placements. That would introduce messes in the household and the access failures, that is the direct, like the direct user feeling like the number of unsuccessful object access, that is a very important matrix, ma metrics. And the robot's movements, like the total number of the valid move action executed by the robots.
+
+Speaker 1 28:16 
+And without metrics, I got, if I got a few baseline in mind, the first one is no options. No. Yeah, I think it's no options. Like it does nothing at all. It just observe does nothing at all.
+
+Speaker 1 28:31 
+Then is the frequency and immediate. So it treated the most frequent resting places as the preferred placement and it moves the object as soon as it's not held by the owner. And there's frequency plus timeout. It means that it waits for it wait for a certain time to remove the object. And then there are the Oracle one with complete preferences and the object statement visible for them.
+
+Speaker 1 29:02 
+So then this is the, I think this is the big part, the Assumption that actually make this problem solvable. And these are the requirements on the household distributions. Meaning that we have to keep them in mind when we build the household distribution. The most important two are the preferences and the releases has to leave enough pre evidence that it to observe. So if there's no evidence for the robots to observe. This problem will be unsolvable. So I think it is very important for us to build the household, to let it leave enough evidence, at the same time to not make the answer very obvious. I think that is very important. Then there are some like personal matters or some are like a preference shift matters.
+
+Speaker 2 29:59 
+But I still think the first two are the most important part. So can can we s can we state those if those are important? Can we s can we try to say them a little bit more formally? So like what would be the more math y way of saying those assumptions? Oh, I haven't got the math y way, but I guess.
+
+Speaker 1 30:21 
+The preference and releases must follow some statistic pattern and they would follow some pattern like in different context or different time based or even some frequency. But I haven't got any math yet. Yeah, I would definitely think more about that. And I actually got up with a motivating example to further demonstrate why this prob question problem is actually a bit hard.
+
+Speaker 1 31:01 
+So still the really classic example we got in one hour, tidy window, and at 9:00, the resident put book on the desk and walks out of room in E. In one evening, he would get back at the desk and reach for the book. And in the other evening, he would simply goes to bed. So what happens here is on the Tuesday, the book is parked until 11:00 when the resident wants to read again. However, on Saturday, maybe the resident decide to go to bed earlier, the book is actually released the moment he leaves the room at 9:00. And that leaves a tidy opportunity. For the robots to put the book back on the shelf by 10:00. And as we can see here, with many methods come many policies. All of them have. Has at least one failure in one evening. For example, if it decides to tidy right away, an evening, it gets an access fails. If it never tidies the, there is a miss in the evening b and causing messes and even if we, if it moves 40 minutes or move like a few hours.
+
+Speaker 1 32:20 
+There will still be failures even if the robots chose the right moment to put away the book. If you put it under the bed, it will still be a failure. So only if the user, only if the robots use the history, like weekday evenings, the resident return to. Reading and in others they don't and they do, they have the like the correct answer in both evenings. So I think that is a demonstration of why is this problem actually a bit hard to solve.
+
+Speaker 1 32:55 
+And then I followed your blog about what now, your what now blog. With. So I put this whole problem formulation through the first two steps. The first step is to increase implements the first concrete problem. I got a really simple toy environments like a just a grid and I defined three legal placements, the desk, the bookshelf and under the bed. Apparently, or obviously the under the bed is the wrong answer and the bookshelf is the right answer. And I went the deployments of 40 days and the 30 minutes time window.
+
+Speaker 1 33:38 
+Then I try, oh, oh, right. And I implemented the examples earlier. With a few, with different probabilities of them of passing and different pass durations, then I find I think are the two stupidest possible methods. One is no option, just wait. And the other one is random put down. That is it.
+
+Speaker 1 34:06 
+Whenever the resident put down something, it randomly moves the object to another legal placement. And I ran these to over like 100 episode and the results came back. So for the no option, no up baseline, this success rate is obviously zero. But as we can see, the resident itself, the resident himself introduced like a like 30 hour object masses. However, in the random, we can see it actually reach the 50% success rate. But in, but it introduced a huge amount of masses. And a significant number of access failures, and this is provided when we have only three legal placements.
+
+Speaker 1 35:01 
+If we have more legal placements, we have reason to believe that the success rates of the random and the met other metrics would fall even more. So I think with those two basement, we can see that the success rate alone is insufficient. And the four metrics can actually capture different consequences of the intervention. And maybe this problem right now is hard enough, just hard enough, but not unsolvable. Oh, so for the next step, I am thinking about maybe implements the Pure Object and Privilege Oracle, but I do want to like quickly integrates this whole problem for problem formulation into a Kinder pipeline.
+
+Speaker 1 35:56 
+Awesome. That's great. What are your thoughts about how step 2.5 is going to go? I think it would be like I feed the agents a the accumulated history and let it to decide like the pattern behavior in it and. I would assume it would perform very well. And what, what will, if it does, what are your thoughts about what we should do? I think we should, oh, like augment the problem a little bit. And I think we need to figure out why this agent is doing very well or.
+
+Speaker 1 36:40 
+Since we have four metrics, right, we need to like identify which one or two of the metrics it does really well and which one or two of the objects metrics it does not so good. So that we can know like what are its strengths and what are its drawback and we can conquer them or.
+
+Speaker 2 37:01 
+Oh, that sounds reasonable. Great. Okay. These seem like the next steps. I mean, I think that the this problem formulation itself is very interesting and it's a nice contribution. So I could even imagine, you know, writing a paper just about the problem and presenting it as an important problem and. I'm presenting results for agents and seeing how well they do. Hopefully we can come up with like an interesting approach to that does something better than agents in some way. But even the problem and the baselines are pretty good already. Yeah, that's great.
+
+Speaker 1 37:43 
+Oh, I was gonna say, oh, logistics. I know we're over time. So are you, did you get your visa? Are you gonna come November or is that still being determined? No, that's still being determined. This is so frustrating. And I think maybe there is a need to move my start date to even December. Okay. Have you heard anything or you're just still waiting to hear? Yeah, I'm still waiting. I send emails to the embassy every week, but they all got the same response. It's just so frustrating. Okay. Yeah, I'm sorry. Okay, well, that's alright. You're doing fantastic work. In the meantime, I just hope you can come for your benefit.
+
+Speaker 2 38:26 
+And what else? Maybe that's all for now. Okay, great. Thank you for preparing all these. Like the Pro, the professional machine is very nice. Oh, yes, thank you. Oh, yeah. My other thing I was gonna say is. So yeah, I think this is already a great problem formulation if we're going to keep iterating on it, what I would suggest is trying to simplify it as much as possible. I think like. You said at the beginning it's tricky to figure out how to keep it simple but have enough that all the information is there. I think it's already pretty good, but maybe there are some simplifications that we can make to just make it a little bit easier to understand or figure out.
+
+Speaker 2 39:16 
+Like, for example, is there anything that is in the problem formulation that could be. Derived from other parts of the problem formulation, or parts of the problem formulation that are more implementation details that we don't need to mention in the problem formulation. So putting a little bit of pressure on parts and seeing if we can take them out, I think would be good mostly. So it helps people understand what's going on easily, but also just to make it seem a little bit more general and simple. Yeah, I couldn't agree more. Cool. Awesome. Alright, great work. Yeah, we will see you on zoom next Monday. Yeah. Okay, see you. Bye. Take care. Bye.
+

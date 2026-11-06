@@ -1,0 +1,257 @@
+{
+  "schema": "homeostasis.activity_demo.trajectory/v1",
+  "seed": 1,
+  "entities": [
+    {
+      "id": "shelf_01",
+      "semantic_type": "bookshelf",
+      "kind": "fixture"
+    },
+    {
+      "id": "table_01",
+      "semantic_type": "table",
+      "kind": "fixture"
+    },
+    {
+      "id": "counter_01",
+      "semantic_type": "counter",
+      "kind": "fixture"
+    },
+    {
+      "id": "book_01",
+      "semantic_type": "book",
+      "kind": "movable_object"
+    },
+    {
+      "id": "mug_01",
+      "semantic_type": "mug",
+      "kind": "movable_object"
+    }
+  ],
+  "activity_calls": [
+    {
+      "index": 0,
+      "template": "read_book",
+      "bindings": {
+        "book": "book_01",
+        "source": "shelf_01",
+        "reading_surface": "table_01"
+      }
+    },
+    {
+      "index": 1,
+      "template": "coffee_break",
+      "bindings": {
+        "mug": "mug_01",
+        "storage": "counter_01",
+        "seat": "table_01"
+      }
+    },
+    {
+      "index": 2,
+      "template": "clear_table",
+      "bindings": {
+        "book": "book_01",
+        "mug": "mug_01",
+        "table": "table_01",
+        "bookshelf": "shelf_01",
+        "counter": "counter_01"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "index": 0,
+      "template": "read_book",
+      "bindings": {
+        "book": "book_01",
+        "source": "shelf_01",
+        "reading_surface": "table_01"
+      },
+      "outcome": {
+        "name": "LEAVE",
+        "probability": 0.7
+      },
+      "outcome_space": [
+        {
+          "name": "LEAVE",
+          "probability": 0.7
+        },
+        {
+          "name": "RETURN",
+          "probability": 0.3
+        }
+      ],
+      "events": [
+        {
+          "index": 0,
+          "entity_id": "book_01",
+          "destination": "book_01 ON table_01",
+          "state_after": {
+            "index": 1,
+            "placements": [
+              "book_01 ON table_01",
+              "mug_01 ON counter_01"
+            ]
+          }
+        }
+      ],
+      "state_after": {
+        "index": 1,
+        "placements": [
+          "book_01 ON table_01",
+          "mug_01 ON counter_01"
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "template": "coffee_break",
+      "bindings": {
+        "mug": "mug_01",
+        "storage": "counter_01",
+        "seat": "table_01"
+      },
+      "outcome": {
+        "name": "LEAVE",
+        "probability": 0.4
+      },
+      "outcome_space": [
+        {
+          "name": "RETURN",
+          "probability": 0.6
+        },
+        {
+          "name": "LEAVE",
+          "probability": 0.4
+        }
+      ],
+      "events": [
+        {
+          "index": 1,
+          "entity_id": "mug_01",
+          "destination": "mug_01 ON table_01",
+          "state_after": {
+            "index": 2,
+            "placements": [
+              "book_01 ON table_01",
+              "mug_01 ON table_01"
+            ]
+          }
+        }
+      ],
+      "state_after": {
+        "index": 2,
+        "placements": [
+          "book_01 ON table_01",
+          "mug_01 ON table_01"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "template": "clear_table",
+      "bindings": {
+        "book": "book_01",
+        "mug": "mug_01",
+        "table": "table_01",
+        "bookshelf": "shelf_01",
+        "counter": "counter_01"
+      },
+      "outcome": {
+        "name": "DONE",
+        "probability": 1.0
+      },
+      "outcome_space": [
+        {
+          "name": "DONE",
+          "probability": 1.0
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "entity_id": "mug_01",
+          "destination": "mug_01 ON counter_01",
+          "state_after": {
+            "index": 3,
+            "placements": [
+              "book_01 ON table_01",
+              "mug_01 ON counter_01"
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "entity_id": "book_01",
+          "destination": "book_01 ON shelf_01",
+          "state_after": {
+            "index": 4,
+            "placements": [
+              "book_01 ON shelf_01",
+              "mug_01 ON counter_01"
+            ]
+          }
+        }
+      ],
+      "state_after": {
+        "index": 4,
+        "placements": [
+          "book_01 ON shelf_01",
+          "mug_01 ON counter_01"
+        ]
+      }
+    }
+  ],
+  "initial_state": {
+    "index": 0,
+    "placements": [
+      "book_01 ON shelf_01",
+      "mug_01 ON counter_01"
+    ]
+  },
+  "states": [
+    {
+      "index": 0,
+      "placements": [
+        "book_01 ON shelf_01",
+        "mug_01 ON counter_01"
+      ]
+    },
+    {
+      "index": 1,
+      "placements": [
+        "book_01 ON table_01",
+        "mug_01 ON counter_01"
+      ]
+    },
+    {
+      "index": 2,
+      "placements": [
+        "book_01 ON table_01",
+        "mug_01 ON table_01"
+      ]
+    },
+    {
+      "index": 3,
+      "placements": [
+        "book_01 ON table_01",
+        "mug_01 ON counter_01"
+      ]
+    },
+    {
+      "index": 4,
+      "placements": [
+        "book_01 ON shelf_01",
+        "mug_01 ON counter_01"
+      ]
+    }
+  ],
+  "final_state": {
+    "index": 4,
+    "placements": [
+      "book_01 ON shelf_01",
+      "mug_01 ON counter_01"
+    ]
+  }
+}

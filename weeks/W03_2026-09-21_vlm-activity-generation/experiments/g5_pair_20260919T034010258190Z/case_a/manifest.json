@@ -1,0 +1,33 @@
+{
+  "accepted_attempt_index": 0,
+  "homeostasis_git_commit": "820fc21ab3f6da0d2589f7ee47e3acb28b808384",
+  "hyperparameters": {
+    "temperature": 0.0
+  },
+  "image_hash": "83417eadf1b76c7fdd209501bdd765e7f305899d38455d1950cc001d82e9b8dd",
+  "live": true,
+  "model": "gpt-5.6-luna:responses",
+  "model_id": "gpt-5.6-luna:responses",
+  "model_provider_class": "prpl_llm_utils.models.OpenAIResponsesModel",
+  "number_of_attempts": 1,
+  "pair_role": "case_a",
+  "prompt_hash": "bc7dba5407e4935365fff0846ef6f35569ab9b956a45b54690673185ea697c46",
+  "provider": "openai",
+  "prpl_package_version": "0.1.0",
+  "response_metadata": {
+    "input_tokens": 1743,
+    "input_tokens_details": {
+      "cache_write_tokens": 1740,
+      "cached_tokens": 0
+    },
+    "output_tokens": 358,
+    "output_tokens_details": {
+      "reasoning_tokens": 150
+    },
+    "response_index": 0,
+    "total_tokens": 2101
+  },
+  "schema_version": "activity_episode.v1",
+  "seed": 42,
+  "shared_base_seed": 42
+}

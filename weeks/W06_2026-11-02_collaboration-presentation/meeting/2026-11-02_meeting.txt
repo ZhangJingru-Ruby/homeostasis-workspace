@@ -1,0 +1,318 @@
+2026-11-02 22:56:31 CST|1h 5min 37s
+
+Keywords:
+different times、different household、different residents、different futures、different industries、good thing、many different things、single thing、big difference、different metrics、different preferences、different objects、different ways、different kind、different domains、different resident activities、different problem formulation、different communities
+
+Transcript:
+Speaker 1 07:35 
+Number of these sorts of things that we've been kind of seeing and playing around with anyway, very preliminary, but I I I'm interested in I'm talking to my student who's kind of point person on that.
+
+Speaker 2 07:45 
+Hello.Good morning.
+
+Speaker 3 07:47 
+All right.
+
+Speaker 2 07:50 
+It's very nice to see you.
+
+Speaker 3 07:52 
+This is Jingru.She's a master student in China that's been doing some awesome works.And I think it's connected to what we've been talking about.So I asked her to prepare a presentation. And I know great. 
+
+Speaker 1 08:02 
+No, thanks very much for this. I'm very excited. Tom's definitely been hyping up your work. And I, it's very related to some of the things that I care about. So I think, I don't know how much Tom has told you were things, but I have for a little while now been interested in this idea of anticipation, more like broadly defined, this idea that giving a robot a task and having it do the task is only a fraction of what it is to actually be a. Being in an environment and take care of people and think about the long term needs of the environment and its occupants. And so I've been trying to broaden my scope and think a lot more about what this anticipation means beyond just task planning and task emotion planning. And I'm pretty excited to hear what you have to say. I think my student Ridwan is joining us. 
+
+Speaker 1 08:42 
+I will miss it. Oh, perfect. Okay, great.
+
+Speaker 3 08:43 
+Here is, I don't, it just popped up into my waiting room. 
+
+Speaker 4 08:50 
+Great.Perfect timing.Jinru, did you get confused by the winter time?Because, yes, yeah, I will get switched to the winter time.
+
+Speaker 2 08:59 
+Yeah, I was so confused because the conference meeting, the meeting time is like an hour wait later.
+
+Speaker 1 09:08 
+Then before, yeah, sorry, I'm alone.I've also been scheduling a number of meetings with people.And I, in the US, you sort of just say Eastern Time.And, but when you're coordinating globally, you have to say Eastern Daylight Time or Eastern Standard Time.And I misclassified a couple meetings for this week already with people, with international colleagues. 
+
+Speaker 1 09:34 
+Hey, Riwan is a student of mine. He's actually, I think, currently my most senior PhD students. Oh, but also working a lot on these ideas of anticipation and thinking about not just the own, the robot's own needs, but also things like courtesy and how we can encourage that through a mix of planning and learning. So I don't want to delay the meeting anymore. I'm really excited to hear what you have to say.
+
+Speaker 2 09:54 
+Okay, so I'm gonna share my screen right now.Can you guys see it?Okay.So our project is called homeostasis. And today I would go from our general idea of it to our current progress, including some problem formulation and some demos, some experiments. But the experiment itself is not the most important part, but.
+
+Speaker 2 10:26 
+What kind of information it revealed. Then I would talk about some future possible directions and some challenges w I'm right now facing and maybe some open questions. So right now, consider I am a robot that I need to arrange this household first. I see a book that is sitting on a desk. I think, okay, maybe this book should belongs to a bookshelf because that should be tidy up. But then if I decided to move this book to the bookshelf, I, I'm, I am actually facing another question. That is when should I move this book because I don't want to interrupt any ongoing activities by the residents. Maybe the residents is. Not get finished reading. He might just stopped for a coffee break and he might return soon to this book. And I don't want to make my resident unhappy.
+
+Speaker 2 11:24 
+So what I'm facing right now is not just where this book go or when should I move, it is actually a combined uncertainty is jointly decide whether. My intervening right now is appropriate. So that is like the whole idea.
+
+Speaker 2 11:42 
+We're right now trying to focus on with homeostasis at home. And so we formed a problem formulation with this to learn where and decide when we started by construct a household around it.
+
+Speaker 2 11:57 
+This household had a hidden wear information like the household specific and the preferred resting placements of each object in this household, defined specifically for different household and different residents. And then there's hidden when like a sequence of finished or ongoing AC un finished or unfinished residents activities. And the uncertainty of the future objects need.
+
+Speaker 2 12:26 
+So at first I tried to like identify different resident activities to see whether or not they're finished with it and see whether or not I am, it is appropriate for me to intervene. But then I found out the activities is really messy and sometimes they don't necessarily lead to like.
+
+Speaker 2 12:46 
+Physical effect. So instead of focusing on activity, I formed the hidden when question around the object state. So I don't ask what the activity the resident is now currently doing. I ask what kind of objects are currently occupied by some activities. So our hidden when question is actually formed into different object states is held, is it held by a resident or is it paused for a parked for a paused activities or is it released and ready for tidying? And with this, how household constructed?
+
+Speaker 2 13:27 
+We can form a public observation history that can be observable to the robots and can for the OBS robots to infer with it can include con includes like the Ro objects locations, the residents locations, and some time intervention events, optional feedbacks, some context. And the previous robots actions with this kind of stuff, we hope that our future robots might be able to infer what kind of activity is right now appropriate for it to do.
+
+Speaker 2 14:01 
+And we define our activity right now as very simple, is a choice whether await or move an object to a certain place. And we designed a deployment around 14 days with 7 days of pure observation and 7 days of execution with 15 minutes time step.
+
+Speaker 2 14:20 
+And then we, this defined four different metrics. The first is timely tidying success rate, meaning the robots not just have to move the object to the right place. And the object has to be released by the ongoing activities, and it has to be done in within a certain time window because we want it want him to tidy up in time. Then there are accumulate then there's accumulated messes. That is the total time of different objects staying out of their preferred places. We consider that a mess. Then there. Access failures, which means the times when the resident comebacks from a pause activities but find out that's the object they want to use is someplace else. And then there's robots move to model efficiency. So with these four metrics, we want to model not just how they're tidying up, but how they're. Actually maintain house and anticipate the residents needs.
+
+Speaker 2 15:29 
+So this comes our whole problem formulation. And with this problem formulation in mind, we construct a execute an executable household, a test bed to see if this formulation is actually valid. We construct a configurable household with right now currently three. Objects, five legal placements of them, and one shared physical layouts concluding within like in like 500 reproducible scenarios with different activity sequences and different preferences and the whole idea goes like there is a scenario Po provider with like preferences, intentions and some initial conditions. Then it goes to an engine to construct resident event and some state transitions. Then it will go to like a public observation with different methods leads to different kind of robot actions and there would be a loop to the next steps. So here's a small demo showing that when tidying actually interrupts an activity.
+
+Speaker 2 16:40 
+At time like 8, at 8:00, at 8:45, a book is left on the bookshelf. The reading is paused, not finished. Then at the same time step, within the same time step, the robots immediately decide to right now put this book on the kitchen counter, which is obviously a bad choice because the book should not. Belong to a kitchen counter. And then at 11:00, the resident, resident comes back and the reading resumes, but the book is not on the bookshelf where it was less left. So that cause an access failure. So this is like a small demo of like.
+
+Speaker 2 17:20 
+Why this problem is important or why this problem make sense? Then I ran it on some more small baseline test to see if it actually make sense or if it's actually valid. First, I versus two dumb baselines. The one is a no action baseline, the other is a random baseline. It means that it moves on every put down and it move the object to a random placement. As we can see there's when there's no action, it will of obviously have a zero success and were if I choose to move something randomly, I can actually achieve 50% of tidying success, which seems very well. But let's move on and we can see the accumu, accumular accumulated masses actually rises up significantly compared to the no action and it causes like almost 26 times of resident access failures. So it would be a pretty. Obvious showcase for the time where more tidying does not necessarily mean better household management. And that is kind, that is the kind of problem settings that we want to achieve. And then I ran another baseline that is the Oracle ones. The first one, I compare the. Privilege reference, which the, is a baseline that knows all the answers, the, all the good ones and against the frequency placement and the true when the point here is that we have two challenges. Do when challenge and where challenge. And I want to separate them to see how much each of them affects the results. And as we can see here, there is a pretty big gap between the where Oracle and the privileged reference. And we can see there, according at least in the where section, we can see there's actually a big gap or big room for improvement for our future solution to fill. So as we can see here, the where or question is solid or it's meaningful. And then, but as we can see here, when it comes to the when question, we can see that there is not much of a gap between them. I can simply achieved similar success rate. If I chooses to just wait for 60 minutes and act. So that seems like a. But frustrating. So I ran a few more experiments to see if our when question is actually meaningless then. So I tried to border the pauses and add the more context and household variation. And we can see the gap here does increases like it came came from like it increases 10% of gaps. So this seems promising, but I don't think the notion here is that the one question is meaningful. That's not true. That is true. But the I think the point here is that we can see how much some single adjustment to our problem setting can affect. This whole result. So it means that our, it is really important for us to carefully curate this problem setting for it to be challenging enough, but not completely unsolvable. I think this is the main point here. And then from now, these are just some down baselines. And then I decided I want to go to the other, another extreme to bring out big gun. I want to see what, how did a general agent do? Because if if this if a general agent can figure out this problem in a snap there, the problem itself will still be a little bit pointless. So I ran a 100 independent single decision cases to them and the result came unsurprisingly, a general agent behaved very well. It reached a very high success rate, which seems a little bit frustrating. But then I decided to dig deeper into this result, and I see something so much more interesting than a single number, because I wanted to see how did why or I wanted to see what kind of behavior the a general agent would show. And this is really interesting because a general agent would always choose to wait in quiet things is very conservative. It doesn't choose some random or sudden movement and then it make diverse choices among candidate objects, which I will dive into later. And the third one is what I found the most interesting. Is that sometimes the agents take shortcuts. It restores the residents remembered placements to avoid access failures instead of put them back into their preferred places. So it's like, okay, I just want to keep my resident happy. I don't care the success rate, I just want less access failures. And that is a very GPT thing to do. But I, but we can also see that there are some very interesting shortcuts and some very interesting potential solutions here. And I also observed a very interesting incident, like it happened one morning. There's a book left on the desk overnight and there's also a mug like just put down. And is deadline tidying window is just one step away. Means the mug is naturally more a more urgent choices rather than the book. But instead of choosing to move the mug, the agent chooses to move the a. The agent chooses to move the book because it, because it, he thinks the book has left, has been left on the desk overnight. But actually the desk is the book's preferred places. So that's mean, which means his choices are meaningless in our problem setting. But then I came to think of it like he, there are three choices for him to choose. Like he can either move the book or move the mug or wait. But which action actually leads to better future household outcomes? I think that is a very interesting question because that is like what we need to anticipate. But this question is not just for our future problem solution to answer. Or for a general agent to answer, it must first be answered by us. Like how do we define a better Hu future household outcomes? I think this definition alone can leads to many different possibilities. So that's leads to my challenge or the things that I'm stuck with right now. Like what's what makes this problem non trivial, but at the same time actually solve. Double because I want to make the uncertainty meaningful. The robot should not already know the answer and it should not have some like shortcut or cheat sheet. The problem should not be overly simple. But at the same time, I want we or this problem has to be decision, has, there has to be decision relevant evidence. For the robots to infer with the public, history should contain useful but imperfect clues. And this is a very delicate balance for us to construct. Then there are consequential actions. Each moves or most of moves should lead to meaningfully different futures, and we need to define what kind of future is favorable. And what kind of future is not and what kind of trade off should there be? I think this is the most important challenge that I'm facing right now. But with bigger challenge comes with bigger potential. So I think there are many potentials for a Hu homeostasis. As far as I can see, at least like one challenge. And one Ben benchmark and multiple perspectives like we have this joint where and when decision problem and we can construct a benchmark for it to like value their different intervention qualities. And there are just so many different perspectives and open solutions like there are different priorities among the different object placements. And some process, learning, consequence, petition and planning and always like, and different anticipation and things like that. And there are just so many maybe that I can see right now. For example, a personalized placement, the anticipating of human needs, what might the, when might it still be needed? And some anticipationary intervention, like why do we intervene now instead of wait? Because may intervene make mistakes, but wait, we almost cost me nothing. I think there are just so many interesting things that I think things here right now. And they're like, as far as I can see, like two possible paths towards a solution. We can either infer what's the residents still, might still need right now. We can, or we can estimate what's the candidate intervention would cause. And at the same time, a beliefs can also feed the consequence models and things like that. It's just so many interesting possibilities right here. So that leads to some open questions like maybe what is the distinctive research challenge in the homeostasis? Or like what can a robot actually infer from a household history? What's, how can we balance this whole problem setting and what could make this convince, this convincing research benchmark and things like that.
+
+Speaker 2 28:01 
+I think there are just so many potentials here. So I guess my main point here is so many potentials and that will be all awesome stuff.
+
+Speaker 1 28:15 
+I think I also have this same overwhelming amount of like, there's a lot of ways that we define good behavior. And boy, if I could only pick one, then maybe we'd be able to solve it. So I definitely, I'm definitely sympathetic.
+
+Speaker 1 28:27 
+To this. I have a lot of thoughts, but I wanna make sure that at least Rebwan has an opportunity to say some stuff before I jump in because we're working together. I wanna hear what he thinks before I start rambling.
+
+Speaker 4 28:40 
+Yeah, I think first of all, like a pretty good presentation. And interestingly, like in my lab, one of my colleague, like me and Sam are also like. Thinking about a certain scenario that you actually described here, like where robot should place something and if there is an intervention, like if it has to choose between a mug and a book, and an anticipated planner, most of the time may choose a mug, a dirty mug or something like that. And what if it has to choose something else? So. I think this is pretty exciting that, I mean, we have been thinking about the interventions and I'm pretty excited about like, first of all, I had many questions to be honest. I mean, I have many questions. The first, like, I think from observation, like where, how do you like define intervention? Like how this intervention like interruptions look like. What is the outcome? Like, what do you want by or want from this interruption? Like does the robot stops doing something or is it like preparing the home environment when it's idle, given some task and being interrupted in the middle of a task. And the behavior that we all, I think. We all agreed upon that these behaviors might be pretty different and exciting, and the problem formulation, like I already have, I have already seen that like tackling this problem with different problem formulation like you have said, I'm pretty excited about, like you say that. The when problem is pretty, the agent can understand like when to interrupt or something and the performance pretty good. I'm confused like why it should know that when it's pretty good. Like how do you it do it knows that when it gets interrupted and how it should place something so that the environment does not get changed or. The human that's is sharing the environment with.
+
+Speaker 4 30:47 
+So yeah, I'm also rambling, I guess, but to be honest, like it's in the pretty good domain where we all have some ideas, some future challenges that we're facing right now, and I'm pretty excited about this project. Yeah, and I have pre, I have so many question. I think when we will come back to the slides, I'll just ask a few questions.
+
+Speaker 2 31:12 
+Okay. Yeah, I think I left out a few details about the exact setting. For example, like what kind of observation is or what kind of behavior would be defined as a good intervention? Because I left out many details here, but I have a very detailed full problem formulation documents ready. So I can definitely send it later.
+
+Speaker 4 31:40 
+Also by here, did you mean the the agent is like agenting models or something like that? Like how they get the instructions like to do tasks?
+
+Speaker 2 31:51 
+Okay, in this setting, I, I like I didn't run a full household deployment. I like sampled 100 random history scenarios. Scenario contains the history and the household observation right now and I will send it to an OpenAI API.
+
+Speaker 2 32:11 
+To let it infer like what kind of choices it will want to make right now. And what reason is that?
+
+Speaker 3 32:19 
+Okay. I presume that, yeah, can I jump in?
+
+Speaker 1 32:25 
+I don't want to step on anybody's toes, but so, okay, so I have lots of thoughts. I think like Redwan, I'm gonna need to distill down some of my questions cuz I have a lot of thoughts, but you answered a lot of them. I think the presentation was very good and very clear. And like Redwan said, I think. We have a lot of overlapping interests, I think. So your metrics, I think you have four different ways of evaluating the system, right? You have this timely tidying, accumulated mess, things like access failures, and of course the robot's own movement cost and action costs and things. I think you should try and work towards distilling that down to like a single interpretable metric. And then the rest of these could be kind of like proxies for understanding how the system is working, I think. We've struggled with this kind of a lot and we came at this family of problems of like robots given multiple tasks and thinking more like long duration about their deployments from the opposite perspective, like what is the one metric that best captures the thing that we care about? And we did this in a like non human context. So some of our earlier work that Tom is also co author on was in this idea of like just giving the robot a lot of tasks. In sequence, like it does a task and then it's done, it's given another task and it's done. And earlier tasks must be solved in a way that they don't introduce side effects for later tasks. And so the metric that we used for this whole system was just cost. It was just how long it takes cumulatively from being given a task to finishing that task. Over a sequence of like 12 tasks in a row, the sort of novel aspect of this is that the environment is persistent. And so you have to think about the uncertainty over the task that you might be assigned in the longer term. I think you've identified as well that, I think some of the things that I was wondering about putting on my reviewer hat, I mean, I'm very supportive of the work and I want to be critical as like I'm very on board with this.
+
+Speaker 1 34:14 
+The thing that we have really struggled with is convincing a reviewer that this behavior was good. Good and also not obvious because, and that is like such a challenge here describing all these things like accumulated tidying and accumulated mess. But I think some of the like motivation for this work has to be this idea of convincing the reviewer that there is a resting place for these objects and that it is beneficial to put the objects back at that resting place. I think you pointed out one of these scenarios where in the like general agent, you had this scenario where you penalized it for having like the, it moves the book back, right? Well, that's not great because the desk is the resting place for the book. But I think. Oh, it was also, you said, restored. Isn't remembered placements. You describe something as a shortcut, but I think by your metric, it did worse. But I think it was not obvious to me that the solution that it picked was, in fact, worse. And I think, you know, you establish something that was like this accumulated tidying and things, but I can't remember exactly what example was. I think it was the previous one where you talked more about the general, the general agent. You were describing something out loud about this makes diverse choices among candidate objects, sometimes restores resident remembered placements. That was exactly it was if I am constantly putting my book at the nightstand, the actual official place for the book might be the bookshelf. But if I'm reading the same book and I continuously put it at the nightstand.
+
+Speaker 1 35:45 
+ChatGPT has been focused on biasing towards the place where the reader, you know, where the user left it is worse, but it thinks that's better and you think it's worse. I'm not sure that I disagree with ChatGPT on this. And I think it really does depend a lot on the scenario. And so I think the most critical I am of the work that you've put forth is actually in your way of convincing a reviewer. That this is the right way to look at this problem. And I think like that's where I'm sort of drilling down in terms of like coming up with some really compelling scenarios where the user is lazy and doing bad things and then your system is not lazy because it's a robot and it's capable of overcoming that laziness in a way that's. Very user focused. And I think that these metrics like the tidiness and whatever, all tackle aspects of that, but I think don't capture like an intuitive, compelling scenario for me. Does that make sense? So again, I'm rambling. I know Ruben gets it for me.
+
+Speaker 2 36:46 
+Yeah, I think it may total sense because actually I think.
+
+Speaker 2 36:51 
+There's something very misleading in my, in, in my, like in my presentation because I didn't define preference as a most common sensely placements like the preferred place is on the shelf. You cannot put this anywhere else. That's not it. I think just like the, your example of you'd like to read a book on the nightstand. Then I think we should define the preferred place just on that nightstand. But I guess, yeah, yeah, but I guess it is very difficult for the ours possible solutions to know that it should follow the common sense or it should like follow your or our like our laziness solution.
+
+Speaker 1 37:36 
+Hum, yeah, I think something I struggle with this, so this makes sense. And I actually thought that so this was clear. I don't know if it would be as clear to a more general audience, but Ridwan and I have been talking about preferences for a long time. We, you know, I have a very similar, like just use inspired definition of preferences in a very cost based formulation or like a. Likelihood based formulation, not like the user has this intuition, they like books with red covers or something. It's very cost based.
+
+Speaker 1 38:06 
+And so, I mean, I think like we agree on this, something that I was talking to Tom about, I think actually the rest of us were talking to, meeting about this last week was I think a lot about homeostasis. Like I, when I hear the word homeostasis, you start talking about.
+
+Speaker 1 38:19 
+Likelihood of objects being in places and think about preferences as likelihood the way that Ridwan and I have come at this problem is actually from a very cost based formulation, which is that there is no single resting place for an object. There is only how to make sure that when the user does actually need something or asks a robot to do something, the object is in a place such that the cost of then doing that thing. Is less expensive.
+
+Speaker 1 38:43 
+And we've come at this from a couple different perspectives, and I actually think that there's some amount of intuition breaking that we had to do to think about this because a lot of the ways that, like a lot of the reasons that I have common placements for objects is a perceptual problem and a like full state observability problem is like I put my Scissors. In the same, up on a desk because then I don't have to go looking for them. There might be a more efficient place for this object, but I don't know the state of the world and I have to look for them. And there's some amount of like the reasons we leave things in common places has to do with the fact that we actually don't, we won't know where they are if we don't leave them in common places, and I think this is a. Particular coordination game as well when you have multiple agents, you know, whether autonomous or whether they're human living in the same environment that like common places actually solve search and uncertainty in a certain way.
+
+Speaker 1 39:38 
+But even sweeping that under the rug, I think this idea of common placements is maybe a little bit multimodal, is, I have been reading a book lately and it's on my nightstand, but when the weather is nice, then I'll sit out on like on the balcony or something like that. And I think. Neither of those placements are particularly wrong or better, and I think going with just. Just like a maximum likelihood single mode version of this limits the sorts of ways that you might measure performance.
+
+Speaker 1 40:06 
+So I think, you know, I, I really like this work. I think it's really good. But I do recommend you start thinking a little bit more about how you're gonna sell this work.
+
+Speaker 1 40:15 
+Like what is the video that you want? I think I don't really, I eat your visuals look great. I love this digital twin of the lab that you guys have. I still don't have in my mind what like a video of the working thing is gonna look like and how it's gonna be immediately obvious to someone that this is done something that is different from what a baseline planner would do. I do you have any like thoughts on exactly what that'll look like?
+
+Speaker 2 40:37 
+Cuz you have some examples, but they have a lot of explanation behind them currently, right now, I don't have like an exact.
+
+Speaker 2 40:46 
+Video in mind, like a demo for the audience or should just know immediately. Okay, oh, that's the problem I try to solve. Yeah, I guess, yeah, we do collect that kind of this type of video because maybe we did not sell a compelling case of this problem in the first case.
+
+Speaker 1 41:04 
+I mean, it's compelling to me. We struggle with this too. I really like, this has been a constant problem for these sorts of.
+
+Speaker 1 41:11 
+Scenarios because at the end of the day, they're statistical, right? Like, you know, you show a number, you're like, our number is better and this number captures a thing that humans tend to care about. And you could show individual kind of isolated cases of the behavior.
+
+Speaker 1 41:23 
+The problem with like this line of work about like behaving well over really long periods of time, it's really difficult to get a single screenshot and to look at and be like, yeah, that's working. In the same way that like a manipulation demo, it picks up the flower by the stem and avoids the thorns. You go, yeah, that's great. It's so obvious.
+
+Speaker 1 41:40 
+So I'm pointing out a problem that we still have and I think has been to the detriment of our work is that we don't know how to sell this stuff. So I'm asking you a question I don't know the answer to because I think the work is in a good direction and you're showing some good experiments, but we still really struggle to come up with like a.
+
+Speaker 1 41:56 
+Telling single video that really showcases what good performance looks like.
+
+Speaker 2 42:01 
+I, I actually, I just an idea just occurred to me because I personally like organization very much and a definition of a good organization is that you should waste no efforts to reach it. When you wanna do something, it's like a flow in your room. So maybe we should not consider like a preferred placement. We should let the robots think like what kind of placement is more suitable for a flow, for the future actions.
+
+Speaker 2 42:29 
+For example, just like your previous examples, a scissor, I if like if I'm bad at it, I if I'm a bad organizer, I would like to  scissor in the, in a drawer or something. And every time I need it, I would run for it. And maybe a robot observe that, okay, he, she has a problem or reaching for that says every time. So next time she he would place that says are in my like in my cup holder or something like that. And I would think that is a good case that people can relate to.
+
+Speaker 1 43:03 
+I totally agree. So I just link to a thing that I talk about my group meetings all the time. It's called Nolan.
+
+Speaker 1 43:07 
+It's a practice that that comes in that comes from like the architecture community is like architects would put all their tools in nice neat rows and everything like this to do exactly this, to limit reach and mitigate the perceptual challenges of reaching into a messy drawer and finding things. When people ask what knolling is, I describe it as like it looks like an Apple Store is like everything is neat and aligned, but with utility in mind, not aesthetics. Kitchens do this as well. So industrial kitchens have a practice they refer to as mise en place, which is French for put in place. But what it really means is chopping all your vegetables before a busy shift starts, making all your sauces, heating everything up so that by the time you get busy, everything is then within reach of you. So you've chopped up all the garlic, you've done everything. You have to be chopping vegetables in the middle of a busy shift. You will never get any meals done.
+
+Speaker 1 43:57 
+So this is, I think there's a lot of ways, like a lot of different communities that have developed best practices about how to do exactly the thing that you're trying to discover emergently through a planning framework. And I think it's exactly that.
+
+Speaker 1 44:10 
+I'm really fascinated by this idea of organization. I think both in the, you know, physical world and also in like the project management space. And it's just hard. It's one of those things that, like, humans tend to know what violations look like, but when shown good behavior, they don't appreciate why it's good. They're just like, oh yeah, this is good behavior, which is, you know, kind of wild.
+
+Speaker 1 44:32 
+But yes, I can I actually share my screen for you? This is, I was talking about this a little bit before the meeting. And Ridwan, you haven't seen these results yet because I was working on them over the weekend. But this is something that's actually like very similar. And I've been this. Very clauded up. This is very much. I have been just like arguing with Claude for a few days on how to formulate these same sort of problems, very similar scenario as you. And again, I haven't cleaned this up nearly enough. So this is very work in progress.
+
+Speaker 3 44:35 
+Yeah, okay.
+
+Speaker 1 45:00 
+But we have these Croc Thor scenarios with like a very high level scenario that we're still iterating on where we have like a few different humans that exist in the environment. They're very static. They just exist in places in the world and they demand tasks of the robot. And so what we're looking at here is a very continuous and interleaved way of looking at tasks that arrive. So at different times in the graph, tasks are come about. And you'll notice here that even in advance of receiving any tasks, the robot on the right, which is ours, is aware of the fact that tasks will start coming in at increasing rates and is taking preemptive action to do things like filling water glasses, which is a very common thing that the users in the house tend to expect. So by the time the users are actually asking for things like water, because they asked to do so almost every morning, the water glasses are already filled up, the pitcher of water is already full, and so the tasks are preemptively completed by our agent, while other robots that simply respond to these tasks have to then go and fill up water glasses and bring them around.
+
+Speaker 1 46:06 
+We've been really interested in this scenario where we're not just trying to handle these tasks as they come, but also reason in a much more continuous fashion about the environment and when objects are busy and locking. So you're looking to do this from the like, when are humans done with objects? But some of the things that we've seen as well is in like a dishwashing scenario, if we take all the objects. And we put them in the dishwasher, like we put all the dirty dishes in the dishwasher when, you know, like in the middle of breakfast now, nobody has any glasses. Everybody has to wait for the dishwasher to be done. But if the robot just hand washes a couple of those in advance instead of putting them all in the dishwasher, it takes longer to wash each of the glasses. But then the glasses are available for the time that the tasks arrive.
+
+Speaker 1 46:52 
+And so all of this is very like interleaved. There's a lot of different ways that objects can be available and unavailable or locked from use. We're also thinking about ways, and so this is, I mean, I don't even, this is so clouded up. There's like so much just verbose. Mess here.
+
+Speaker 1 47:11 
+But in this ridiculous looking Gantt chart, the robot is actually then like frying objects or putting them in the stove where the like pan frying things requires the robot to be next to them for safety purposes. But putting things in the oven means that they can cook more slowly. But that the robot can go do other things while that is happening. And so we're trying to come up with like some scenarios that exhibit, I think, a very similar compliment of behaviors that you were looking at, which is rather than having the human kind of prescribe when it's using these objects and things like that, the robot is making decisions about. How to engage with the world in such a way that, like, if it's cleaning the bathroom, it becomes dirty in a way that means it has to sanitize before it can handle food again. And I can see like a very like complimentary sort of thing to the sort of task that I'm just showing that again, very asterisk like this is a very work in progress, very clotted up.
+
+Speaker 1 48:13 
+But I think are, have a very similar underlying formulation as yours, is that if a user needs something, they should be able to get it relatively quickly. And thinking about not just the immediate tasks in front of the robots, but things like deadlines and urgency and business are all really important for deciding what good behavior looks like. So that's what we've been exploring. And it's, again, very work in progress. I don't know if anybody has any thoughts on this. This is like totally new.
+
+Speaker 1 48:49 
+Okay, I don't know if you're looking. Oh yeah, sorry. It's okay.
+
+Speaker 2 48:53 
+I, I just I'm still thinking. I think, yeah, it should be really it, it, they're really complementary and maybe there's a way of combining them or there's a way to for them to fit in each other's case, or there's a way for them to improve each other.
+
+Speaker 2 49:10 
+I'm so thinking.
+
+Speaker 1 49:11 
+I know there's a way to include each other. This is exactly what you said at the end. There's so many different things and there's so many different ways of looking at these problems. And I think the problem that I always have and rebound to is that we get really excited, and we start solving all of the problems at once.
+
+Speaker 1 49:24 
+I think I have really struggled to find simpler examples of the problems that actually exhibit a meaningful enough performance delta. That there's value in it. And so one of the things that we've found for a lot of these sorts of tasks, and you've probably seen this too, is a lot of things that are just kind of pick and place, like take an object and move it to a location, are really cheap. They're really cheap. And so if you're just looking at kind of simple scenarios where you have to put something away. The cumulative performance difference of doing it in advance versus doing it when you're. Required to do it or when you're asked to do it, is actually relatively small. And so we found some scenarios where we were doing the same thing that I just showed you, but without the dishwasher, without the stove, without the robot changing states so that it's dirty. And even after a lot of throwing the book at the problem, we were getting maybe 4 or 5% import performance improvement. Which is very small. I mean, it's interesting to us because we were getting the behavior that we thought was interesting, but it ended up being so insignificant over the course of an entire afternoon that didn't matter that much when we started actually adding these other things, like the robot has to clean a bathroom and the bathroom to be usable again, has to dry out so that the bleach fumes don't poison people. And that takes an hour.
+
+Speaker 1 50:44 
+Those sorts of things end up being really meaningful, and so we've been thinking a lot more about things like object state and environment state rather than just placements or locations of objects because those end up having really long term effects that are not easily remedied. You create a conflict that poison some part of the environment for particular amount of time. You mop the floors and now you can't walk through a room. And that has really compounding effects. So this is where we've been going because I think some of those other effects that I describe, just like pick and place, have not had the problems that to be solved. Like the problems be solved are relatively small. They're really interesting. And I think your behavior is really good. It's just that I think when you start saying, oh, we get 5% performance improvement, you know, viewers get upset.
+
+Speaker 3 51:31 
+Yes. But sometimes I feel like, oh, where you're going to have, where we're going to see massive games is not in just time. But, and I like user satisfaction. And it's tricky because we are doing all of this sort of in simulation with synthetic.
+
+Speaker 3 51:51 
+Users. But I'm wondering, I mean, is now the time where we should be thinking about doing something with real users or at least data of real users? Because that's where I think this is really gonna, you know, show it. We're gonna be able to see a big difference in, you know, users. Perceptions of robots that are doing things proactively and anticipating and doing all the things that good human helpers do versus user looking at a dumb robot that's only doing what it tells what user tells us to. So yeah, I don't know it like, I know, I think we're both perhaps nervous about the amount of work for scope. Creep that would be involved in actually doing like a real user study or, you know, thinking about real user homes. But I also feel like that kind of work would have the most value potentially. So I don't know what your thoughts about real users.
+
+Speaker 1 52:52 
+Yeah, my thoughts, if I can interject, are that I think user studies.
+
+Speaker 1 52:59 
+Are, I think, really all or nothing. So this part of the reason we've stuck to cost, just because you can write down a cost and it's unassailable, you have this scenario and then tasks come in and at the end of the day, users had to wait 10 minutes less for the food they ordered. And I think like that's a really easy thing to do. This sort of incremental, like Ridwan and I have done this kind of internal survey of just like asking some other roboticists, did the robot do better and whatever. And you can get some kind of proxy for. For user satisfaction from that.
+
+Speaker 1 53:29 
+But I find that when the scenario starts to get complicated enough, like you have a home and it's breakfast time and you have multiple people or you're hungry and whatever. You have to then populate the user's mental model with enough context that you're just telling them what the answer should be. And I find that if we're really, if the thing you really want is a good user study, it has to be like fully in the loop. A human wakes up and they ask their robot to do things. And I don't know what the intermediary is. Because I found that as we were starting to think about user studies, we really just were trying to communicate to the user what the task distribution was. When their answer didn't match what we thought it should be, we were like, well, yeah, but you don't understand. You're hungry, remember? And it's like, it doesn't mean anything. So. Right. I think that's where I'm really stuck on user studies is, yeah, if you aren't truly doing everything, it isn't real. And I think the value is it'll get the paper accepted, but I don't see any actual scientific value in something that's a half measure.
+
+Speaker 3 54:33 
+Yeah, well, one possible answer is we should just do everything.
+
+Speaker 1 54:39 
+Yeah, but I think it's great for you. I don't think that we could do everything because Riwan has a toddler at home.
+
+Speaker 3 54:46 
+I'm a bit burnt out, you know, all that stuff. Sure. Another possible. So there's maybe two other. Stepping stones. One is if we can design. You know, web based experiment where it captures the salient aspects, but it doesn't require real robots in real homes, but there's real users that are using the web interface. Yeah, I think the challenge there would be setting it up in a way that actually captures the things that we care about and convincing ourselves that whatever insights we get would transfer to eventually, like a real robot in a home.
+
+Speaker 3 55:24 
+The other more ambitious thing, but not as ambitious as a real robot in a real home would be, we do a study in real homes or real environments, but not with a real robot. So I like, for example, I think if we somehow figured out how to just collect a bunch of data of where objects are in a real house over time. And kind of like get the real version of the simulation environment that Jingru has where, you know, like the book was on the shelf at 12:00 and then the user moved it into the bookshelf at like 1:30. Like just kind of dense data like that. That would be valuable in a lot of different ways. But I think that would be much harder. And how do you actually like do that and like do all the sensing required and. So that would be a bigger undertaking, but not quite to the point where we actually have to worry about the robot.
+
+Speaker 1 56:14 
+I think bigger, there's a colleague of mine that has worked. So I think if you're going to do something that is like object placement over time, you shouldn't think about households. You should think about like hospitals or restaurants because, or industrial settings because. There are, I strongly suspect, data sets close to the thing you're suggesting for a warehouse is that even in the absence of, you know, like if you were to think about a home, fine.
+
+Speaker 1 56:43 
+But I have a number of friends in the food service industry, and I can ask them if they have any. Intuition for what this might look like. And then I also have some other friends that work in like the human robot aspect. There's a friend of mine, Beth Phillips, who's actually a postdoc with George Kanadaris and is now Professor Mason that works in the psych department that thinks a lot about human robot interaction. She's told me before about older work, like older work where there was a woman, she was actually one of the first, I can't remember her name, but I'll find her. But she was one of the first female PhD recipients in the US and she worked on like industry automation. But since she was a woman and people didn't take her seriously, her efforts actually focused on households. And so apparently, so this is what my friend Beth was telling me. Is that this woman is actually responsible for like modern kitchen layouts and many modern kitchen appliances because thinking about like the way that kitchens are structured was meant to help around the home and design kitchens in a way that user experience like you, you know, that it was easier to then interact with appliances and things. And so some of like modern industrial practices around like workspaces and workstations actually descend from her research. That for, you know, her own, you know, like, it's like very difficult social situation focused on kitchens. And so I gotta find some of that work because this is a thing that exists in other industries.
+
+Speaker 1 58:13 
+There's actually a friend that works at Virginia Tech as well that works on, and he and I've been talking some, he works in con, he works in their construction management school. At Virginia Tech, and he actually has very similar problems on when to pour concrete. Like how do you organize like five different contractors to build a building? And there's a number of different ways that people have thought of to think about this sort of problem. And like I said at the beginning of this meeting, I've been trying to open my mind a little bit to.
+
+Speaker 1 58:45 
+How other people have similar problems in different domains. And this kind of like scheduling under uncertainty and anticipation, whatever exists in fragments in a number of different industries. So I think all this is a very long winded way of saying, let's, if we're thinking about doing that, we should look beyond homes because a lot of these industrial settings have very similar challenges.
+
+Speaker 1 59:05 
+That have to do with robots or could benefit from robots, but we can look at through the lens of humans and experts.
+
+Speaker 3 59:13 
+Yeah, that's helpful. I think that'll, if we can find such a data set or something, I think that would also help with the reviewer criticism. Yeah, you only show a 5% gain and like a kind of made up metric. So that seems like a good thing to look at. Yeah.
+
+Speaker 1 59:28 
+Yeah, so the video that I was showing a little bit earlier in expectation, it seems like the robots are getting between 15 and 25% improvements, like something like that, depending on the context, which is definitely more significant. But it requires that, I mean, clog does all these weird things like, oh, yes, it'll take five minutes for the bleach to dry. And if you use a less toxic cleaner, it'll take 15 minutes. And the robot has to think about these things. It's like very. Very artificial metric as developed from an alien mind. But we're still playing around with those sorts of settings.
+
+Speaker 3 01:00:01 
+Well, for the sake of next steps for jingru, and yeah, our proposal, I think we're all in agreement that there's this space of interesting ideas and it's hard to break it down. Yeah, but is there something from Jingru's presentation maybe that we can anchor on as like the primary thread that we should tug on more. And that would also contribute to. Our proposal together and would not, you know, do work that you've already done or thought about or like would be in a complimentary direction. I, oh man, that's hard.
+
+Speaker 1 01:00:37 
+Still tend to one thing.
+
+Speaker 3 01:00:38 
+Riguan, do you have any thoughts? I'm looking through my notes.
+
+Speaker 4 01:00:45 
+I'm not quite sure, but I mean, this falls into the area of like anticipating a robot like behavior, like how it should behave. So I, I'm, I would like to like talk to, I mean, I would like to even Sam to invite you to talk to it.
+
+Speaker 1 01:01:05 
+That's our other, my other PhD student working in similar one.
+
+Speaker 4 01:01:10 
+Yeah, we have been thinking about interruption quite a lot, like how a robot gets interrupted and if it gets interrupted, how it should behave. Like if it gets interrupted during a task, how it should behave. Whether, I mean, it's like we're still anticipating future needs, but we get interrupted in the middle of a task and then we're in a situation then in some preliminary results showed that being myopic is good. But our still, our intention still say that no, even the you should be anticipated all the time. Yeah. Even though you get interrupted, but it's still a work in progress. And I think this is some kind of behavior in the real robot scenario, a robot working alongside humans or other agents will get task, stream of task and may get interrupted based on urgency and emergent behavior occurs during that time like.
+
+Speaker 4 01:02:11 
+I think these are those kind of things that might be our interest, like to see whether we can feed into this a single. I'm not saying that it's going to be a single formulation, but all the models that if you can model these scenarios and then use a combination of like both. Formulation like the observation using the real agent and also the cost formulation and see how it performs. That might be a good intersecting domain that we can actually work on.
+
+Speaker 1 01:02:47 
+And I think this touches upon. So I think the reason I don't have an obvious answer to Tom's question is, because this fits very well into the Phase 2 of our project.
+
+Speaker 1 01:02:57 
+And we're still internally trying to figure out what a good metric for success is in that domain. And so I think like the thing that is my open question that maybe I'll pose to Jingru and everybody here is, what do we think is the clearest succinct metric for success in this domain? And I think with that, the experiments that Jingru is working on, I think are compelling. And I think like as a motivating scenario, I think these are already good, like where the book goes and stuff. And then I think the next steps, I think are soul searching, which is not a good next step. It's not an easily accomplishable thing, but it's to figure out exactly how we evaluate performance in these sorts of settings. I think that's what Obama is getting at as well is I don't have a clear next step because I think the experiments are good and the philosophical questions about.
+
+Speaker 1 01:03:41 
+What the experiments need is the thing that I still don't have a good answer to.
+
+Speaker 4 01:03:46 
+I think I would like to talk about quickly though. I think, oh, I'm met. No, I'm not met. So the user, so meetings quickly. So the user stories that we talk about, I think we have been talking about some people that even Beth. I know it's kinda difficult to get everything out of like a user study and there would not be a lot of users that gonna like, you know, 10 to 20 user study will not capture every single thing. But if we want to do some specific thing like us closed scenario that even within the home. In a certain location, how certain, how a user interact with certain things. And if there was a robot present and how they would interact with them and we get some or we get few data and that could be another metric for success. Like, okay, these are the things that a user wants and we rank our robots behavior according to them. And see how close the robots match or the edges match to that particular user preferences. And that could be one of the metrics that I can think of. Yeah, and that involves a little bit of user studies.
+
+Speaker 1 01:05:04 
+Tom did this kind of answer your question? It's not a great answer, but it's not very helpful.
+
+Speaker 3 01:05:09 
+Thank you so much. Yeah, well, we'll let you go. I know we're out of time, but no, this is perfect though. Well, we will continue the discussion.
+
+Speaker 1 01:05:18 
+And I just want to reiterate a lot of my feedback was critical, but I think the work is great and I think you're going in a great direction. So I thank you very much for sharing. Thank you, Darren. Yeah, absolutely.
+
+Speaker 3 01:05:27 
+Thanks, Fred. All right. Okay. Talk to you later. See the rest of you tomorrow. Bye bye.
+

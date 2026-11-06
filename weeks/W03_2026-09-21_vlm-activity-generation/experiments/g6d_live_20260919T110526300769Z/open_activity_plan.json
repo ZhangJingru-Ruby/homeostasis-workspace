@@ -1,0 +1,139 @@
+{
+  "activities": [
+    {
+      "activity_id": "wash_up",
+      "label": "Load the bowl into the dishwasher"
+    },
+    {
+      "activity_id": "make_tea",
+      "label": "Prepare and drink tea"
+    },
+    {
+      "activity_id": "read_book",
+      "label": "Read quietly at the table"
+    },
+    {
+      "activity_id": "put_away",
+      "label": "Put the book and mug away"
+    }
+  ],
+  "physical_effects": [
+    {
+      "at_step_id": "step_02",
+      "from": {
+        "anchor": "counter_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "bowl_01",
+      "to": {
+        "anchor": "dishwasher_01",
+        "relation": "inside"
+      }
+    },
+    {
+      "at_step_id": "step_04",
+      "from": {
+        "anchor": "cupboard_01",
+        "relation": "inside"
+      },
+      "order": 0,
+      "subject": "mug_01",
+      "to": {
+        "anchor": "counter_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_05",
+      "from": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "table_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_08",
+      "from": {
+        "anchor": "table_01",
+        "relation": "on"
+      },
+      "order": 0,
+      "subject": "book_01",
+      "to": {
+        "anchor": "shelf_01",
+        "relation": "on"
+      }
+    },
+    {
+      "at_step_id": "step_08",
+      "from": {
+        "anchor": "counter_01",
+        "relation": "on"
+      },
+      "order": 1,
+      "subject": "mug_01",
+      "to": {
+        "anchor": "cupboard_01",
+        "relation": "inside"
+      }
+    }
+  ],
+  "schema": "open_activity_plan.v1",
+  "seed": 42,
+  "timeline": [
+    {
+      "activity_id": "wash_up",
+      "phase": "start",
+      "step_id": "step_01",
+      "t_rel_min": 0
+    },
+    {
+      "activity_id": "wash_up",
+      "phase": "complete",
+      "step_id": "step_02",
+      "t_rel_min": 8
+    },
+    {
+      "activity_id": "make_tea",
+      "phase": "start",
+      "step_id": "step_03",
+      "t_rel_min": 10
+    },
+    {
+      "activity_id": "make_tea",
+      "phase": "complete",
+      "step_id": "step_04",
+      "t_rel_min": 15
+    },
+    {
+      "activity_id": "read_book",
+      "phase": "start",
+      "step_id": "step_05",
+      "t_rel_min": 18
+    },
+    {
+      "activity_id": "read_book",
+      "phase": "complete",
+      "step_id": "step_06",
+      "t_rel_min": 55
+    },
+    {
+      "activity_id": "put_away",
+      "phase": "start",
+      "step_id": "step_07",
+      "t_rel_min": 70
+    },
+    {
+      "activity_id": "put_away",
+      "phase": "complete",
+      "step_id": "step_08",
+      "t_rel_min": 75
+    }
+  ]
+}

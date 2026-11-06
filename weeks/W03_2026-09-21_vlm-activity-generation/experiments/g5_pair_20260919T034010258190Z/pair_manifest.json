@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "case_a": "case_a",
+    "case_b": "case_b",
+    "demo": "demo",
+    "pair_comparison": "pair_comparison.json"
+  },
+  "case_b_seed_selection": {
+    "base_seed_realized_state_mismatch": false,
+    "mismatch_classification": null,
+    "procedure": "Starting at shared_base_seed, test consecutive integer seeds through canonical Case B replay and select the first whose read_book_finish outcome is LEAVE.",
+    "selected_seed": 42,
+    "shared_base_seed": 42,
+    "trials": [
+      {
+        "book_placement_after_reading": "book_01 ON table_01",
+        "read_book_finish_outcome": "LEAVE",
+        "realizes_required_leave": true,
+        "seed": 42
+      }
+    ]
+  },
+  "cases": {
+    "case_a": {
+      "run_directory": "case_a",
+      "status": "accepted"
+    },
+    "case_b": {
+      "run_directory": "case_b",
+      "status": "accepted"
+    }
+  },
+  "created_at_utc": "2026-09-19T03:40:10.258330+00:00",
+  "demo": "complete",
+  "intervention_policy_present": false,
+  "intervention_tolerance_used": false,
+  "model": "gpt-5.6-luna",
+  "pair_validation": "passed",
+  "paired_demo_metrics": {
+    "duration_seconds": 19.2,
+    "encoded_frame_count": 49,
+    "resolution": [
+      1400,
+      439
+    ]
+  },
+  "provider": "openai",
+  "same_initial_symbolic_world": true,
+  "same_scene_image": true,
+  "schema": "homeostasis.activity_awareness_pair/v1",
+  "shared_base_seed": 42
+}

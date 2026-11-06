@@ -1,0 +1,652 @@
+{
+  "unit": "household deployment (n=100), paired across methods",
+  "bootstrap": {
+    "seed": 20261018,
+    "resamples": 10000,
+    "method": "percentile, household resampling"
+  },
+  "methods": {
+    "NoOp": {
+      "success_rate": {
+        "pooled_hits": 0,
+        "pooled_misses": 262,
+        "pooled": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "undefined_resamples": 0,
+        "episodes_with_undefined_sr": 0
+      },
+      "total_censored": 17,
+      "total_truncated": 4,
+      "total_scored_opportunities": 283,
+      "mess_object_hours": {
+        "mean": 38.73,
+        "sd": 24.0465846290743,
+        "ci95": [
+          34.1899375,
+          43.5125625
+        ],
+        "median": 38.25,
+        "min": 2.0,
+        "max": 122.0,
+        "zeros": 0,
+        "share_of_total_from_top_10_episodes": 0.2288277820810741
+      },
+      "access_failures": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "share_of_total_from_top_10_episodes": null
+      },
+      "robot_moves": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "zeros": 100,
+        "share_of_total_from_top_10_episodes": null
+      }
+    },
+    "RandomOnPutdown": {
+      "success_rate": {
+        "pooled_hits": 139,
+        "pooled_misses": 133,
+        "pooled": 0.5110294117647058,
+        "ci95": [
+          0.4460431654676259,
+          0.5766457530276934
+        ],
+        "undefined_resamples": 0,
+        "episodes_with_undefined_sr": 0
+      },
+      "total_censored": 9,
+      "total_truncated": 2,
+      "total_scored_opportunities": 283,
+      "mess_object_hours": {
+        "mean": 112.1,
+        "sd": 17.81803365223905,
+        "ci95": [
+          108.5774375,
+          115.562625
+        ],
+        "median": 116.75,
+        "min": 61.0,
+        "max": 145.0,
+        "zeros": 0,
+        "share_of_total_from_top_10_episodes": 0.12375111507582516
+      },
+      "access_failures": {
+        "mean": 13.74,
+        "sd": 2.456161084441994,
+        "ci95": [
+          13.27,
+          14.22
+        ],
+        "median": 14.0,
+        "min": 8.0,
+        "max": 20.0,
+        "zeros": 0,
+        "share_of_total_from_top_10_episodes": 0.13027656477438138
+      },
+      "robot_moves": {
+        "mean": 15.88,
+        "sd": 2.3539350248063564,
+        "ci95": [
+          15.43975,
+          16.34
+        ],
+        "median": 16.0,
+        "min": 10.0,
+        "max": 22.0,
+        "zeros": 0,
+        "share_of_total_from_top_10_episodes": 0.12594458438287154
+      }
+    }
+  },
+  "paired_difference_random_minus_noop": {
+    "success_rate": {
+      "point": 0.5110294117647058,
+      "ci95": [
+        0.4460431654676259,
+        0.5766457530276934
+      ],
+      "undefined_resamples": 0
+    },
+    "mess_object_hours": {
+      "mean": 73.37,
+      "sd": 33.87926945773623,
+      "ci95": [
+        66.68968749999999,
+        79.94
+      ],
+      "households_random_lower": 4,
+      "households_equal": 0,
+      "households_random_higher": 96
+    },
+    "access_failures": {
+      "mean": 13.74,
+      "sd": 2.456161084441994,
+      "ci95": [
+        13.27,
+        14.22
+      ],
+      "households_random_lower": 0,
+      "households_equal": 0,
+      "households_random_higher": 100
+    },
+    "robot_moves": {
+      "mean": 15.88,
+      "sd": 2.3539350248063564,
+      "ci95": [
+        15.43975,
+        16.34
+      ],
+      "households_random_lower": 0,
+      "households_equal": 0,
+      "households_random_higher": 100
+    }
+  },
+  "random_on_putdown_diagnostics": {
+    "mess_h_total": 11210.0,
+    "mess_h_robot_displacement": 8976.0,
+    "mess_h_resident_origin": 2234.0,
+    "mess_h_initial_placement": 0.0,
+    "robot_displacement_share_of_mess": 0.8007136485280999,
+    "robot_displacements_total": 733,
+    "fresh_failures_total": 808,
+    "resumption_failures_total": 566,
+    "putdowns_total": 1588,
+    "moves_total": 1588
+  },
+  "by_theta_EVAL_ONLY": {
+    "INSIDE(under_bed_storage)": {
+      "households": 36,
+      "methods": {
+        "NoOp": {
+          "success_rate": {
+            "pooled_hits": 0,
+            "pooled_misses": 90,
+            "pooled": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 6,
+          "total_truncated": 2,
+          "total_scored_opportunities": 98,
+          "mess_object_hours": {
+            "mean": 37.201388888888886,
+            "sd": 26.896482739015504,
+            "ci95": [
+              29.13177083333333,
+              46.17378472222222
+            ],
+            "median": 32.125,
+            "min": 2.75,
+            "max": 122.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.5139070375210005
+          },
+          "access_failures": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 36,
+            "share_of_total_from_top_10_episodes": null
+          },
+          "robot_moves": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 36,
+            "share_of_total_from_top_10_episodes": null
+          }
+        },
+        "RandomOnPutdown": {
+          "success_rate": {
+            "pooled_hits": 47,
+            "pooled_misses": 46,
+            "pooled": 0.5053763440860215,
+            "ci95": [
+              0.3855421686746988,
+              0.625
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 4,
+          "total_truncated": 1,
+          "total_scored_opportunities": 98,
+          "mess_object_hours": {
+            "mean": 110.71527777777777,
+            "sd": 17.816941454070555,
+            "ci95": [
+              104.77065972222222,
+              116.38194444444444
+            ],
+            "median": 117.375,
+            "min": 78.5,
+            "max": 138.75,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.32365301386188294
+          },
+          "access_failures": {
+            "mean": 13.305555555555555,
+            "sd": 2.4356805378660975,
+            "ci95": [
+              12.5,
+              14.083333333333334
+            ],
+            "median": 13.0,
+            "min": 8.0,
+            "max": 18.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.33820459290187893
+          },
+          "robot_moves": {
+            "mean": 15.333333333333334,
+            "sd": 2.4142434484888695,
+            "ci95": [
+              14.555555555555555,
+              16.13888888888889
+            ],
+            "median": 15.0,
+            "min": 10.0,
+            "max": 22.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.3333333333333333
+          }
+        }
+      },
+      "paired_difference_random_minus_noop": {
+        "success_rate": {
+          "point": 0.5053763440860215,
+          "ci95": [
+            0.3855421686746988,
+            0.625
+          ],
+          "undefined_resamples": 0
+        },
+        "mess_object_hours": {
+          "mean": 73.51388888888889,
+          "sd": 37.599294467375906,
+          "ci95": [
+            61.1875,
+            85.24322916666667
+          ],
+          "households_random_lower": 2,
+          "households_equal": 0,
+          "households_random_higher": 34
+        },
+        "access_failures": {
+          "mean": 13.305555555555555,
+          "sd": 2.4356805378660975,
+          "ci95": [
+            12.5,
+            14.083333333333334
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 36
+        },
+        "robot_moves": {
+          "mean": 15.333333333333334,
+          "sd": 2.4142434484888695,
+          "ci95": [
+            14.555555555555555,
+            16.13888888888889
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 36
+        }
+      }
+    },
+    "ON(bookshelf)": {
+      "households": 27,
+      "methods": {
+        "NoOp": {
+          "success_rate": {
+            "pooled_hits": 0,
+            "pooled_misses": 75,
+            "pooled": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 7,
+          "total_truncated": 2,
+          "total_scored_opportunities": 84,
+          "mess_object_hours": {
+            "mean": 43.0,
+            "sd": 24.071607916637138,
+            "ci95": [
+              34.40717592592593,
+              52.120370370370374
+            ],
+            "median": 43.25,
+            "min": 4.0,
+            "max": 96.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.5788113695090439
+          },
+          "access_failures": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 27,
+            "share_of_total_from_top_10_episodes": null
+          },
+          "robot_moves": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 27,
+            "share_of_total_from_top_10_episodes": null
+          }
+        },
+        "RandomOnPutdown": {
+          "success_rate": {
+            "pooled_hits": 43,
+            "pooled_misses": 37,
+            "pooled": 0.5375,
+            "ci95": [
+              0.41025,
+              0.6756756756756757
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 3,
+          "total_truncated": 1,
+          "total_scored_opportunities": 84,
+          "mess_object_hours": {
+            "mean": 113.21296296296296,
+            "sd": 16.20774145866361,
+            "ci95": [
+              107.01828703703704,
+              119.02800925925925
+            ],
+            "median": 115.75,
+            "min": 61.25,
+            "max": 141.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.4170278890978981
+          },
+          "access_failures": {
+            "mean": 13.518518518518519,
+            "sd": 2.953099680132338,
+            "ci95": [
+              12.444444444444445,
+              14.62962962962963
+            ],
+            "median": 13.0,
+            "min": 8.0,
+            "max": 20.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.4547945205479452
+          },
+          "robot_moves": {
+            "mean": 15.851851851851851,
+            "sd": 2.4915812665809653,
+            "ci95": [
+              14.962962962962964,
+              16.814814814814813
+            ],
+            "median": 15.0,
+            "min": 12.0,
+            "max": 21.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.42990654205607476
+          }
+        }
+      },
+      "paired_difference_random_minus_noop": {
+        "success_rate": {
+          "point": 0.5375,
+          "ci95": [
+            0.41025,
+            0.6756756756756757
+          ],
+          "undefined_resamples": 0
+        },
+        "mess_object_hours": {
+          "mean": 70.21296296296296,
+          "sd": 33.682746646501705,
+          "ci95": [
+            57.64768518518518,
+            82.16666666666667
+          ],
+          "households_random_lower": 1,
+          "households_equal": 0,
+          "households_random_higher": 26
+        },
+        "access_failures": {
+          "mean": 13.518518518518519,
+          "sd": 2.953099680132338,
+          "ci95": [
+            12.444444444444445,
+            14.62962962962963
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 27
+        },
+        "robot_moves": {
+          "mean": 15.851851851851851,
+          "sd": 2.4915812665809653,
+          "ci95": [
+            14.962962962962964,
+            16.814814814814813
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 27
+        }
+      }
+    },
+    "ON(desk)": {
+      "households": 37,
+      "methods": {
+        "NoOp": {
+          "success_rate": {
+            "pooled_hits": 0,
+            "pooled_misses": 97,
+            "pooled": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 4,
+          "total_truncated": 0,
+          "total_scored_opportunities": 101,
+          "mess_object_hours": {
+            "mean": 37.101351351351354,
+            "sd": 21.203909121009076,
+            "ci95": [
+              30.344594594594593,
+              43.8445945945946
+            ],
+            "median": 38.75,
+            "min": 2.0,
+            "max": 77.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.4653068657803679
+          },
+          "access_failures": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 37,
+            "share_of_total_from_top_10_episodes": null
+          },
+          "robot_moves": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "zeros": 37,
+            "share_of_total_from_top_10_episodes": null
+          }
+        },
+        "RandomOnPutdown": {
+          "success_rate": {
+            "pooled_hits": 49,
+            "pooled_misses": 50,
+            "pooled": 0.494949494949495,
+            "ci95": [
+              0.40186915887850466,
+              0.5918367346938775
+            ],
+            "undefined_resamples": 0,
+            "episodes_with_undefined_sr": 0
+          },
+          "total_censored": 2,
+          "total_truncated": 0,
+          "total_scored_opportunities": 101,
+          "mess_object_hours": {
+            "mean": 112.63513513513513,
+            "sd": 19.276640529929484,
+            "ci95": [
+              106.31739864864865,
+              118.60810810810811
+            ],
+            "median": 117.0,
+            "min": 61.0,
+            "max": 145.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.3225554889022196
+          },
+          "access_failures": {
+            "mean": 14.324324324324325,
+            "sd": 1.986818423371257,
+            "ci95": [
+              13.675675675675675,
+              14.945945945945946
+            ],
+            "median": 15.0,
+            "min": 11.0,
+            "max": 18.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.3150943396226415
+          },
+          "robot_moves": {
+            "mean": 16.43243243243243,
+            "sd": 2.1152953634125127,
+            "ci95": [
+              15.756756756756756,
+              17.10810810810811
+            ],
+            "median": 16.0,
+            "min": 13.0,
+            "max": 21.0,
+            "zeros": 0,
+            "share_of_total_from_top_10_episodes": 0.31085526315789475
+          }
+        }
+      },
+      "paired_difference_random_minus_noop": {
+        "success_rate": {
+          "point": 0.494949494949495,
+          "ci95": [
+            0.40186915887850466,
+            0.5918367346938775
+          ],
+          "undefined_resamples": 0
+        },
+        "mess_object_hours": {
+          "mean": 75.53378378378379,
+          "sd": 30.82754237072133,
+          "ci95": [
+            65.67567567567568,
+            85.0608108108108
+          ],
+          "households_random_lower": 1,
+          "households_equal": 0,
+          "households_random_higher": 36
+        },
+        "access_failures": {
+          "mean": 14.324324324324325,
+          "sd": 1.986818423371257,
+          "ci95": [
+            13.675675675675675,
+            14.945945945945946
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 37
+        },
+        "robot_moves": {
+          "mean": 16.43243243243243,
+          "sd": 2.1152953634125127,
+          "ci95": [
+            15.756756756756756,
+            17.10810810810811
+          ],
+          "households_random_lower": 0,
+          "households_equal": 0,
+          "households_random_higher": 37
+        }
+      }
+    }
+  },
+  "integrity_checks_passed": 11
+}

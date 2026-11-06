@@ -1,0 +1,62 @@
+[
+  {
+    "check": "01 complete run set",
+    "passed": true,
+    "detail": "300 of 300 runs validated by read_run (checksums, public order, re-evaluation == result.json); failures: []"
+  },
+  {
+    "check": "02 matched households",
+    "passed": true,
+    "detail": "scenario.json sha256 equal across methods and to provider.sample(seed)"
+  },
+  {
+    "check": "03 offline evaluation equals live",
+    "passed": true,
+    "detail": "live Metrics == result.json metrics (re-evaluated on load)"
+  },
+  {
+    "check": "04 method access recorded",
+    "passed": true,
+    "detail": "manifest method.access matches the registry (privileged only for the oracle)"
+  },
+  {
+    "check": "05 public stream holds only public fields",
+    "passed": true,
+    "detail": "every public.jsonl record has exactly the PublicSpec/Observation/Action keys"
+  },
+  {
+    "check": "06 no invalid robot actions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07 reference partition per run",
+    "passed": true,
+    "detail": "|REF| = HIT+MISS+CENSORED+TRUNCATED+PREEMPTED+SUPPRESSED_ROBOT_ORIGIN; official hits/misses == HIT/MISS"
+  },
+  {
+    "check": "08 identical reference set across methods",
+    "passed": true,
+    "detail": "the same release_ids are reference releases under every method, per household"
+  },
+  {
+    "check": "09 scored subset of REF; NoOp scored == REF",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10 privileged reactive reference invariants",
+    "passed": true,
+    "detail": "20 privileged runs: 0 access failures, 0 PREEMPTED, 0 robot-origin releases, never moved a PARKED object or displaced a tidy one"
+  },
+  {
+    "check": "11 rerun is byte-identical",
+    "passed": true,
+    "detail": "seed 1500 x every method rerun in-process; content_sha256 equal"
+  },
+  {
+    "check": "12 summary reference block",
+    "passed": true,
+    "detail": "check_summary: every method has a complete reference block, |REF| identical, SR consistent with HIT/MISS, oracle labelled separately"
+  }
+]
