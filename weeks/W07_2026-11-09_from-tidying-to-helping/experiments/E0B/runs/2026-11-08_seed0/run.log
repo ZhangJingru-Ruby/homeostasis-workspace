@@ -1,0 +1,302 @@
+pybullet build time: Mar 13 2026 19:11:34
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/Users/rubyzhang/.venvs/e0b-kinder/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/Users/rubyzhang/.venvs/e0b-kinder/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+WARNING:root:IKFast module ikfast_kortex not found; installing.
+running build
+running build_ext
+building 'ikfast_kortex' extension
+creating build
+creating build/temp.macosx-11.0-arm64-3.11
+cc -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/rubyzhang/.venvs/e0b-kinder/include -I/Users/rubyzhang/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/include/python3.11 -I/Users/rubyzhang/.local/share/uv/python/cpython-3.11-macos-aarch64-none/include/python3.11 -c ikfast_kortex.cpp -o build/temp.macosx-11.0-arm64-3.11/ikfast_kortex.o
+ikfast_kortex.cpp:6441:8: warning: unused variable 'x1282' [-Wunused-variable]
+ 6441 | IkReal x1282=(cj6*r10*x1277);
+      |        ^~~~~
+ikfast_kortex.cpp:8052:8: warning: unused variable 'x1558' [-Wunused-variable]
+ 8052 | IkReal x1558=(cj6*r10*x1553);
+      |        ^~~~~
+ikfast_kortex.cpp:18911:8: warning: unused variable 'gconst36' [-Wunused-variable]
+ 18911 | IkReal gconst36=((-1.0)*(x2919.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:19046:8: warning: unused variable 'gconst39' [-Wunused-variable]
+ 19046 | IkReal gconst39=((3.14159265358979)+(((-1.0)*(x2938.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:31337:8: warning: unused variable 'gconst36' [-Wunused-variable]
+ 31337 | IkReal gconst36=((-1.0)*(x4452.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:31472:8: warning: unused variable 'gconst39' [-Wunused-variable]
+ 31472 | IkReal gconst39=((3.14159265358979)+(((-1.0)*(x4471.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:35457:8: warning: unused variable 'gconst42' [-Wunused-variable]
+ 35457 | IkReal gconst42=((-1.0)*(x5032.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:35597:8: warning: unused variable 'gconst45' [-Wunused-variable]
+ 35597 | IkReal gconst45=((3.14159265358979)+(((-1.0)*(x5056.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:39407:8: warning: unused variable 'gconst42' [-Wunused-variable]
+ 39407 | IkReal gconst42=((-1.0)*(x5633.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:39547:8: warning: unused variable 'gconst45' [-Wunused-variable]
+ 39547 | IkReal gconst45=((3.14159265358979)+(((-1.0)*(x5657.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:42894:8: warning: unused variable 'gconst48' [-Wunused-variable]
+ 42894 | IkReal gconst48=((-1.0)*(x6117.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:43027:8: warning: unused variable 'gconst51' [-Wunused-variable]
+ 43027 | IkReal gconst51=((3.14159265358979)+(((-1.0)*(x6134.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:43160:8: warning: unused variable 'gconst54' [-Wunused-variable]
+ 43160 | IkReal gconst54=((-1.0)*(x6151.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:43319:8: warning: unused variable 'gconst57' [-Wunused-variable]
+ 43319 | IkReal gconst57=((3.14159265358979)+(((-1.0)*x6171)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:43294:8: warning: unused variable 'gconst57' [-Wunused-variable]
+ 43294 | IkReal gconst57=((3.14159265358979)+(((-1.0)*(x6169.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:46067:8: warning: unused variable 'gconst48' [-Wunused-variable]
+ 46067 | IkReal gconst48=((-1.0)*(x6478.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:46200:8: warning: unused variable 'gconst51' [-Wunused-variable]
+ 46200 | IkReal gconst51=((3.14159265358979)+(((-1.0)*(x6495.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:46333:8: warning: unused variable 'gconst54' [-Wunused-variable]
+ 46333 | IkReal gconst54=((-1.0)*(x6512.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:46492:8: warning: unused variable 'gconst57' [-Wunused-variable]
+ 46492 | IkReal gconst57=((3.14159265358979)+(((-1.0)*x6532)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:46467:8: warning: unused variable 'gconst57' [-Wunused-variable]
+ 46467 | IkReal gconst57=((3.14159265358979)+(((-1.0)*(x6530.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:54505:8: warning: unused variable 'gconst60' [-Wunused-variable]
+ 54505 | IkReal gconst60=((-1.0)*(x7503.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:54665:8: warning: unused variable 'gconst63' [-Wunused-variable]
+ 54665 | IkReal gconst63=((3.14159265358979)+(((-1.0)*x7524)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:54639:8: warning: unused variable 'gconst63' [-Wunused-variable]
+ 54639 | IkReal gconst63=((3.14159265358979)+(((-1.0)*(x7521.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:60828:8: warning: unused variable 'gconst60' [-Wunused-variable]
+ 60828 | IkReal gconst60=((-1.0)*(x8314.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:60988:8: warning: unused variable 'gconst63' [-Wunused-variable]
+ 60988 | IkReal gconst63=((3.14159265358979)+(((-1.0)*x8335)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:60962:8: warning: unused variable 'gconst63' [-Wunused-variable]
+ 60962 | IkReal gconst63=((3.14159265358979)+(((-1.0)*(x8332.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:63824:8: warning: unused variable 'gconst12' [-Wunused-variable]
+ 63824 | IkReal gconst12=((-1.0)*(x8682.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:63956:8: warning: unused variable 'gconst15' [-Wunused-variable]
+ 63956 | IkReal gconst15=((3.14159265358979)+(((-1.0)*(x8698.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:64088:8: warning: unused variable 'gconst18' [-Wunused-variable]
+ 64088 | IkReal gconst18=((-1.0)*(x8714.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:64246:8: warning: unused variable 'gconst21' [-Wunused-variable]
+ 64246 | IkReal gconst21=((3.14159265358979)+(((-1.0)*x8733)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:64221:8: warning: unused variable 'gconst21' [-Wunused-variable]
+ 64221 | IkReal gconst21=((3.14159265358979)+(((-1.0)*(x8731.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:74613:8: warning: unused variable 'gconst24' [-Wunused-variable]
+ 74613 | IkReal gconst24=((-1.0)*(x9663.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:74773:8: warning: unused variable 'gconst27' [-Wunused-variable]
+ 74773 | IkReal gconst27=((3.14159265358979)+(((-1.0)*x9684)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:74747:8: warning: unused variable 'gconst27' [-Wunused-variable]
+ 74747 | IkReal gconst27=((3.14159265358979)+(((-1.0)*(x9681.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:84608:8: warning: unused variable 'x10672' [-Wunused-variable]
+ 84608 | IkReal x10672=(gconst1*x10650);
+       |        ^~~~~~
+ikfast_kortex.cpp:84530:8: warning: unused variable 'gconst0' [-Wunused-variable]
+ 84530 | IkReal gconst0=((-1.0)*(x10641.value));
+       |        ^~~~~~~
+ikfast_kortex.cpp:84688:8: warning: unused variable 'gconst3' [-Wunused-variable]
+ 84688 | IkReal gconst3=((3.14159265358979)+(((-1.0)*(x10680.value))));
+       |        ^~~~~~~
+ikfast_kortex.cpp:84840:8: warning: unused variable 'gconst6' [-Wunused-variable]
+ 84840 | IkReal gconst6=((-1.0)*(x10713.value));
+       |        ^~~~~~~
+ikfast_kortex.cpp:85014:8: warning: unused variable 'gconst9' [-Wunused-variable]
+ 85014 | IkReal gconst9=((3.14159265358979)+(((-1.0)*x10748)));
+       |        ^~~~~~~
+ikfast_kortex.cpp:84992:8: warning: unused variable 'gconst9' [-Wunused-variable]
+ 84992 | IkReal gconst9=((3.14159265358979)+(((-1.0)*(x10746.value))));
+       |        ^~~~~~~
+ikfast_kortex.cpp:87517:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87517 | IkReal gconst30=x10903;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87480:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87480 | IkReal gconst30=x10899;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87444:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87444 | IkReal gconst30=x10896;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87970:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87970 | IkReal gconst30=x10946;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87933:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87933 | IkReal gconst30=x10942;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87897:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87897 | IkReal gconst30=x10939;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88430:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88430 | IkReal gconst30=x10996;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88392:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88392 | IkReal gconst30=x10991;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88356:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88356 | IkReal gconst30=x10988;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88882:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88882 | IkReal gconst30=x11038;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88844:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88844 | IkReal gconst30=x11033;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:88808:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 88808 | IkReal gconst30=x11030;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87400:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87400 | IkReal gconst30=x10893;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87368:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87368 | IkReal gconst30=x10890;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87336:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87336 | IkReal gconst30=x10887;
+       |        ^~~~~~~~
+ikfast_kortex.cpp:87300:8: warning: unused variable 'gconst30' [-Wunused-variable]
+ 87300 | IkReal gconst30=((-1.0)*(x10884.value));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89859:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89859 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11165)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89821:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89821 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11160)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89784:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89784 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11156)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90312:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90312 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11208)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90274:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90274 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11203)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90237:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90237 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11199)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90772:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90772 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11258)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90733:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90733 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11252)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:90696:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 90696 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11248)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:91230:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 91230 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11306)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:91191:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 91191 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11300)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:91154:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 91154 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11296)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89739:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89739 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11152)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89706:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89706 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11148)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89673:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89673 | IkReal gconst33=((3.14159265358979)+(((-1.0)*x11144)));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:89636:8: warning: unused variable 'gconst33' [-Wunused-variable]
+ 89636 | IkReal gconst33=((3.14159265358979)+(((-1.0)*(x11140.value))));
+       |        ^~~~~~~~
+ikfast_kortex.cpp:92463:8: warning: unused variable 'x11497' [-Wunused-variable]
+ 92463 | IkReal x11497=(sj6*x11482);
+       |        ^~~~~~
+ikfast_kortex.cpp:92595:8: warning: unused variable 'x11527' [-Wunused-variable]
+ 92595 | IkReal x11527=(sj6*x11512);
+       |        ^~~~~~
+ikfast_kortex.cpp:92727:8: warning: unused variable 'x11557' [-Wunused-variable]
+ 92727 | IkReal x11557=(sj6*x11542);
+       |        ^~~~~~
+75 warnings generated.
+creating build/lib.macosx-11.0-arm64-3.11
+c++ -bundle -undefined dynamic_lookup -arch arm64 -mmacosx-version-min=11.0 -Wl,-headerpad,40 build/temp.macosx-11.0-arm64-3.11/ikfast_kortex.o -L/Users/rubyzhang/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib -o build/lib.macosx-11.0-arm64-3.11/ikfast_kortex.cpython-311-darwin.so
+copying /Users/rubyzhang/.venvs/e0b-kinder/lib/python3.11/site-packages/pybullet_helpers/third_party/ikfast/kortex/build/lib.macosx-11.0-arm64-3.11/ikfast_kortex.cpython-311-darwin.so -> /Users/rubyzhang/.venvs/e0b-kinder/lib/python3.11/site-packages/pybullet_helpers/third_party/ikfast/kortex
+
+ikfast module ikfast_kortex imported successful
+{
+  "status": "A",
+  "env_created": true,
+  "plan_found": true,
+  "frame_errors": [
+    {
+      "tag": "reset",
+      "error": null
+    },
+    {
+      "tag": "step_0025",
+      "error": null
+    },
+    {
+      "tag": "step_0050",
+      "error": null
+    },
+    {
+      "tag": "step_0075",
+      "error": null
+    },
+    {
+      "tag": "step_0100",
+      "error": null
+    },
+    {
+      "tag": "step_0125",
+      "error": null
+    },
+    {
+      "tag": "step_0150",
+      "error": null
+    },
+    {
+      "tag": "step_0175",
+      "error": null
+    },
+    {
+      "tag": "step_0200",
+      "error": null
+    },
+    {
+      "tag": "final",
+      "error": null
+    }
+  ],
+  "planning_time": 41.632,
+  "execution_time": 1.173,
+  "steps": 210,
+  "total_reward": -210.0,
+  "terminated": true,
+  "truncated": false,
+  "loop_exit_reason": "terminated",
+  "wall_clock_s": 62.534
+}

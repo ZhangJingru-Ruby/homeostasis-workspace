@@ -1,0 +1,55 @@
+{
+  "status": "A",
+  "env_created": true,
+  "plan_found": true,
+  "frame_errors": [
+    {
+      "tag": "reset",
+      "error": null
+    },
+    {
+      "tag": "step_0025",
+      "error": null
+    },
+    {
+      "tag": "step_0050",
+      "error": null
+    },
+    {
+      "tag": "step_0075",
+      "error": null
+    },
+    {
+      "tag": "step_0100",
+      "error": null
+    },
+    {
+      "tag": "step_0125",
+      "error": null
+    },
+    {
+      "tag": "step_0150",
+      "error": null
+    },
+    {
+      "tag": "step_0175",
+      "error": null
+    },
+    {
+      "tag": "step_0200",
+      "error": null
+    },
+    {
+      "tag": "final",
+      "error": null
+    }
+  ],
+  "planning_time": 41.632,
+  "execution_time": 1.173,
+  "steps": 210,
+  "total_reward": -210.0,
+  "terminated": true,
+  "truncated": false,
+  "loop_exit_reason": "terminated",
+  "wall_clock_s": 62.534
+}

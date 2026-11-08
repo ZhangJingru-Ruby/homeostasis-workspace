@@ -1,0 +1,9 @@
+run: 2026-11-08 E0-B KinematicShelf3D-o1
+python: Python 3.11.15
+executable: /Users/rubyzhang/.venvs/e0b-kinder/bin/python
+platform: Darwin 27.0.0 arm64
+uv: uv 0.11.17 (Homebrew 2026-05-28 aarch64-apple-darwin)
+kinder-upstream: 3f57bb6e07f89f8701e6b86410c773860ea9db2d (kindergarden 0.2.5)
+kinder-baselines: 0c13d8bb70d7edbb605db166dbfc82d1c2a432fd (kinder_bilevel_planning 0.1.0, kinder_models 0.1.0)
+bilevel-planning-src: PyPI sdist 0.1.4, file-tree hash 1a7d7f81d426f417fd1b36eca16358479f16c1b7
+key pins: pybullet-arm64==3.2.8 mujoco==3.3.7 pymunk==7.1.0 gymnasium==1.4.0 numpy==1.26.4 pyperplan==2.1 pybullet-helpers==0.1.2

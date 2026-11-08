@@ -1,0 +1,4 @@
+python: 3.11.15
+executable: /Users/rubyzhang/.venvs/e0b-kinder/bin/python
+platform: macOS-27.0.1-arm64-arm-64bit
+machine: arm64
