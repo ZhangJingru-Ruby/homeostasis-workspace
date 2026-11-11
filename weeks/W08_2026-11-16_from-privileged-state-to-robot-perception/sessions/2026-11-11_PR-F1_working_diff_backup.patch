@@ -1,0 +1,638 @@
+diff --git a/src/kinder/envs/kinematic3d/prpl3d.py b/src/kinder/envs/kinematic3d/prpl3d.py
+index 9aa7281..2843e11 100644
+--- a/src/kinder/envs/kinematic3d/prpl3d.py
++++ b/src/kinder/envs/kinematic3d/prpl3d.py
+@@ -16,8 +16,9 @@ from typing import Type as TypingType
+ 
+ import numpy as np
+ import pybullet as p
++import pybullet_data
+ from pybullet_helpers.geometry import Pose, SE2Pose, set_pose
+-from pybullet_helpers.utils import create_pybullet_block
++from pybullet_helpers.utils import create_pybullet_block, create_pybullet_shelf
+ from relational_structs import Object, ObjectCentricState
+ from relational_structs.utils import create_state_from_dict
+ 
+@@ -34,6 +35,7 @@ from kinder.envs.kinematic3d.object_types import (
+ )
+ from kinder.envs.kinematic3d.utils import (
+     Kinematic3DObjectCentricState,
++    load_realistic_background,
+     sample_collision_free_object_poses,
+ )
+ 
+@@ -48,6 +50,143 @@ _PRPL_LAB_URDF = (
+     / "PRPL_lab_full_collision.urdf"
+ )
+ 
++# Robocasa household object meshes (visual OBJ; one per object directory).
++_ROBOCASA_OBJECTS = (
++    Path(__file__).parent.parent
++    / "dynamic3d"
++    / "models"
++    / "assets"
++    / "robocasa_objects"
++)
++_ROBOCASA_MESH = "model_normalized_0.obj"
++
++
++@dataclass(frozen=True)
++class HouseholdAssetSpec:
++    """Backend geometry with a centered body frame, in metres.
++
++    Mesh offsets center both render and collision geometry. Cuboid state bounds
++    remain conservative envelopes; they do not turn the mug into a solid visual.
++    """
++
++    half_extents: tuple[float, float, float]
++    mesh: Path | None = None
++    collision_mesh: Path | None = None
++    scale: float = 1.0
++    offset: tuple[float, float, float] = (0.0, 0.0, 0.0)
++    texture: Path | None = None
++
++
++@dataclass(frozen=True)
++class OpenContainerProxySpec:
++    """Opt-in open-front fixture geometry for symbolic containment grounders."""
++
++    name: str
++    inner_center: tuple[float, float, float]
++    inner_half_extents: tuple[float, float, float]
++    rgba: tuple[float, float, float, float]
++    wall_thickness: float = 0.025
++
++
++def household_asset_spec(semantic_type: str) -> HouseholdAssetSpec | None:
++    """Select local household assets; unknown categories retain caller's block."""
++    if semantic_type == "book":
++        return HouseholdAssetSpec(
++            (0.12, 0.085, 0.018),
++            texture=Path(__file__).parent / "assets" / "book0.jpg",
++        )
++    if semantic_type == "mug":
++        assets = Path(pybullet_data.getDataPath()) / "objects"
++        # Source vertices: x ±.041, y [-.041, .080633], z [0, .1].
++        return HouseholdAssetSpec(
++            # Includes PyBullet's 2 mm collision margin so containment uses
++            # the body's effective AABB rather than only the source vertices.
++            (0.0635, 0.09322475, 0.077),
++            mesh=assets / "mug.obj",
++            collision_mesh=assets / "mug_col.obj",
++            scale=1.5,
++            offset=(0.0, -0.02972475, -0.075),
++        )
++    if semantic_type == "bowl":
++        return HouseholdAssetSpec((0.09, 0.09, 0.035))
++    if semantic_type == "chicken_pack":
++        return HouseholdAssetSpec((0.10, 0.065, 0.022))
++    if semantic_type == "chopping_board":
++        return HouseholdAssetSpec((0.14, 0.09, 0.012))
++    if semantic_type == "food_container":
++        return HouseholdAssetSpec((0.09, 0.065, 0.045))
++    return None
++
++
++def _create_household_object(
++    spec: HouseholdAssetSpec,
++    rgba: tuple[float, float, float, float],
++    client: int,
++) -> int:
++    """Create one teleportable body using existing local render/collision assets."""
++    if spec.mesh is None:
++        body = create_pybullet_block(rgba, spec.half_extents, physics_client_id=client)
++        if spec.texture is not None:
++            p.changeVisualShape(
++                body,
++                -1,
++                rgbaColor=(1, 1, 1, 1),
++                textureUniqueId=p.loadTexture(
++                    str(spec.texture), physicsClientId=client
++                ),
++                physicsClientId=client,
++            )
++        return body
++    visual = p.createVisualShape(
++        p.GEOM_MESH,
++        fileName=str(spec.mesh),
++        meshScale=[spec.scale] * 3,
++        visualFramePosition=spec.offset,
++        rgbaColor=rgba,
++        physicsClientId=client,
++    )
++    collision = p.createCollisionShape(
++        p.GEOM_MESH,
++        fileName=str(spec.collision_mesh),
++        meshScale=[spec.scale] * 3,
++        collisionFramePosition=spec.offset,
++        physicsClientId=client,
++    )
++    return p.createMultiBody(
++        baseMass=0,
++        baseCollisionShapeIndex=collision,
++        baseVisualShapeIndex=visual,
++        physicsClientId=client,
++    )
++
++
++def _create_open_container_proxy(spec: OpenContainerProxySpec, client: int) -> set[int]:
++    """Create a static floor, roof, back, and side walls around free volume."""
++    cx, cy, cz = spec.inner_center
++    hx, hy, hz = spec.inner_half_extents
++    thickness = spec.wall_thickness
++    parts = (
++        (
++            (hx + thickness, hy + thickness, thickness / 2),
++            (cx, cy, cz - hz - thickness / 2),
++        ),
++        (
++            (hx + thickness, hy + thickness, thickness / 2),
++            (cx, cy, cz + hz + thickness / 2),
++        ),
++        ((thickness / 2, hy + thickness, hz), (cx - hx - thickness / 2, cy, cz)),
++        ((thickness / 2, hy + thickness, hz), (cx + hx + thickness / 2, cy, cz)),
++        ((hx, thickness / 2, hz), (cx, cy + hy + thickness / 2, cz)),
++    )
++    bodies: set[int] = set()
++    for half_extents, position in parts:
++        body = create_pybullet_block(
++            spec.rgba, half_extents=half_extents, physics_client_id=client
++        )
++        set_pose(body, Pose(position), client)
++        bodies.add(body)
++    return bodies
++
+ 
+ def _filter_inertial_warnings(text: str) -> str:
+     """Remove 'No inertial data for link' warning lines and their link-name lines."""
+@@ -119,6 +258,74 @@ class PrplLab3DEnvConfig(Kinematic3DEnvConfig, metaclass=FinalConfigMeta):
+     # Robot home: centred in x on the cabinet run, facing +y toward the lab.
+     robot_base_home_pose: SE2Pose = SE2Pose(0.3, 0.0, np.pi / 2)
+ 
++    # Static wooden table, in the open floor pocket between the stove counter
++    # (y >= -0.32) and the fridge (x >= 2.34, y <= -1.31).  Kept clear of the
++    # cube spawn region (x <= 1.6) so cube rejection sampling is unaffected.
++    table_pose: Pose = Pose((2.05, -0.85, 0.37))
++    table_half_extents: tuple[float, float, float] = (0.28, 0.40, 0.37)
++    table_rgba: tuple[float, float, float, float] = (1.0, 1.0, 1.0, 1.0)
++    table_texture: Path = (
++        Path(__file__).parent / "assets" / "use_textures" / "light_wood_v3.png"
++    )
++
++    # Optional static bookshelf, in the open floor pocket on the -y side of the
++    # room.  Off by default: it is a surface no existing scenario uses, and
++    # adding it unconditionally would change every rendered frame and put a new
++    # body in the collision set.  Its footprint (x [0.60, 1.40],
++    # y [-2.01, -1.69]) is clear of the cube spawn region (y >= -1.5), of the
++    # chair (x >= 1.62) and of the table (x >= 1.77), so enabling it cannot
++    # change which cube poses rejection sampling accepts.  Top surface: z=0.90.
++    include_bookshelf: bool = False
++    bookshelf_pose: Pose = Pose((1.00, -1.85, 0.45))
++    bookshelf_half_extents: tuple[float, float, float] = (0.40, 0.16, 0.45)
++    bookshelf_rgba: tuple[float, float, float, float] = (1.0, 1.0, 1.0, 1.0)
++    bookshelf_texture: Path = (
++        Path(__file__).parent / "assets" / "use_textures" / "light_wood_v3.png"
++    )
++
++    # Per-cube colours, in cube order.  Empty (the default) means every cube
++    # uses ``block_rgba``, as before.  A caller that needs the cubes to stand
++    # for *different* household objects sets one colour per cube here.
++    cube_rgbas: tuple[tuple[float, float, float, float], ...] = ()
++
++    # Opt-in semantic categories in simulator-handle order. Empty preserves cubes.
++    household_object_types: tuple[str, ...] = ()
++
++    # Optional open-front fixture proxies supplied by a symbolic grounder.
++    # Empty by default, so ordinary PRPLLab3D construction and reset behavior
++    # are unchanged. These are static scene geometry, not observed objects.
++    container_proxies: tuple[OpenContainerProxySpec, ...] = ()
++
++    # Replica dining chair, beside the table.  The mesh is Y-up, so it is
++    # rotated +90 deg about x and lifted by its half-height to rest on the
++    # floor.  Its x range stays clear of the cube spawn region (x <= 1.6).
++    chair_obj: Path = (
++        Path(__file__).parent.parent
++        / "dynamic3d"
++        / "models"
++        / "assets"
++        / "replica_objects"
++        / "frl_apartment_chair_05"
++        / "frl_apartment_chair_05.obj"
++    )
++    chair_pose: Pose = Pose.from_rpy((1.95, -1.7, 0.571), (np.pi / 2, 0, 0))
++
++    # Household clutter.  Static for now; the book is a plain block, i.e. the
++    # same primitive as the cubes, so it can be made movable later without new
++    # machinery.  All three sit far from the demo's placement spot (x~0.3,
++    # y~1.6) and from the cube spawn region.
++    can_obj: Path = _ROBOCASA_OBJECTS / "can" / "can_0" / "visual" / _ROBOCASA_MESH
++    can_scale: float = 0.11  # MuJoCo mesh scale from the asset's model.xml
++    can_pose: Pose = Pose((1.80, 1.70, 0.883))
++
++    bowl_obj: Path = _ROBOCASA_OBJECTS / "bowl" / "bowl_0" / "visual" / _ROBOCASA_MESH
++    bowl_scale: float = 0.13
++    bowl_pose: Pose = Pose((2.05, 1.60, 0.847))
++
++    book_half_extents: tuple[float, float, float] = (0.13, 0.09, 0.02)
++    book_pose: Pose = Pose((2.05, -0.85, 0.7625))  # 2.5mm clear of the table top
++    book_rgba: tuple[float, float, float, float] = (0.55, 0.15, 0.15, 1.0)
++
+     def get_camera_kwargs(self) -> dict[str, Any]:
+         """Get kwargs to pass to PyBullet camera."""
+         return {
+@@ -159,14 +366,113 @@ class ObjectCentricPrplLab3DEnv(
+             )
+ 
+         # Cubes (poses randomised in _reset_objects).
++        if config.cube_rgbas and len(config.cube_rgbas) < self._num_cubes:
++            raise ValueError(
++                f"cube_rgbas has {len(config.cube_rgbas)} colours for "
++                f"{self._num_cubes} cubes"
++            )
++        if (
++            config.household_object_types
++            and len(config.household_object_types) != num_cubes
++        ):
++            raise ValueError("household_object_types must cover every cube")
+         self._cubes: dict[str, int] = {}
++        self._object_specs: dict[str, HouseholdAssetSpec] = {}
+         for idx in range(self._num_cubes):
+-            cube_id = create_pybullet_block(
+-                config.block_rgba,
+-                config.block_half_extents,
++            spec = (
++                household_asset_spec(config.household_object_types[idx])
++                if config.household_object_types
++                else None
++            ) or HouseholdAssetSpec(config.block_half_extents)
++            name = f"cube{idx}"
++            self._object_specs[name] = spec
++            self._cubes[name] = _create_household_object(
++                spec,
++                config.cube_rgbas[idx] if config.cube_rgbas else config.block_rgba,
++                self.physics_client_id,
++            )
++
++        # Static wooden table.  Physically present (collision + cube spawn
++        # avoidance) but deliberately not exposed in the observation.
++        self._table_id = create_pybullet_block(
++            config.table_rgba,
++            half_extents=config.table_half_extents,
++            physics_client_id=self.physics_client_id,
++        )
++        p.changeVisualShape(
++            self._table_id,
++            -1,
++            textureUniqueId=p.loadTexture(
++                str(config.table_texture), self.physics_client_id
++            ),
++            physicsClientId=self.physics_client_id,
++        )
++        set_pose(self._table_id, config.table_pose, self.physics_client_id)
++
++        # Optional bookshelf.  Same treatment as the table -- static, in the
++        # collision set, absent from the observation -- and ``None`` unless the
++        # config asks for it, so the default scene is byte-for-byte as before.
++        self._bookshelf_id: int | None = None
++        if config.include_bookshelf:
++            hx, hy, hz = config.bookshelf_half_extents
++            thickness = 0.03
++            self._bookshelf_id, _ = create_pybullet_shelf(
++                color=config.bookshelf_rgba,
++                shelf_width=2 * hx - 2 * thickness,
++                shelf_depth=2 * hy,
++                shelf_height=thickness,
++                spacing=(2 * hz - 3 * thickness) / 2,
++                support_width=thickness,
++                num_layers=3,
+                 physics_client_id=self.physics_client_id,
++                shelf_texture_id=p.loadTexture(
++                    str(config.bookshelf_texture),
++                    physicsClientId=self.physics_client_id,
++                ),
++            )
++            x, y, z = config.bookshelf_pose.position
++            set_pose(
++                self._bookshelf_id,
++                Pose((x, y, z - hz + thickness / 2), config.bookshelf_pose.orientation),
++                self.physics_client_id,
++            )
++
++        self._container_proxy_ids: dict[str, set[int]] = {}
++        for proxy in config.container_proxies:
++            if proxy.name in self._container_proxy_ids:
++                raise ValueError(f"duplicate container proxy {proxy.name!r}")
++            self._container_proxy_ids[proxy.name] = _create_open_container_proxy(
++                proxy, self.physics_client_id
++            )
++
++        # Realistic chair mesh.  Also static and unobserved.
++        self._chair_id = load_realistic_background(
++            self.physics_client_id,
++            config.chair_obj,
++            position=config.chair_pose.position,
++            orientation=config.chair_pose.orientation,
++        )
++
++        # Household objects: two meshes on the counter, one block on the table.
++        book_id = create_pybullet_block(
++            config.book_rgba,
++            half_extents=config.book_half_extents,
++            physics_client_id=self.physics_client_id,
++        )
++        set_pose(book_id, config.book_pose, self.physics_client_id)
++        self._household_ids = [
++            load_realistic_background(
++                self.physics_client_id,
++                obj,
++                position=pose.position,
++                orientation=pose.orientation,
++                scale=(scale, scale, scale),
+             )
+-            self._cubes[f"cube{idx}"] = cube_id
++            for obj, scale, pose in [
++                (config.can_obj, config.can_scale, config.can_pose),
++                (config.bowl_obj, config.bowl_scale, config.bowl_pose),
++            ]
++        ] + [book_id]
+ 
+         # Top surface of the countertop, derived from the AABB of the
+         # Countertop1_link once the URDF is loaded.
+@@ -198,22 +504,51 @@ class ObjectCentricPrplLab3DEnv(
+         return self._create_state_dict([("prpl_lab", Kinematic3DFixtureType)])
+ 
+     def _reset_objects(self) -> None:
+-        sample_collision_free_object_poses(
+-            object_ids=set(self._cubes.values()),
+-            lb=(
+-                self.config.x_lb,
+-                self.config.y_lb,
+-                self.config.block_half_extents[2],
+-            ),
+-            ub=(
+-                self.config.x_ub,
+-                self.config.y_ub,
+-                self.config.block_half_extents[2],
+-            ),
+-            physics_client_id=self.physics_client_id,
+-            rng=self.np_random,
+-            other_collision_ids={self.robot.base.robot_id, self._lab_id},
+-        )
++        if not self.config.household_object_types:
++            sample_collision_free_object_poses(
++                object_ids=set(self._cubes.values()),
++                lb=(
++                    self.config.x_lb,
++                    self.config.y_lb,
++                    self.config.block_half_extents[2],
++                ),
++                ub=(
++                    self.config.x_ub,
++                    self.config.y_ub,
++                    self.config.block_half_extents[2],
++                ),
++                physics_client_id=self.physics_client_id,
++                rng=self.np_random,
++                other_collision_ids={
++                    self.robot.base.robot_id,
++                    self._lab_id,
++                    self._table_id,
++                    self._chair_id,
++                    *self._household_ids,
++                    *self._static_surface_ids(),
++                },
++            )
++            return
++        placed: set[int] = set()
++        for name, body in self._cubes.items():
++            height = self._object_specs[name].half_extents[2]
++            sample_collision_free_object_poses(
++                object_ids={body},
++                lb=(self.config.x_lb, self.config.y_lb, height),
++                ub=(self.config.x_ub, self.config.y_ub, height),
++                physics_client_id=self.physics_client_id,
++                rng=self.np_random,
++                other_collision_ids={
++                    self.robot.base.robot_id,
++                    self._lab_id,
++                    self._table_id,
++                    self._chair_id,
++                    *self._household_ids,
++                    *self._static_surface_ids(),
++                    *placed,
++                },
++            )
++            placed.add(body)
+ 
+     def _set_object_states(self, obs: PrplLab3DObjectCentricState) -> None:
+         assert isinstance(obs, PrplLab3DObjectCentricState)
+@@ -227,8 +562,20 @@ class ObjectCentricPrplLab3DEnv(
+             return self._cubes[object_name]
+         raise ValueError(f"Unrecognized object name: {object_name}")
+ 
++    def _static_surface_ids(self) -> set[int]:
++        """Optional static surfaces, empty unless the config enabled them."""
++        ids = set() if self._bookshelf_id is None else {self._bookshelf_id}
++        for proxy_ids in self._container_proxy_ids.values():
++            ids.update(proxy_ids)
++        return ids
++
+     def _get_collision_object_ids(self) -> set[int]:
+-        return {self._lab_id} | set(self._cubes.values())
++        return (
++            {self._lab_id, self._table_id, self._chair_id}
++            | set(self._cubes.values())
++            | set(self._household_ids)
++            | self._static_surface_ids()
++        )
+ 
+     def _get_movable_object_names(self) -> set[str]:
+         return set(self._cubes.keys())
+@@ -238,7 +585,7 @@ class ObjectCentricPrplLab3DEnv(
+ 
+     def _get_half_extents(self, object_name: str) -> tuple[float, float, float]:
+         if object_name.startswith("cube"):
+-            return self.config.block_half_extents
++            return self._object_specs[object_name].half_extents
+         raise ValueError(f"Unrecognized object name: {object_name}")
+ 
+     def _get_obs(self) -> PrplLab3DObjectCentricState:
+diff --git a/tests/envs/kinematic3d/test_prpl3d.py b/tests/envs/kinematic3d/test_prpl3d.py
+index 3c1e428..3f46d6d 100644
+--- a/tests/envs/kinematic3d/test_prpl3d.py
++++ b/tests/envs/kinematic3d/test_prpl3d.py
+@@ -3,6 +3,7 @@
+ # pylint: disable=protected-access
+ 
+ import numpy as np
++import pybullet as p
+ import pytest
+ from gymnasium.wrappers import RecordVideo
+ from prpl_utils.utils import wrap_angle
+@@ -20,8 +21,11 @@ from relational_structs.spaces import ObjectCentricBoxSpace
+ 
+ from kinder.envs.kinematic3d.prpl3d import (
+     ObjectCentricPrplLab3DEnv,
++    OpenContainerProxySpec,
+     PrplLab3DEnv,
++    PrplLab3DEnvConfig,
+     PrplLab3DObjectCentricState,
++    household_asset_spec,
+ )
+ from kinder.envs.kinematic3d.utils import extend_joints_to_include_fingers
+ from tests.conftest import MAKE_VIDEOS
+@@ -296,3 +300,154 @@ def test_pick_place(env):  # pylint: disable=redefined-outer-name
+ 
+     sim.close()
+     env.close()
++
++
++def test_optional_bookshelf_and_per_cube_colours():
++    """The opt-in bookshelf and per-cube colours, without motion planning.
++
++    Both features exist for callers that drive the scene directly (e.g. a
++    symbolic household grounder): the shelf adds a third surface, and distinct
++    cube colours let two cubes stand for two different household objects.
++    Neither may disturb the default scene, which is what the first assertion
++    pins.
++    """
++    default_env = ObjectCentricPrplLab3DEnv(num_cubes=2, allow_state_access=True)
++    try:
++        assert default_env._bookshelf_id is None
++        assert not default_env._static_surface_ids()
++        assert not default_env.config.household_object_types
++        assert not default_env.config.container_proxies
++        assert not default_env._container_proxy_ids
++        assert all(
++            spec.mesh is None and spec.texture is None
++            for spec in default_env._object_specs.values()
++        )
++    finally:
++        default_env.close()
++
++    red = (0.55, 0.15, 0.15, 1.0)
++    blue = (0.05, 0.35, 1.0, 1.0)
++    config = PrplLab3DEnvConfig(include_bookshelf=True, cube_rgbas=(red, blue))
++    env = ObjectCentricPrplLab3DEnv(num_cubes=2, config=config, allow_state_access=True)
++    try:
++        env.reset(seed=123)
++        shelf_id = env._bookshelf_id
++        assert shelf_id is not None
++        assert env._static_surface_ids() == {shelf_id}
++        assert shelf_id in env._get_collision_object_ids()
++
++        # The shelf's top surface is where a grounder will place objects.
++        # The reused Shelf3D helper has geometry on fixed links, not the base.
++        bounds = [
++            p.getAABB(shelf_id, link, physicsClientId=env.physics_client_id)
++            for link in range(p.getNumJoints(shelf_id, env.physics_client_id))
++        ]
++        aabb_min = np.min([bound[0] for bound in bounds], axis=0)
++        aabb_max = np.max([bound[1] for bound in bounds], axis=0)
++        assert len(bounds) == 5  # three shelves and two side supports
++        assert aabb_max - aabb_min == pytest.approx(
++            np.array(config.bookshelf_half_extents) * 2, abs=1e-6
++        )
++
++        expected_top = (
++            config.bookshelf_pose.position[2] + (config.bookshelf_half_extents[2])
++        )
++        assert abs(aabb_max[2] - expected_top) < 0.01
++        assert aabb_min[2] < aabb_max[2]
++
++        # It must not intersect anything already in the scene, including the
++        # cubes at their sampled spawn poses.
++        for other in (
++            env._lab_id,
++            env._table_id,
++            env._chair_id,
++            *env._cubes.values(),
++        ):
++            contacts = p.getClosestPoints(
++                shelf_id, other, distance=0.0, physicsClientId=env.physics_client_id
++            )
++            assert not contacts, f"bookshelf overlaps body {other}"
++
++        # The two cubes are visibly different objects.
++        colours = {
++            name: p.getVisualShapeData(cube_id, physicsClientId=env.physics_client_id)[
++                0
++            ][7]
++            for name, cube_id in env._cubes.items()
++        }
++        assert colours["cube0"] != colours["cube1"]
++        assert colours["cube0"][:3] == pytest.approx(red[:3], abs=1e-6)
++        assert colours["cube1"][:3] == pytest.approx(blue[:3], abs=1e-6)
++    finally:
++        env.close()
++
++
++def test_cube_rgbas_must_cover_every_cube():
++    """A short colour tuple is a config error, not a silently recycled colour."""
++    config = PrplLab3DEnvConfig(cube_rgbas=((1.0, 0.0, 0.0, 1.0),))
++    with pytest.raises(ValueError, match="cube_rgbas"):
++        ObjectCentricPrplLab3DEnv(num_cubes=2, config=config, allow_state_access=True)
++
++
++def test_open_container_proxies_are_opt_in_static_collision_geometry():
++    proxy = OpenContainerProxySpec(
++        name="cupboard_01",
++        inner_center=(-1.0, -2.25, 0.70),
++        inner_half_extents=(0.20, 0.14, 0.24),
++        rgba=(0.62, 0.38, 0.18, 1.0),
++    )
++    config = PrplLab3DEnvConfig(container_proxies=(proxy,))
++    env = ObjectCentricPrplLab3DEnv(num_cubes=1, config=config, allow_state_access=True)
++    try:
++        env.reset(seed=3)
++        ids = env._container_proxy_ids["cupboard_01"]
++        assert len(ids) == 5
++        assert ids <= env._static_surface_ids()
++        assert ids <= env._get_collision_object_ids()
++    finally:
++        env.close()
++
++
++def test_household_assets_have_centered_type_specific_geometry():
++    """Mesh bounds, state extents, pose roundtrips and seeded resets agree."""
++    book = household_asset_spec("book")
++    mug = household_asset_spec("mug")
++    assert book is not None and book.texture.name == "book0.jpg"
++    assert mug is not None and mug.mesh.name == "mug.obj"
++    assert household_asset_spec("unknown") is None
++    assert household_asset_spec("bowl").half_extents == (0.09, 0.09, 0.035)
++    assert household_asset_spec("chicken_pack").half_extents == (0.10, 0.065, 0.022)
++    assert household_asset_spec("chopping_board").half_extents == (0.14, 0.09, 0.012)
++    assert household_asset_spec("food_container").half_extents == (0.09, 0.065, 0.045)
++    config = PrplLab3DEnvConfig(household_object_types=("book", "mug", "mug"))
++    env = ObjectCentricPrplLab3DEnv(num_cubes=3, config=config, allow_state_access=True)
++    try:
++        env.reset(seed=13)
++        first = env.get_state()
++        for name, spec in env._object_specs.items():
++            assert first.get_object_half_extents(name) == pytest.approx(
++                spec.half_extents
++            )
++            assert first.get_object_pose(name).position[2] == pytest.approx(
++                spec.half_extents[2]
++            )
++            state = env.get_state().copy()
++            obj = state.get_object_from_name(name)
++            for axis, value in zip("xyz", (1.0, 0.0, 1.0)):
++                state.set(obj, f"pose_{axis}", value)
++            env.set_state(state)
++            lo, hi = p.getAABB(env._cubes[name], physicsClientId=env.physics_client_id)
++            assert (np.array(lo) + hi) / 2 == pytest.approx((1, 0, 1), abs=0.003)
++            # Exactly, not approximately: a spec's half extents are the body's
++            # *effective* geometry, so for a mesh they must include PyBullet's
++            # collision margin.  Symbolic containment grounders seat objects by
++            # this number alone, and a 2 mm understatement puts a mug 2 mm into
++            # a countertop or through the wall of a cupboard.
++            assert (np.array(hi) - lo) / 2 == pytest.approx(
++                spec.half_extents, abs=1e-6
++            )
++        env.reset(seed=13)
++        for name in env._cubes:
++            assert env.get_state().get_object_pose(name) == first.get_object_pose(name)
++    finally:
++        env.close()

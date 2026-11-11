@@ -1,0 +1,301 @@
+diff --git a/src/kinder/envs/kinematic3d/prpl3d.py b/src/kinder/envs/kinematic3d/prpl3d.py
+index 9aa7281..d2271e8 100644
+--- a/src/kinder/envs/kinematic3d/prpl3d.py
++++ b/src/kinder/envs/kinematic3d/prpl3d.py
+@@ -17,7 +17,7 @@ from typing import Type as TypingType
+ import numpy as np
+ import pybullet as p
+ from pybullet_helpers.geometry import Pose, SE2Pose, set_pose
+-from pybullet_helpers.utils import create_pybullet_block
++from pybullet_helpers.utils import create_pybullet_block, create_pybullet_shelf
+ from relational_structs import Object, ObjectCentricState
+ from relational_structs.utils import create_state_from_dict
+ 
+@@ -48,6 +48,44 @@ _PRPL_LAB_URDF = (
+     / "PRPL_lab_full_collision.urdf"
+ )
+ 
++@dataclass(frozen=True)
++class OpenContainerProxySpec:
++    """Opt-in open-front fixture geometry for symbolic containment grounders."""
++
++    name: str
++    inner_center: tuple[float, float, float]
++    inner_half_extents: tuple[float, float, float]
++    rgba: tuple[float, float, float, float]
++    wall_thickness: float = 0.025
++
++
++def _create_open_container_proxy(spec: OpenContainerProxySpec, client: int) -> set[int]:
++    """Create a static floor, roof, back, and side walls around free volume."""
++    cx, cy, cz = spec.inner_center
++    hx, hy, hz = spec.inner_half_extents
++    thickness = spec.wall_thickness
++    parts = (
++        (
++            (hx + thickness, hy + thickness, thickness / 2),
++            (cx, cy, cz - hz - thickness / 2),
++        ),
++        (
++            (hx + thickness, hy + thickness, thickness / 2),
++            (cx, cy, cz + hz + thickness / 2),
++        ),
++        ((thickness / 2, hy + thickness, hz), (cx - hx - thickness / 2, cy, cz)),
++        ((thickness / 2, hy + thickness, hz), (cx + hx + thickness / 2, cy, cz)),
++        ((hx, thickness / 2, hz), (cx, cy + hy + thickness / 2, cz)),
++    )
++    bodies: set[int] = set()
++    for half_extents, position in parts:
++        body = create_pybullet_block(
++            spec.rgba, half_extents=half_extents, physics_client_id=client
++        )
++        set_pose(body, Pose(position), client)
++        bodies.add(body)
++    return bodies
++
+ 
+ def _filter_inertial_warnings(text: str) -> str:
+     """Remove 'No inertial data for link' warning lines and their link-name lines."""
+@@ -119,6 +157,28 @@ class PrplLab3DEnvConfig(Kinematic3DEnvConfig, metaclass=FinalConfigMeta):
+     # Robot home: centred in x on the cabinet run, facing +y toward the lab.
+     robot_base_home_pose: SE2Pose = SE2Pose(0.3, 0.0, np.pi / 2)
+ 
++    # Optional static bookshelf.  Off by default so the default scene is
++    # identical to the upstream baseline.  Its footprint (x [0.60, 1.40],
++    # y [-2.01, -1.69]) is clear of the cube spawn region (y >= -1.5), so
++    # enabling it cannot change which cube poses rejection sampling accepts.
++    # Top surface: z ≈ 0.90.
++    include_bookshelf: bool = False
++    bookshelf_pose: Pose = Pose((1.00, -1.85, 0.45))
++    bookshelf_half_extents: tuple[float, float, float] = (0.40, 0.16, 0.45)
++    bookshelf_rgba: tuple[float, float, float, float] = (1.0, 1.0, 1.0, 1.0)
++    bookshelf_texture: Path = (
++        Path(__file__).parent / "assets" / "use_textures" / "light_wood_v3.png"
++    )
++
++    # Per-cube colours, in cube order.  Empty (the default) means every cube
++    # uses ``block_rgba``, as before.  A caller that needs distinct cube colours
++    # (e.g. to visually differentiate objects) sets one RGBA per cube here.
++    cube_rgbas: tuple[tuple[float, float, float, float], ...] = ()
++
++    # Optional open-front fixture proxies: static collision geometry only.
++    # Empty by default; ordinary PrplLab3D construction is unchanged.
++    container_proxies: tuple[OpenContainerProxySpec, ...] = ()
++
+     def get_camera_kwargs(self) -> dict[str, Any]:
+         """Get kwargs to pass to PyBullet camera."""
+         return {
+@@ -159,15 +219,57 @@ class ObjectCentricPrplLab3DEnv(
+             )
+ 
+         # Cubes (poses randomised in _reset_objects).
++        if config.cube_rgbas and len(config.cube_rgbas) < self._num_cubes:
++            raise ValueError(
++                f"cube_rgbas has {len(config.cube_rgbas)} colours for "
++                f"{self._num_cubes} cubes"
++            )
+         self._cubes: dict[str, int] = {}
+         for idx in range(self._num_cubes):
++            rgba = config.cube_rgbas[idx] if config.cube_rgbas else config.block_rgba
+             cube_id = create_pybullet_block(
+-                config.block_rgba,
++                rgba,
+                 config.block_half_extents,
+                 physics_client_id=self.physics_client_id,
+             )
+             self._cubes[f"cube{idx}"] = cube_id
+ 
++        # Optional bookshelf.  Static, in the collision set, absent from the
++        # observation, and ``None`` unless the config asks for it, so the
++        # default scene is byte-for-byte as before.
++        self._bookshelf_id: int | None = None
++        if config.include_bookshelf:
++            hx, hy, hz = config.bookshelf_half_extents
++            thickness = 0.03
++            self._bookshelf_id, _ = create_pybullet_shelf(
++                color=config.bookshelf_rgba,
++                shelf_width=2 * hx - 2 * thickness,
++                shelf_depth=2 * hy,
++                shelf_height=thickness,
++                spacing=(2 * hz - 3 * thickness) / 2,
++                support_width=thickness,
++                num_layers=3,
++                physics_client_id=self.physics_client_id,
++                shelf_texture_id=p.loadTexture(
++                    str(config.bookshelf_texture),
++                    physicsClientId=self.physics_client_id,
++                ),
++            )
++            x, y, z = config.bookshelf_pose.position
++            set_pose(
++                self._bookshelf_id,
++                Pose((x, y, z - hz + thickness / 2), config.bookshelf_pose.orientation),
++                self.physics_client_id,
++            )
++
++        self._container_proxy_ids: dict[str, set[int]] = {}
++        for proxy in config.container_proxies:
++            if proxy.name in self._container_proxy_ids:
++                raise ValueError(f"duplicate container proxy {proxy.name!r}")
++            self._container_proxy_ids[proxy.name] = _create_open_container_proxy(
++                proxy, self.physics_client_id
++            )
++
+         # Top surface of the countertop, derived from the AABB of the
+         # Countertop1_link once the URDF is loaded.
+         self._counter_top_z: float = self._compute_counter_top_z()
+@@ -212,7 +314,11 @@ class ObjectCentricPrplLab3DEnv(
+             ),
+             physics_client_id=self.physics_client_id,
+             rng=self.np_random,
+-            other_collision_ids={self.robot.base.robot_id, self._lab_id},
++            other_collision_ids={
++                self.robot.base.robot_id,
++                self._lab_id,
++                *self._static_surface_ids(),
++            },
+         )
+ 
+     def _set_object_states(self, obs: PrplLab3DObjectCentricState) -> None:
+@@ -227,8 +333,19 @@ class ObjectCentricPrplLab3DEnv(
+             return self._cubes[object_name]
+         raise ValueError(f"Unrecognized object name: {object_name}")
+ 
++    def _static_surface_ids(self) -> set[int]:
++        """Optional static surfaces, empty unless the config enabled them."""
++        ids = set() if self._bookshelf_id is None else {self._bookshelf_id}
++        for proxy_ids in self._container_proxy_ids.values():
++            ids.update(proxy_ids)
++        return ids
++
+     def _get_collision_object_ids(self) -> set[int]:
+-        return {self._lab_id} | set(self._cubes.values())
++        return (
++            {self._lab_id}
++            | set(self._cubes.values())
++            | self._static_surface_ids()
++        )
+ 
+     def _get_movable_object_names(self) -> set[str]:
+         return set(self._cubes.keys())
+diff --git a/tests/envs/kinematic3d/test_prpl3d.py b/tests/envs/kinematic3d/test_prpl3d.py
+index 3c1e428..8838990 100644
+--- a/tests/envs/kinematic3d/test_prpl3d.py
++++ b/tests/envs/kinematic3d/test_prpl3d.py
+@@ -3,6 +3,7 @@
+ # pylint: disable=protected-access
+ 
+ import numpy as np
++import pybullet as p
+ import pytest
+ from gymnasium.wrappers import RecordVideo
+ from prpl_utils.utils import wrap_angle
+@@ -20,7 +21,9 @@ from relational_structs.spaces import ObjectCentricBoxSpace
+ 
+ from kinder.envs.kinematic3d.prpl3d import (
+     ObjectCentricPrplLab3DEnv,
++    OpenContainerProxySpec,
+     PrplLab3DEnv,
++    PrplLab3DEnvConfig,
+     PrplLab3DObjectCentricState,
+ )
+ from kinder.envs.kinematic3d.utils import extend_joints_to_include_fingers
+@@ -296,3 +299,98 @@ def test_pick_place(env):  # pylint: disable=redefined-outer-name
+ 
+     sim.close()
+     env.close()
++
++
++def test_optional_bookshelf_and_per_cube_colours():
++    """The opt-in bookshelf and per-cube colours, without motion planning.
++
++    Both features exist for callers that drive the scene directly (e.g. a
++    symbolic grounder): the shelf adds a third surface, and distinct cube
++    colours let two cubes be visually differentiated.  Neither may disturb the
++    default scene, which is what the first assertion pins.
++    """
++    default_env = ObjectCentricPrplLab3DEnv(num_cubes=2, allow_state_access=True)
++    try:
++        assert default_env._bookshelf_id is None
++        assert not default_env._static_surface_ids()
++        assert not default_env.config.container_proxies
++        assert not default_env._container_proxy_ids
++    finally:
++        default_env.close()
++
++    red = (0.55, 0.15, 0.15, 1.0)
++    blue = (0.05, 0.35, 1.0, 1.0)
++    config = PrplLab3DEnvConfig(include_bookshelf=True, cube_rgbas=(red, blue))
++    env = ObjectCentricPrplLab3DEnv(num_cubes=2, config=config, allow_state_access=True)
++    try:
++        env.reset(seed=123)
++        shelf_id = env._bookshelf_id
++        assert shelf_id is not None
++        assert env._static_surface_ids() == {shelf_id}
++        assert shelf_id in env._get_collision_object_ids()
++
++        # The shelf's top surface is where a grounder will place objects.
++        # The reused Shelf3D helper has geometry on fixed links, not the base.
++        bounds = [
++            p.getAABB(shelf_id, link, physicsClientId=env.physics_client_id)
++            for link in range(p.getNumJoints(shelf_id, env.physics_client_id))
++        ]
++        aabb_min = np.min([bound[0] for bound in bounds], axis=0)
++        aabb_max = np.max([bound[1] for bound in bounds], axis=0)
++        assert len(bounds) == 5  # three shelves and two side supports
++        assert aabb_max - aabb_min == pytest.approx(
++            np.array(config.bookshelf_half_extents) * 2, abs=1e-6
++        )
++
++        expected_top = (
++            config.bookshelf_pose.position[2] + (config.bookshelf_half_extents[2])
++        )
++        assert abs(aabb_max[2] - expected_top) < 0.01
++        assert aabb_min[2] < aabb_max[2]
++
++        # It must not intersect anything already in the scene, including the
++        # cubes at their sampled spawn poses.
++        for other in (env._lab_id, *env._cubes.values()):
++            contacts = p.getClosestPoints(
++                shelf_id, other, distance=0.0, physicsClientId=env.physics_client_id
++            )
++            assert not contacts, f"bookshelf overlaps body {other}"
++
++        # The two cubes are visibly different objects.
++        colours = {
++            name: p.getVisualShapeData(cube_id, physicsClientId=env.physics_client_id)[
++                0
++            ][7]
++            for name, cube_id in env._cubes.items()
++        }
++        assert colours["cube0"] != colours["cube1"]
++        assert colours["cube0"][:3] == pytest.approx(red[:3], abs=1e-6)
++        assert colours["cube1"][:3] == pytest.approx(blue[:3], abs=1e-6)
++    finally:
++        env.close()
++
++
++def test_cube_rgbas_must_cover_every_cube():
++    """A short colour tuple is a config error, not a silently recycled colour."""
++    config = PrplLab3DEnvConfig(cube_rgbas=((1.0, 0.0, 0.0, 1.0),))
++    with pytest.raises(ValueError, match="cube_rgbas"):
++        ObjectCentricPrplLab3DEnv(num_cubes=2, config=config, allow_state_access=True)
++
++
++def test_open_container_proxies_are_opt_in_static_collision_geometry():
++    proxy = OpenContainerProxySpec(
++        name="cupboard_01",
++        inner_center=(-1.0, -2.25, 0.70),
++        inner_half_extents=(0.20, 0.14, 0.24),
++        rgba=(0.62, 0.38, 0.18, 1.0),
++    )
++    config = PrplLab3DEnvConfig(container_proxies=(proxy,))
++    env = ObjectCentricPrplLab3DEnv(num_cubes=1, config=config, allow_state_access=True)
++    try:
++        env.reset(seed=3)
++        ids = env._container_proxy_ids["cupboard_01"]
++        assert len(ids) == 5
++        assert ids <= env._static_surface_ids()
++        assert ids <= env._get_collision_object_ids()
++    finally:
++        env.close()
