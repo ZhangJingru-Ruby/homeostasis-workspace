@@ -1,0 +1,198 @@
+2026-11-09 23:25:13 CST|35min 10s
+
+Keywords:
+几周、开头、精神状态、different things、more things、main things、robot reason、robot action、human consequences、human actions、good thing、human action time、human modeling、simulated human、different consequences、robot science、human efforts、Robots intervention、real robot、real human、helpful robot
+
+Transcript:
+Speaker 1 06:00 
+Hello. Good to see you.Good to see you.How are you?Hi.I've been pretty good, but it's getting really cold up here.I think we're officially entering autumn or even winter. I wonder what it's like on your side.
+
+Speaker 2 06:18 
+Sorry, say it again. Oh, it's actually been pretty nice. It's usually winter by now. Last year, I think we had already had multiple snowstorms. But this year it's been pretty warm. It's been, yeah. So it's been nice. I actually just got to Austin, Texas, for coral, and it's even nicer here. The weather is like 70 Fahrenheit or something. Oh, yeah, I guess it's warm in Texas.
+
+Speaker 1 06:19 
+Oh, I wonder like what is like in Princeton?
+
+Speaker 1 06:54 
+Yeah, I guess autumn is really the most comfortable time of the year.
+
+Speaker 1 07:01 
+I think so too.
+
+Speaker 2 07:03 
+Yeah, thank you again for the great presentation to Greg. Oh, thank you.
+
+Speaker 1 07:08 
+I Learned so much from his feedbacks and from all the discussions. I think it's really inspiring.
+
+Speaker 2 07:17 
+Good. Yeah, he's thought about a lot of related things.
+
+Speaker 2 07:21 
+And it was nice to hear his feedback. So yeah, I think it's likely that each one will not come because of coral. So he's here at coral too. And I think he probably is busy with the conference.
+
+Speaker 1 07:36 
+So we can get started with that. Okay, so let me share my screen.
+
+Speaker 1 07:42 
+Can you see it? Yes. Okay, good. So this week I focus on grounding homeo states in human consequences, prefer personal preferences and robot action. And this week I think I did mainly two aspects of work. One is to adjust homeo spaces based on the feedback of our last discussion. Then I did some more digging on the engineering side because I think I totally agree that we should like steer our head into the engineering more.
+
+Speaker 1 08:17 
+So the first one is I think our homeostasis problem setting right now has some drawbacks. First of all, is that it just restricted an object has one or a few objectively best resting place and it might not fit the actual user benefits as much as we thought it would be. And so does the for tightness focused metrics. And then I think one of the most thing that we focused on was the. Small apparent effect for a cheap pick and place task.
+
+Speaker 1 08:54 
+So I changed a new main user case to like lead to make it lead to like a potentially better or stronger demonstration. So I did two main things on the homeostasis problem setting. The first one is that I change the whole metrics. I think by changing the re metrics, we can redefine how we view the problem and how we define the objective of our research.
+
+Speaker 1 09:24 
+Then I think of a new main re user example. So I think it would lead to a potentially stronger demonstration. The first one is about the metrics. The previous four was like two separated and two unintuitional. And I think I expanded it into a more comprehensive mode.
+
+Speaker 1 09:48 
+The first one is I consider the human efforts, like I said in Slack, this one is like mainly considering the consequence. Of our intervention. Like, did the intervention change what the human had to find, retrieve, move, or redo? Do we actually make our residents'life easier? So this one is event based. And I currently think it would be better measured in human action time. And the other, another one is the preference burdens. That is our previous definition of personalization. I think it means that did the environments remain in a configuration acceptable to its residents over time? So I think it's like a little expansion to our restricted object acceptable placement, and it will be measured in like a.
+
+Speaker 1 10:41 
+Preference violation. So the first one is like the human effort. This is great.
+
+Speaker 2 10:46 
+Sorry, let me ask a few questions. So in the previous, oh, you're about to expand, but I think I wanna ask questions about the high level motivation. So our. Are we assuming that it's worse if people have to take more actions? I think that's a very reasonable Assumption. But you could also imagine that somebody might prefer to take more actions and do more things for exercisers, for example. But maybe that's not. Really applicable in this kind of home rearrangement scenario. But you know, if we take that objective and we generalize it to any kind of assistance, we might end up with a world where humans are just sitting in a chair and robots do everything for them and humans just get, you know, fat and, you know.
+
+Speaker 1 11:49 
+Okay, I think, okay, continue, please. Oh, yeah, I think that is a very interesting thought, but I do think this kind of scenario can be generalized into our into this setting. Because can I like. Delve into it a bit more and yeah, sure, sure.
+
+Speaker 2 12:11 
+Okay, sure.
+
+Speaker 1 12:13 
+In the human efforts, we, I would like to sum the time the resident have to find something, retrieve something, clear something or recover something. And we would like calculate the delta of them to see how much of the human efforts we actually save. And your thought is completely, is making sense because some people don't, doesn't like saving much effort. So I think it would be good to balance this potent like possibility into the second metrics called the preference, like how much of the arrangements right now is except acceptable. I define it like a note called the H. And it means like from scale to 0 to 1, how much of this arrangement is acceptable? So like maybe if I am, I don't want the robots make my life easier. So we would just set this arrangement. Range runs threshold a little bit lower to make it more strict and to strictly define our every object has to maintain in a space that we like rather than make the all these things on the counter and just to for us to easier to reach. I don't know if I make I'm making myself clear.
+
+Speaker 2 13:38 
+Yeah, yeah, I think it makes sense. The word disutility is not very common in English, actually. Yeah, I guess it's AI because yeah, I mean, it is a word, but I think this makes sense. Yeah, okay. So good.
+
+Speaker 2 14:01 
+So the answer to my question before is we're gonna have this separate metric which reflects their preference. Yes. So I think this is good and we should do this. But for example, if there was a human who preferred to do everything themselves there, how would that show up in these metrics? Oh.
+
+Speaker 2 14:21 
+Then why do he, why does he even have a robot if he prefers to defend himself? Good question. Maybe the robot does other stuff that's outside the scope of this product.
+
+Speaker 1 14:36 
+Yeah, maybe. I guess it's an extreme scenario right now. I, I, yeah. Is I think it should be generalized in this scenario because like right now in my setting, this is just how we this is how we calculates DH from the time, like how many object is out of place right now? The summation of the object out of place right now. And we define the acceptable places as context dependence, preference, or household dependent friend preference, or resident dependent friend preference.
+
+Speaker 1 15:18 
+I think this is the way of we making our case more personalized. But I do think maybe our. Human efforts metric is not that personalized. And maybe I think that is something we can work on. Like we can make the, what's that name? Human efforts more personalized from different, make them different from household to household. And I think that would be a solve to the.
+
+Speaker 1 15:49 
+Like the scenario you mentioned.
+
+Speaker 2 15:52 
+Yeah, maybe. Yeah, I don't know. Honestly, this is a case where I think a professor is just saying some stuff that's interesting.
+
+Speaker 2 16:00 
+Interesting, but not on, not super on topic. So you should probably ignore what I'm saying for now. I think these metrics are good for this project. Thanks.
+
+Speaker 1 16:10 
+So we measure these two objectives directly. And I would definitely consider like adding more personalization aspect or ma like things into the delta. Eh? But right now, here is the main two metrics we're consider. And I do think is it makes our whole problem setting more comprehensive and can be more realistic to the user experience.
+
+Speaker 1 16:39 
+And then here's one of the AI generated figure I think of to make a more compelling user case. Because previously we have our main user case, like the residents read and put the book on the desk, then he goes to sleep or things like that. But I think this one is much better. In this one, we think of a scenario called interrupted cooking. For this most, for the simplest example, we have one object called. This spice container. And like, for example, at 6:00, the residents retrieve the spice and cooks. At 6:05, the residents put the spice on the counter and step away. And this is the time when the robot has to make a decision whether to wait or move the. Re container on the racked or move the container on the cabinet. And for there are maybe two or more different future where the residents return and use the spice again. So he, she will wants the container to remain on the counter.
+
+Speaker 1 17:46 
+But there is another scenario where the residents start a task requiring a clear counter per maybe he, she's preparing a dough or something. And for three of its movements, it leads to different consequences under different futures. And he does have to consider exactly when and where to put this container. And it will be different from household to household, from resident to resident. And it would be measured in human efforts and this messiness or the preference burdens.
+
+Speaker 1 18:24 
+And I, the reason why I think this setting is better than we had before is first of all, it has more objects, more actions and can leads to many different con consequences, potential consequences. So. We can have a very simple user case, but at the same time, we can expand this user case into many more, many more challenging or complicated scenarios. And the second, I think this user case can fits our Purple Labs 3D environments better. So we can put this right into our Purple Labs 3D and build a very simple user case. And then we can expand on it.
+
+Speaker 1 19:07 
+And the third reason, I think this in this scenario, the human efforts are more distinctive and the messiness has more effect for the future. For example, if we leave the counter on the dead task, if we leave the. No, if we retrieve the container. And the resonance started task require a clear counter. So it would be really consequential if we move the container or not. But in the previous scenario, if we only have a book, it doesn't matter if we move this book back or not. So this thing can be more consequential. So I do think it can lead a. Potentially much better or much compelling demonstration, and it can be more challenging and it can be more diverse.
+
+Speaker 1 19:55 
+So that leads to our engineering side because I do think right now our whole project is a little bit ungrounded because we don't have much to show in the engineering side.
+
+Speaker 1 20:09 
+So this week I did my first Kinder attempt rollouts as each one suggested in Slack. And because right now my Princeton account is still locked, I am restricted from the server. So I ran it on my local Mac, but it might be a little bit slower, but I think it's still doable. Then I transfer, then I think I would transfer this whole attempt into purple Lab 3D and see how this, how that.
+
+Speaker 1 20:35 
+How that goes, and another thing I would like to mention is that during the time I construct the homeostasis code, I made some adjustment to the Kinder. So I might issue a poor request these days for the our group repository. Okay, and I think we need.
+
+Speaker 1 21:00 
+The integrated engineering CA architecture right now has two main aspects that we need to work on. The first one is the same perception that Yi Xuan mentioned in this in Slack. And I think his instruction was very clear. And I have, I only need to follow it, and it would. Go very smoothly. But the other one I think we lack right now is the robots observation to human, meaning that we have to  real human into our environment and this human must have some different motions and do many object interactions. And it has to be responsive of different.
+
+Speaker 1 21:44 
+Robots intervention. So I think our first maybe small step to realize that is to like make a scripted resident in purple Lab 3D, maybe with a resident activity controller and a scripted actor that can be like. Reacting to different intervention conditionally. And then it can also be observed by the robot's camera. So I think the next step I'm going to do is first I want, I gonna, I'm gonna move the household manipulation in purple app 3D. Then I'm gonna try out like the resonant embodiment. And the partial view perception, each dimension in Slack. Then I will integrate the home use stasis. I think that can be a solid plan.
+
+Speaker 2 22:36 
+Yeah, great. Yeah, it sounds awesome. Have you looked at how you might simulate the humans?
+
+Speaker 1 22:45 
+I haven't. Okay.
+
+Speaker 2 22:51 
+Well, so we have a like one or two human meshes and. 5 bullet, hopefully you can find them. They're in my 5 bullet helpers repository, but we haven't done very much in terms of like animating them. What I have done before is like move their arms or legs. For example, with a robot that is like holding their arm or leg and helping them move it. So I know that's possible in pilot, they don't look very realistic at all. But I don't know that we care for this project. If you have any trouble finding it, you can also send a message to men. So our page student on Slack, cuz she using the same models. For her project right now. So that's probably the best place to start.
+
+Speaker 2 23:44 
+But if we want more realistic human simulation, that we may need to switch from Pie Bullet to some other simulator that is more set up for that. Like, well, I know that it's possible in unity, but I don't think we want to do that. But yeah, let's start with like the unrealistic human mannequins or human meshes that we have in Bible. I think that should be fine. The other thought that I had was. Oh, actually, sorry, let me finish this thought. So if we're going to do actual perception, I'm wondering if, you know, perceiving the human is going to be tricky if the human is completely unrealistic, but it might be fine. Like if we end up using some kind of. You know, pre trained vision model or something, it's probably good enough to recognize even though the human looks completely unrealistic. I think it should figure like at least detect that it's a simulated human. But we can say that that's the only case where we may need to think about more realistic human modeling. Alright, so I really like your new running example. To me, it seems like we definitely will need to be able to reason about the activity of the human is doing, right? Earlier, I remember, like we considered whether we were going to explicitly model and reason about what activity the human is doing, or instead we were just going to think about whether whatever activity it may be like, whether it's done and whether it's time to put the, like the book back where it belongs or whatever object back where it belongs. But in the example that you've shown here, I feel like we need to, for example, reason about the recipe that the human is using to cook. Because otherwise there's like to know whether the person is done with the spice, you need to know what they're using the spice for and you need to.
+
+Speaker 2 26:09 
+Be able to reason about, you know, what's the recipe that they're doing and will that recipe call for a spice later on in the recipe?
+
+Speaker 1 26:18 
+Okay. Yes, I think the main problem here is we need to make the solution actually solvable. Like make this problem actually solvable. So we need to add more.
+
+Speaker 1 26:31 
+Reasoning into the human actions.
+
+Speaker 2 26:35 
+Oh, not the human action. Sorry. Maybe I'm not being fair. I'm saying the robot needs to reason about what the human is doing. And that wasn't like earlier in this project, we were not always is. Having the robot reason about what the human is doing, right? Yeah, sometimes like at one point you were, I think you were saying, let's just have the robot think about whether the object is like free or I forget what the word that you used was, but whether it's safe to put the object back, but not necessarily modeling mean the robot would not necessarily be thinking about the activity that the person is doing because. That might be very complicated. Is that true that you were doing that before?
+
+Speaker 2 27:21 
+But so now I'm saying we may need for the robot, we might need the robot to actually think about what the human is doing. Because like if it's cooking, then the robot needs to think about what the human is cooking. So that it can determine whether it's safe to put ingredients back or whether those ingredients may still be needed for later in the recipe.
+
+Speaker 1 27:42 
+Yeah, I think that make totally make sense. I think we need to think more about that. Cool. Okay, great. Okay. Yeah, this all seems awesome.
+
+Speaker 2 27:57 
+And just to say again, sort of a. The high level thing that I said on Slack, I think the two outcomes from this project overall that I'm very excited about. Number one is an actually engineered system that is useful to people. So, you know, the hope is still that we're going to have a real robot that's. Actually capable of doing this kind of homeostasis, and that people would find that like a helpful robot. That's the biggest thing. And so I'm glad that we're starting to move more in the direction of engineering, because that's gonna be the thing that makes that real robot possible.
+
+Speaker 2 28:38 
+And the second thing is the science part of the project, which is. Figuring out sort of a theory of homeostasis in this context, homeostasis at home, and sort of defining the problem space and proposing different approaches, which is most of what we've been doing so far. But I think the most valuable outcome from this project will ultimately be the.
+
+Speaker 2 29:01 
+Engineered system. So I'm glad we're moving in that direction, and I'm using these terms you may know, like, you know, RSS, right? The best robotics conferences, robot science and systems. So we're gonna do both the science and the systems part, and we're gonna focus a little bit more on the systems part for now.
+
+Speaker 1 29:23 
+I'm really looking forward to that. So I think the next week I'm gonna dig more into the engineering side. Great. I think it would definitely make me feel more grounded.
+
+Speaker 2 29:36 
+Yes, yes, good, good. And when you're doing that, try to think about, you know, assuming that we're really going to do this on a real robot, what would that real robot.
+
+Speaker 2 29:47 
+Have access to and how can we prepare as much as possible in the simulation stuff that you're doing so that when we do run it on a real robot and you know, the gap is as small as possible and it works as quickly as possible. Okay, okay. I'm gonna think about it. Good. Alright.
+
+Speaker 2 30:08 
+Anything else for this week?
+
+Speaker 1 30:10 
+Actually, I have like a small personal question that yes, is right now I'm trying to build a sustainable system for me to organize my literature and to read more into the literature. Before that, I mostly use AI and Zotero. But now I think they're just multiplying more and more, and they just flow through my brain.
+
+Speaker 1 30:34 
+And I left with nothing in my brain. It made me frustrated because I must think on paper. I have to think on paper or else I would forget everything. But right now with AI and the digital filing system, I think it's very hard to balance them. And. I'm, I don't know, like, what is the useful system for me to like read the literature, find them or and to file them. I don't know even is even necessary because we have AI now, but we can't like outsource our thinking to AI. It's just this is the something that's been bothering me for very long time.
+
+Speaker 2 31:17 
+Yeah, great questions. I don't have a great system for this either. I'd love to have one, but so I think there's two different things. One is organizing the papers that you've already read or that you want to read and the other is reading papers in a way that you actually absorb what is going on. And for organization, I mean, the, what I have is Zotero also, but I don't really use it very much with AI. I don't know, maybe, and I haven't done this myself, but I'm just thinking maybe a better system is. Just somewhere on your computer or something, probably you just. Or even a spreadsheet or something. You just wanna like list of papers that you've read or that you wanna read and maybe some like tags that are helpful for you and remembering those papers. Like, you know, one tag could be like. Homeostasis or another could be like personalization or human modeling or some, you know, different tags that are helpful for you to organize so that when you go back later, then you can like click on a tag and see all the papers.
+
+Speaker 2 32:33 
+But what I've usually done is, and this is not very good, but I just kind of. I have some memory of some papers that I've read in my mind. And when it comes time to like write a related work section, I remember some things, but then I also just do a fresh search with AI assistants or just looking through Google Scholar. And then I recognize the papers that I've seen before. And then I start to put them into related work, and. So I think that's alright, too.
+
+Speaker 2 33:02 
+The harder and more important thing is how do you actively read a paper that in a way that it sticks in your brain? And I think especially at this stage in your career, it's probably a good idea to resist using.
+
+Speaker 2 33:20 
+AI for like papers that you want to deeply understand. So what I would recommend concretely is pick maybe, you know, at least two papers a week that you want to like really read in detail. Don't use AI for them, at least not at first. And. You could physically print them out if you wanna, like write on the paper, or you could, you know, have them on your machine. And either way, you could, like, write notes, you know, either on your computer or with physical paper and you can highlight sections like it's useful to when you're reading to highlight the parts that are most important. You could also like, as you're reading, what I usually do is I think of questions that I want to understand. And so you can write down those questions somewhere and then like keep going through the paper and see if those questions get answered and then answer them later. So just like reading carefully, you know, every sentence, highlighting, making sure that you're not like skipping too quickly. And really setting aside enough time to do that. And once you get more practice doing that for a couple of papers, the process starts to get easier and you can read papers more quickly and I can quickly identify the things that you want to do.
+
+Speaker 2 34:34 
+But yeah, these days I think actively reading without AI is probably gonna take you a lot of the way there.
+
+Speaker 1 34:41 
+Okay, I got it. I think that's very helpful and it aligns with. What was, I thought, good thing to think about. Oh, that is really nice.
+
+Speaker 2 34:54 
+Alright, great work. So I will see you same time next week. Okay, it's really nice. Have a good week. Okay, take care. Bye bye.
+
