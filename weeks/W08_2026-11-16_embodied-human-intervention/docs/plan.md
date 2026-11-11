@@ -1,0 +1,26 @@
+# W08 | From Privileged State to Robot Perception
+Working checklist · 2026-11-11 · Target report: Nov 16 (meeting date assumed)
+Architecture proposal: [engineering_architecture_v0.md](engineering_architecture_v0.md). Earlier long W08 plan is background, not the active checklist.
+
+## Foundation
+- [ ] F0 Archive and verify uncommitted PR-F1 patch; pause upstream PR; preserve old branches/backups.
+- [ ] F1 Review and approve repo ownership, module boundaries and data-provenance contract.
+- [ ] F2 Create one clean private Homeostasis code repo after explicit go; pin official KinDER/TAMP dependencies.
+- [ ] F3 Add minimal package, one experiment entrypoint, and import/source-path smoke test.
+
+## W08 Vertical Slice
+- [ ] E0 Reuse W07 baseline evidence; rerun only one narrow reference smoke test if needed.
+- [ ] E1 Capture actual camera frame(s), calibration and visibility information.
+- [ ] E2 Implement minimal camera observation → estimated object/surface state.
+- [ ] E3 Bridge estimated scene → existing TAMP; isolate privileged reference data.
+- [ ] E4 Attempt one real manipulation; record steps, failures, timing and actual scene result.
+- [ ] E5 Compare matched privileged vs estimated inputs; diagnose failure modes.
+- [ ] E6 Optional: PrplLab3D portability spike only if core path stable.
+
+## Reporting
+- [ ] V0 Draw implemented/proposed pipeline and explicit privilege boundary.
+- [ ] V1 Export real camera-view grid, estimation overlay and trace/rollout visualization.
+- [ ] V2 Prepare 5–6 advisor slides, source-linked evidence, limits and discussion questions.
+
+## Optional / Deferred
+- [ ] O0 Optional visible resident smoke test only after E3/E4; no human-benefit claims.
