@@ -3,7 +3,7 @@
 Date: 2026-11-11
 Status: APPROVED AS WEEKLY WORKING PRIORITY by Ruby in W08 HQ chat: Option A (perception-first) preferred; Option B (conditional human consequences) optional. This does NOT approve code changes, external API cost, metric change, or scientific conclusions.
 Target meeting: Monday Nov 16 ASSUMED from cadence, not independently confirmed.
-Canonical folder: presently `weeks/W08_2026-11-16_embodied-human-intervention/`; request Work rename to `weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/` at next canonical maintenance. Do not rename in Chat and risk collisions.
+Canonical folder: `weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/` (renamed by Work on 2026-11-11 from `weeks/W08_2026-11-16_embodied-human-intervention/`, as requested here). Do not rename in Chat and risk collisions.
 
 ## Scientific motivation and source
 - W07 primary meeting `meeting/20261110_meeting.txt`: Tom prioritizes a useful real-robot system and reducing sim-to-real gap. He likes interrupted cooking but says it may demand explicit reasoning about future human activity; this is a suggestion, not an approved new method.
