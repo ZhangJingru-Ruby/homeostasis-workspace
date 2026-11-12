@@ -13,7 +13,7 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 ## W08 Vertical Slice
 
 - [X] E0 Reuse W07 baseline evidence; narrow local integration and seeded reset verified 2026-11-12.
-- [ ] E1 Capture actual camera frame(s), calibration and visibility information. RGB captured 2026-11-12; calibration and visibility assessment remain open.
+- [X] E1 Capture camera frames, calibration and visibility information. E1b checked seeds 0–2 and simulator projection; result is NO-GO for E2 from current fixed views.
 - [ ] E2 Implement minimal camera observation → estimated object/surface state.
 - [ ] E3 Bridge estimated scene → existing TAMP; isolate privileged reference data.
 - [ ] E4 Attempt one real manipulation; record steps, failures, timing and actual scene result.
@@ -29,3 +29,9 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 ## Optional / Deferred
 
 - [ ] O0 Optional visible resident smoke test only after E3/E4; no human-benefit claims.
+
+## Code Review Follow-ups
+
+- [X] R1 Isolate private KinDER camera hook; ordinary acquisition returns base/wrist only; offline evaluator holds overview/oracle access.
+- [X] R2 Verify simulator camera calibration and target visibility before metric scene estimation (E1b); one-point projection check passed, visibility insufficient.
+- [ ] R3 Wire the E1 runner into the main pipeline later; document reproducible editable dependency installs.

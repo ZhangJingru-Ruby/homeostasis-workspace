@@ -1,0 +1,1163 @@
+{
+  "env_id": "kinder/KinematicShelf3D-o1-v0",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "kindergarden_commit": "3f57bb6e07f89f8701e6b86410c773860ea9db2d",
+  "kinder_baselines_commit": "0c13d8bb70d7edbb605db166dbfc82d1c2a432fd",
+  "homeostasis_source_commit": "1b8da226e51b0477e4c926dd8aed21a5a0d16182",
+  "provenance": {
+    "rgb": "actual KinDER base/wrist render at reset",
+    "overview": "offline visualization only",
+    "geometry": "privileged PyBullet evaluator only",
+    "camera_pose": "KinDER mount and simulator robot pose; marker-checked",
+    "intrinsics": "derived from PyBullet vertical FOV and image size; marker-checked",
+    "depth": null
+  },
+  "frame_convention": "OpenGL local +x right,+y up,-z forward; pixel u right,v down",
+  "projection_model": "square pixels, center (W/2,H/2), PyBullet vertical FOV; near=0.1 m, far=100 m",
+  "records": [
+    {
+      "seed": 0,
+      "calibration": {
+        "base": {
+          "parent_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent_quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mount_position_m": [
+            0.2525,
+            0.0,
+            0.335
+          ],
+          "mount_euler_zyx_rad": [
+            0,
+            -0.7853981633974483,
+            -1.5707963267948966
+          ],
+          "mount_quaternion_executed_xyzw": [
+            -0.2705980500730985,
+            0.27059805007309845,
+            0.6532814824381883,
+            -0.6532814824381882
+          ],
+          "world_position_m": [
+            0.2524999976158142,
+            0.0,
+            0.33500000834465027
+          ],
+          "world_quaternion_xyzw": [
+            0.27059805393218994,
+            -0.27059805393218994,
+            -0.6532814502716064,
+            0.6532815098762512
+          ],
+          "fov_vertical_deg": 52.23384539951277,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              367.15119501371635,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              367.15119501371635,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "wrist": {
+          "parent_position": [
+            0.27357620000839233,
+            0.0013456515735015273,
+            0.6174604296684265
+          ],
+          "parent_quaternion_xyzw": [
+            0.7058014273643494,
+            0.7057993412017822,
+            0.04296312481164932,
+            0.04296291247010231
+          ],
+          "mount_position_m": [
+            0.0,
+            0.04639,
+            -0.108475
+          ],
+          "mount_euler_zyx_rad": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "mount_quaternion_executed_xyzw": [
+            0.0,
+            1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          "world_position_m": [
+            0.30646640062332153,
+            0.0013455003499984741,
+            0.7307612895965576
+          ],
+          "world_quaternion_xyzw": [
+            0.04296312481164932,
+            -0.04296291247010231,
+            -0.7058014273643494,
+            0.7057993412017822
+          ],
+          "fov_vertical_deg": 41.83792730009236,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              470.9056731352472,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              470.9056731352472,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "projection_checks": {
+        "base": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.553020386087759,
+            -0.039999985149948604,
+            0.06983497048959048
+          ],
+          "predicted_uv_px": [
+            356.71511950137165,
+            157.0530503116427
+          ],
+          "observed_centroid_uv_px": [
+            356.53691275167785,
+            155.73154362416108
+          ],
+          "magenta_pixel_count": 149,
+          "error_px": 1.333468248851491,
+          "pass_threshold_px": 8,
+          "passed": true
+        },
+        "wrist": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.3797990052385297,
+            -0.03865452553236086,
+            0.33674691545551166
+          ],
+          "predicted_uv_px": [
+            367.09056731352473,
+            150.56839542904706
+          ],
+          "observed_centroid_uv_px": [
+            366.92712550607285,
+            149.82995951417004
+          ],
+          "magenta_pixel_count": 247,
+          "error_px": 0.7563073613309547,
+          "pass_threshold_px": 8,
+          "passed": true
+        }
+      },
+      "offline_target_geometry": {
+        "cube0": {
+          "position_m": [
+            0.2739233746429086,
+            -0.4604265724722594,
+            0.025
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "half_extents_m": [
+            0.05,
+            0.025,
+            0.025
+          ]
+        },
+        "shelf": {
+          "position_m": [
+            2.0,
+            2.4,
+            0.02
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "width_m": 0.60198,
+          "depth_m": 0.254,
+          "height_m": 0.0127,
+          "spacing_m": 0.254
+        }
+      },
+      "oracle_cube_projection": {
+        "base": {
+          "bbox_px": [
+            876.2835318541565,
+            400.0050357504633,
+            1302.937478198091,
+            628.9842737689897
+          ],
+          "projected_area_px2": 97694.89553143136,
+          "bbox_in_image": false,
+          "note": "offline oracle projection; does not measure visible pixels or occlusion"
+        },
+        "wrist": {
+          "bbox_px": [
+            602.7262246308644,
+            225.32393227114966,
+            664.3233533021505,
+            296.36353511322056
+          ],
+          "projected_area_px2": 4375.835557020103,
+          "bbox_in_image": false,
+          "note": "offline oracle projection; does not measure visible pixels or occlusion"
+        }
+      },
+      "offline_shelf_anchor_projection": {
+        "base": [
+          -284.1950689303982,
+          -75.00321787521946
+        ],
+        "wrist": [
+          -919.9905811775691,
+          -644.4406089481982
+        ]
+      },
+      "images": {
+        "base": {
+          "file": "base_seed0.png",
+          "sha256": "191cfc05e7c192a050ed97cce5d40ba231148d737d820af7d0fcd214ebd18f43",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "wrist": {
+          "file": "wrist_seed0.png",
+          "sha256": "832ed0dcf1a752a60869ceffb1aa04ce5c3bd66b187154119fa4416d1c29494d",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "overview_offline": {
+          "file": "overview_offline_seed0.png",
+          "sha256": "40fc31a7439dd0445c30bb2c4c068ec91586bc06067a93ec0a9cd30d7bd5e13c",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "grid_offline": {
+          "file": "grid_offline_seed0.png",
+          "sha256": "3b571089347951948a04c5c5f2e427a07d452901c91e7bf8cd818144c31ff7b6",
+          "shape": [
+            360,
+            1920,
+            3
+          ],
+          "dtype": "uint8"
+        }
+      },
+      "active_observation": {
+        "control": {
+          "command_radians": 3.141592653589793,
+          "steps": 16,
+          "command_per_step_radians": 0.19634954084936207,
+          "before_xytheta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_xytheta": [
+            0.0,
+            0.0,
+            -3.141592566167011
+          ],
+          "achieved_delta_radians": -3.141592566167011,
+          "control_api": "ConstantObjectKinDEREnv.step; no state teleport"
+        },
+        "calibration": {
+          "base": {
+            "parent_position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "parent_quaternion_xyzw": [
+              0.0,
+              0.0,
+              -0.999999999999999,
+              4.371139101250551e-08
+            ],
+            "mount_position_m": [
+              0.2525,
+              0.0,
+              0.335
+            ],
+            "mount_euler_zyx_rad": [
+              0,
+              -0.7853981633974483,
+              -1.5707963267948966
+            ],
+            "mount_quaternion_executed_xyzw": [
+              -0.2705980500730985,
+              0.27059805007309845,
+              0.6532814824381883,
+              -0.6532814824381882
+            ],
+            "world_position_m": [
+              -0.2524999976158142,
+              -2.2074253536175092e-08,
+              0.33500000834465027
+            ],
+            "world_quaternion_xyzw": [
+              0.27059805393218994,
+              0.27059805393218994,
+              0.6532815098762512,
+              0.6532814502716064
+            ],
+            "fov_vertical_deg": 52.23384539951277,
+            "width_px": 640,
+            "height_px": 360,
+            "intrinsics_K": [
+              [
+                367.15119501371635,
+                0.0,
+                320.0
+              ],
+              [
+                0.0,
+                367.15119501371635,
+                180.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "wrist": {
+            "parent_position": [
+              -0.27357620000839233,
+              -0.0013456754386425018,
+              0.6174604296684265
+            ],
+            "parent_quaternion_xyzw": [
+              -0.7057993412017822,
+              0.7058014273643494,
+              0.04296291247010231,
+              -0.04296312481164932
+            ],
+            "mount_position_m": [
+              0.0,
+              0.04639,
+              -0.108475
+            ],
+            "mount_euler_zyx_rad": [
+              3.141592653589793,
+              0.0,
+              0.0
+            ],
+            "mount_quaternion_executed_xyzw": [
+              0.0,
+              1.0,
+              6.123233995736766e-17,
+              0.0
+            ],
+            "world_position_m": [
+              -0.30646640062332153,
+              -0.0013455242151394486,
+              0.7307612895965576
+            ],
+            "world_quaternion_xyzw": [
+              0.04296291247010231,
+              0.04296312481164932,
+              0.7057993412017822,
+              0.7058014273643494
+            ],
+            "fov_vertical_deg": 41.83792730009236,
+            "width_px": 640,
+            "height_px": 360,
+            "intrinsics_K": [
+              [
+                470.9056731352472,
+                0.0,
+                320.0
+              ],
+              [
+                0.0,
+                470.9056731352472,
+                180.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        },
+        "projection_checks": {
+          "base": {
+            "local_marker_m": [
+              0.04,
+              0.025,
+              -0.4
+            ],
+            "world_marker_m": [
+              -0.553020386087759,
+              0.03999996307569507,
+              0.06983497048959048
+            ],
+            "predicted_uv_px": [
+              356.71511950137165,
+              157.0530503116427
+            ],
+            "observed_centroid_uv_px": [
+              357.3953488372093,
+              153.48837209302326
+            ],
+            "magenta_pixel_count": 86,
+            "error_px": 3.6290002413383764,
+            "pass_threshold_px": 8,
+            "passed": true
+          },
+          "wrist": {
+            "local_marker_m": [
+              0.04,
+              0.025,
+              -0.4
+            ],
+            "world_marker_m": [
+              -0.3797990052385297,
+              0.038654501667219884,
+              0.33674691545551166
+            ],
+            "predicted_uv_px": [
+              367.09056731352473,
+              150.56839542904706
+            ],
+            "observed_centroid_uv_px": [
+              367.7522935779817,
+              148.46330275229357
+            ],
+            "magenta_pixel_count": 218,
+            "error_px": 2.206648324222349,
+            "pass_threshold_px": 8,
+            "passed": true
+          }
+        },
+        "offline_target_geometry": {
+          "cube0": {
+            "position_m": [
+              0.2739233746429086,
+              -0.4604265724722594,
+              0.025
+            ],
+            "quaternion_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "half_extents_m": [
+              0.05,
+              0.025,
+              0.025
+            ]
+          },
+          "shelf": {
+            "position_m": [
+              2.0,
+              2.4,
+              0.02
+            ],
+            "quaternion_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "width_m": 0.60198,
+            "depth_m": 0.254,
+            "height_m": 0.0127,
+            "spacing_m": 0.254
+          }
+        },
+        "oracle_cube_projection": {
+          "base": {
+            "bbox_px": null,
+            "projected_area_px2": 0,
+            "note": "at least one corner behind near plane"
+          },
+          "wrist": {
+            "bbox_px": [
+              -60.386677504153795,
+              618.1920130192382,
+              10.771467334264514,
+              736.5852483164474
+            ],
+            "projected_area_px2": 8424.642985167753,
+            "bbox_in_image": false,
+            "note": "offline oracle projection; does not measure visible pixels or occlusion"
+          }
+        },
+        "images": {
+          "base": {
+            "file": "base_seed0_after_pi_control.png",
+            "sha256": "50f4715fd576aa82ac3f6559e1c1083b371636225988b4a018752962ee388273",
+            "shape": [
+              360,
+              640,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          "wrist": {
+            "file": "wrist_seed0_after_pi_control.png",
+            "sha256": "5c715a4852fc3128b0b26263a9a22c53812cc9ad4a8625330bd9c8dd2cfa110c",
+            "shape": [
+              360,
+              640,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          "overview_offline": {
+            "file": "overview_offline_seed0_after_pi_control.png",
+            "sha256": "12255aef60daf788add1b089651da32ac4b65fcf8384b111bee2a8792832b700",
+            "shape": [
+              360,
+              640,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          "grid_offline": {
+            "file": "grid_offline_seed0_after_pi_control.png",
+            "sha256": "e1cc3f137be02096895806825032cb6d9891c784bb4aff836d3b173149c275a5",
+            "shape": [
+              360,
+              1920,
+              3
+            ],
+            "dtype": "uint8"
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "calibration": {
+        "base": {
+          "parent_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent_quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mount_position_m": [
+            0.2525,
+            0.0,
+            0.335
+          ],
+          "mount_euler_zyx_rad": [
+            0,
+            -0.7853981633974483,
+            -1.5707963267948966
+          ],
+          "mount_quaternion_executed_xyzw": [
+            -0.2705980500730985,
+            0.27059805007309845,
+            0.6532814824381883,
+            -0.6532814824381882
+          ],
+          "world_position_m": [
+            0.2524999976158142,
+            0.0,
+            0.33500000834465027
+          ],
+          "world_quaternion_xyzw": [
+            0.27059805393218994,
+            -0.27059805393218994,
+            -0.6532814502716064,
+            0.6532815098762512
+          ],
+          "fov_vertical_deg": 52.23384539951277,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              367.15119501371635,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              367.15119501371635,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "wrist": {
+          "parent_position": [
+            0.27357620000839233,
+            0.0013456515735015273,
+            0.6174604296684265
+          ],
+          "parent_quaternion_xyzw": [
+            0.7058014273643494,
+            0.7057993412017822,
+            0.04296312481164932,
+            0.04296291247010231
+          ],
+          "mount_position_m": [
+            0.0,
+            0.04639,
+            -0.108475
+          ],
+          "mount_euler_zyx_rad": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "mount_quaternion_executed_xyzw": [
+            0.0,
+            1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          "world_position_m": [
+            0.30646640062332153,
+            0.0013455003499984741,
+            0.7307612895965576
+          ],
+          "world_quaternion_xyzw": [
+            0.04296312481164932,
+            -0.04296291247010231,
+            -0.7058014273643494,
+            0.7057993412017822
+          ],
+          "fov_vertical_deg": 41.83792730009236,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              470.9056731352472,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              470.9056731352472,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "projection_checks": {
+        "base": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.553020386087759,
+            -0.039999985149948604,
+            0.06983497048959048
+          ],
+          "predicted_uv_px": [
+            356.71511950137165,
+            157.0530503116427
+          ],
+          "observed_centroid_uv_px": [
+            356.53691275167785,
+            155.73154362416108
+          ],
+          "magenta_pixel_count": 149,
+          "error_px": 1.333468248851491,
+          "pass_threshold_px": 8,
+          "passed": true
+        },
+        "wrist": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.3797990052385297,
+            -0.03865452553236086,
+            0.33674691545551166
+          ],
+          "predicted_uv_px": [
+            367.09056731352473,
+            150.56839542904706
+          ],
+          "observed_centroid_uv_px": [
+            366.92712550607285,
+            149.82995951417004
+          ],
+          "magenta_pixel_count": 247,
+          "error_px": 0.7563073613309547,
+          "pass_threshold_px": 8,
+          "passed": true
+        }
+      },
+      "offline_target_geometry": {
+        "cube0": {
+          "position_m": [
+            0.023643249400513433,
+            0.9009273926518706,
+            0.025
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "half_extents_m": [
+            0.05,
+            0.025,
+            0.025
+          ]
+        },
+        "shelf": {
+          "position_m": [
+            2.0,
+            2.4,
+            0.02
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "width_m": 0.60198,
+          "depth_m": 0.254,
+          "height_m": 0.0127,
+          "spacing_m": 0.254
+        }
+      },
+      "oracle_cube_projection": {
+        "base": {
+          "bbox_px": null,
+          "projected_area_px2": 0,
+          "note": "at least one corner behind near plane"
+        },
+        "wrist": {
+          "bbox_px": [
+            -365.2590249357577,
+            395.985127115889,
+            -270.7756002062903,
+            486.0534501530749
+          ],
+          "projected_area_px2": 8509.96362019331,
+          "bbox_in_image": false,
+          "note": "offline oracle projection; does not measure visible pixels or occlusion"
+        }
+      },
+      "offline_shelf_anchor_projection": {
+        "base": [
+          -284.1950689303982,
+          -75.00321787521946
+        ],
+        "wrist": [
+          -919.9905811775691,
+          -644.4406089481982
+        ]
+      },
+      "images": {
+        "base": {
+          "file": "base_seed1.png",
+          "sha256": "191cfc05e7c192a050ed97cce5d40ba231148d737d820af7d0fcd214ebd18f43",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "wrist": {
+          "file": "wrist_seed1.png",
+          "sha256": "42bc55beccf30f35eb21e4450c9d4b81eda1880974ccae21a52471072784bd82",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "overview_offline": {
+          "file": "overview_offline_seed1.png",
+          "sha256": "fc4659ed95f4b09047ab297619d376d8f70ef21e0487c8e1e19210cca824d37f",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "grid_offline": {
+          "file": "grid_offline_seed1.png",
+          "sha256": "cccddee904c0224c7287cb76f332c80bd153bc4344dacbf55805dda367e80940",
+          "shape": [
+            360,
+            1920,
+            3
+          ],
+          "dtype": "uint8"
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "calibration": {
+        "base": {
+          "parent_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parent_quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mount_position_m": [
+            0.2525,
+            0.0,
+            0.335
+          ],
+          "mount_euler_zyx_rad": [
+            0,
+            -0.7853981633974483,
+            -1.5707963267948966
+          ],
+          "mount_quaternion_executed_xyzw": [
+            -0.2705980500730985,
+            0.27059805007309845,
+            0.6532814824381883,
+            -0.6532814824381882
+          ],
+          "world_position_m": [
+            0.2524999976158142,
+            0.0,
+            0.33500000834465027
+          ],
+          "world_quaternion_xyzw": [
+            0.27059805393218994,
+            -0.27059805393218994,
+            -0.6532814502716064,
+            0.6532815098762512
+          ],
+          "fov_vertical_deg": 52.23384539951277,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              367.15119501371635,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              367.15119501371635,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "wrist": {
+          "parent_position": [
+            0.27357620000839233,
+            0.0013456515735015273,
+            0.6174604296684265
+          ],
+          "parent_quaternion_xyzw": [
+            0.7058014273643494,
+            0.7057993412017822,
+            0.04296312481164932,
+            0.04296291247010231
+          ],
+          "mount_position_m": [
+            0.0,
+            0.04639,
+            -0.108475
+          ],
+          "mount_euler_zyx_rad": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "mount_quaternion_executed_xyzw": [
+            0.0,
+            1.0,
+            6.123233995736766e-17,
+            0.0
+          ],
+          "world_position_m": [
+            0.30646640062332153,
+            0.0013455003499984741,
+            0.7307612895965576
+          ],
+          "world_quaternion_xyzw": [
+            0.04296312481164932,
+            -0.04296291247010231,
+            -0.7058014273643494,
+            0.7057993412017822
+          ],
+          "fov_vertical_deg": 41.83792730009236,
+          "width_px": 640,
+          "height_px": 360,
+          "intrinsics_K": [
+            [
+              470.9056731352472,
+              0.0,
+              320.0
+            ],
+            [
+              0.0,
+              470.9056731352472,
+              180.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "projection_checks": {
+        "base": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.553020386087759,
+            -0.039999985149948604,
+            0.06983497048959048
+          ],
+          "predicted_uv_px": [
+            356.71511950137165,
+            157.0530503116427
+          ],
+          "observed_centroid_uv_px": [
+            356.53691275167785,
+            155.73154362416108
+          ],
+          "magenta_pixel_count": 149,
+          "error_px": 1.333468248851491,
+          "pass_threshold_px": 8,
+          "passed": true
+        },
+        "wrist": {
+          "local_marker_m": [
+            0.04,
+            0.025,
+            -0.4
+          ],
+          "world_marker_m": [
+            0.3797990052385297,
+            -0.03865452553236086,
+            0.33674691545551166
+          ],
+          "predicted_uv_px": [
+            367.09056731352473,
+            150.56839542904706
+          ],
+          "observed_centroid_uv_px": [
+            366.92712550607285,
+            149.82995951417004
+          ],
+          "magenta_pixel_count": 247,
+          "error_px": 0.7563073613309547,
+          "pass_threshold_px": 8,
+          "passed": true
+        }
+      },
+      "offline_target_geometry": {
+        "cube0": {
+          "position_m": [
+            -0.4767757315013672,
+            -0.4030177131717534,
+            0.025
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "half_extents_m": [
+            0.05,
+            0.025,
+            0.025
+          ]
+        },
+        "shelf": {
+          "position_m": [
+            2.0,
+            2.4,
+            0.02
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "width_m": 0.60198,
+          "depth_m": 0.254,
+          "height_m": 0.0127,
+          "spacing_m": 0.254
+        }
+      },
+      "oracle_cube_projection": {
+        "base": {
+          "bbox_px": null,
+          "projected_area_px2": 0,
+          "note": "at least one corner behind near plane"
+        },
+        "wrist": {
+          "bbox_px": [
+            600.6999771592236,
+            784.1170684541903,
+            671.839251323981,
+            925.4114969111836
+          ],
+          "projected_area_px2": 10051.583083954738,
+          "bbox_in_image": false,
+          "note": "offline oracle projection; does not measure visible pixels or occlusion"
+        }
+      },
+      "offline_shelf_anchor_projection": {
+        "base": [
+          -284.1950689303982,
+          -75.00321787521946
+        ],
+        "wrist": [
+          -919.9905811775691,
+          -644.4406089481982
+        ]
+      },
+      "images": {
+        "base": {
+          "file": "base_seed2.png",
+          "sha256": "191cfc05e7c192a050ed97cce5d40ba231148d737d820af7d0fcd214ebd18f43",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "wrist": {
+          "file": "wrist_seed2.png",
+          "sha256": "42bc55beccf30f35eb21e4450c9d4b81eda1880974ccae21a52471072784bd82",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "overview_offline": {
+          "file": "overview_offline_seed2.png",
+          "sha256": "18ff961803e40676c05751479683ea769acabc5e1540688de777de6e4446e2e3",
+          "shape": [
+            360,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "grid_offline": {
+          "file": "grid_offline_seed2.png",
+          "sha256": "8d96b80bbe743001ef2bcecc8e6843c77f146a2d11c2dc523cbb7d815ac4cfb1",
+          "shape": [
+            360,
+            1920,
+            3
+          ],
+          "dtype": "uint8"
+        }
+      }
+    }
+  ]
+}
