@@ -1,4 +1,4 @@
-# STATE as of 2026-11-12 (W08 E1d-B reviewed; E2 not implemented)
+# STATE as of 2026-11-12 (W08 E2-MVP reviewed; full E2 incomplete)
 
 ## Canonical formulation (unchanged)
 Q: when should a household robot intervene (WAIT / MOVE one object to legal placement) to maintain hidden household-specific preferred placements theta without disrupting resident's unfinished activities? Robot sees only public history H_t; PARKED/RELEASED, commitments, future needs hidden. Outcomes = vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: weeks/W06_*/docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md
@@ -17,17 +17,18 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [verified] W08 E1c: compiled MJCF base camera rotation matches executed KinDER rotation despite incorrect SciPy quaternion comment; wrist XML↔PyBullet parent-frame mapping unresolved. Actual `env.step` yaw sweep yields full base target views in all 3 seeds; seed-0 wrist joint pitch reveals the task shelf. Code commit `bb11441`; W08 E1c receipt/report and image manifests.
 - [verified] W08 E1d Stage A: public KinDER reset/step returns one vector mixing exact robot base/joints with cube/shelf oracle pose; no separate public proprioception channel found. RGB-only ObservedFrame has null cam_to_world; see W08 E1d audit.
 - [verified] W08 E1d-B: bounded Route A contract whitelists base x/y/yaw + seven arm joints as idealized `simulated_proprioception`; 28 other vector fields were inert in leakage tests. Independent robot-only FK matched evaluator camera poses within 8.94e-8 m / 2.98e-7 rad over 108 checkpoints. Actual fixed scans across seeds 0–2 reveal fully framed cube and first placement shelf layer; 120 PNG hashes and source hashes checked. App commit `ebd1cd5`; see E1d-B receipt/manifest.
-- [interpretation] GO to attempt a minimal **offline** E2 RGB estimator experiment using the full fixed scan, known dimensions and exact simulated proprioception. No metric pose reconstruction, online view selection, same-episode joint-view policy or TAMP success has been validated; E2 implementation remains outside this bounded authorization.
+- [verified] W08 E2-MVP offline static-scene experiment: inference whitelist, deterministic RGB cube detector plus benchmark ground-plane ray, shelf appearance detector, real overlays, evaluator-only oracle scoring. Ten targeted/smoke tests independently passed. Dev cube errors seeds 0–2: 17.3/19.4/6.6 mm. Predeclared held-out seeds 3–5: cube detected 2/3, errors 44.4/35.4 mm when returned; seed 3 missed at frozen red-area threshold. Shelf appearance 3/3 but first legal layer metric center/normal unknown 3/3. Orientation and uncertainty calibration unknown.
+- [interpretation] Full E2 acceptance is unmet; NO-GO for full E3 TAMP adapter on this scene estimate. Yaw and wrist scans combine separate resets of a static scene, not continuous online sensing. See W08 `docs/2026-11-12_E2_independent_evidence_review.md`.
 
 ## W08 direction and constraints
-- Perception-first priority approved by Ruby 2026-11-11: camera observations → estimated scene → existing TAMP → manipulation. Option B (human embodiment) optional after A evidence; no human-benefit claims. docs/plan.md is active checklist.
+- Perception-first priority approved by Ruby 2026-11-11: camera observations → estimated scene → existing TAMP → manipulation. Option B (human embodiment) optional after A evidence; no human-benefit claims. `docs/plan.md` is active; E2 remains unchecked.
 - PR-F1 remains PAUSED. [missing evidence] working_diff_backup.patch origin unclear; preserve ba37c7f until clarified.
 - pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing. W08 meeting 2026-11-16 is ASSUMED.
 
-## Next discriminating work
-- Next experiment, if authorized: attempt offline E2 on all fixed-scan base/wrist RGB with whitelisted robot state and declared cube/shelf dimensions. Never use evaluator best-view labels or oracle object/fixture poses as estimator inputs; quantify held-out metric pose error.
-- Camera-only localization, online active-view selection, continuous same-episode acquisition and estimated-state TAMP remain open; no scientific formulation change approved.
+## Next decision
+- [hypothesis] Fixed denser yaw plus image-derived known-size cuboid geometry may separate viewpoint/segmentation failure from bottom-pixel metric bias. A fresh predeclared split is needed; no E2b execution is approved.
+- `Estimated-Cube + Known-Fixture` is a proposed E3 isolation diagnostic with an additional fixture-pose assumption, not perception-grounded reconstruction. Ruby must decide before implementation. Camera-only localization, online selection, same-episode acquisition and estimated-state TAMP remain open.
 
 ## Pointers
-- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1b/E1c/E1d-B receipts and E1d information-boundary audit in sessions/docs; RGB manifests in experiments/E1, E1b, E1c, E1dB.
+- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1/E2 receipts and independent E2 review in sessions/docs; RGB manifests in experiments/E1dB, E2_dev, E2_holdout.
 - Code: code/homeostasis (separate private repo); pinned code/kindergarden and code/kinder-baselines remain read-only dependencies.

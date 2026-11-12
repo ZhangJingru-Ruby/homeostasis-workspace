@@ -1,0 +1,256 @@
+{
+  "evaluation": "evaluator_only_after_inference",
+  "source_head": "ebd1cd5fb53e986577c789b6c9a1efecd1760cd6",
+  "source_sha256": {
+    "src/homeostasis/core/types.py": "8a084d7dd29885ab16c217e54395c3d464c694482f4c0cc11e10f4f42544ce0f",
+    "src/homeostasis/perception/e1db_scan.py": "8f0ffcdbfcbb9bc84109a862f2385429fe4063e1ea149d7e6ffcd04d587778b3",
+    "src/homeostasis/perception/e2_rgb.py": "68e84869b3aa4e949ff1e213d93059cbb9bde1e3fa1662de76de2ba7eb2c567e",
+    "experiments/w08/run_e2_offline_evaluation.py": "8b3199db6f8e978c455c6aa628b2856c7bc75818aafbf87d922d32ca430fc0bd"
+  },
+  "input_manifest_sha256": "51e83ee096dae8837497ae95c0d0d7b11212125877f6436d583edbf95e9e89eb",
+  "seeds": [
+    3,
+    4,
+    5
+  ],
+  "results": [
+    {
+      "seed": 3,
+      "acquisition_note": "separate_resets_same_static_scene_offline_only",
+      "estimator_id": "e2_rgb_red_component_ground_ray_v1",
+      "ground_prior": "benchmark_ground_plane_world_z_0_m",
+      "cube0": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_all_36": 2,
+        "rgb_candidate_frame_count_base_yaw_8": 0,
+        "rgb_detected": false,
+        "detection": null,
+        "position_estimate_world_m": null,
+        "position_oracle_world_m_evaluator_only": [
+          -0.8287016657127513,
+          -0.5263789868078006,
+          0.025
+        ],
+        "position_error_m": null,
+        "orientation_estimate": null,
+        "orientation_error_rad": null,
+        "failure_reason": "no_fully_framed_red_component",
+        "dependencies": [
+          "full predefined base yaw RGB scan",
+          "aligned simulated_proprioception",
+          "robot-only camera calibration",
+          "declared cube half height",
+          "benchmark_ground_plane_world_z_0_m"
+        ]
+      },
+      "shelf_first_placement_layer": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_wrist_pitch_10": 4,
+        "shelf_rgb_candidate_frame_count_wrist_pitch_10": 4,
+        "shelf_appearance_rgb_detected": true,
+        "detection": {
+          "frame_id": "seed3:wrist09:wrist",
+          "camera_id": "wrist",
+          "phase": "wrist",
+          "checkpoint_index": 9,
+          "area_px": 10876,
+          "bbox_xyxy_px": [
+            211,
+            149,
+            325,
+            308
+          ],
+          "anchor_uv_px": [
+            268.0,
+            228.5
+          ]
+        },
+        "center_estimate_world_m": null,
+        "center_oracle_world_m_evaluator_only": [
+          2.0,
+          2.4,
+          0.28035000000000004
+        ],
+        "position_error_m": null,
+        "failure_reason": "fixture_visible_but_first_layer_metric_pose_unresolved",
+        "dependencies": [
+          "full predefined wrist pitch RGB scan",
+          "robot-only camera calibration",
+          "declared shelf dimensions"
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "acquisition_note": "separate_resets_same_static_scene_offline_only",
+      "estimator_id": "e2_rgb_red_component_ground_ray_v1",
+      "ground_prior": "benchmark_ground_plane_world_z_0_m",
+      "cube0": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_all_36": 1,
+        "rgb_candidate_frame_count_base_yaw_8": 1,
+        "rgb_detected": true,
+        "detection": {
+          "frame_id": "seed4:yaw00:base",
+          "camera_id": "base",
+          "phase": "yaw",
+          "checkpoint_index": 0,
+          "area_px": 717,
+          "bbox_xyxy_px": [
+            292,
+            28,
+            321,
+            79
+          ],
+          "anchor_uv_px": [
+            306.5,
+            79.0
+          ]
+        },
+        "position_estimate_world_m": [
+          0.841754004091974,
+          0.024030665951602106,
+          0.025
+        ],
+        "position_oracle_world_m_evaluator_only": [
+          0.8861122111447353,
+          0.022655105628723193,
+          0.025
+        ],
+        "position_error_m": 0.04437953018157718,
+        "orientation_estimate": null,
+        "orientation_error_rad": null,
+        "failure_reason": null,
+        "dependencies": [
+          "full predefined base yaw RGB scan",
+          "aligned simulated_proprioception",
+          "robot-only camera calibration",
+          "declared cube half height",
+          "benchmark_ground_plane_world_z_0_m"
+        ]
+      },
+      "shelf_first_placement_layer": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_wrist_pitch_10": 4,
+        "shelf_rgb_candidate_frame_count_wrist_pitch_10": 4,
+        "shelf_appearance_rgb_detected": true,
+        "detection": {
+          "frame_id": "seed4:wrist09:wrist",
+          "camera_id": "wrist",
+          "phase": "wrist",
+          "checkpoint_index": 9,
+          "area_px": 10876,
+          "bbox_xyxy_px": [
+            211,
+            149,
+            325,
+            308
+          ],
+          "anchor_uv_px": [
+            268.0,
+            228.5
+          ]
+        },
+        "center_estimate_world_m": null,
+        "center_oracle_world_m_evaluator_only": [
+          2.0,
+          2.4,
+          0.28035000000000004
+        ],
+        "position_error_m": null,
+        "failure_reason": "fixture_visible_but_first_layer_metric_pose_unresolved",
+        "dependencies": [
+          "full predefined wrist pitch RGB scan",
+          "robot-only camera calibration",
+          "declared shelf dimensions"
+        ]
+      }
+    },
+    {
+      "seed": 5,
+      "acquisition_note": "separate_resets_same_static_scene_offline_only",
+      "estimator_id": "e2_rgb_red_component_ground_ray_v1",
+      "ground_prior": "benchmark_ground_plane_world_z_0_m",
+      "cube0": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_all_36": 16,
+        "rgb_candidate_frame_count_base_yaw_8": 1,
+        "rgb_detected": true,
+        "detection": {
+          "frame_id": "seed5:yaw01:base",
+          "camera_id": "base",
+          "phase": "yaw",
+          "checkpoint_index": 1,
+          "area_px": 1439,
+          "bbox_xyxy_px": [
+            287,
+            32,
+            347,
+            82
+          ],
+          "anchor_uv_px": [
+            317.0,
+            82.0
+          ]
+        },
+        "position_estimate_world_m": [
+          0.5841913594537792,
+          0.5916594988109619,
+          0.025
+        ],
+        "position_oracle_world_m_evaluator_only": [
+          0.6100058474907604,
+          0.6158815794729875,
+          0.025
+        ],
+        "position_error_m": 0.03539910993526698,
+        "orientation_estimate": null,
+        "orientation_error_rad": null,
+        "failure_reason": null,
+        "dependencies": [
+          "full predefined base yaw RGB scan",
+          "aligned simulated_proprioception",
+          "robot-only camera calibration",
+          "declared cube half height",
+          "benchmark_ground_plane_world_z_0_m"
+        ]
+      },
+      "shelf_first_placement_layer": {
+        "visible_any_offline_mask": true,
+        "visible_frame_count_offline_mask_wrist_pitch_10": 4,
+        "shelf_rgb_candidate_frame_count_wrist_pitch_10": 4,
+        "shelf_appearance_rgb_detected": true,
+        "detection": {
+          "frame_id": "seed5:wrist09:wrist",
+          "camera_id": "wrist",
+          "phase": "wrist",
+          "checkpoint_index": 9,
+          "area_px": 10876,
+          "bbox_xyxy_px": [
+            211,
+            149,
+            325,
+            308
+          ],
+          "anchor_uv_px": [
+            268.0,
+            228.5
+          ]
+        },
+        "center_estimate_world_m": null,
+        "center_oracle_world_m_evaluator_only": [
+          2.0,
+          2.4,
+          0.28035000000000004
+        ],
+        "position_error_m": null,
+        "failure_reason": "fixture_visible_but_first_layer_metric_pose_unresolved",
+        "dependencies": [
+          "full predefined wrist pitch RGB scan",
+          "robot-only camera calibration",
+          "declared shelf dimensions"
+        ]
+      }
+    }
+  ]
+}
