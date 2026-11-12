@@ -1,4 +1,4 @@
-# STATE as of 2026-11-12 (W08 E0 reviewed; E1 RGB capture complete)
+# STATE as of 2026-11-12 (W08 E1c diagnostic reviewed; E2 conditional)
 
 ## Canonical formulation (unchanged)
 Q: when should a household robot intervene (WAIT / MOVE one object to legal placement) to maintain hidden household-specific preferred placements theta without disrupting resident's unfinished activities? Robot sees only public history H_t; PARKED/RELEASED, commitments, future needs hidden. Outcomes = vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: weeks/W06_*/docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md
@@ -13,8 +13,9 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [verified] W07 E0-A: SESAME fully observed; TAMP input is privileged ObjectCentricState, no camera→state path, no human/preference model. W07 E0-B: Shelf3D-o1 seed 0 outcome A, planning 41.6s, 210 steps; not perception validation.
 - [verified] W08 F0–F3: PR-F1 patches archived; Architecture v0 approved 2026-11-11; homeostasis private repo created (base 445ab10); pinned kindergarden 3f57bb6 and kinder-baselines 0c13d8b; F3 smoke 4/4.
 - [verified] W08 E0 (2026-11-12): three local editable packages installed in homeostasis venv via uv; seeded Shelf3D-o1 reset and actual observation→state conversion succeed; 4/4 smoke tests. Fresh clone still needs manual editable installs.
-- [verified] W08 E1 RGB (2026-11-12): seed-0 overview/base/wrist 360×640 frames and grid archived at weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/experiments/E1/. Three-camera access uses a private KinDER wrapper attribute pinned to 3f57bb6. No depth, intrinsics, extrinsics, or verified frame convention in artifact.
-- [interpretation] Base sees mostly floor; wrist target is at image edge. Camera-only object localization for E2 is unproven. E1 plan's calibration/visibility portion remains open; no E2/TAMP camera-input run.
+- [verified] W08 E1b: pinned KinDER base/wrist renderer intrinsics and world extrinsics derived, one-point marker projection checked (<8 px), RGB only. At reset across seeds 0/1/2, target absent or clipped; 0/π endpoints insufficient. See W08 E1b receipt/report.
+- [verified] W08 E1c: compiled MJCF base camera rotation matches executed KinDER rotation despite incorrect SciPy quaternion comment; wrist XML↔PyBullet parent-frame mapping unresolved. Actual `env.step` yaw sweep yields full base target views in all 3 seeds; seed-0 wrist joint pitch reveals the task shelf. Code commit `bb11441`; W08 E1c receipt/report and image manifests.
+- [interpretation] E2 is CONDITIONAL, not GO: no camera-only view-selection policy, cross-seed shelf views, deployable robot pose source, metric depth/size-prior contract, or estimated-state/TAMP run. E1c changes the fixed-view diagnosis but not the scientific formulation.
 
 ## W08 direction and constraints
 - Perception-first priority approved by Ruby 2026-11-11: camera observations → estimated scene → existing TAMP → manipulation. Option B (human embodiment) optional after A evidence; no human-benefit claims. docs/plan.md is active checklist.
@@ -22,9 +23,9 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing. W08 meeting 2026-11-16 is ASSUMED.
 
 ## Next discriminating work
-- Assess target visibility over frozen seeds/robot poses and extract verified camera intrinsics/extrinsics before using RGB for world-frame estimation. Keep privileged poses offline for evaluation only.
-- Then E2–E5 per W08 plan. No scientific formulation or metric change approved by this engineering smoke check.
+- Audit public robot pose/control observability and metric priors; run one frozen-seed, camera-only active-view feasibility check for shelf across seeds without oracle view selection. Keep privileged poses offline for evaluation only.
+- Present E2 input/prior options and stop/go evidence to Ruby before implementation; no scientific formulation or metric change approved by these engineering diagnostics.
 
 ## Pointers
-- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; spec, receipt, and review in sessions/; archived E1 artifact in experiments/E1/.
+- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1b/E1c receipts and reports in sessions/docs; archived RGB and manifests in experiments/E1, E1b, E1c.
 - Code: code/homeostasis (separate private repo); pinned code/kindergarden and code/kinder-baselines remain read-only dependencies.

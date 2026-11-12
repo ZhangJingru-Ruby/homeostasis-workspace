@@ -13,7 +13,7 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 ## W08 Vertical Slice
 
 - [X] E0 Reuse W07 baseline evidence; narrow local integration and seeded reset verified 2026-11-12.
-- [X] E1 Capture camera frames, calibration and visibility information. E1b checked seeds 0–2 and simulator projection; result is NO-GO for E2 from current fixed views.
+- [X] E1 Capture camera frames, calibration and visibility information. E1b fixed views are NO-GO; E1c active yaw reveals target in seeds 0–2, making E2 CONDITIONAL on active-view and metric-prior evidence.
 - [ ] E2 Implement minimal camera observation → estimated object/surface state.
 - [ ] E3 Bridge estimated scene → existing TAMP; isolate privileged reference data.
 - [ ] E4 Attempt one real manipulation; record steps, failures, timing and actual scene result.

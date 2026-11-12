@@ -1,0 +1,1199 @@
+{
+  "env_id": "kinder/KinematicShelf3D-o1-v0",
+  "seed": 0,
+  "source_commits": {
+    "homeostasis_input": "1b8da226e51b0477e4c926dd8aed21a5a0d16182",
+    "kindergarden": "3f57bb6e07f89f8701e6b86410c773860ea9db2d",
+    "kinder_baselines": "0c13d8bb70d7edbb605db166dbfc82d1c2a432fd"
+  },
+  "application_file_sha256": {
+    "src/homeostasis/adapters/kinder.py": "f74ec76e9478a799a1980494f754b27885ba480a44edd62f441e6f575a3e3ee5",
+    "experiments/w08/run_e1b_offline_evaluator.py": "7b2a4deff6dd6e912a8c0e8d8eb8dec843cb5804de9ed3c040702952aa1c7567",
+    "experiments/w08/run_e1c_active_viewpoint.py": "dd79a1e7a14b2f78373a056f3b24f17adb259df2a3736fb4e420522dfb16374a",
+    "experiments/w08/run_e1c_wrist_reposition.py": "9e8f3b915ce9a712674a74b972216c7659fb543ebe62e158beb9eb4cbc2ae196"
+  },
+  "control": {
+    "base_yaw_deg": 45,
+    "base_yaw_steps": 4,
+    "arm_joint_index_zero_based": 5,
+    "arm_command_per_step_rad": 0.15,
+    "arm_max_steps": 9,
+    "api": "env.step via adapter; no teleport"
+  },
+  "provenance": {
+    "rgb": "actual KinDER wrist camera",
+    "shelf_geometry": "offline evaluator only",
+    "robot_pose": "offline evaluator only"
+  },
+  "checkpoints": [
+    {
+      "step": 0,
+      "cumulative_command_rad": 0.0,
+      "control": null,
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.19249604642391205,
+          0.1943991333246231,
+          0.6174604296684265
+        ],
+        "parent_quaternion_xyzw": [
+          0.38197773694992065,
+          0.9221721291542053,
+          0.056133948266506195,
+          0.023251278325915337
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.21575303375720978,
+          0.21765591204166412,
+          0.7307612895965576
+        ],
+        "world_quaternion_xyzw": [
+          0.0561339445412159,
+          -0.023251276463270187,
+          -0.38197773694992065,
+          0.9221720695495605
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.0857671931945174,
+        0.08576737520889997,
+        -0.9926167165232058
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        152.95928568799744,
+        -1439.1637626470374
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.2958913029207498,
+          0.24122560921067704,
+          0.33674691525111183
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.5683954290471
+        ],
+        "observed_centroid_uv_px": [
+          366.6138211382114,
+          149.51626016260164
+        ],
+        "magenta_pixel_count": 246,
+        "error_px": 1.1551084514339454,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step00.png",
+        "sha256": "6d59a696a3cf4db4f63ebb74e48b44dcb5f57bc0f0aabc2fa77a32e6d7407492",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 1,
+      "cumulative_command_rad": 0.15,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.87,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.7199999940395355,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.22237002849578857,
+          0.2242729216814041,
+          0.6258747577667236
+        ],
+        "parent_quaternion_xyzw": [
+          0.3791619837284088,
+          0.9153735637664795,
+          0.12507423758506775,
+          0.051807381212711334
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.23339349031448364,
+          0.23529621958732605,
+          0.7428184747695923
+        ],
+        "world_quaternion_xyzw": [
+          0.12507423758506775,
+          -0.051807381212711334,
+          -0.3791619539260864,
+          0.9153735041618347
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.189692991058571,
+        0.18969250877759666,
+        -0.9633448610216979
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        209.28870973282517,
+        -823.7301966104844
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.35458461521058227,
+          0.2999184898076794,
+          0.36418715879323793
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.56839542904703
+        ],
+        "observed_centroid_uv_px": [
+          366.6106557377049,
+          149.3155737704918
+        ],
+        "magenta_pixel_count": 244,
+        "error_px": 1.3415950315765723,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step01.png",
+        "sha256": "a962cc913226af3e9bd508c71fc66b58f05b185a217f862e2d26e06f9fac9d98",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 2,
+      "cumulative_command_rad": 0.3,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.7199999940395355,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.569999988079071,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.2510194480419159,
+          0.2529221177101135,
+          0.6405081152915955
+        ],
+        "parent_quaternion_xyzw": [
+          0.37421444058418274,
+          0.9034283757209778,
+          0.19331133365631104,
+          0.08007220923900604
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.24956181645393372,
+          0.2514643669128418,
+          0.7584683299064636
+        ],
+        "world_quaternion_xyzw": [
+          0.19331133365631104,
+          -0.08007220923900604,
+          -0.37421444058418274,
+          0.903428316116333
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.28935878739545173,
+        0.2893575112380937,
+        -0.9124383392027817
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        235.57782314198414,
+        -514.9509165768966
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.4097193437303217,
+          0.35505270245827975,
+          0.40372331839024955
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.56839542904706
+        ],
+        "observed_centroid_uv_px": [
+          366.58898305084745,
+          149.0084745762712
+        ],
+        "magenta_pixel_count": 236,
+        "error_px": 1.638578603390903,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step02.png",
+        "sha256": "480ea425175364ba24e781e0f749a2c98dd89bca02c886df903f851f738de08b",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 3,
+      "cumulative_command_rad": 0.44999999999999996,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.569999988079071,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.41999998211860656,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.27780088782310486,
+          0.2797033190727234,
+          0.6610317826271057
+        ],
+        "parent_quaternion_xyzw": [
+          0.36716288328170776,
+          0.8864037990570068,
+          0.2604615092277527,
+          0.10788682103157043
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.2638948857784271,
+          0.26579728722572327,
+          0.7773593664169312
+        ],
+        "world_quaternion_xyzw": [
+          0.2604614794254303,
+          -0.10788680613040924,
+          -0.3671628534793854,
+          0.8864037394523621
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.38252613677487324,
+        0.3825240434856697,
+        -0.8410404929844129
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        250.36996069483914,
+        -321.96080144514343
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.46005719936364586,
+          0.40539007276734823,
+          0.45446743255418476
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.568395429047
+        ],
+        "observed_centroid_uv_px": [
+          366.51072961373393,
+          148.8540772532189
+        ],
+        "magenta_pixel_count": 233,
+        "error_px": 1.8097233396498238,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step03.png",
+        "sha256": "d3062d80b632be718434504a6636d103a49f8bb8f66ab1cf83a65cf525f103c5",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 4,
+      "cumulative_command_rad": 0.6,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.41999998211860656,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.2699999761581421,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.3021129369735718,
+          0.30401507019996643,
+          0.6869848966598511
+        ],
+        "parent_quaternion_xyzw": [
+          0.3580470681190491,
+          0.8643955588340759,
+          0.3261473476886749,
+          0.13509489595890045
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.27607086300849915,
+          0.2779730260372162,
+          0.7990673780441284
+        ],
+        "world_quaternion_xyzw": [
+          0.3261473476886749,
+          -0.13509488105773926,
+          -0.3580470681190491,
+          0.8643954396247864
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.46710304892803245,
+        0.4670999553067141,
+        -0.7507545360732774
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        259.4860359616818,
+        -184.32314110250007
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.5044678871332579,
+          0.44980010712223095,
+          0.5152800393964041
+        ],
+        "predicted_uv_px": [
+          367.0905673135248,
+          150.5683954290471
+        ],
+        "observed_centroid_uv_px": [
+          366.35779816513764,
+          148.55504587155963
+        ],
+        "magenta_pixel_count": 218,
+        "error_px": 2.142551531577006,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step04.png",
+        "sha256": "c53d401bf940bf99cb53fb374cf1c8b1d67f02200dc0a31fadb1aaae275d8e00",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 5,
+      "cumulative_command_rad": 0.75,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.2699999761581421,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.11999997019767761,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.3234095275402069,
+          0.3253113925457001,
+          0.7177846431732178
+        ],
+        "parent_quaternion_xyzw": [
+          0.34691810607910156,
+          0.837527334690094,
+          0.3899994194507599,
+          0.1615433394908905
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.2858162224292755,
+          0.28771817684173584,
+          0.8231049180030823
+        ],
+        "world_quaternion_xyzw": [
+          0.3899994492530823,
+          -0.1615433543920517,
+          -0.34691816568374634,
+          0.8375273942947388
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.5411896613889757,
+        0.5411857015958113,
+        -0.6436084110652499
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        265.3169426101941,
+        -76.6338073680597
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.5419537919266767,
+          0.48728545270915236,
+          0.5847953548403284
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.56839542904706
+        ],
+        "observed_centroid_uv_px": [
+          366.1519607843137,
+          148.19117647058823
+        ],
+        "magenta_pixel_count": 204,
+        "error_px": 2.555807542271843,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step05.png",
+        "sha256": "9d900147612169b6cc8375fc6a2e3441351545e993695aa966b554d9da8dc5e9",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 6,
+      "cumulative_command_rad": 0.8999999999999999,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          -0.11999997019767761,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.03000003576278687,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.3412124216556549,
+          0.3431140184402466,
+          0.7527392506599426
+        ],
+        "parent_quaternion_xyzw": [
+          0.33383873105049133,
+          0.8059502840042114,
+          0.45165878534317017,
+          0.1870836317539215
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.2929121255874634,
+          0.29481396079063416,
+          0.8489319682121277
+        ],
+        "world_quaternion_xyzw": [
+          0.4516587555408478,
+          -0.18708361685276031,
+          -0.33383873105049133,
+          0.8059502243995667
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.603122553458902,
+        0.603117452115064,
+        -0.5220081651310134
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        269.00106533174994,
+        13.914261913475656
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.5716732329937698,
+          0.5170043156862723,
+          0.6614521261251447
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.56839542904714
+        ],
+        "observed_centroid_uv_px": [
+          365.9895833333333,
+          147.78645833333334
+        ],
+        "magenta_pixel_count": 192,
+        "error_px": 2.9918789629840754,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step06.png",
+        "sha256": "601d0e52ac491e1a2e52b3f4481d70edc14ff651ed4d6bc2282d9f8bbd359522",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 7,
+      "cumulative_command_rad": 1.05,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.03000003576278687,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.18000004172325135,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.35512182116508484,
+          0.35702309012413025,
+          0.7910637259483337
+        ],
+        "parent_quaternion_xyzw": [
+          0.31888237595558167,
+          0.7698418498039246,
+          0.5107787251472473,
+          0.21157202124595642
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.2971992492675781,
+          0.2991008758544922,
+          0.8759686946868896
+        ],
+        "world_quaternion_xyzw": [
+          0.5107787251472473,
+          -0.21157202124595642,
+          -0.31888237595558167,
+          0.7698418498039246
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.6515106139581786,
+        0.6515044542025122,
+        -0.388684790098769
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        271.12089955538517,
+        94.78607249934235
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.5929587255430477,
+          0.5382891781427588,
+          0.7435289414338847
+        ],
+        "predicted_uv_px": [
+          367.09056731352484,
+          150.56839542904711
+        ],
+        "observed_centroid_uv_px": [
+          365.84,
+          147.3542857142857
+        ],
+        "magenta_pixel_count": 175,
+        "error_px": 3.448828767013586,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step07.png",
+        "sha256": "b87cf1290e3d5ba11b42e25bae3458e4a11086ecbde6ded5b54c18b2b7750743",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 8,
+      "cumulative_command_rad": 1.2,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.18000004172325135,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.3300000476837158,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.3648253083229065,
+          0.3667263090610504,
+          0.8318973779678345
+        ],
+        "parent_quaternion_xyzw": [
+          0.30213308334350586,
+          0.7294051051139832,
+          0.5670269131660461,
+          0.23487085103988647
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.2985813021659851,
+          0.30048274993896484,
+          0.9036077857017517
+        ],
+        "world_quaternion_xyzw": [
+          0.5670269131660461,
+          -0.23487085103988647,
+          -0.30213308334350586,
+          0.7294051051139832
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.6852671444245189,
+        0.6852601111919832,
+        -0.2466323595585474
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        271.96762754687785,
+        171.00718011818438
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.6053322289122826,
+          0.5506621600040108,
+          0.8291824424389003
+        ],
+        "predicted_uv_px": [
+          367.0905673135248,
+          150.56839542904697
+        ],
+        "observed_centroid_uv_px": [
+          365.5796178343949,
+          146.9299363057325
+        ],
+        "magenta_pixel_count": 157,
+        "error_px": 3.9397148526908836,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step08.png",
+        "sha256": "c6a8ce4d68365cda8a3fc0e4f9725b7a75757e0874310f4f01ec58e8de5150ff",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "shelf_identity_marker_world_m_offline": [
+        2.0,
+        2.4,
+        0.334
+      ],
+      "shelf_identity_marker_overview_offline": {
+        "file": "overview_shelf_identity_marker_offline.png",
+        "sha256": "5c93232c832ac8d2dbb6c282d03b2babf87d37ea1b4d976b772e249fc87981fd",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "shelf_identity_marker_wrist_offline": {
+        "file": "wrist_shelf_identity_marker_offline.png",
+        "sha256": "608a5d507cf5d351b5e1841a5d51c0e90e8a3376cfa0796062a8295ed2b69ff8",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    },
+    {
+      "step": 9,
+      "cumulative_command_rad": 1.3499999999999999,
+      "control": {
+        "joint_index_zero_based": 5,
+        "command_radians": 0.15,
+        "before_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.3300000476837158,
+          1.5707963267948966
+        ],
+        "after_joints_rad": [
+          0.0,
+          -0.35,
+          -3.141592653589793,
+          -2.5,
+          0.0,
+          0.4800000536441803,
+          1.5707963267948966
+        ],
+        "achieved_delta_radians": 0.15000000596046448,
+        "control_api": "ConstantObjectKinDEREnv.step; no direct set_joints"
+      },
+      "wrist_camera_offline": {
+        "parent_position": [
+          0.37010499835014343,
+          0.37200573086738586,
+          0.8743232488632202
+        ],
+        "parent_quaternion_xyzw": [
+          0.2836851179599762,
+          0.6848673224449158,
+          0.6200870275497437,
+          0.25684913992881775
+        ],
+        "mount_position_m": [
+          0.0,
+          0.04639,
+          -0.108475
+        ],
+        "mount_euler_zyx_rad": [
+          3.141592653589793,
+          0.0,
+          0.0
+        ],
+        "mount_quaternion_executed_xyzw": [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "world_position_m": [
+          0.29702723026275635,
+          0.29892855882644653,
+          0.9312286376953125
+        ],
+        "world_quaternion_xyzw": [
+          0.6200869679450989,
+          -0.25684913992881775,
+          -0.2836851179599762,
+          0.6848673820495605
+        ],
+        "fov_vertical_deg": 41.83792730009236,
+        "width_px": 640,
+        "height_px": 360
+      },
+      "wrist_forward_world_offline": [
+        0.7036341517748281,
+        0.7036261860326857,
+        -0.09904125799491226
+      ],
+      "shelf_first_layer_center_uv_offline": [
+        271.6489386276466,
+        246.57060059183203
+      ],
+      "marker_check": {
+        "local_marker_m": [
+          0.04,
+          0.025,
+          -0.4
+        ],
+        "world_marker_m": [
+          0.6085158858690026,
+          0.5538453346017732,
+          0.9164890699633474
+        ],
+        "predicted_uv_px": [
+          367.09056731352473,
+          150.5683954290471
+        ],
+        "observed_centroid_uv_px": [
+          365.4225352112676,
+          146.64084507042253
+        ],
+        "magenta_pixel_count": 142,
+        "error_px": 4.26708131088362,
+        "pass_threshold_px": 8,
+        "passed": true
+      },
+      "rgb": {
+        "file": "wrist_reposition_step09.png",
+        "sha256": "bf2741b18e457fc6253a52e920a057976ce2267f4aca49e50c7c537333bcd05d",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "dtype": "uint8"
+      }
+    }
+  ],
+  "base_rotation_control": {
+    "command_radians": 0.7853981633974483,
+    "steps": 4,
+    "command_per_step_radians": 0.19634954084936207,
+    "before_xytheta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "after_xytheta": [
+      0.0,
+      0.0,
+      0.7853981852531436
+    ],
+    "achieved_delta_radians": 0.7853981852531436,
+    "control_api": "ConstantObjectKinDEREnv.step; no state teleport"
+  },
+  "grid": {
+    "file": "grid_wrist_reposition.png",
+    "sha256": "62361499382de63ac924b6522bb0792727b14443b04882048c74cbebc7e20d88",
+    "shape": [
+      764,
+      3200,
+      3
+    ],
+    "dtype": "uint8"
+  }
+}
