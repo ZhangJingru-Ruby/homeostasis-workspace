@@ -14,7 +14,7 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 
 - [X] E0 Reuse W07 baseline evidence; narrow local integration and seeded reset verified 2026-11-12.
 - [X] E1 Capture camera frames, calibration and visibility information. E1b fixed views are NO-GO; E1c active yaw reveals target in seeds 0–2, making E2 CONDITIONAL on active-view and metric-prior evidence.
-- [ ] E2 Implement minimal camera observation → estimated object/surface state.
+- [ ] E2 Implement minimal camera observation → estimated object/surface state. Paused at E1d robot-pose input/prior decision gate; no estimator started.
 - [ ] E3 Bridge estimated scene → existing TAMP; isolate privileged reference data.
 - [ ] E4 Attempt one real manipulation; record steps, failures, timing and actual scene result.
 - [ ] E5 Compare matched privileged vs estimated inputs; diagnose failure modes.
