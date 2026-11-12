@@ -12,8 +12,8 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 
 ## W08 Vertical Slice
 
-- [ ] E0 Reuse W07 baseline evidence; rerun only one narrow reference smoke test if needed.
-- [ ] E1 Capture actual camera frame(s), calibration and visibility information.
+- [X] E0 Reuse W07 baseline evidence; narrow local integration and seeded reset verified 2026-11-12.
+- [ ] E1 Capture actual camera frame(s), calibration and visibility information. RGB captured 2026-11-12; calibration and visibility assessment remain open.
 - [ ] E2 Implement minimal camera observation → estimated object/surface state.
 - [ ] E3 Bridge estimated scene → existing TAMP; isolate privileged reference data.
 - [ ] E4 Attempt one real manipulation; record steps, failures, timing and actual scene result.

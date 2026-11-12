@@ -1,0 +1,57 @@
+{
+  "env_id": "kinder/KinematicShelf3D-o1-v0",
+  "seed": 0,
+  "capture_step": 0,
+  "camera_api": "env.unwrapped._object_centric_env.render_all_cameras()",
+  "camera_api_stability": "private wrapper attribute; verified only at pinned kindergarden commit",
+  "frame_convention": "unknown",
+  "timestamp_semantics": "elapsed simulation seconds at reset; no wall-clock timestamp",
+  "kindergarden_commit": "3f57bb6e07f89f8701e6b86410c773860ea9db2d",
+  "kinder_baselines_commit": "0c13d8bb70d7edbb605db166dbfc82d1c2a432fd",
+  "homeostasis_commit": "445ab1020e46bf567ff506a028f255ece5bcccd6",
+  "frames": {
+    "overview": {
+      "path": "overview_seed0.png",
+      "sha256": "40fc31a7439dd0445c30bb2c4c068ec91586bc06067a93ec0a9cd30d7bd5e13c",
+      "shape": [
+        360,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "depth": null,
+      "intrinsics": null,
+      "cam_to_world": null
+    },
+    "base": {
+      "path": "base_seed0.png",
+      "sha256": "191cfc05e7c192a050ed97cce5d40ba231148d737d820af7d0fcd214ebd18f43",
+      "shape": [
+        360,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "depth": null,
+      "intrinsics": null,
+      "cam_to_world": null
+    },
+    "wrist": {
+      "path": "wrist_seed0.png",
+      "sha256": "832ed0dcf1a752a60869ceffb1aa04ce5c3bd66b187154119fa4416d1c29494d",
+      "shape": [
+        360,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "depth": null,
+      "intrinsics": null,
+      "cam_to_world": null
+    }
+  },
+  "grid": {
+    "path": "camera_grid_seed0.png",
+    "sha256": "3b571089347951948a04c5c5f2e427a07d452901c91e7bf8cd818144c31ff7b6"
+  }
+}
