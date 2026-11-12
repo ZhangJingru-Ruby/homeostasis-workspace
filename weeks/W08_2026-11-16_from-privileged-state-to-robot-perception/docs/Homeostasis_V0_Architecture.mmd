@@ -1,0 +1,45 @@
+flowchart TB
+  subgraph A["A · AS-IS / Code-verified privileged-state baseline"]
+    direction LR
+    A0["KinDER simulator\nTrue world state"] --> A1["Full-state vector\nPrivileged observation"]
+    A1 --> A2["Devectorize to\nObjectCentricState"]
+    A2 --> A3["SESAME TAMP\nFixed OnFixture goal\nPlan once on reset"]
+    A3 --> A4["Execute cached actions\nenv.step"]
+    AC["Base & wrist RGB renderer"] -. "NOT connected to planning" .-> A3
+  end
+  subgraph B["B · W08 / Proposed perception-grounded vertical slice"]
+    direction LR
+    B0["Robot base / wrist RGB\nAllowed robot telemetry"] --> B1["ObservedFrame\nSensor + calibration provenance"]
+    B1 --> B2["SceneEstimate\nObject poses + confidence + unknowns"]
+    B2 --> B3["State assembler / TAMP adapter\nFill complete planner features"]
+    BM["Declared fixture geometry prior"] --> B3
+    BR["Robot proprioception"] --> B3
+    BG["Fixed benchmark task goal\nNot a learned preference"] --> B3
+    B3 --> B4["Existing SESAME & KinDER skills"]
+    B4 --> B5["Execute + log actual outcome"]
+    B5 -. "Next robot observation" .-> B0
+  end
+  subgraph C["OFFLINE ONLY / Privilege firewall"]
+    direction LR
+    C0["Simulator truth / oracle state"] --> C1["Evaluator & matched-seed control"]
+    C1 --> C2["Pose error / planning / execution metrics"]
+  end
+  subgraph D["C · FUTURE / Not implemented"]
+    direction LR
+    D0["Public household observations\nHuman interactions & feedback"] --> D1["Temporal belief\nPreference + uncertainty + future use"]
+    D1 --> D2["Homeostasis decision\nWHEN? WHERE? intervening cost"]
+    D2 --> D3["WAIT or MOVE(object, placement)"]
+    D3 --> D4["Goal/feasibility adapter\nTAMP → safe executor"]
+    D4 -. "Outcome & new observations" .-> D0
+  end
+  A --> B
+  B --> D
+  C -. "Evaluation reference only; NO data into inference" .-> B
+  classDef current fill:#E9F1F9,stroke:#91AAC7,color:#253F5A;
+  classDef planned fill:#F7EFF9,stroke:#B597C4,color:#573666;
+  classDef offline fill:#FFF3ED,stroke:#D9A69E,color:#7C5148;
+  classDef future fill:#EFF8F2,stroke:#9BCDAF,color:#30674D;
+  class A0,A1,A2,A3,A4,AC current;
+  class B0,B1,B2,B3,B4,B5,BM,BR,BG planned;
+  class C0,C1,C2 offline;
+  class D0,D1,D2,D3,D4 future;

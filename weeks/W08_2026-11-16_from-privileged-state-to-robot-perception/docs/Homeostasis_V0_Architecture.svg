@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8z" fill="#75879c"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#F9FAFD" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1920" height="13" rx="0" fill="#B05D86" stroke="none" stroke-width="1"/>
+<text x="60" y="65" text-anchor="start" fill="#192C44" font-family="Inter,Arial,Helvetica,sans-serif" font-size="37" font-weight="800" letter-spacing="0.4">HOMEOSTASIS  /  SYSTEM ARCHITECTURE</text>
+<text x="60" y="106" text-anchor="start" fill="#596A80" font-family="Inter,Arial,Helvetica,sans-serif" font-size="22" font-weight="400" letter-spacing="0">From simulator-privileged planning to robot-observable decisions</text>
+<rect x="1635" y="56" width="214" height="27" rx="13" fill="#F2E3EB" stroke="none" stroke-width="1"/>
+<text x="1742.0" y="75" text-anchor="middle" fill="#925071" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">V0  ·  12 NOV 2026</text>
+<rect x="50" y="140" width="850" height="322" rx="22" fill="#FFFFFF" stroke="#DCE4EF" stroke-width="2"/>
+<rect x="920" y="140" width="950" height="322" rx="22" fill="#FFFFFF" stroke="#DCCDE7" stroke-width="2"/>
+<rect x="51" y="141" width="848" height="56" rx="19" fill="#E9F1F9" stroke="none" stroke-width="1"/>
+<rect x="921" y="141" width="948" height="56" rx="19" fill="#F3EAF5" stroke="none" stroke-width="1"/>
+<text x="78" y="179" text-anchor="start" fill="#213D60" font-family="Inter,Arial,Helvetica,sans-serif" font-size="25" font-weight="800" letter-spacing="0">A  ·  AS-IS  /  Oracle-State Baseline</text>
+<rect x="732" y="154" width="137" height="27" rx="13" fill="#D9E8F8" stroke="none" stroke-width="1"/>
+<text x="800.5" y="173" text-anchor="middle" fill="#285B8A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">CODE-VERIFIED</text>
+<text x="949" y="179" text-anchor="start" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="25" font-weight="800" letter-spacing="0">B  ·  W08  /  Perception-to-TAMP Bridge</text>
+<rect x="1711" y="154" width="129" height="27" rx="13" fill="#F8E4F0" stroke="none" stroke-width="1"/>
+<text x="1775.5" y="173" text-anchor="middle" fill="#A24B81" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">TO VALIDATE</text>
+<rect x="72" y="234" width="144" height="112" rx="14" fill="#F2F6FB" stroke="#DAE3EE" stroke-width="1.5"/>
+<text x="144.0" y="268" text-anchor="middle" fill="#1F3454" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">KinDER sim</text>
+<text x="144.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">physical world</text>
+<text x="144.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">true xₜ</text>
+<rect x="235" y="234" width="144" height="112" rx="14" fill="#F2F6FB" stroke="#DAE3EE" stroke-width="1.5"/>
+<text x="307.0" y="268" text-anchor="middle" fill="#1F3454" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Full-state</text>
+<text x="307.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">vector observation</text>
+<text x="307.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">privileged</text>
+<rect x="398" y="234" width="144" height="112" rx="14" fill="#F2F6FB" stroke="#DAE3EE" stroke-width="1.5"/>
+<text x="470.0" y="268" text-anchor="middle" fill="#1F3454" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">State decode</text>
+<text x="470.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">ObjectCentricState</text>
+<text x="470.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">all features</text>
+<rect x="561" y="234" width="144" height="112" rx="14" fill="#F2F6FB" stroke="#DAE3EE" stroke-width="1.5"/>
+<text x="633.0" y="268" text-anchor="middle" fill="#1F3454" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">SESAME TAMP</text>
+<text x="633.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">fixed shelf goal</text>
+<text x="633.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">plan once</text>
+<rect x="724" y="234" width="144" height="112" rx="14" fill="#F2F6FB" stroke="#DAE3EE" stroke-width="1.5"/>
+<text x="796.0" y="268" text-anchor="middle" fill="#1F3454" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Execution</text>
+<text x="796.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">env.step(actions)</text>
+<text x="796.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">physical rollout</text>
+<line x1="218" y1="289" x2="233" y2="289" stroke="#75879c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="381" y1="289" x2="396" y2="289" stroke="#75879c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="544" y1="289" x2="559" y2="289" stroke="#75879c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="707" y1="289" x2="722" y2="289" stroke="#75879c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="73" y="370" width="804" height="65" rx="11" fill="#FFF4E9" stroke="#F1D6B8" stroke-width="1"/>
+<text x="91" y="396" text-anchor="start" fill="#9A633B" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="0">Camera APIs already exist, but their images are NOT used as TAMP input.</text>
+<text x="91" y="419" text-anchor="start" fill="#755A47" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="400" letter-spacing="0">Actual baseline: vector observation → fully observed state → cached open-loop plan.</text>
+<rect x="945" y="234" width="160" height="112" rx="14" fill="#FCF7FC" stroke="#E3D6E6" stroke-width="1.5"/>
+<text x="1025.0" y="268" text-anchor="middle" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Base / wrist</text>
+<text x="1025.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">RGB camera views</text>
+<text x="1025.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">robot-observable</text>
+<rect x="1125" y="234" width="160" height="112" rx="14" fill="#FCF7FC" stroke="#E3D6E6" stroke-width="1.5"/>
+<text x="1205.0" y="268" text-anchor="middle" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">ObservedFrame</text>
+<text x="1205.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">pixels + source</text>
+<text x="1205.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">calibration¹</text>
+<rect x="1305" y="234" width="160" height="112" rx="14" fill="#FCF7FC" stroke="#E3D6E6" stroke-width="1.5"/>
+<text x="1385.0" y="268" text-anchor="middle" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">SceneEstimate</text>
+<text x="1385.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">objects / poses</text>
+<text x="1385.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">unknowns</text>
+<rect x="1485" y="234" width="160" height="112" rx="14" fill="#FCF7FC" stroke="#E3D6E6" stroke-width="1.5"/>
+<text x="1565.0" y="268" text-anchor="middle" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">State assembler</text>
+<text x="1565.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">robot state +</text>
+<text x="1565.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">known map²</text>
+<rect x="1665" y="234" width="160" height="112" rx="14" fill="#FCF7FC" stroke="#E3D6E6" stroke-width="1.5"/>
+<text x="1745.0" y="268" text-anchor="middle" fill="#693B68" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Existing TAMP</text>
+<text x="1745.0" y="295" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">SESAME + skills</text>
+<text x="1745.0" y="317" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">execute / log</text>
+<line x1="1108" y1="289" x2="1122" y2="289" stroke="#A184AD" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1288" y1="289" x2="1302" y2="289" stroke="#A184AD" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1468" y1="289" x2="1482" y2="289" stroke="#A184AD" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1648" y1="289" x2="1662" y2="289" stroke="#A184AD" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="947" y="370" width="898" height="65" rx="11" fill="#F2F1FC" stroke="#DDD7F1" stroke-width="1"/>
+<text x="965" y="396" text-anchor="start" fill="#65598B" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="0">Known W08 task goal + allowed robot state + fixture prior → planner state completion</text>
+<text x="965" y="419" text-anchor="start" fill="#716A83" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="400" letter-spacing="0">No silent oracle fallback. Robot action outcome must be measured independently.</text>
+<rect x="50" y="482" width="1820" height="118" rx="19" fill="#FFF8F6" stroke="#E7D3CF" stroke-width="2"/>
+<rect x="75" y="503" width="255" height="31" rx="14" fill="#F4DFDB" stroke="none" stroke-width="1"/>
+<text x="202" y="524" text-anchor="middle" fill="#A05045" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" letter-spacing="0.4">PRIVILEGED-STATE FIREWALL</text>
+<text x="78" y="555" text-anchor="start" fill="#744D4B" font-family="Inter,Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="0">Simulator ground truth: exact object poses, hidden states, true contacts</text>
+<text x="78" y="579" text-anchor="start" fill="#8A6C67" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Allowed ONLY in oracle-control runs and offline diagnostics, never as estimator or policy input.</text>
+<line x1="1114" y1="539" x2="1180" y2="539" stroke="#C18C87" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1183" y="506" width="647" height="71" rx="12" fill="#FFFFFF" stroke="#E5C9C5" stroke-width="1"/>
+<text x="1203" y="534" text-anchor="start" fill="#A05045" font-family="Inter,Arial,Helvetica,sans-serif" font-size="19" font-weight="800" letter-spacing="0">OFFLINE EVALUATOR</text>
+<text x="1203" y="558" text-anchor="start" fill="#7B6B6A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Matched seeds · estimation error · task success · latency</text>
+<rect x="50" y="626" width="1820" height="267" rx="22" fill="#FFFFFF" stroke="#D6E4DB" stroke-width="2"/>
+<rect x="51" y="627" width="1818" height="57" rx="19" fill="#E9F5ED" stroke="none" stroke-width="1"/>
+<text x="78" y="666" text-anchor="start" fill="#2A664B" font-family="Inter,Arial,Helvetica,sans-serif" font-size="25" font-weight="800" letter-spacing="0">C  ·  FUTURE  /  Personalization and Intervention Decisions</text>
+<rect x="1700" y="641" width="139" height="27" rx="13" fill="#D6EFDD" stroke="none" stroke-width="1"/>
+<text x="1769.5" y="660" text-anchor="middle" fill="#347453" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">NOT BUILT</text>
+<rect x="94" y="713" width="264" height="105" rx="14" fill="#F2FAF4" stroke="#D4E9DB" stroke-width="1.5"/>
+<text x="226.0" y="747" text-anchor="middle" fill="#326C51" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Public history</text>
+<text x="226.0" y="774" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">object use / actions</text>
+<text x="226.0" y="796" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">resident feedback</text>
+<rect x="454" y="713" width="264" height="105" rx="14" fill="#F2FAF4" stroke="#D4E9DB" stroke-width="1.5"/>
+<text x="586.0" y="747" text-anchor="middle" fill="#326C51" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Temporal belief</text>
+<text x="586.0" y="774" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">preferences / uncertainty</text>
+<text x="586.0" y="796" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">unfinished activities</text>
+<rect x="814" y="713" width="264" height="105" rx="14" fill="#F2FAF4" stroke="#D4E9DB" stroke-width="1.5"/>
+<text x="946.0" y="747" text-anchor="middle" fill="#326C51" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">WHEN / WHERE</text>
+<text x="946.0" y="774" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">intervention trade-off</text>
+<text x="946.0" y="796" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">decision relevance</text>
+<rect x="1174" y="713" width="264" height="105" rx="14" fill="#F2FAF4" stroke="#D4E9DB" stroke-width="1.5"/>
+<text x="1306.0" y="747" text-anchor="middle" fill="#326C51" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Policy output</text>
+<text x="1306.0" y="774" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">WAIT  or  MOVE</text>
+<text x="1306.0" y="796" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">(object, target)</text>
+<rect x="1534" y="713" width="264" height="105" rx="14" fill="#F2FAF4" stroke="#D4E9DB" stroke-width="1.5"/>
+<text x="1666.0" y="747" text-anchor="middle" fill="#326C51" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="0">Task &amp; execution</text>
+<text x="1666.0" y="774" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">feasibility → TAMP</text>
+<text x="1666.0" y="796" text-anchor="middle" fill="#52647A" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">safe action / feedback</text>
+<line x1="362" y1="765" x2="447" y2="765" stroke="#6BA88A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="722" y1="765" x2="807" y2="765" stroke="#6BA88A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1082" y1="765" x2="1167" y2="765" stroke="#6BA88A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1442" y1="765" x2="1527" y2="765" stroke="#6BA88A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1667" y1="827" x2="1667" y2="856" stroke="#77A78A" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="1667" y1="856" x2="225" y2="856" stroke="#77A78A" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="225" y1="856" x2="225" y2="828" stroke="#77A78A" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="663" y="844" width="600" height="26" rx="12" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="963" y="863" text-anchor="middle" fill="#4A8264" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="600" letter-spacing="0">New observations + human feedback → update belief and decisions</text>
+<rect x="50" y="916" width="582" height="119" rx="14" fill="#EDF2F8" stroke="none" stroke-width="1"/>
+<rect x="649" y="916" width="582" height="119" rx="14" fill="#F4EEF8" stroke="none" stroke-width="1"/>
+<rect x="1248" y="916" width="622" height="119" rx="14" fill="#EEF7F1" stroke="none" stroke-width="1"/>
+<text x="72" y="947" text-anchor="start" fill="#4B6387" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="800" letter-spacing="0">CURRENT LIMITATION</text>
+<text x="72" y="975" text-anchor="start" fill="#263E59" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Camera-to-planner path absent; no online replan.</text>
+<text x="72" y="1002" text-anchor="start" fill="#263E59" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Goal hard-coded as shelf placement.</text>
+<text x="671" y="947" text-anchor="start" fill="#865E94" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="800" letter-spacing="0">W08 VALIDATION TARGET</text>
+<text x="671" y="975" text-anchor="start" fill="#49345E" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Observed RGB → estimated state → existing TAMP.</text>
+<text x="671" y="1002" text-anchor="start" fill="#49345E" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Measure leakage, failure, and execution outcome.</text>
+<text x="1270" y="947" text-anchor="start" fill="#4A8461" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" font-weight="800" letter-spacing="0">FUTURE RESEARCH GAP</text>
+<text x="1270" y="975" text-anchor="start" fill="#315944" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Point estimates ≠ uncertain temporal beliefs.</text>
+<text x="1270" y="1002" text-anchor="start" fill="#315944" font-family="Inter,Arial,Helvetica,sans-serif" font-size="17" font-weight="400" letter-spacing="0">Current TAMP does not choose personalized WHERE.</text>
+<text x="58" y="1061" text-anchor="start" fill="#637187" font-family="Inter,Arial,Helvetica,sans-serif" font-size="15" font-weight="400" letter-spacing="0">¹ Camera calibration/depth availability requires verification.   ² Known fixture geometry is a declared assumption, not a secretly read simulator state.</text>
+<text x="1861" y="1060" text-anchor="end" fill="#8490A2" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="400" letter-spacing="0">Verified → proposed</text>
+</svg>
