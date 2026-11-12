@@ -1,0 +1,21 @@
+# E1d-B Simulated Proprioception and Visibility Gate | W08 | 2026-11-12
+
+Status: APPROVED for this bounded engineering experiment by Ruby's E1d-B request. Route A is authorized here only as an idealized simulator input contract; E2/E3 and scientific formulation changes remain unapproved.
+
+## Fixed inputs and question
+- Homeostasis `bb114415109bbd2272ffdfd9fdd14deebc3bf9ca`; read-only KinDER `3f57bb6e07f89f8701e6b86410c773860ea9db2d`, kinder-baselines `0c13d8bb70d7edbb605db166dbfc82d1c2a432fd`.
+- W08 E1b/E1c receipts and `2026-11-12_E1d_preE2_gate_audit.md`; environment `kinder/KinematicShelf3D-o1-v0`; seeds 0/1/2.
+- Question: can a declared robot-only simulated-proprioception contract provide validated camera poses, while a fixed active-view sequence shows both task object and placement shelf sufficiently for a first metric scene-estimation experiment?
+
+## Allowed work and ordering
+1. Add a minimal inference-facing robot-state type containing only base x/y/yaw and seven arm joint positions, with `simulated_proprioception` provenance and an explicit idealized/noise-free localization assumption. Extract from the *public* mixed vector using a named field whitelist; do not pass the raw vector, object/fixture fields, grasp state, or private simulator object state to inference. Add declared cube/shelf **dimensions** (no poses) as separate named geometry priors only if needed for the diagnostic.
+2. Derive base/wrist intrinsics and camera-to-world from whitelisted robot fields, pinned camera mounts and known robot kinematics. The inference path must not query the private simulator for robot pose, EE pose, cube pose or shelf pose. If wrist forward kinematics cannot be computed from the whitelisted joints and model without such a query, stop and report that blocker; do not copy evaluator transforms into inference metadata.
+3. Field-level leakage test: with images and whitelisted robot fields fixed, mutate every cube/shelf portion of a real vector to different valid values; assert byte-for-byte or numeric equality of the entire inference-facing payload (robot state, calibration/extrinsics, images, geometry priors). Also assert the payload has no oracle pose or unsupported fields. Keep oracle geometry in a separately named offline evaluator only.
+4. Compare derived camera poses against E1b/E1c evaluator-only simulator poses at reset and after actual base/arm actions. Record translation and angular errors, frame convention, units, numerical tolerance and provenance. A marker check alone is insufficient.
+5. Only after 1–4 pass, execute the predeclared, seed-independent active observation: fixed 45° yaw checkpoints over a full turn (E1c control increments), and a separate reset followed by yaw +45° and up to nine joint-5 +0.15 rad steps (E1d Stage B). Use actual `env.step`, read achieved robot state from the whitelist after each action, and stop if a command is rejected, a transform check fails, scene integrity changes, or any required view is unavailable. Save actual base/wrist RGB, robot states, camera metadata, grids, hashes, commands and source SHAs. Overview and privileged geometry are evaluator-only; no oracle-based view selection.
+6. Offline evaluator assesses cube and legal shelf region visibility/occlusion/pixel footprint for seeds 0/1/2. Distinguish visible RGB pixels, projected oracle geometry, and priors. Do not claim metric reconstruction or TAMP success from visibility alone.
+
+## Verification, deliverables and limits
+- Run targeted leakage/transform tests and bounded smoke checks. Preserve E1/E1b/E1c artifacts; generated E1d-B outputs go under W08 `experiments/E1dB/`, source changes only in `code/homeostasis`.
+- Return compact receipt with actual commands, commits, seeds, images/grids, quantitative camera errors, field leakage results, per-seed visibility and GO/CONDITIONAL/NO-GO recommendation with unresolved assumptions. Main reviewer checks artifacts before any application commit or W08 checklist update.
+- Do not edit KinDER, kinder-baselines, SESAME, implement E2/E3, train models, use VLM/SLAM/paid API, teleport, introduce unrelated modules, or silently expand inputs. Stop on any user-specified failure condition and preserve diagnostic evidence.

@@ -1,4 +1,4 @@
-# STATE as of 2026-11-12 (W08 E1d information gate; E2 paused)
+# STATE as of 2026-11-12 (W08 E1d-B reviewed; E2 not implemented)
 
 ## Canonical formulation (unchanged)
 Q: when should a household robot intervene (WAIT / MOVE one object to legal placement) to maintain hidden household-specific preferred placements theta without disrupting resident's unfinished activities? Robot sees only public history H_t; PARKED/RELEASED, commitments, future needs hidden. Outcomes = vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: weeks/W06_*/docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md
@@ -15,8 +15,9 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [verified] W08 E0 (2026-11-12): three local editable packages installed in homeostasis venv via uv; seeded Shelf3D-o1 reset and actual observation→state conversion succeed; 4/4 smoke tests. Fresh clone still needs manual editable installs.
 - [verified] W08 E1b: pinned KinDER base/wrist renderer intrinsics and world extrinsics derived, one-point marker projection checked (<8 px), RGB only. At reset across seeds 0/1/2, target absent or clipped; 0/π endpoints insufficient. See W08 E1b receipt/report.
 - [verified] W08 E1c: compiled MJCF base camera rotation matches executed KinDER rotation despite incorrect SciPy quaternion comment; wrist XML↔PyBullet parent-frame mapping unresolved. Actual `env.step` yaw sweep yields full base target views in all 3 seeds; seed-0 wrist joint pitch reveals the task shelf. Code commit `bb11441`; W08 E1c receipt/report and image manifests.
-- [interpretation] E2 is CONDITIONAL, not GO: no camera-only view-selection policy, cross-seed shelf views, deployable robot pose source, metric depth/size-prior contract, or estimated-state/TAMP run. E1c changes the fixed-view diagnosis but not the scientific formulation.
-- [verified] W08 E1d Stage A: public KinDER reset/step returns one vector mixing exact robot base/joints with cube/shelf oracle pose; no separate public proprioception channel found. RGB-only ObservedFrame has null cam_to_world. Stage B shelf-view run stopped before execution; see W08 E1d audit. Pose-source choice is PROPOSED, not approved.
+- [verified] W08 E1d Stage A: public KinDER reset/step returns one vector mixing exact robot base/joints with cube/shelf oracle pose; no separate public proprioception channel found. RGB-only ObservedFrame has null cam_to_world; see W08 E1d audit.
+- [verified] W08 E1d-B: bounded Route A contract whitelists base x/y/yaw + seven arm joints as idealized `simulated_proprioception`; 28 other vector fields were inert in leakage tests. Independent robot-only FK matched evaluator camera poses within 8.94e-8 m / 2.98e-7 rad over 108 checkpoints. Actual fixed scans across seeds 0–2 reveal fully framed cube and first placement shelf layer; 120 PNG hashes and source hashes checked. App commit `ebd1cd5`; see E1d-B receipt/manifest.
+- [interpretation] GO to attempt a minimal **offline** E2 RGB estimator experiment using the full fixed scan, known dimensions and exact simulated proprioception. No metric pose reconstruction, online view selection, same-episode joint-view policy or TAMP success has been validated; E2 implementation remains outside this bounded authorization.
 
 ## W08 direction and constraints
 - Perception-first priority approved by Ruby 2026-11-11: camera observations → estimated scene → existing TAMP → manipulation. Option B (human embodiment) optional after A evidence; no human-benefit claims. docs/plan.md is active checklist.
@@ -24,9 +25,9 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing. W08 meeting 2026-11-16 is ASSUMED.
 
 ## Next discriminating work
-- Ruby decision gate: choose simulated robot-only proprioception whitelist, command-integrated odometry, or image-only localization; specify allowed size/fixture priors. The mixed vector must never enter inference wholesale.
-- After approval, run the predeclared cross-seed shelf-view check and reassess E2 GO. No E2 implementation or scientific formulation change approved.
+- Next experiment, if authorized: attempt offline E2 on all fixed-scan base/wrist RGB with whitelisted robot state and declared cube/shelf dimensions. Never use evaluator best-view labels or oracle object/fixture poses as estimator inputs; quantify held-out metric pose error.
+- Camera-only localization, online active-view selection, continuous same-episode acquisition and estimated-state TAMP remain open; no scientific formulation change approved.
 
 ## Pointers
-- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1b/E1c receipts and E1d information-boundary audit in sessions/docs; RGB manifests in experiments/E1, E1b, E1c.
+- W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1b/E1c/E1d-B receipts and E1d information-boundary audit in sessions/docs; RGB manifests in experiments/E1, E1b, E1c, E1dB.
 - Code: code/homeostasis (separate private repo); pinned code/kindergarden and code/kinder-baselines remain read-only dependencies.
