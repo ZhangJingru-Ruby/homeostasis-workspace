@@ -29,3 +29,9 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 ## Optional / Deferred
 
 - [ ] O0 Optional visible resident smoke test only after E3/E4; no human-benefit claims.
+
+## Code Review Follow-ups
+
+- [ ] R1 Isolate private KinDER camera hook; never expose overview/oracle data to inference.
+- [ ] R2 Verify camera calibration and target visibility before metric scene estimation (E1b).
+- [ ] R3 Wire the E1 runner into the main pipeline later; document reproducible editable dependency installs.
