@@ -21,13 +21,22 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [interpretation] E2 is a reviewed partial/negative result: full acceptance unmet; NO-GO for full E3 TAMP adapter on this estimate. Yaw and wrist scans combine separate resets of a static scene, not continuous online sensing. Original metrics/artifacts remain frozen; see W08 `docs/2026-11-12_E2_independent_evidence_review.md` and `sessions/2026-11-13_research_pre_tiptop_freeze.md`.
 
 ## W08 direction and constraints
+
 - [verified] Application baseline frozen at `homeostasis@4b35cf353de3fef216b02b6441e637199c41e978`; E1/E2 evidence and custom E2 heuristic retained. E2 remains unchecked; E3–E5 not done.
 - [verified] Ruby approved TiPToP-first engineering priority on 2026-11-13, aligned with Yixuan's W07 suggestion. Custom E2 expansion/E2b and Known-Fixture E3 diagnostic paused; no specific integration method, dependency install, depth source, TAMP replacement, or scientific-formulation change approved. See W08 freeze checkpoint and `docs/plan.md`.
 - PR-F1 remains PAUSED. [missing evidence] working_diff_backup.patch origin unclear; preserve ba37c7f until clarified.
 - pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing. W08 meeting 2026-11-16 is ASSUMED.
 
+## TiPToP audit (2026-11-13)
+
+- [verified] TiPToP repo cloned to `references/tiptop` (upstream commit d8f5afd, MIT, arXiv 2603.09971). Modular: FoundationStereo (depth) + Gemini Robotics-ER 1.5 (detection/goal grounding) + SAM-2 (segmentation) + M2T2 (grasps) → cuTAMP (GPU TAMP, cuRobo motion) → joint-impedance execution. Offline H5 entry (`tiptop-h5`) is the integration seam; expects rgb, depth, intrinsic_matrix, pos_w, quat_w_ros [w,x,y,z], q_init.
+- [verified] Sim-only path can skip ZED SDK + FoundationStereo (use sim depth). Still required on a CUDA machine: pixi, cuRobo, cuTAMP, M2T2 server, `GOOGLE_API_KEY`. Local Mac cannot run these.
+- [missing evidence] KinDER arm URDF vs Franka/FR3 kinematics in cuRobo; pro6000 reachability (was unreachable 2026-11-08); cuTAMP install access.
+- [interpretation] Risks: robot-type mismatch, mobile base not in TiPToP workspace (fix base at scan pose), multi-view aggregation not native (pick best single view first).
+
 ## Next gate
-- [proposed] Source-first TiPToP compatibility audit and separately scoped native smoke. Settle RGB/depth/calibration, dependencies/costs, Shelf3D surfaces, robot embodiment and solver assumptions before an integration spec. Camera-only localization, online selection, same-episode acquisition and estimated-state TAMP remain open.
+
+- [proposed] Execute Phase 0 of `docs/plan_tiptop.md`: P0-A read kinder-bilevel-planning, P0-B confirm KinDER robot type, P0-C check pro6000 + install TiPToP deps, P0-D smoke-test `tiptop-h5` on the provided example H5. No integration code until Phase 0 passes. Monday target: Rerun visualization of TiPToP perception on a KinDER Shelf3D-o1 scene (Phase 3-B).
 
 ## Pointers
 - Architecture maintenance: `CONTEXT/ARCHITECTURE.md` (module/status map) → `code/homeostasis/docs/interfaces.md` (implemented contracts) and W08 `docs/experiment_modes.md` (mode-specific gates). V1 not approved.
