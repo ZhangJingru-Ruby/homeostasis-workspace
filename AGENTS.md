@@ -21,6 +21,7 @@ Topic: personalized household robotics — autonomous intervention (tidying) und
 ```
 AGENTS.md            this file (auto-loaded)
 CONTEXT/STATE.md     ≤40 lines — current state. READ AT SESSION START.
+CONTEXT/ARCHITECTURE.md  long-lived module/data-flow map; links to code contracts and weekly modes
 CONTEXT/TIMELINE.md  one line per week
 CONTEXT/DECISIONS.md one line per decision: date | decision | source
 CONTEXT/sources/     raw source docs (not auto-read)
@@ -56,3 +57,8 @@ Lab server: `ssh prpl-pro6000` (needs Princeton VPN; code lives in /project). Of
 - Research checkpoints: `weeks/<current>/sessions/YYYY-MM-DD_research_<topic>.md`. Originating interface writes its own session notes; **Work alone** maintains STATE, TIMELINE, DECISIONS and week README. Avoid concurrent same-file edits.
 - Handoff: approved research decision → versioned `/spec` → execution evidence → critical scientific review → Work `/end` to index, commit and push. A conversational Codex prompt becomes an executable task only after its approved spec is recorded.
 - Cross-interface safety: check Git status before pull, verify remote commit/branch before trusting files, never force push. Failed subagents/links are blockers, not successful work.
+
+## Architecture maintenance
+- Start from `CONTEXT/ARCHITECTURE.md`; exact implemented interfaces/tests live in `code/homeostasis/docs/interfaces.md`, and current experiment assumptions in the active week's `docs/experiment_modes.md`. `STATE.md` holds only a pointer.
+- On a new mode: verify Git/dependency SHAs and import source paths; update the code contract with the implementation; freeze weekly comparison config/seeds; run relevant contract/leakage tests and the narrowest integration smoke. A major dependency/API change also requires a targeted API review.
+- Figure edges: solid = executed and validated at stated scope; dashed = implemented without that validation; dotted = future design. Do not promote a V1 architecture or append `DECISIONS.md` without Ruby's approval.

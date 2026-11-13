@@ -30,5 +30,6 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [proposed] Source-first TiPToP compatibility audit and separately scoped native smoke. Settle RGB/depth/calibration, dependencies/costs, Shelf3D surfaces, robot embodiment and solver assumptions before an integration spec. Camera-only localization, online selection, same-episode acquisition and estimated-state TAMP remain open.
 
 ## Pointers
+- Architecture maintenance: `CONTEXT/ARCHITECTURE.md` (module/status map) → `code/homeostasis/docs/interfaces.md` (implemented contracts) and W08 `docs/experiment_modes.md` (mode-specific gates). V1 not approved.
 - W08: weeks/W08_2026-11-16_from-privileged-state-to-robot-perception/README.md; E1/E2 receipts and independent E2 review in sessions/docs; RGB manifests in experiments/E1dB, E2_dev, E2_holdout.
 - Code: code/homeostasis (separate private repo); pinned code/kindergarden and code/kinder-baselines remain read-only dependencies.

@@ -11,17 +11,20 @@ Applies to: ChatGPT Project research chats + VS Code/Work/Claude Code. This is t
 - **Keep context short**: STATE <=40 lines; week README <=15 lines; session checkpoint typically <=60 lines (longer formal analysis in docs/). A summary must link to source files.
 - **Data safety**: no secrets, private restricted labels or raw sensitive recordings in public exports; don't push excluded code, paid model requests, deletions, rebases or destructive operations without explicit approval. No force push.
 
-## 2. File ownership (existing layout only)
+## 2. File ownership
 | Location | Purpose | Write owner | Trigger |
 |---|---|---|---|
 | `CLAUDE.md` | Short entrypoint to research rules and this SOP | Ruby-authorized revision only | SOP changes |
 | `CONTEXT/WORKFLOW.md` | Full cross-interface SOP | Ruby-authorized revision only | Workflow review |
 | `CONTEXT/STATE.md` | Short current research state, blockers, latest pointers | Work | `/end` or major approved milestone |
+| `CONTEXT/ARCHITECTURE.md` | Long-lived module/data-flow, provenance and mode-status map; code signatures stay in the application repo | Work | Reviewed architecture evidence or approved structural change |
 | `CONTEXT/TIMELINE.md` | One line per research week | Work | Week closure |
 | `CONTEXT/DECISIONS.md` | Append-only **approved research/architecture decisions**, dated + source | Work | Explicit approval only |
 | `weeks/Wnn.../README.md` | Active week index: goal, done, feedback, outcome, links | Work | Meaningful progress / `/end` |
 | `weeks/Wnn.../sessions/` | Research checkpoints, execution specs, handoffs | Originating interface; avoid concurrent writes | Checkpoint / approved spec / evidence receipt |
 | `weeks/Wnn.../docs/` | Longer formal research synthesis, reports, designs | Producing interface | Artifact ready |
+| `weeks/Wnn.../docs/experiment_modes.md` | Current week's mode assumptions, matched comparison and artifact rules | Work / producing interface | Mode planning or review |
+| `code/homeostasis/docs/interfaces.md` | Implemented application contracts, data provenance, compatibility and tests; versioned in separate code repo | Code-change author | Relevant interface/code change |
 | `weeks/Wnn.../experiments/` | Experiment manifests, small summaries, pointers to heavy outputs | Work / executor | Verified execution |
 Do not duplicate the same results in all files: store the evidence once; index by path and commit.
 

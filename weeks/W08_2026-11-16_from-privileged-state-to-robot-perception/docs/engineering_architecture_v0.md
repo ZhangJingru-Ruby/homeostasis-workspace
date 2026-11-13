@@ -1,5 +1,6 @@
 # Homeostasis Engineering Architecture v0
-Date: 2026-11-11 | Status: **PROPOSED design for Ruby's review**, not an implementation authorization
+Date: 2026-11-11 | Status: **APPROVED v0 design** (F1, W08 plan/README); partially implemented as of 2026-11-13. Historical proposal below is not evidence that E2–E5 are complete or that V1 is approved.
+Current evidence/status: [`CONTEXT/ARCHITECTURE.md`](../../../CONTEXT/ARCHITECTURE.md); implemented contracts: [`code/homeostasis/docs/interfaces.md`](../../../code/homeostasis/docs/interfaces.md); W08 modes: [`experiment_modes.md`](experiment_modes.md).
 Working focus: W08 camera observation → estimated scene → existing KinDER TAMP → execution.
 Reference: W07 E0-A code audit, E0-B single Shelf3D-o1 successful run, W08 perception-first working direction. PR-F1 is **on hold** pending safe archive of local uncommitted diff.
 

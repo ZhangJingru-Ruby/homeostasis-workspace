@@ -1,7 +1,7 @@
 # W08 | From Privileged State to Robot Perception
 
 Working checklist · 2026-11-11 · Target report: Nov 16 (meeting date assumed)
-Architecture proposal: [engineering_architecture_v0.md](engineering_architecture_v0.md). Earlier long W08 plan is background, not the active checklist.
+Approved Architecture v0: [engineering_architecture_v0.md](engineering_architecture_v0.md). Current implementation/evidence status: [architecture contract](../../../CONTEXT/ARCHITECTURE.md) and [experiment modes](experiment_modes.md). Earlier long W08 plan is background, not the active checklist.
 
 ## Foundation
 

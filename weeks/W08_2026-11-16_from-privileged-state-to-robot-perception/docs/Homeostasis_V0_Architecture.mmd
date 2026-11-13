@@ -1,45 +1,43 @@
+%% Architecture v0 evidence map, 2026-11-13.
+%% App 4b35cf353de3fef216b02b6441e637199c41e978; KinDER 3f57bb6.
+%% Solid = executed/validated at stated scope; dashed = implemented components without integration validation; dotted = future design.
+%% E2 is a partial offline result. No estimated-state TAMP or manipulation outcome has been demonstrated.
 flowchart TB
-  subgraph A["A · AS-IS / Code-verified privileged-state baseline"]
+  subgraph A["Privileged reference · W07 E0-B one Shelf3D task"]
     direction LR
-    A0["KinDER simulator\nTrue world state"] --> A1["Full-state vector\nPrivileged observation"]
-    A1 --> A2["Devectorize to\nObjectCentricState"]
-    A2 --> A3["SESAME TAMP\nFixed OnFixture goal\nPlan once on reset"]
-    A3 --> A4["Execute cached actions\nenv.step"]
-    AC["Base & wrist RGB renderer"] -. "NOT connected to planning" .-> A3
+    A0["KinDER oracle state"] --> A1["ObjectCentricState"]
+    A1 --> A2["SESAME / KinDER planner"]
+    A2 --> A3["env.step actions"]
   end
-  subgraph B["B · W08 / Proposed perception-grounded vertical slice"]
+
+  subgraph B["W08 E1d-B · bounded sensing validation"]
     direction LR
-    B0["Robot base / wrist RGB\nAllowed robot telemetry"] --> B1["ObservedFrame\nSensor + calibration provenance"]
-    B1 --> B2["SceneEstimate\nObject poses + confidence + unknowns"]
-    B2 --> B3["State assembler / TAMP adapter\nFill complete planner features"]
-    BM["Declared fixture geometry prior"] --> B3
-    BR["Robot proprioception"] --> B3
-    BG["Fixed benchmark task goal\nNot a learned preference"] --> B3
-    B3 --> B4["Existing SESAME & KinDER skills"]
-    B4 --> B5["Execute + log actual outcome"]
-    B5 -. "Next robot observation" .-> B0
+    B0["KinDER base/wrist RGB"] --> B2["Fixed yaw/wrist scan · separate resets"]
+    B1["Whitelisted robot state + robot-only FK"] --> B2
+    B2 --> B3["Hashed inference-only scan"]
   end
-  subgraph C["OFFLINE ONLY / Privilege firewall"]
+
+  subgraph C["W08 E2 · offline partial/negative result"]
     direction LR
-    C0["Simulator truth / oracle state"] --> C1["Evaluator & matched-seed control"]
-    C1 --> C2["Pose error / planning / execution metrics"]
+    C0["Frozen scan RGB + declared priors"] --> C1["Cube estimate / unknown; shelf appearance"]
+    C1 --> C2["Separate oracle-only evaluator"]
   end
-  subgraph D["C · FUTURE / Not implemented"]
+
+  subgraph D["Future · no V1 approval"]
     direction LR
-    D0["Public household observations\nHuman interactions & feedback"] --> D1["Temporal belief\nPreference + uncertainty + future use"]
-    D1 --> D2["Homeostasis decision\nWHEN? WHERE? intervening cost"]
-    D2 --> D3["WAIT or MOVE(object, placement)"]
-    D3 --> D4["Goal/feasibility adapter\nTAMP → safe executor"]
-    D4 -. "Outcome & new observations" .-> D0
+    D0["Complete metric SceneEstimate"] --> D1["Estimated-state TAMP adapter"]
+    D1 --> D2["Execute and log outcome"]
+    D3["Public household history"] --> D4["WHEN / WHERE policy"]
+    D4 --> D1
   end
-  A --> B
-  B --> D
-  C -. "Evaluation reference only; NO data into inference" .-> B
-  classDef current fill:#E9F1F9,stroke:#91AAC7,color:#253F5A;
-  classDef planned fill:#F7EFF9,stroke:#B597C4,color:#573666;
-  classDef offline fill:#FFF3ED,stroke:#D9A69E,color:#7C5148;
-  classDef future fill:#EFF8F2,stroke:#9BCDAF,color:#30674D;
-  class A0,A1,A2,A3,A4,AC current;
-  class B0,B1,B2,B3,B4,B5,BM,BR,BG planned;
-  class C0,C1,C2 offline;
-  class D0,D1,D2,D3,D4 future;
+
+  B3 --> C0
+  B0 -. "Live acquisition to E2 lacks online validation" .-> C1
+  C1 -. "missing surface pose and orientation" .-> D0
+  D2 -. "future observations" .-> D3
+  A3 -. "future matched comparison" .-> C2
+
+  %% 0–7 and 12: executed at their stated scope; 13: implemented components, unvalidated live integration.
+  %% 8–11 and 14–16: future design.
+  linkStyle 13 stroke-dasharray: 8 5,stroke-width:2px;
+  linkStyle 8,9,10,11,14,15,16 stroke-dasharray: 2 4,stroke-width:2px;
