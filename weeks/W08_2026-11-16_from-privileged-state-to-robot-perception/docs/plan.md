@@ -35,3 +35,12 @@ Architecture proposal: [engineering_architecture_v0.md](engineering_architecture
 - [X] R1 Isolate private KinDER camera hook; ordinary acquisition returns base/wrist only; offline evaluator holds overview/oracle access.
 - [X] R2 Verify simulator camera calibration and target visibility before metric scene estimation (E1b); one-point projection check passed, visibility insufficient.
 - [ ] R3 Wire the E1 runner into the main pipeline later; document reproducible editable dependency installs.
+
+## 2026-11-13 Pre-TiPToP Freeze (approved priority pivot)
+
+- **Frozen baseline:** Homeostasis `4b35cf3`; workspace evidence `ee8467e` (pre-freeze SHA). See [reviewed freeze checkpoint](../sessions/2026-11-13_research_pre_tiptop_freeze.md).
+- **Evidence status unchanged:** E0/E1 verified; E2 partial/negative and unchecked; E3-E5 not implemented. Do not relabel previous errors or overwrite held-out outputs.
+- **PAUSED, not completed:** custom RGB heuristic expansion / E2b, Known-Fixture E3 diagnostic (M0-M2), full E3-E5 until TiPToP feasibility has been reviewed.
+- **APPROVED direction:** TiPToP-first integration aligned with Yixuan's W07 Slack suggestion, preserving reusable KinDER camera/proprioception/leakage/evaluation artifacts. No new TiPToP execution claim.
+- **PROPOSED next gate:** T0 inspect official TiPToP source, modality/dependency/scene/TAMP compatibility; T1 only a bounded native smoke under an explicitly approved execution scope. Depth source, heavy installs, external services, Shelf3D extension and robot embodiment remain undecided.
+- **Canonical sync:** Work updates `CONTEXT/DECISIONS.md`, `CONTEXT/STATE.md`, W08 README (and TIMELINE when appropriate) from the freeze checkpoint per SOP. No checkboxes changed solely due to this documentation freeze.
