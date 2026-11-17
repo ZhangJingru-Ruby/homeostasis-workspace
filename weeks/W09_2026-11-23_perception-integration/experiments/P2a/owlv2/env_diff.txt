@@ -1,0 +1,35 @@
+4a5
+> annotated-doc==0.0.6
+20c21
+< click==8.3.2
+---
+> click==8.5.1
+51a53
+> hf-xet==1.8.0
+53a56
+> httpcore2==2.16.2
+54a58,59
+> httpx2==2.16.2
+> huggingface_hub==2.4.0
+58c63
+< idna @ file:///home/conda/feedstock_root/build_artifacts/idna_1760286409563/work
+---
+> idna==3.20
+70a76
+> jiter==0.19.0
+99a106
+> openai==3.52.0
+140a148
+> regex==2026.11.15
+148a157
+> safetensors==0.8.0
+154a164
+> shellingham==1.5.4
+166a177
+> tokenizers==0.23.3
+172a184
+> transformers==5.23.0
+174a187
+> truststore==0.10.5
+175a189
+> typer==0.29.1

@@ -1,4 +1,4 @@
-# STATE as of 2026-11-17 (W09 perception-integration: P0 + P1 done on prpl-ws-0)
+# STATE as of 2026-11-17 (W09 perception-integration: P0 + P1 + P2a done on prpl-ws-0)
 
 ## Canonical formulation (unchanged)
 Q: when/where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only; outcome vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: W06 `docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md`. Science paused for engineering (Tom W07); W06 synthetic WHEN evidence unchanged.
@@ -13,18 +13,21 @@ Q: when/where should a household robot intervene (WAIT / MOVE one object) to mai
 - KinDER robot = TidyBot + Kinova Gen3 + Robotiq, PyBullet; TiPToP supports only Franka/UR5 (port = cuTAMP module + spheres + edits).
 - P0: TiPToP pixi env (torch 2.7.1/cu129, sm_120) + SAM-2 + cuRobo build + cuTAMP 0.0.6 import PASS. RGB-D re-render byte-identical to KinDER; depth median error cube 0.63 mm, shelf 2.5 mm. Privileged KinDER planner seeds 0–2 success (210/217/190 steps, warm planning ≤8 s). `experiments/P0/REPORT.md`.
 - P1: one-episode scan, fused 1 cm map, robot self-filter (0% robot pts), TiPToP H5 cross-checked in TiPToP code (only its +15 mm loader offset), `.rrd` ×3 verified, map-progress GIF/MP4. `experiments/P1/REPORT.md`.
-- Shelf3D-o1 seeds vary only cube ⇒ shelf n_eff = 1. Object renders as a book. Scan blind ring: floor seen 27–44% at r 1.4–1.8 m; 80% of cube spawn square (seed 0) ⇒ fix before held-out.
-- Not verified: any detector on KinDER views; cuRobo motion gen / cuTAMP solve; perceived-state planning.
+- Shelf3D-o1 seeds vary only cube ⇒ shelf n_eff = 1. Object renders as a book. Cube yaw always 0 (KinDER sampler); spawn [-1,1]², feasible r ≥ 0.30.
+- P2a: the "80% spawn square" figure was wrong (94–97%). The real cube blind spot was the P1 corners r 1.34–1.41 m. **Scan protocol `W09-P2-D6r2` = c_mid3_k16 (Ruby approved):** P1 + an extra 2π sweep with the wrist at +0.45 rad; 104 steps, 48 views; every feasible (cell, yaw) is seen at ≥200 px in ≥2 views (library + real-run validation + e2e). P1 acceptance still holds on seeds 0–2. S1b/S2 base images duplicate S1's ⇒ 64 unique images/episode. `experiments/P2a/blindring/REPORT.md`.
+- P2a OWLv2: large-patch14 (95e2693) and base-patch16 (cfd3195) run on sm_120 (157 / 42 ms); functional smoke only. transformers 5.x has no `post_process_object_detection` ⇒ our own decode.
+- Not verified: detector quality on KinDER views; cuRobo motion gen / cuTAMP solve; perceived-state planning.
 - W08 frozen: E2 custom RGB heuristic partial/negative (held-out 2/3, 35–44 mm); `homeostasis@4b35cf3`.
 
 ## Code / env (prpl-ws-0)
-- `code/homeostasis` branch `w09-perception`: 4b4746f (P0), 9f42ada (P1), 19dd01e (viz) — LOCAL, not pushed. Modules: adapters/kinder_rgbd.py, tiptop_h5.py; perception/scan.py, fusion.py. pytest 22/22.
+- `code/homeostasis` branch `w09-perception`: 4b4746f (P0), 9f42ada (P1), 19dd01e (viz), 03725dc (P2a) — pushed to origin 2026-11-17. Modules: adapters/kinder_rgbd.py, tiptop_h5.py; perception/scan.py, fusion.py, coverage.py. pytest 33/33.
+- pixi env + transformers 5.23.0, openai 3.52.0 (click/idna bumped; idna pip-overrides conda → `pixi install` may revert). `OPENAI_API_KEY` in `~/.secrets/openai.env` (source explicitly in scripts).
 - homeostasis venv py3.11 (numpy 1.26.4, IKFast built via LAPACK/BLAS shim); TiPToP pixi env py3.12 at `references/tiptop/.pixi` (16 GB) — runs rerun, crosscheck, SAM-2. P1 bulk data gitignored (`experiments/P1/data`, manifest SHA256).
-- No API keys set yet. M2T2/FoundationStereo private repos (not needed yet). pro6000 status unknown.
+- No Gemini key. M2T2/FoundationStereo private repos (not needed yet). pro6000 status unknown.
 
 ## Next gate
-1. Ruby: `OPENAI_API_KEY` via `~/.secrets/openai.env` (sourced at top of ~/.bashrc); Gemini key; ask Tom/Yixuan re M2T2 access.
-2. P2 spec: blind-ring scan fix → install transformers+openai into pixi env (dry-run: only click/idna change) → detector bake-off on dev seeds (OpenAI cap $2) → mask→3D fusion → cube pose + shelf layers → approach + re-scan.
+1. Ruby: Gemini key; ask Tom/Yixuan re M2T2 access.
+2. P2b spec (drafting): detector bake-off on dev seeds (OpenAI cap $2) → mask→3D fusion → cube pose + shelf layers → approach + re-scan.
 3. P3: perceived state → KinDER planner → execution, matched privileged vs perceived on held-out 10–19.
 4. Meeting deck: W08 contract + negative E2 → audit-driven redesign → P0/P1 visuals → P2/P3 results → asks (embodiment D4, M2T2, Gemini budget).
 
