@@ -1,0 +1,24 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+ WARN the lock file is up-to-date but uses an older format (v6), run `pixi lock` to upgrade to v7 for improved reproducibility
+torch 2.7.1 cuda 12.9
+(12, 0)
+['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120', 'compute_120']
+matmul ok -4391.607421875
+cuTAMP                    0.0.6             /home/robin/Ruby/homeostasis-workspace/references/tiptop/cutamp
+SAM-2                     1.0
+torch                     2.7.1
+torchvision               0.22.1
+warp-lang                 1.12.0

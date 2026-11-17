@@ -1,0 +1,50 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+ WARN the lock file is up-to-date but uses an older format (v6), run `pixi lock` to upgrade to v7 for improved reproducibility
+✨ Pixi task (install-curobo): bash install/install-curobo.sh
+==> Installing curobo...
+Cloning curobo
+Cloning into 'curobo'...
+Fetching latest from origin/main...
+From https://github.com/williamshen-nz/curobo
+ * branch            main       -> FETCH_HEAD
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+From https://github.com/williamshen-nz/curobo
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+✓ curobo at main (tracking origin/main): b5fad1d
+Installing curobo (might take 5-20 minutes)...
+Obtaining file:///home/robin/Ruby/homeostasis-workspace/references/tiptop/curobo
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nvidia_curobo
+  Building editable for nvidia_curobo (pyproject.toml): started
+  Building editable for nvidia_curobo (pyproject.toml): still running...
+  Building editable for nvidia_curobo (pyproject.toml): still running...
+  Building editable for nvidia_curobo (pyproject.toml): still running...
+  Building editable for nvidia_curobo (pyproject.toml): finished with status 'done'
+  Created wheel for nvidia_curobo: filename=nvidia_curobo-0.0.post1.dev67-0.editable-cp312-cp312-linux_x86_64.whl size=5788 sha256=261b0c8ecca488d05b9e4422582cd27fddc69996568aeaca34e18f18337c17b5
+  Stored in directory: /tmp/pip-ephem-wheel-cache-9a6s9l4c/wheels/fd/01/16/d42ba487626e56b5d213a97087e60a24f5db79770962df7983
+Successfully built nvidia_curobo
+Installing collected packages: nvidia_curobo
+Successfully installed nvidia_curobo-0.0.post1.dev67
+✓ curobo installed successfully
+
+real	4m12.218s
+user	7m11.734s
+sys	0m19.917s

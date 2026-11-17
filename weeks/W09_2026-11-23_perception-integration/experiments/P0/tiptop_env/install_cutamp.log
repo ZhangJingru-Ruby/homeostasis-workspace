@@ -1,0 +1,55 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+ WARN the lock file is up-to-date but uses an older format (v6), run `pixi lock` to upgrade to v7 for improved reproducibility
+✨ Pixi task (install-cutamp): bash install/install-cutamp.sh
+==> Installing cuTAMP v0.0.6...
+Cloning cuTAMP v0.0.6...
+Cloning into 'cutamp'...
+Note: switching to 'e206ab817599406abd709e8ba19f445889bd641c'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Installing cuTAMP...
+Obtaining file:///home/robin/Ruby/homeostasis-workspace/references/tiptop/cutamp
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: cuTAMP
+  Building editable for cuTAMP (pyproject.toml): started
+  Building editable for cuTAMP (pyproject.toml): finished with status 'done'
+  Created wheel for cuTAMP: filename=cutamp-0.0.6-0.editable-py3-none-any.whl size=9744 sha256=407d50be4717cf5161ab099d008f0bc50684d86d08bdf11f3bffb595e2677597
+  Stored in directory: /tmp/pip-ephem-wheel-cache-u55a3r7t/wheels/82/90/cc/3238a3542714d4a8cefc80ef741d872f8431bab7a7c4930958
+Successfully built cuTAMP
+Installing collected packages: cuTAMP
+Successfully installed cuTAMP-0.0.6
+✓ cuTAMP v0.0.6 installed successfully
+
+real	0m1.873s
+user	0m0.860s
+sys	0m0.228s

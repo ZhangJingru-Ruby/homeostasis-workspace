@@ -1,4 +1,4 @@
-# STATE as of 2026-11-17 (pre-TiPToP research freeze reviewed; new workstation set up)
+# STATE as of 2026-11-17 (W08 meeting skipped; W09 perception-integration started on new workstation)
 
 ## Canonical formulation (unchanged)
 Q: when should a household robot intervene (WAIT / MOVE one object to legal placement) to maintain hidden household-specific preferred placements theta without disrupting resident's unfinished activities? Robot sees only public history H_t; PARKED/RELEASED, commitments, future needs hidden. Outcomes = vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: weeks/W06_*/docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md
@@ -25,7 +25,8 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [verified] Application baseline frozen at `homeostasis@4b35cf353de3fef216b02b6441e637199c41e978`; E1/E2 evidence and custom E2 heuristic retained. E2 remains unchecked; E3–E5 not done.
 - [verified] Ruby approved TiPToP-first engineering priority on 2026-11-13, aligned with Yixuan's W07 suggestion. Custom E2 expansion/E2b and Known-Fixture E3 diagnostic paused; no specific integration method, dependency install, depth source, TAMP replacement, or scientific-formulation change approved. See W08 freeze checkpoint and `docs/plan.md`.
 - PR-F1 remains PAUSED. [missing evidence] working_diff_backup.patch origin unclear; preserve ba37c7f until clarified.
-- pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing. W08 meeting 2026-11-16 is ASSUMED.
+- pro6000 was unreachable as of 2026-11-08; server-only commits ebf0709f and 64263de8 missing.
+- [verified] W08 meeting 2026-11-16 did NOT happen (skipped due to workstation blockage); no advisor feedback on W08 E1/E2/TiPToP plan yet. W08 results carry into the next meeting.
 
 ## TiPToP audit (2026-11-13)
 
@@ -40,6 +41,8 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 - [interpretation] Risks: robot-type mismatch, mobile base not in TiPToP workspace (fix base at scan pose), multi-view aggregation not native (pick best single view first).
 
 ## Next gate
+
+- Current week: `weeks/W09_2026-11-23_perception-integration/` (work resumes on prpl-ws-0; next meeting ASSUMED Mon 2026-11-23).
 
 - [proposed] Execute Phase 0 of `docs/plan_tiptop.md`: P0-A read kinder-bilevel-planning, P0-B confirm KinDER robot type, P0-C check pro6000 + install TiPToP deps, P0-D smoke-test `tiptop-h5` on the provided example H5. No integration code until Phase 0 passes. Monday target: Rerun visualization of TiPToP perception on a KinDER Shelf3D-o1 scene (Phase 3-B).
 

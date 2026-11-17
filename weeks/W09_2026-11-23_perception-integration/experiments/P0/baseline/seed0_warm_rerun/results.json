@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "spec": "weeks/W09_2026-11-23_perception-integration/sessions/2026-11-17_spec_p0-unblock.md",
+  "w07_reference": "seed 0: success, 210 steps, 41.6 s planning (Mac arm64)",
+  "homeostasis_head": "4b35cf353de3fef216b02b6441e637199c41e978",
+  "kindergarden_head": "3f57bb6e07f89f8701e6b86410c773860ea9db2d",
+  "kinder_baselines_head": "0c13d8bb70d7edbb605db166dbfc82d1c2a432fd"
+ },
+ "results": [
+  {
+   "seed": 0,
+   "env_id": "kinder/KinematicShelf3D-o1-v0",
+   "agent": {
+    "max_abstract_plans": 10,
+    "samples_per_step": 3,
+    "max_skill_horizon": 1000,
+    "heuristic_name": "hff",
+    "planning_timeout": 60.0,
+    "seed": 0
+   },
+   "state_source": "privileged_object_centric_observation",
+   "plan_found": true,
+   "planning_time_s": 0.61,
+   "steps": 210,
+   "execution_time_s": 60.773,
+   "terminated": true,
+   "truncated": false,
+   "loop_exit_reason": "terminated",
+   "success": true,
+   "outcome": "success",
+   "wall_clock_s": 63.726
+  }
+ ]
+}
