@@ -1,0 +1,9 @@
+{
+ "model": "gpt-5.5-2026-04-23",
+ "reasoning_effort": "none",
+ "probe_cost_usd": 0.00605,
+ "reserve_per_call_usd": 0.009075,
+ "n_calls_planned": 256,
+ "projected_total_usd": 1.5488,
+ "cap_usd": 2.0
+}
