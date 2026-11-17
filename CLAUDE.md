@@ -38,8 +38,10 @@ Workstation: `prpl-ws-0` (Ubuntu 24.04, RTX 5090) — workspace at `~/Ruby/homeo
 
 ## Context rules (token budget matters — ZJR pays per token)
 - Session start: read only CLAUDE.md + STATE.md. Open other files only when needed, navigating TIMELINE → week README → specific file.
-- Never read whole large files (>30KB, transcripts, jsonl traces, chat histories) into the main conversation. Use a subagent (Sonnet) that returns a short summary.
-- Heavy code reading / test runs / experiments → subagent executing a written spec; main thread reviews the result.
+- **Subagent policy** (ZJR, 2026-11-17):
+  - Large files (>30KB, transcripts, jsonl traces, chat histories, logs) → never read whole into the main conversation; a subagent (Sonnet) returns a short summary.
+  - Coding (reading / writing / debugging code, running tests to verify it) → **always done directly in the main thread, never delegated.** Large source files: targeted reads (grep, offset/limit), not a subagent.
+  - Anything else (e.g. long experiment runs, literature/web sweeps, multi-file doc audits) → ask ZJR before delegating; don't decide unilaterally.
 - Keep all CONTEXT files short. STATE.md is **rewritten**, not appended. DECISIONS.md is append-only, one line each.
 - New files go into the current week folder, with a `YYYY-MM-DD_` prefix for docs/sessions/specs.
 
@@ -47,7 +49,7 @@ Workstation: `prpl-ws-0` (Ubuntu 24.04, RTX 5090) — workspace at `~/Ruby/homeo
 1. `/start` — git pull; read STATE.md; give a ≤6-line brief (where we are · open questions · suggested next step). Create the new week folder if a meeting has passed.
 2. Discuss (Stage A–E). Be critical.
 3. `/spec <name>` — write `weeks/<current>/sessions/YYYY-MM-DD_spec_<name>.md`; wait for "go".
-4. Execute spec (subagent for heavy work). Never push to others' branches, never delete data, never run paid API calls without explicit approval.
+4. Execute spec (coding in main thread; subagents only per Subagent policy above). Never push to others' branches, never delete data, never run paid API calls without explicit approval.
 5. Review results critically (Stage G) before declaring anything.
 6. `/end` — session note, rewrite STATE.md, append DECISIONS.md / update week README, git commit + push.
 
