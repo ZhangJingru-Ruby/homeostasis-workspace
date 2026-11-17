@@ -34,6 +34,7 @@ code/                own git repos — not in workspace git
   kindergarden-homeostasis-backup/
 ```
 Lab server: `ssh prpl-pro6000` (needs Princeton VPN; code lives in /project). Often unstable.
+Workstation: `prpl-ws-0` (Ubuntu 24.04, RTX 5090) — workspace at `~/Ruby/homeostasis-workspace`, same `code/` + `references/` layout; homeostasis venv at `code/homeostasis/.venv`.
 
 ## Context rules (token budget matters — ZJR pays per token)
 - Session start: read only CLAUDE.md + STATE.md. Open other files only when needed, navigating TIMELINE → week README → specific file.

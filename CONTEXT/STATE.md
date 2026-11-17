@@ -1,4 +1,4 @@
-# STATE as of 2026-11-13 (pre-TiPToP research freeze reviewed)
+# STATE as of 2026-11-17 (pre-TiPToP research freeze reviewed; new workstation set up)
 
 ## Canonical formulation (unchanged)
 Q: when should a household robot intervene (WAIT / MOVE one object to legal placement) to maintain hidden household-specific preferred placements theta without disrupting resident's unfinished activities? Robot sees only public history H_t; PARKED/RELEASED, commitments, future needs hidden. Outcomes = vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: weeks/W06_*/docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md
@@ -30,8 +30,13 @@ Q: when should a household robot intervene (WAIT / MOVE one object to legal plac
 ## TiPToP audit (2026-11-13)
 
 - [verified] TiPToP repo cloned to `references/tiptop` (upstream commit d8f5afd, MIT, arXiv 2603.09971). Modular: FoundationStereo (depth) + Gemini Robotics-ER 1.5 (detection/goal grounding) + SAM-2 (segmentation) + M2T2 (grasps) → cuTAMP (GPU TAMP, cuRobo motion) → joint-impedance execution. Offline H5 entry (`tiptop-h5`) is the integration seam; expects rgb, depth, intrinsic_matrix, pos_w, quat_w_ros [w,x,y,z], q_init.
-- [verified] Sim-only path can skip ZED SDK + FoundationStereo (use sim depth). Still required on a CUDA machine: pixi, cuRobo, cuTAMP, M2T2 server, `GOOGLE_API_KEY`. Local Mac cannot run these.
-- [missing evidence] KinDER arm URDF vs Franka/FR3 kinematics in cuRobo; pro6000 reachability (was unreachable 2026-11-08); cuTAMP install access.
+- [verified] Sim-only path can skip ZED SDK + FoundationStereo (use sim depth). Still required on a CUDA machine: pixi, cuRobo, cuTAMP, M2T2 server, `GOOGLE_API_KEY`. Local Mac cannot run these; prpl-ws-0 (below) is a CUDA candidate.
+- [missing evidence] KinDER arm URDF vs Franka/FR3 kinematics in cuRobo; pro6000 reachability (was unreachable 2026-11-08); cuTAMP/cuRobo install on prpl-ws-0 (RTX 5090 / Blackwell support untested).
+
+## Compute (2026-11-17)
+
+- [verified] New PRPL workstation `prpl-ws-0` (user robin): Ubuntu 24.04, RTX 5090 32 GB, driver 580 / CUDA 13.0, 24 CPU, 62 GB RAM, ~2.4 TB free; pixi present, no `nvcc`. Workspace at `~/Ruby/homeostasis-workspace`, GitHub SSH as ZhangJingru-Ruby.
+- [verified] Fresh clone there: `code/homeostasis@4b35cf3`, `kindergarden@3f57bb6`, `kinder-baselines@0c13d8b`, `references/tiptop@d8f5afd`, all clean. Python 3.11 `.venv` via uv + the three E0 editable installs; 104 packages compatible; imports resolve to local `code/` paths; `pytest` 10/10 passed. No TiPToP deps installed yet.
 - [interpretation] Risks: robot-type mismatch, mobile base not in TiPToP workspace (fix base at scan pose), multi-view aggregation not native (pick best single view first).
 
 ## Next gate
