@@ -1,0 +1,2215 @@
+{
+ "targets": {
+  "cube_found_N": 3,
+  "cube_found_S_min": 7,
+  "cube_center_median_mm": 20,
+  "cube_center_max_mm": 40,
+  "cube_yaw_deg": 10,
+  "cube_extent_mm": 10,
+  "shelf_pos_mm": 20,
+  "shelf_yaw_deg": 3,
+  "layer1_top_mm": 10,
+  "phantoms": 0
+ },
+ "scene.json": {
+  "per_unit": [
+   {
+    "unit": "N_seed0",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131915384847986,
+    "cube_err_xyz_mm": [
+     -0.3,
+     -0.7,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.007096189997919678,
+    "cube_extent_err_mm": [
+     0.7,
+     0.3,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed1",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.983075640335172,
+    "cube_err_xyz_mm": [
+     0.9,
+     0.6,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.005509115750412133,
+    "cube_extent_err_mm": [
+     0.3,
+     0.4,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed2",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1357083780954773,
+    "cube_err_xyz_mm": [
+     -0.8,
+     0.1,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.02228198706228135,
+    "cube_extent_err_mm": [
+     0.2,
+     0.6,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131525604469389,
+    "cube_err_xyz_mm": [
+     1.4,
+     -0.2,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.01879854048723317,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.102975652472303,
+    "cube_err_xyz_mm": [
+     0.2,
+     1.4,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.014605795794477365,
+    "cube_extent_err_mm": [
+     0.5,
+     0.1,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_c",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.22381356030126,
+    "cube_err_xyz_mm": [
+     -1.4,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.018671942163816176,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_d",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.2452299347273317,
+    "cube_err_xyz_mm": [
+     -0.2,
+     -1.3,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.014616144716441291,
+    "cube_extent_err_mm": [
+     0.5,
+     0.0,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.8593617438079304,
+    "cube_err_xyz_mm": [
+     0.7,
+     -0.0,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.4013971792558866,
+    "cube_extent_err_mm": [
+     0.4,
+     0.5,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.9663427420148127,
+    "cube_err_xyz_mm": [
+     -0.7,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.45490597089852974,
+    "cube_extent_err_mm": [
+     0.5,
+     0.4,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1262314209342517,
+    "cube_err_xyz_mm": [
+     1.0,
+     -0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008808564528780836,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1289123367790768,
+    "cube_err_xyz_mm": [
+     -1.0,
+     0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008799058648928167,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   }
+  ],
+  "summary": {
+   "cube_found_N": 3,
+   "cube_found_S": 8,
+   "n_N": 3,
+   "n_S": 8,
+   "cube_center_median_mm": 2.1289123367790768,
+   "cube_center_max_mm": 2.2452299347273317,
+   "cube_yaw_max_deg": 0.45490597089852974,
+   "cube_extent_max_mm": 2.4,
+   "shelf_pos_max_mm": 3.6575172601240875,
+   "shelf_yaw_max_deg": 0.001347294844195347,
+   "layer1_top_max_mm": 3.1473809350719972,
+   "phantoms_total": 0,
+   "grounding_ok": 11,
+   "pass": {
+    "cube_found": true,
+    "cube_center": true,
+    "cube_yaw": true,
+    "cube_extent": true,
+    "shelf_pos": true,
+    "shelf_yaw": true,
+    "layer1": true,
+    "phantoms": true,
+    "grounding": true
+   }
+  }
+ },
+ "scene_nofilter.json": {
+  "per_unit": [
+   {
+    "unit": "N_seed0",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131915384847986,
+    "cube_err_xyz_mm": [
+     -0.3,
+     -0.7,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.007096189997919678,
+    "cube_extent_err_mm": [
+     0.7,
+     0.3,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed1",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.983075640335172,
+    "cube_err_xyz_mm": [
+     0.9,
+     0.6,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.005509115750412133,
+    "cube_extent_err_mm": [
+     0.3,
+     0.4,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed2",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1357083780954773,
+    "cube_err_xyz_mm": [
+     -0.8,
+     0.1,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.02228198706228135,
+    "cube_extent_err_mm": [
+     0.2,
+     0.6,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131525604469389,
+    "cube_err_xyz_mm": [
+     1.4,
+     -0.2,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.01879854048723317,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.102975652472303,
+    "cube_err_xyz_mm": [
+     0.2,
+     1.4,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.014605795794477365,
+    "cube_extent_err_mm": [
+     0.5,
+     0.1,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_c",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.22381356030126,
+    "cube_err_xyz_mm": [
+     -1.4,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.018671942163816176,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_d",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.2452299347273317,
+    "cube_err_xyz_mm": [
+     -0.2,
+     -1.3,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.014616144716441291,
+    "cube_extent_err_mm": [
+     0.5,
+     0.0,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.8593617438079304,
+    "cube_err_xyz_mm": [
+     0.7,
+     -0.0,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.4013971792558866,
+    "cube_extent_err_mm": [
+     0.4,
+     0.5,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.9663427420148127,
+    "cube_err_xyz_mm": [
+     -0.7,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.45490597089852974,
+    "cube_extent_err_mm": [
+     0.5,
+     0.4,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1262314209342517,
+    "cube_err_xyz_mm": [
+     1.0,
+     -0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008808564528780836,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1289123367790768,
+    "cube_err_xyz_mm": [
+     -1.0,
+     0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008799058648928167,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 2,
+    "n_alive": 2,
+    "grounding_ok": true
+   }
+  ],
+  "summary": {
+   "cube_found_N": 3,
+   "cube_found_S": 8,
+   "n_N": 3,
+   "n_S": 8,
+   "cube_center_median_mm": 2.1289123367790768,
+   "cube_center_max_mm": 2.2452299347273317,
+   "cube_yaw_max_deg": 0.45490597089852974,
+   "cube_extent_max_mm": 2.4,
+   "shelf_pos_max_mm": 3.6575172601240875,
+   "shelf_yaw_max_deg": 0.001347294844195347,
+   "layer1_top_max_mm": 3.1473809350719972,
+   "phantoms_total": 0,
+   "grounding_ok": 11,
+   "pass": {
+    "cube_found": true,
+    "cube_center": true,
+    "cube_yaw": true,
+    "cube_extent": true,
+    "shelf_pos": true,
+    "shelf_yaw": true,
+    "layer1": true,
+    "phantoms": true,
+    "grounding": true
+   }
+  }
+ },
+ "scene_noclean.json": {
+  "per_unit": [
+   {
+    "unit": "N_seed0",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1319285579136626,
+    "cube_err_xyz_mm": [
+     -0.3,
+     -0.7,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.007096189997919678,
+    "cube_extent_err_mm": [
+     0.7,
+     0.3,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 6,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed1",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.983075640335172,
+    "cube_err_xyz_mm": [
+     0.9,
+     0.6,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.005509115750412133,
+    "cube_extent_err_mm": [
+     0.3,
+     0.4,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 7,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed2",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.135658473728544,
+    "cube_err_xyz_mm": [
+     -0.8,
+     0.1,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.02228198706228135,
+    "cube_extent_err_mm": [
+     0.2,
+     0.6,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 6,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131525604469389,
+    "cube_err_xyz_mm": [
+     1.4,
+     -0.2,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.01879854048723317,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 7,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.102975652472303,
+    "cube_err_xyz_mm": [
+     0.2,
+     1.4,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.014605795794477365,
+    "cube_extent_err_mm": [
+     0.5,
+     0.1,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 7,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_c",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.22381356030126,
+    "cube_err_xyz_mm": [
+     -1.4,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.018671942163816176,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 7,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_d",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.2452299347273317,
+    "cube_err_xyz_mm": [
+     -0.2,
+     -1.3,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.014616144716441291,
+    "cube_extent_err_mm": [
+     0.5,
+     0.0,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 7,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.8594033118013171,
+    "cube_err_xyz_mm": [
+     0.7,
+     -0.0,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.4013971792558866,
+    "cube_extent_err_mm": [
+     0.4,
+     0.5,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 6,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.9664031431767064,
+    "cube_err_xyz_mm": [
+     -0.7,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.45490597089852974,
+    "cube_extent_err_mm": [
+     0.5,
+     0.4,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 6,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1264392960699214,
+    "cube_err_xyz_mm": [
+     1.0,
+     -0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008808564528780836,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 5,
+    "n_alive": 2,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_near_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.129110331312609,
+    "cube_err_xyz_mm": [
+     -1.0,
+     0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008799058648928167,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [],
+    "n_hyp": 6,
+    "n_alive": 2,
+    "grounding_ok": true
+   }
+  ],
+  "summary": {
+   "cube_found_N": 3,
+   "cube_found_S": 8,
+   "n_N": 3,
+   "n_S": 8,
+   "cube_center_median_mm": 2.129110331312609,
+   "cube_center_max_mm": 2.2452299347273317,
+   "cube_yaw_max_deg": 0.45490597089852974,
+   "cube_extent_max_mm": 2.4,
+   "shelf_pos_max_mm": 3.6575172601240875,
+   "shelf_yaw_max_deg": 0.001347294844195347,
+   "layer1_top_max_mm": 3.1473809350719972,
+   "phantoms_total": 0,
+   "grounding_ok": 11,
+   "pass": {
+    "cube_found": true,
+    "cube_center": true,
+    "cube_yaw": true,
+    "cube_extent": true,
+    "shelf_pos": true,
+    "shelf_yaw": true,
+    "layer1": true,
+    "phantoms": true,
+    "grounding": true
+   }
+  }
+ },
+ "scene_noclean_nofilter.json": {
+  "per_unit": [
+   {
+    "unit": "N_seed0",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1319285579136626,
+    "cube_err_xyz_mm": [
+     -0.3,
+     -0.7,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.007096189997919678,
+    "cube_extent_err_mm": [
+     0.7,
+     0.3,
+     2.1
+    ],
+    "shelf_pos_mm": 3242.1917522233816,
+    "shelf_err_xyz_mm": [
+     -2095.9,
+     -2469.5,
+     143.9
+    ],
+    "shelf_yaw_deg": 61.05653879260432,
+    "layer1_top_mm": 143.90162595833988,
+    "icp_residual_mm": 55.67480829534984,
+    "icp_inlier": 0.08077099586966498,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.22,
+       -0.02,
+       0.17
+      ],
+      "n_views": 5,
+      "extent_m": 0.7
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.12,
+       -0.11,
+       0.18
+      ],
+      "n_views": 5,
+      "extent_m": 0.69
+     }
+    ],
+    "n_hyp": 6,
+    "n_alive": 6,
+    "grounding_ok": false
+   },
+   {
+    "unit": "N_seed1",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.983075640335172,
+    "cube_err_xyz_mm": [
+     0.9,
+     0.6,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.005509115750412133,
+    "cube_extent_err_mm": [
+     0.3,
+     0.4,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.05,
+       0.18
+      ],
+      "n_views": 2,
+      "extent_m": 0.67
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 7,
+    "n_alive": 7,
+    "grounding_ok": true
+   },
+   {
+    "unit": "N_seed2",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.135658473728544,
+    "cube_err_xyz_mm": [
+     -0.8,
+     0.1,
+     -2.0
+    ],
+    "cube_yaw_deg": 0.02228198706228135,
+    "cube_extent_err_mm": [
+     0.2,
+     0.6,
+     2.1
+    ],
+    "shelf_pos_mm": 3246.437508470355,
+    "shelf_err_xyz_mm": [
+     -2090.0,
+     -2479.9,
+     145.3
+    ],
+    "shelf_yaw_deg": 51.65991869376093,
+    "layer1_top_mm": 145.30827415568936,
+    "icp_residual_mm": 59.125316254787066,
+    "icp_inlier": 0.103287841191067,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.13,
+       -0.12,
+       0.18
+      ],
+      "n_views": 8,
+      "extent_m": 0.7
+     }
+    ],
+    "n_hyp": 6,
+    "n_alive": 6,
+    "grounding_ok": false
+   },
+   {
+    "unit": "S_corner_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.131525604469389,
+    "cube_err_xyz_mm": [
+     1.4,
+     -0.2,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.01879854048723317,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.3
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.05,
+       0.18
+      ],
+      "n_views": 2,
+      "extent_m": 0.67
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 7,
+    "n_alive": 7,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.102975652472303,
+    "cube_err_xyz_mm": [
+     0.2,
+     1.4,
+     -1.6
+    ],
+    "cube_yaw_deg": 0.014605795794477365,
+    "cube_extent_err_mm": [
+     0.5,
+     0.1,
+     2.2
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.05,
+       0.18
+      ],
+      "n_views": 2,
+      "extent_m": 0.67
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 7,
+    "n_alive": 7,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_c",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.22381356030126,
+    "cube_err_xyz_mm": [
+     -1.4,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.018671942163816176,
+    "cube_extent_err_mm": [
+     0.1,
+     0.5,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.05,
+       0.18
+      ],
+      "n_views": 2,
+      "extent_m": 0.67
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 7,
+    "n_alive": 7,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_corner_d",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.2452299347273317,
+    "cube_err_xyz_mm": [
+     -0.2,
+     -1.3,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.014616144716441291,
+    "cube_extent_err_mm": [
+     0.5,
+     0.0,
+     2.4
+    ],
+    "shelf_pos_mm": 3.6575172601240875,
+    "shelf_err_xyz_mm": [
+     1.8,
+     -0.5,
+     3.1
+    ],
+    "shelf_yaw_deg": 0.001347294844195347,
+    "layer1_top_mm": 3.1473809350719972,
+    "icp_residual_mm": 3.11781714930393,
+    "icp_inlier": 1.0,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.05,
+       0.18
+      ],
+      "n_views": 2,
+      "extent_m": 0.67
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 7,
+    "n_alive": 7,
+    "grounding_ok": true
+   },
+   {
+    "unit": "S_mid_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.8594033118013171,
+    "cube_err_xyz_mm": [
+     0.7,
+     -0.0,
+     -1.7
+    ],
+    "cube_yaw_deg": 0.4013971792558866,
+    "cube_extent_err_mm": [
+     0.4,
+     0.5,
+     2.2
+    ],
+    "shelf_pos_mm": 3055.4434169534356,
+    "shelf_err_xyz_mm": [
+     -2014.5,
+     -2292.8,
+     144.3
+    ],
+    "shelf_yaw_deg": 18.11324376693246,
+    "layer1_top_mm": 144.30094626638268,
+    "icp_residual_mm": 65.11265766373562,
+    "icp_inlier": 0.11144179894179894,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.01,
+       0.16,
+       0.17
+      ],
+      "n_views": 7,
+      "extent_m": 0.69
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       -0.25,
+       0.19
+      ],
+      "n_views": 2,
+      "extent_m": 0.43
+     }
+    ],
+    "n_hyp": 6,
+    "n_alive": 6,
+    "grounding_ok": false
+   },
+   {
+    "unit": "S_mid_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 1.9664031431767064,
+    "cube_err_xyz_mm": [
+     -0.7,
+     0.2,
+     -1.8
+    ],
+    "cube_yaw_deg": 0.45490597089852974,
+    "cube_extent_err_mm": [
+     0.5,
+     0.4,
+     2.3
+    ],
+    "shelf_pos_mm": 3243.6236713290823,
+    "shelf_err_xyz_mm": [
+     -2070.0,
+     -2493.1,
+     144.8
+    ],
+    "shelf_yaw_deg": 47.058304603903274,
+    "layer1_top_mm": 144.82269091487842,
+    "icp_residual_mm": 62.43041967558026,
+    "icp_inlier": 0.07546574044837386,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.08,
+       -0.15,
+       0.17
+      ],
+      "n_views": 7,
+      "extent_m": 0.7
+     }
+    ],
+    "n_hyp": 6,
+    "n_alive": 6,
+    "grounding_ok": false
+   },
+   {
+    "unit": "S_near_a",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.1264392960699214,
+    "cube_err_xyz_mm": [
+     1.0,
+     -0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008808564528780836,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3118.5735088780593,
+    "shelf_err_xyz_mm": [
+     -1982.1,
+     -2403.2,
+     145.2
+    ],
+    "shelf_yaw_deg": 25.165892443758217,
+    "layer1_top_mm": 145.244706041044,
+    "icp_residual_mm": 93.97958648669405,
+    "icp_inlier": 0.08109794135995009,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.09,
+       0.04,
+       0.17
+      ],
+      "n_views": 9,
+      "extent_m": 0.7
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     }
+    ],
+    "n_hyp": 5,
+    "n_alive": 5,
+    "grounding_ok": false
+   },
+   {
+    "unit": "S_near_b",
+    "goal": [
+     "book",
+     "shelf"
+    ],
+    "cube_found": true,
+    "cube_center_mm": 2.129110331312609,
+    "cube_err_xyz_mm": [
+     -1.0,
+     0.3,
+     -1.9
+    ],
+    "cube_yaw_deg": 0.008799058648928167,
+    "cube_extent_err_mm": [
+     0.0,
+     0.7,
+     2.1
+    ],
+    "shelf_pos_mm": 3235.3325026621633,
+    "shelf_err_xyz_mm": [
+     -2099.7,
+     -2457.2,
+     143.3
+    ],
+    "shelf_yaw_deg": 51.80222826228311,
+    "layer1_top_mm": 143.27302229045935,
+    "icp_residual_mm": 60.871922033770396,
+    "icp_inlier": 0.11652754590984975,
+    "phantoms": [
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       0.21,
+       0.15,
+       0.15
+      ],
+      "n_views": 2,
+      "extent_m": 0.34
+     },
+     {
+      "noun": "book",
+      "role": "movable",
+      "centroid": [
+       -0.57,
+       0.43,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 1.05
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.21,
+       0.55,
+       -0.0
+      ],
+      "n_views": 1,
+      "extent_m": 0.99
+     },
+     {
+      "noun": "shelf",
+      "role": "fixture",
+      "centroid": [
+       -0.17,
+       -0.05,
+       0.17
+      ],
+      "n_views": 7,
+      "extent_m": 0.7
+     }
+    ],
+    "n_hyp": 6,
+    "n_alive": 6,
+    "grounding_ok": false
+   }
+  ],
+  "summary": {
+   "cube_found_N": 3,
+   "cube_found_S": 8,
+   "n_N": 3,
+   "n_S": 8,
+   "cube_center_median_mm": 2.129110331312609,
+   "cube_center_max_mm": 2.2452299347273317,
+   "cube_yaw_max_deg": 0.45490597089852974,
+   "cube_extent_max_mm": 2.4,
+   "shelf_pos_max_mm": 3246.437508470355,
+   "shelf_yaw_max_deg": 61.05653879260432,
+   "layer1_top_max_mm": 145.30827415568936,
+   "phantoms_total": 48,
+   "grounding_ok": 5,
+   "pass": {
+    "cube_found": true,
+    "cube_center": true,
+    "cube_yaw": true,
+    "cube_extent": true,
+    "shelf_pos": false,
+    "shelf_yaw": false,
+    "layer1": false,
+    "phantoms": false,
+    "grounding": false
+   }
+  }
+ },
+ "per_view_atoms": {
+  "N_seed0": {
+   "views_with_atoms": 17,
+   "views_all_atoms_correct": 16
+  },
+  "N_seed1": {
+   "views_with_atoms": 12,
+   "views_all_atoms_correct": 12
+  },
+  "N_seed2": {
+   "views_with_atoms": 16,
+   "views_all_atoms_correct": 14
+  },
+  "S_corner_a": {
+   "views_with_atoms": 10,
+   "views_all_atoms_correct": 9
+  },
+  "S_corner_b": {
+   "views_with_atoms": 11,
+   "views_all_atoms_correct": 9
+  },
+  "S_corner_c": {
+   "views_with_atoms": 10,
+   "views_all_atoms_correct": 8
+  },
+  "S_corner_d": {
+   "views_with_atoms": 10,
+   "views_all_atoms_correct": 10
+  },
+  "S_mid_a": {
+   "views_with_atoms": 17,
+   "views_all_atoms_correct": 15
+  },
+  "S_mid_b": {
+   "views_with_atoms": 16,
+   "views_all_atoms_correct": 14
+  },
+  "S_near_a": {
+   "views_with_atoms": 13,
+   "views_all_atoms_correct": 11
+  },
+  "S_near_b": {
+   "views_with_atoms": 13,
+   "views_all_atoms_correct": 12
+  }
+ }
+}
