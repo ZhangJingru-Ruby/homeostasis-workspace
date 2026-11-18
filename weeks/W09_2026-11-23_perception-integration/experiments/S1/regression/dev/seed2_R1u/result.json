@@ -1,0 +1,82 @@
+{
+ "seed": 2,
+ "arm": "R1u",
+ "config": {
+  "seed": 2,
+  "arm": "R1u",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": null,
+  "planner_patch": false,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "true",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+  "video": false
+ },
+ "config_hash": "0c430aae27a012383ea4cb28497c2da783c0c05d6a309505a4df4fb7ac3ef4ee",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 2
+ },
+ "patched": false,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev/data/seed2"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation",
+ "planner_belief_vs_truth": {
+  "config": {},
+  "obs": {}
+ },
+ "plan_found": true,
+ "planning_time_s": 0.8,
+ "plan_length": 266,
+ "plan_actions_sha256": "05fa1589dbea3580a185e3b4a19d30949f460ff900ad33afe07b6bd09cf3c641",
+ "steps": 185,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 43,
+  "open_attempts_while_grasped": [
+   185
+  ],
+  "release_step": 185,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 0.445,
+   "center_minus_shelf_xy_mm": [
+    94.19,
+    -67.02
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 0.445,
+   "center_minus_shelf_xy_mm": [
+    94.19,
+    -67.02
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 0.445,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "outcome_detail": "success",
+ "wall_clock_s": 2.9
+}

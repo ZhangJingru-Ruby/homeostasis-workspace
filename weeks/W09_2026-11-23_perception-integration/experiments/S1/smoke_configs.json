@@ -1,0 +1,66 @@
+[
+ {
+  "name": "live_scan_R1",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "scan": "live",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev"
+  }
+ },
+ {
+  "name": "live_scan_R2_cached_det",
+  "config": {
+   "seed": 0,
+   "arm": "R2",
+   "scan": "live",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev"
+  }
+ },
+ {
+  "name": "noise_none_R2",
+  "config": {
+   "seed": 0,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev"
+  }
+ },
+ {
+  "name": "noise_sigma0_R2",
+  "config": {
+   "seed": 0,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "depth_noise": {
+    "model": "iid",
+    "sigma_mm": 0.0,
+    "seed": 0
+   }
+  }
+ },
+ {
+  "name": "noise_sigma2_R2",
+  "config": {
+   "seed": 0,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "depth_noise": {
+    "model": "iid",
+    "sigma_mm": 2.0,
+    "seed": 0
+   }
+  }
+ },
+ {
+  "name": "env_spacing029_R1_live",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "scan": "live",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "env_overrides": {
+    "shelf_spacing": 0.29
+   }
+  }
+ }
+]

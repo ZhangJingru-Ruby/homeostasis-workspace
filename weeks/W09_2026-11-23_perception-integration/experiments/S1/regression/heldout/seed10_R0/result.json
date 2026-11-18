@@ -1,0 +1,84 @@
+{
+ "seed": 10,
+ "arm": "R0",
+ "config": {
+  "seed": 10,
+  "arm": "R0",
+  "scan": "none",
+  "detection": "cached",
+  "scene_params": null,
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "true",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+  "video": false
+ },
+ "config_hash": "1cddd275a2c96a53d8edf12380064e334a7ce378141cdb2608e080916ed730bf",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 10
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {},
+ "real_env_config_is_default": true,
+ "state_source": "privileged_object_centric_observation",
+ "planner_belief_vs_truth": {
+  "config": {},
+  "obs": {}
+ },
+ "plan_found": true,
+ "planning_time_s": 0.628,
+ "plan_length": 262,
+ "plan_actions_sha256": "ad9d34bb67235bbc9a50f5c9d87195822cad930ae04d9305f33c64651aa971fc",
+ "steps": 181,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 40,
+  "open_attempts_while_grasped": [
+   181
+  ],
+  "release_step": 181,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 0.444,
+   "center_minus_shelf_xy_mm": [
+    98.46,
+    -58.42
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 0.444,
+   "center_minus_shelf_xy_mm": [
+    98.46,
+    -58.42
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 0.444,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "outcome_detail": "success",
+ "wall_clock_s": 3.9
+}

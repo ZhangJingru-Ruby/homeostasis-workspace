@@ -1,0 +1,89 @@
+{
+ "seed": 0,
+ "arm": "R1",
+ "config": {
+  "seed": 0,
+  "arm": "R1",
+  "scan": "live",
+  "detection": "cached",
+  "scene_params": null,
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "true",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+  "video": false
+ },
+ "config_hash": "0fdb04f6a4c54f37a583a00cc628d2bba8d877cf4361d94124d6acbe50e4738b",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 0
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "live",
+  "env_steps": 104,
+  "n_actions": 104
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation",
+ "planner_belief_vs_truth": {
+  "config": {},
+  "obs": {}
+ },
+ "plan_found": true,
+ "planning_time_s": 0.591,
+ "plan_length": 289,
+ "plan_actions_sha256": "8fe33a4f954773ca855df5a0ad21fd0c63ff730409754134bc1ad9520a553438",
+ "steps": 208,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 52,
+  "open_attempts_while_grasped": [
+   208
+  ],
+  "release_step": 208,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 0.444,
+   "center_minus_shelf_xy_mm": [
+    -137.78,
+    -78.33
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 0.444,
+   "center_minus_shelf_xy_mm": [
+    -137.78,
+    -78.33
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 0.444,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "outcome_detail": "success",
+ "wall_clock_s": 26.72
+}

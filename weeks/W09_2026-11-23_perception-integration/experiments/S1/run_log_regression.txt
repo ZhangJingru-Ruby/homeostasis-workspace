@@ -1,0 +1,44 @@
+0 R1u success 208 8fe33a4f9547 0.444 0 
+0 R0 success 210 bf663007f516 0.445 0 
+0 R1 success 208 8fe33a4f9547 0.444 0 
+2 R0 success 190 807e5408bb3d 0.445 0 
+2 R1 success 185 05fa1589dbea 0.445 0 
+1 R2f planning None - None None AgentFailure: No plan found
+1 R2 success 210 c5e842abf130 3.047 0 
+2 R2 success 185 fd3d9b481c29 4.6 0 
+1 R0 success 217 0e6b2717b97b 0.45 0 
+1 R1u success 210 7e168c7f18cb 0.45 0 
+1 R1 success 210 7e168c7f18cb 0.45 0 
+2 R2f planning None - None None AgentFailure: No plan found
+15 episodes in 12.7s
+11 R1u success 177 a883b178522b 0.447 0 
+10 R1u success 180 7cd3c029e9cd 0.444 0 
+12 R1 success 184 8410d4543a8a 0.451 0 
+10 R0 success 181 ad9d34bb6723 0.444 0 
+10 R1 success 180 7cd3c029e9cd 0.444 0 
+11 R1 success 177 a883b178522b 0.447 0 
+12 R0 success 183 c7d6aa8b5cee 0.451 0 
+13 R0 success 186 2d183ba4a0ca 0.45 0 
+13 R1u success 185 a019cb976887 0.45 0 
+11 R2 success 177 8cd66a787927 4.379 0 
+11 R2f planning None - None None AgentFailure: No plan found
+13 R2 success 184 4f3c25f636ad 2.645 0 
+15 R1u success 196 4a99fe5b1725 0.45 0 
+13 R2f planning None - None None AgentFailure: No plan found
+14 R0 success 195 d6e5bcac2071 0.446 0 
+14 R1u success 194 4a5ca76dfdf2 0.445 0 
+16 R0 success 208 e7af7b020486 0.447 0 
+14 R2 success 193 900dc9854375 3.987 0 
+16 R1 success 204 485cc6183c87 0.447 0 
+17 R0 success 200 f5b4a754562c 0.443 0 
+17 R1 success 198 3e2ef8c250e6 0.443 0 
+16 R1u success 204 485cc6183c87 0.447 0 
+15 R2 success 195 a71aa2c9732b 2.922 0 
+14 R2f planning None - None None AgentFailure: No plan found
+17 R1u success 198 3e2ef8c250e6 0.443 0 
+18 R1u success 183 1b0a4b44da2d 0.449 0 
+16 R2f planning None - None None AgentFailure: No plan found
+17 R2f planning None - None None AgentFailure: No plan found
+19 R1u success 184 46186ac01cef 0.451 0 
+19 R2f planning None - None None AgentFailure: No plan found
+50 episodes in 32.3s
