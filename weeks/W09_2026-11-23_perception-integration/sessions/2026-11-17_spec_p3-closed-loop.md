@@ -71,3 +71,13 @@ Primary comparison: **R1 vs R2**, matched start state. R0 shows whether the post
 - **Q1** Held-out detection: **fresh calls** (independent of dev, ≈ $1.3) / allow the P2b/P2c cache (≈ $0.02, but negative views would reuse dev draws).
 - **Q2** Include **R0** (privileged from reset) as a reference arm: **yes** (planner only, no cost) / no.
 - **Q3** The hypothesis "R2 within 1/10 of R1" is a predeclared expectation, not a gate. OK?
+
+## Amendment (Ruby "D1 yes, D2 yes, held-out as proposed", 2026-11-17, after the dev dry run, before any held-out run)
+- **Dev finding:** R2 failed planning on 3/3 dev seeds, R1 succeeded on 3/3. Two causes, both invisible to the P2c offline metrics:
+  1. **[verified]** KinDER `GroundPlaceController.step` uses an absolute place z that ignores the shelf pose z, with ~1–2 mm tolerance. Perceived shelf z +3 mm ⇒ no plan.
+  2. **[verified]** The shelf is geometrically symmetric under yaw + π, but the planner's approach pose uses the shelf frame; the estimate yaw = −π put the approach behind the shelf.
+- **D1:** runtime patch `experiments/w09/p3_planner_patch.py`: place z += (target shelf z − 0.02). It is identity for the default shelf (dev: R1 and R1u plan sha256 identical) and is applied to R0, R1 and R2.
+- **D2:** P2c v1.1 front rule (freeze note updated).
+- **Held-out arms:** R0, R1, R2 (patched, v1.1) = primary; **R1u** (unpatched privileged, checks the patch identity); **R2f** (frozen P2c v1.0, unpatched = the pre-registered pipeline, reported as is).
+- Dev with both fixes: R2 3/3 (steps 207/210/185 vs R1 208/210/185); R2f 0/3 planning.
+- Code for held-out: `homeostasis@e1b10db`. Runs go to `runs_v2/`.

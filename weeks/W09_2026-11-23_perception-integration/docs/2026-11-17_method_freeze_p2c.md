@@ -11,3 +11,5 @@ Source: `experiments/P2c/REPORT.md`. Spec `sessions/2026-11-17_spec_p2c-fusion.m
 | Goal | majority vote over per-view atoms (head nouns), bound to the surviving hypothesis with the most views |
 | Output to P3 | `scene.json`: `cube.pose`, `cube.half_extents`, `shelf.pose`, `shelf.layers`, `goal` |
 | Approach + re-scan | not used (Q3 rule: far-scan shelf already within targets on dev) |
+
+**v1.1 (Ruby D2, 2026-11-17, before any held-out run):** `SceneParams.shelf_front_rule=True`. Of the two symmetric ICP solutions (yaw vs yaw + π), the one whose shelf-local −y (the planner's front) faces the scan's mean camera position is chosen. Code `homeostasis@e1b10db`. The dev geometry errors are unchanged, since the ICP residual is identical. v1.0 is reproduced with `shelf_front_rule=False`; P3 arm R2f uses it.
