@@ -7,6 +7,6 @@
 **E2:** 7 shelf configs × 2 new seeds ($1.765). Pose variants clean 6/6 (margin ≤ 1 mm), wrong spacing 0/6; model 13/13; planner times out at tight spacing. `experiments/E2/`, V8.
 **E3:** depth noise: clean 11/20 at 1 mm, 0/20 at 20 mm. Cube-extent inflation plus the +3.15 mm shelf-z bias → release refused. `experiments/E3/`, V7.
 **Viz pack:** V5 GIF, V2c (D6r2), V3 Rerun shots, V5b failure anatomy. `experiments/vizpack/`.
-**S2 (other session; not reviewed by Work):** Kinova cuTAMP feasibility, smoke, G3 in KinDER. `docs/2026-11-18_S2_*`, `experiments/S2/`.
+**S2 (2026-11-18, $0):** Kinova-native cuTAMP via a 3-patch runtime shim (cuRobo Kinova = KinDER arm). Pick-and-place motion plans 3/3 (privileged dev seed 0). **G3: pick + carry executed in KinDER 3/3, 0 reverts.** Release rejected (Shelf3D surfaces = {shelf}); F6: cuTAMP places 6–7 mm above the surface vs KinDER's 5 mm. No matched V9. `docs/2026-11-18_S2_kinova_cutamp_feasibility.md`, `experiments/S2/{smoke,g3}/REPORT.md`.
 **Next:** deck Sat–Sun. Ruby decides the W10 direction, S2, and the meeting date.
-**Code:** `code/homeostasis` `w09-perception` @ `31edf5a`. Sessions: `2026-11-17_*`, `2026-11-18_plan2-review.md`, `2026-11-18_E1-S1-E2-E3.md`.
+**Code:** `code/homeostasis` `w09-perception` @ `31edf5a`. S2: `w09-s2-cutamp` @ `d30fa12`. Sessions: `2026-11-17_*`, `2026-11-18_plan2-review.md`, `2026-11-18_E1-S1-E2-E3.md`, `2026-11-18_S2-cutamp-kinova.md`.

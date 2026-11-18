@@ -1,4 +1,4 @@
-# STATE as of 2026-11-18 (W09: plan 2.0 executed — E1/E1b/E1c, S1, E2, E3, viz pack; deck next)
+# STATE as of 2026-11-18 (W09: plan 2.0 executed — E1/E1b/E1c, S1, E2, E3, viz pack; S2 Kinova cuTAMP pick+carry in KinDER; deck next)
 ## Canonical formulation (unchanged)
 **Q:** when and where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only; outcome vector (SR_G, Mess, AccessFailures, Moves); no approved scalar. Latest: W06 `docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md`. Science paused for engineering (Tom, W07); W09 = Yixuan route step 2 (perceived map → planners). Embodied human tentatively W10.
 ## Meetings
@@ -20,18 +20,21 @@
   - Failure = release refused: the cube-extent min/max fit inflates under noise, on top of a systematic +3.15 mm shelf-z bias (present on every pose).
   - Model 117/121 at outcome level; the gap-level prediction is falsified ([interpretation] cube-yaw channel).
 - **Lessons:** the planner sets the accuracy spec; KinDER "official success" has loopholes (release near any surface; colliding steps reverted), so report clean / on_top too.
-- **S2** (other session; commit messages only, not reviewed here): Kinova cuTAMP feasibility; smoke v1.2 GREEN candidate (Ruby decides); G3: pick + carry executed in KinDER 3/3, release rejected; placement tolerance 6–7 mm vs KinDER's 5 mm.
+- **S2** (S2 session, $0, privileged dev seed 0 × 3 solver seeds; `experiments/S2/{smoke,g3}/REPORT.md`):
+  - cuTAMP v0.0.6 + cuRobo Kinova Gen3 via a 3-patch runtime shim (no upstream edits); motion plans 3/3. **G3: frozen trajectories executed in KinDER 3/3 pick + carry**, 0 reverts. Release rejected (Shelf3D surfaces = {shelf}).
+  - **F6:** cuTAMP places 6–7 mm above the surface vs KinDER's 5 mm rule. [interpretation] Same release bottleneck as E1/E3.
 - **Caveats:** idealized depth (except E3); static scene, single object; n = 2 per config in E2; undated Gemini preview.
 ## Open (Ruby decides)
 - W10 direction: (a) place-on-contact planner skill (removes the window); (b) perception fixes (percentile cube extents, shelf-z bias); (c) D3(b). Plus the embodied human.
-- S2/cuTAMP GREEN decision and V9 two-planner comparison scope; meeting date.
+- S2: accept "Kinova-local cuTAMP pick + carry in KinDER (shared nav, privileged)" as the Friday deliverable? Shelf placement = new spec (F1 nav, F2 insertion, F6 tolerance); matched V9 not available. Also open: F4 citation, upstream `get_world_cfg` bug report (outward-facing), meeting date.
 ## Code / env (prpl-ws-0)
 - `code/homeostasis` `w09-perception` @ `31edf5a`, pushed, pytest 160/160.
   - New: `pipeline/` (config, episode), `eval/kinder_probe.py`, `planning/kinder_patch.py` (D1).
   - CLIs: `run_episode.py` (`--preset P3/E1`, `--config`, `--scan-only`), plus `s1_/e2_/e3_check.py`.
+- S2: branch `w09-s2-cutamp` @ `d30fa12`, pushed (worktree `code/homeostasis_s2`, `experiments/w09/s2/`). TiPToP pixi: cuRobo `b5fad1d`, cuTAMP `e206ab8`.
 - PRPL repos clean (kindergarden `3f57bb6`, kinder-baselines `0c13d8b`). venv py3.11; pixi env for detection and rerun; keys in `~/.secrets`.
 - Paid API under the delegated $10 cap: $1.765 (E2 only).
 ## Next step
 Meeting deck (W08 + W09) Sat–Sun from V1–V8 and the REPORTs (V6 not regenerated with V). Then Ruby decides W10 and S2.
 ## Pointers
-W09 README; session `2026-11-18_E1-S1-E2-E3.md`; REPORTs in `experiments/{E1,E1c,S1,E2,E3,vizpack}`; `CONTEXT/ARCHITECTURE.md` (updated).
+W09 README; sessions `2026-11-18_E1-S1-E2-E3.md`, `2026-11-18_S2-cutamp-kinova.md`; REPORTs in `experiments/{E1,E1c,S1,E2,E3,vizpack}`; `CONTEXT/ARCHITECTURE.md` (updated).

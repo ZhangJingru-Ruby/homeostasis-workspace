@@ -4,6 +4,11 @@ Scope: plan2.0 §2 S2 **audit only**. No source changes, no GPU solve, no paid c
 
 Pinned versions [verified, `versions.log`]: tiptop `d8f5afd` (v0.3.0) · cuTAMP `e206ab8` (v0.0.6, matches `REQUIRED_CUTAMP_VERSION`) · cuRobo `b5fad1d` (williamshen-nz fork, `nvidia_curobo 0.0.post1.dev67`) · torch 2.7.1 · warp 1.12.0 · kindergarden `3f57bb6` · kinder-baselines `0c13d8b` · pybullet_helpers 0.1.2 · homeostasis `3c997ba`. All clean.
 
+> **Update 2026-11-18 (after this memo):** the gates have since been tested; see `experiments/S2/smoke/REPORT.md` and `experiments/S2/g3/REPORT.md`.
+> - PASS: G0′ (README demo), G1 (Kinova FK/IK/shim), G2-lite v1.2 (pick-and-place motion plans 3/3) and G3 (pick + carry executed in KinDER 3/3).
+> - Release fails, for two reasons: Shelf3D surfaces = {shelf}, and new finding F6 (cuTAMP places 6–7 mm above the surface vs KinDER's 5 mm).
+> - The table in §2 below is the pre-test audit, kept unchanged.
+
 ## 1. Verdict
 
 **Not decidable from the audit: G0 is NOT TESTED, and the plan's GREEN rule requires a verified G0.** The audit found **no RED-level blocker.** The robot model, the scene format and the action interface all line up. However, there are three design problems (base motion, placement geometry, goal semantics). Together they make a *matched* V9 comparison larger than a Friday job. [interpretation]
