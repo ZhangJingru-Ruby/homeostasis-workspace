@@ -1,14 +1,14 @@
 {
  "note": "SHA256 of E1 outputs (mp4 gitignored)",
  "files": {
-  "results.json": "7a62b46cd8629e77f20e74316aa293e6422be6b54a42cb8c9faf00334e638a15",
+  "results.json": "faa28521861ef80950a24996e87335a20faa20bc4df09403654acc5907fd5170",
   "video/ctrl_seed0/overview_base_wrist.mp4": "7f9a4afdd6b3aeb680464ca157e9464251474f2b4f375ef1e1ab1f549643c138",
   "video/s-10_seed0/overview_base_wrist.mp4": "79ce5e9ea7ff605771cd716d5c09a897a924eb81e0ac6f186c5b44b62d3c0718",
   "video/y-50_seed0/overview_base_wrist.mp4": "cd159e77754684fba350e7aa14356531063476809559cec094b878fe2b2fac96",
   "video/z+5_seed0/overview_base_wrist.mp4": "92ed25ca2b080c1a5f5a4dcaebd344c87bc3f0b9add2eaf8f2c019fde072a94b",
   "video/z-10_s+5_seed0/overview_base_wrist.mp4": "7f9a4afdd6b3aeb680464ca157e9464251474f2b4f375ef1e1ab1f549643c138",
   "video/z-3_seed0/overview_base_wrist.mp4": "b0edea128c27dfeb6d51280bccba24971f31739e191b547d652cf3ed69ef1c64",
-  "viz/V6b_tolerance_heatmap.png": "78a470e00fb2b2ec694702e30070b453a6a36547c168a0e67ead8ed7b500bc78",
-  "viz/V6c_dz_collapse.png": "15838565bc607c08570265399ad89ff1fe594702a31ac0ea60ae1f4d11a6087b"
+  "viz/V6b_tolerance_heatmap.png": "13635d8ca14758737c7003846854eefd0317933d20467556b54c564a971a728a",
+  "viz/V6c_dz_collapse.png": "13866a309973c02b06ad9789e4d06c20576f3bbcd19aa5d712e0f395891d703b"
  }
 }
