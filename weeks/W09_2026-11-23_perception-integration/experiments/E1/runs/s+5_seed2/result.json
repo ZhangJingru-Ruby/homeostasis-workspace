@@ -1,0 +1,66 @@
+{
+ "seed": 2,
+ "cell": "s+5",
+ "delta_mm": {
+  "s": 5.0
+ },
+ "pred_dz_mm": 10.0,
+ "arm": "R1 (P3 protocol, privileged after scan) + D1",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 2
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "planner_belief_diff": {
+  "config": {
+   "shelf_spacing": [
+    "0.254",
+    "0.259"
+   ]
+  },
+  "obs": {}
+ },
+ "plan_found": true,
+ "planning_time_s": 0.758,
+ "plan_length": 265,
+ "true_layer2_top_z": 0.55975,
+ "events": {
+  "grasp_step": 43,
+  "open_attempts_while_grasped": [
+   184,
+   185
+  ],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": -5.996,
+   "center_minus_shelf_xy_mm": [
+    92.32,
+    -586.01
+   ]
+  }
+ },
+ "plan_actions_sha256": "144f44afd870fb1d192d25982a21579c1b156adee8725f575ee062233037c680",
+ "steps": 266,
+ "terminated": false,
+ "truncated": false,
+ "loop_exit": "plan_exhausted: Ran out of planning steps, failure!",
+ "success": false,
+ "outcome": "exec_release_refused",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": [
+   188
+  ]
+ },
+ "wall_clock_s": 2.96
+}

@@ -1,0 +1,10 @@
+z-10_h+4 2 success 185 0.641 0 
+z-10_h+4 0 success 208 0.592 0 
+z-10_s+5 0 success 208 0.617 0 
+z+10_s-5 2 success 185 0.634 0 
+z-10_s+5 2 success 185 0.648 0 
+z+10_s-5 0 success 208 0.729 0 
+z-10_h+4 1 success 210 1.025 0 
+z-10_s+5 1 success 210 1.151 0 
+z+10_s-5 1 success 210 2.624 0 
+run done in 5.4s
