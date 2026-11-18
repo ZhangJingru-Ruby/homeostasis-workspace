@@ -1,0 +1,90 @@
+[
+ {
+  "name": "R1_s34_spacing0.22",
+  "config": {
+   "seed": 34,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.22
+   }
+  }
+ },
+ {
+  "name": "R1_s34_spacing0.23",
+  "config": {
+   "seed": 34,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.23
+   }
+  }
+ },
+ {
+  "name": "R1_s34_spacing0.24",
+  "config": {
+   "seed": 34,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.24
+   }
+  }
+ },
+ {
+  "name": "R1_s34_spacing0.254",
+  "config": {
+   "seed": 34,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.254
+   }
+  }
+ },
+ {
+  "name": "R1_s35_spacing0.22",
+  "config": {
+   "seed": 35,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.22
+   }
+  }
+ },
+ {
+  "name": "R1_s35_spacing0.23",
+  "config": {
+   "seed": 35,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.23
+   }
+  }
+ },
+ {
+  "name": "R1_s35_spacing0.24",
+  "config": {
+   "seed": 35,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.24
+   }
+  }
+ },
+ {
+  "name": "R1_s35_spacing0.254",
+  "config": {
+   "seed": 35,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+   "env_overrides": {
+    "shelf_spacing": 0.254
+   }
+  }
+ }
+]

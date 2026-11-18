@@ -1,0 +1,114 @@
+{
+ "seed30": {
+  "views": 64,
+  "shelf_views_ge500": 4,
+  "cube_views_ge200": 12,
+  "max_shelf_px": 13457,
+  "max_cube_px": 6712,
+  "pass": true
+ },
+ "seed31": {
+  "views": 64,
+  "shelf_views_ge500": 4,
+  "cube_views_ge200": 6,
+  "max_shelf_px": 13457,
+  "max_cube_px": 1828,
+  "pass": true
+ },
+ "seed32": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 12,
+  "max_shelf_px": 13071,
+  "max_cube_px": 3297,
+  "pass": true
+ },
+ "seed33": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 10,
+  "max_shelf_px": 13071,
+  "max_cube_px": 7116,
+  "pass": true
+ },
+ "seed34": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 5,
+  "max_shelf_px": 12031,
+  "max_cube_px": 1647,
+  "pass": true
+ },
+ "seed35": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 6,
+  "max_shelf_px": 12031,
+  "max_cube_px": 2623,
+  "pass": true
+ },
+ "seed36": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 12,
+  "max_shelf_px": 14474,
+  "max_cube_px": 4017,
+  "pass": true
+ },
+ "seed37": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 12,
+  "max_shelf_px": 14474,
+  "max_cube_px": 7756,
+  "pass": true
+ },
+ "seed38": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 10,
+  "max_shelf_px": 13683,
+  "max_cube_px": 9372,
+  "pass": true
+ },
+ "seed39": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 8,
+  "max_shelf_px": 13683,
+  "max_cube_px": 8483,
+  "pass": true
+ },
+ "seed40": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 10,
+  "max_shelf_px": 14371,
+  "max_cube_px": 5974,
+  "pass": true
+ },
+ "seed41": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 7,
+  "max_shelf_px": 14371,
+  "max_cube_px": 2443,
+  "pass": true
+ },
+ "seed42": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 12,
+  "max_shelf_px": 13099,
+  "max_cube_px": 5830,
+  "pass": true
+ },
+ "seed43": {
+  "views": 64,
+  "shelf_views_ge500": 3,
+  "cube_views_ge200": 6,
+  "max_shelf_px": 13099,
+  "max_cube_px": 2733,
+  "pass": true
+ }
+}

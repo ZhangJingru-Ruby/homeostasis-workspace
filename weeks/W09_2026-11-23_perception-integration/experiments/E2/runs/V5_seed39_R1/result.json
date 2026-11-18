@@ -1,0 +1,89 @@
+{
+ "seed": 39,
+ "arm": "R1",
+ "config": {
+  "seed": 39,
+  "arm": "R1",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": null,
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {
+   "shelf_height": 0.019
+  },
+  "planner_dims": "true",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+  "video": false
+ },
+ "config_hash": "efcfe1b7968bc2682e9bd9278747be0cc844d69b1fde7e4ab255429f9c3c2a81",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 39
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2/data/seed39"
+ },
+ "real_env_config_is_default": false,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation",
+ "planner_belief_vs_truth": {
+  "config": {},
+  "obs": {}
+ },
+ "plan_found": true,
+ "planning_time_s": 0.647,
+ "plan_length": 289,
+ "plan_actions_sha256": "37f4b8685d29b86d2ee78e08b497007247c92ae374c8ea8559090182da4d1d2f",
+ "steps": 208,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 53,
+  "open_attempts_while_grasped": [
+   208
+  ],
+  "release_step": 208,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 0.406,
+   "center_minus_shelf_xy_mm": [
+    -109.31,
+    -34.82
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 0.406,
+   "center_minus_shelf_xy_mm": [
+    -109.31,
+    -34.82
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 0.406,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "outcome_detail": "success",
+ "wall_clock_s": 3.45
+}

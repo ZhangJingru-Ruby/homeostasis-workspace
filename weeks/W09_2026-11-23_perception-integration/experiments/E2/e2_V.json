@@ -1,0 +1,90 @@
+{
+ "V1": {
+  "seeds": [
+   30,
+   31
+  ],
+  "env_overrides": {
+   "shelf_pose": {
+    "position": [
+     1.7,
+     2.4,
+     0.02
+    ]
+   }
+  }
+ },
+ "V2": {
+  "seeds": [
+   32,
+   33
+  ],
+  "env_overrides": {
+   "shelf_pose": {
+    "position": [
+     2.3,
+     2.4,
+     0.02
+    ]
+   }
+  }
+ },
+ "V3": {
+  "seeds": [
+   34,
+   35
+  ],
+  "env_overrides": {
+   "shelf_spacing": 0.22
+  }
+ },
+ "V4": {
+  "seeds": [
+   36,
+   37
+  ],
+  "env_overrides": {
+   "shelf_spacing": 0.29
+  }
+ },
+ "V5": {
+  "seeds": [
+   38,
+   39
+  ],
+  "env_overrides": {
+   "shelf_height": 0.019
+  }
+ },
+ "V6": {
+  "seeds": [
+   40,
+   41
+  ],
+  "env_overrides": {
+   "shelf_spacing": 0.29,
+   "shelf_pose": {
+    "position": [
+     2.3,
+     2.4,
+     0.02
+    ]
+   }
+  }
+ },
+ "V7": {
+  "seeds": [
+   42,
+   43
+  ],
+  "env_overrides": {
+   "shelf_pose": {
+    "position": [
+     2.0,
+     2.4,
+     0.05
+    ]
+   }
+  }
+ }
+}

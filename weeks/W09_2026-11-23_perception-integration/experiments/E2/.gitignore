@@ -1,0 +1,4 @@
+# bulk data (views, detections, masks) and videos tracked via manifest.json SHA256
+data/
+data_excluded/
+*.mp4
