@@ -1,0 +1,31 @@
+{
+ "seed": 15,
+ "arm": "R1",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 15
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation",
+ "plan_found": true,
+ "planning_time_s": 0.655,
+ "plan_length": 277,
+ "plan_actions_sha256": "4a99fe5b17256dd5ba07b7bca291adaf96695c48778c741570cccd2f3a7b4896",
+ "steps": 196,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "wall_clock_s": 66.44
+}

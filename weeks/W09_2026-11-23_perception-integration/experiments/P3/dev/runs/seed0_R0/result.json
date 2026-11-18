@@ -1,0 +1,23 @@
+{
+ "seed": 0,
+ "arm": "R0",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 0
+ },
+ "state_source": "privileged_object_centric_observation",
+ "plan_found": true,
+ "planning_time_s": 0.596,
+ "plan_length": 291,
+ "steps": 210,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "wall_clock_s": 62.96
+}

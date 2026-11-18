@@ -7,5 +7,6 @@
 **Findings:** shelf n_eff = 1 (seeds vary cube only); object is a book; cube yaw always 0 in Shelf3D; the "80% spawn-square" blind-ring figure was not reproduced (94–97%).
 **P2b (2026-11-17) DONE:** detector FROZEN = Gemini-ER-2-preview (recall 0.98, FP 1.8%). OWLv2-L 0.81 and gpt-5.5 0.16 rejected. `experiments/P2b/REPORT.md`, `docs/2026-11-17_method_freeze_detector.md`, V4 grid.
 **P2c (2026-11-17) DONE/FROZEN:** perceived scene from scan; all dev targets met (cube 2 mm, shelf 4 mm, 0 phantoms). `experiments/P2c/REPORT.md`, V3 visuals.
-**Next:** P3 closed loop on held-out 10–19, then D3(b), then slides.
-**Code:** `code/homeostasis` branch `w09-perception` (03725dc, pushed 2026-11-17). Session: `sessions/2026-11-17_W09-plan-P0-P1.md`.
+**P3 (2026-11-17) DONE:** held-out 10–19: R2 perceived 10/10 = R1 privileged 10/10; pre-registered R2f 0/10 → planner-facing fixes D1 (place-z patch) and D2 (shelf front rule). `experiments/P3/REPORT.md`, V5 videos, V6 figure.
+**Next:** D3(b), slides, W10+ roadmap.
+**Code:** `code/homeostasis` branch `w09-perception` (a751bb9). Session: `sessions/2026-11-17_W09-plan-P0-P1.md`.

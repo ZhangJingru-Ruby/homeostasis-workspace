@@ -1,0 +1,118 @@
+base_root[{'seed': 10, 'env_steps': 104, 'n_actions': 104}, {'seed': 11, 'env_steps': 104, 'n_actions': 104}, {'seed': 12, 'env_steps': 104, 'n_actions': 104}, {'seed': 13, 'env_steps': 104, 'n_actions': 104}, {'seed': 14, 'env_steps': 104, 'n_actions': 104}, {'seed': 15, 'env_steps': 104, 'n_actions': 104}, {'seed': 16, 'env_steps': 104, 'n_actions': 104}, {'seed': 17, 'env_steps': 104, 'n_actions': 104}, {'seed': 18, 'env_steps': 104, 'n_actions': 104}, {'seed': 19, 'env_steps': 104, 'n_actions': 104}]
+scan done in 31.5s
+seed18 {'cached': 0, 'called': 576, 'cap': 0, 'boxes': 176} spent $1.133
+seed19 {'cached': 0, 'called': 640, 'cap': 0, 'boxes': 195} spent $1.259
+done {'cached': 0, 'called': 640, 'cap': 0, 'boxes': 195} spent $1.259 284.1s
+12 R2f planning None 1.867 AgentFailure: No plan found
+base_root11 R2f planning None 1.983 AgentFailure: No plan found
+base_root10 R2f planning None 2.198 AgentFailure: No plan found
+base_root11 R1 success 177 0.73 
+base_root11 R2 success 177 0.728 
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/robin/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/p3_run.py", line 118, in run_arm
+    res["planner_patch"] = apply()
+                           ^^^^^^^
+  File "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/p3_planner_patch.py", line 31, in apply
+    raw = inspect.getsource(cls.step)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/robin/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1258, in getsource
+    lines, lnum = getsourcelines(object)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/robin/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1240, in getsourcelines
+    lines, lnum = findsource(object)
+                  ^^^^^^^^^^^^^^^^^^
+  File "/home/robin/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1077, in findsource
+    raise OSError('could not get source code')
+OSError: could not get source code
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/p3_run.py", line 303, in <module>
+    main()
+  File "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/p3_run.py", line 294, in main
+    for r in pool.imap_unordered(run_arm, jobs):
+  File "/home/robin/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+OSError: could not get source code
+  },
+  "R2": {
+   "n": 1,
+   "success": 1,
+   "plan_found": 1,
+   "planning_time_median_s": 0.728,
+   "steps_median_success": 177.0,
+   "outcomes": {
+    "success": 1
+   }
+  },
+  "R1u": {
+   "n": 0,
+   "success": 0,
+   "plan_found": 0,
+   "planning_time_median_s": null,
+   "steps_median_success": null,
+   "outcomes": {}
+  },
+  "R2f": {
+   "n": 3,
+   "success": 0,
+   "plan_found": 0,
+   "planning_time_median_s": 1.983,
+   "steps_median_success": null,
+   "outcomes": {
+    "planning": 3
+   }
+  }
+ },
+ "matched_R1_R2": {
+  "R1+R2+": 1,
+  "R1+R2-": 0,
+  "R1-R2+": 0,
+  "R1-R2-": 0
+ },
+ "mcnemar_exact_p": 1.0,
+ "R2_categories": {
+  "10": "not_run",
+  "11": "success",
+  "12": "not_run",
+  "13": "not_run",
+  "14": "not_run",
+  "15": "not_run",
+  "16": "not_run",
+  "17": "not_run",
+  "18": "not_run",
+  "19": "not_run"
+ },
+ "R2f_categories (frozen v1.0, unpatched)": {
+  "10": "planning",
+  "11": "planning",
+  "12": "planning",
+  "13": "not_run",
+  "14": "not_run",
+  "15": "not_run",
+  "16": "not_run",
+  "17": "not_run",
+  "18": "not_run",
+  "19": "not_run"
+ },
+ "R1_vs_R1u_plan_identical": {},
+ "R2_only_failures": []
+}
+10 {'R2f': ('planning', None, 2.198)} cube 2.1mm shelf 3.7mm ph 0
+11 {'R1': ('success', 177, 0.73), 'R2': ('success', 177, 0.728), 'R2f': ('planning', None, 1.983)} cube 1.9mm shelf 3.7mm ph 0
+12 {'R2f': ('planning', None, 1.867)} cube 2.0mm shelf 3.7mm ph 0
+13 {} cube 2.0mm shelf 3.7mm ph 0
+14 {} cube 2.0mm shelf 3.7mm ph 0
+15 {} cube 1.9mm shelf 3.7mm ph 0
+16 {} cube 2.0mm shelf 3.7mm ph 0
+17 {} cube 2.1mm shelf 3.7mm ph 0
+18 {} cube 2.0mm shelf 3.7mm ph 0
+19 {} cube 1.9mm shelf 3.7mm ph 0
+summarize done in 0.0s

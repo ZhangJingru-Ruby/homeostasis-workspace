@@ -1,0 +1,51 @@
+11 R2f planning None 1.963 AgentFailure: No plan found
+12 R2f planning None 1.912 AgentFailure: No plan found
+10 R2f planning None 2.279 AgentFailure: No plan found
+11 R1u success 177 0.58 
+base_root11 R1 success 177 0.636 
+10 R1 success 180 0.761 
+11 R2 success 177 0.742 
+base_root10 R1u success 180 0.751 
+11 R0 success 183 0.598 
+10 R0 success 181 0.765 
+base_root12 R2 success 184 0.665 
+10 R2 success 179 0.594 
+12 R1 success 184 0.828 
+12 R0 success 183 0.718 
+12 R1u success 184 0.665 
+base_root13 R2f planning None 2.347 AgentFailure: No plan found
+base_root13 R0 success 186 0.624 
+base_root14 R2f planning None 2.268 AgentFailure: No plan found
+13 R1 success 185 0.793 
+base_root13 R2 success 184 0.716 
+15 R2f planning None 2.333 AgentFailure: No plan found
+base_root13 R1u success 185 0.819 
+16 R2f planning None 2.249 AgentFailure: No plan found
+14 R2 success 193 1.149 
+base_root14 R1 success 194 3.938 
+base_root14 R0 success 195 4.234 
+15 R2 success 195 0.594 
+15 R0 success 197 0.708 
+14 R1u success 194 4.314 
+base_root15 R1 success 196 0.655 
+base_root17 R2f planning None 2.495 AgentFailure: No plan found
+15 R1u success 196 0.746 
+16 R1 success 204 0.648 
+16 R2 success 203 0.763 
+base_root16 R0 success 208 0.719 
+18 R2f planning None 2.28 AgentFailure: No plan found
+16 R1u success 204 0.639 
+17 R0 success 200 0.77 
+17 R1 success 198 0.757 
+17 R2 success 199 0.781 
+19 R2f planning None 2.094 AgentFailure: No plan found
+17 R1u success 198 0.752 
+18 R1 success 183 0.664 
+18 R2 success 182 0.811 
+18 R0 success 187 0.768 
+18 R1u success 183 0.791 
+19 R0 success 188 0.588 
+19 R1 success 184 0.595 
+19 R1u success 184 0.654 
+19 R2 success 189 0.829 
+plan done in 248.5s

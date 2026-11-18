@@ -1,0 +1,26 @@
+{
+ "seed": 12,
+ "arm": "R1u",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 12
+ },
+ "patched": false,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation",
+ "plan_found": true,
+ "planning_time_s": 0.665,
+ "plan_length": 265,
+ "plan_actions_sha256": "8410d4543a8a0d86f04bcaa27a0b29be7147fd4130e9ae7e3b7dd3282cea7241",
+ "steps": 184,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "wall_clock_s": 63.72
+}

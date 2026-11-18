@@ -1,2 +1,4 @@
+# bulk data tracked via manifest.json SHA256
 data/
-runs/**/*.mp4
+runs*/**/*.mp4
+viz/*.mp4
