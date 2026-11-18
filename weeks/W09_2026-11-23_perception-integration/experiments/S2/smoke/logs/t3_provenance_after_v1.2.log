@@ -1,0 +1,9 @@
+end_v1.2 2026-11-18T07:07:11-05:00
+== references/tiptop d8f5afdaa94a7432220c3042f9f80be5ab45aae8 branch=
+== references/tiptop/cutamp e206ab817599406abd709e8ba19f445889bd641c branch=
+== references/tiptop/curobo b5fad1df2a3ac4d3e33e369918b7d62d0e59ebd1 branch=main
+== code/kindergarden 3f57bb6e07f89f8701e6b86410c773860ea9db2d branch=
+== code/kinder-baselines 0c13d8bb70d7edbb605db166dbfc82d1c2a432fd branch=
+== code/homeostasis 00641114c00ccfd6191c912e734f768074d4dcc5 branch=w09-perception
+== code/homeostasis_s2 a8e30789f9463b13c130e2097b9a81eecc99feff branch=w09-s2-cutamp
+ M experiments/w09/s2/g2bc_cutamp_pick.py

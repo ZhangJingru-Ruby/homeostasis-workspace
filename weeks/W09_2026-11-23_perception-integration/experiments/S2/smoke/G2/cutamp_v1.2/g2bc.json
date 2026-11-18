@@ -1,0 +1,287 @@
+[
+ {
+  "seed": 0,
+  "num_satisfying": 388,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 137
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 2,
+    "type": "gripper",
+    "action": "close",
+    "label": "Pick(cube0, grasp1, q1)"
+   },
+   {
+    "k": 3,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 6,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)"
+   },
+   {
+    "k": 7,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 8,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 152
+   }
+  ],
+  "q_grasp": [
+   -0.011725560761988163,
+   1.6596612930297852,
+   -3.12158465385437,
+   -1.461973786354065,
+   -0.7852212190628052,
+   -0.0281844399869442,
+   -0.4376569092273712
+  ],
+  "wall_s": 8.03,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 388,
+   "num_particles": 1024,
+   "best_cost": 0.02161124162375927,
+   "best_soft_cost": 0.0002885895664803684,
+   "final_plan_skeleton": [
+    "MoveFree(q0, traj1, q1)",
+    "Pick(cube0, grasp1, q1)",
+    "MoveHolding(cube0, grasp1, q1, traj2, q2)",
+    "Place(cube0, grasp1, pose1, floor, q2)"
+   ],
+   "found_solution": true
+  }
+ },
+ {
+  "seed": 1,
+  "num_satisfying": 385,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 136
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 2,
+    "type": "gripper",
+    "action": "close",
+    "label": "Pick(cube0, grasp1, q1)"
+   },
+   {
+    "k": 3,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 6,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)"
+   },
+   {
+    "k": 7,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 8,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 125
+   }
+  ],
+  "q_grasp": [
+   -0.011725560761988163,
+   1.6596612930297852,
+   -3.12158465385437,
+   -1.461973786354065,
+   -0.7852212190628052,
+   -0.0281844399869442,
+   -0.4376569092273712
+  ],
+  "wall_s": 7.49,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 385,
+   "num_particles": 1024,
+   "best_cost": 0.02496911585330963,
+   "best_soft_cost": 0.00021612415730487555,
+   "final_plan_skeleton": [
+    "MoveFree(q0, traj1, q1)",
+    "Pick(cube0, grasp1, q1)",
+    "MoveHolding(cube0, grasp1, q1, traj2, q2)",
+    "Place(cube0, grasp1, pose1, floor, q2)"
+   ],
+   "found_solution": true
+  }
+ },
+ {
+  "seed": 2,
+  "num_satisfying": 450,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 112
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 2,
+    "type": "gripper",
+    "action": "close",
+    "label": "Pick(cube0, grasp1, q1)"
+   },
+   {
+    "k": 3,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 6,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp1, pose1, floor, q2)"
+   },
+   {
+    "k": 7,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 8,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 112
+   }
+  ],
+  "q_grasp": [
+   0.024357177317142487,
+   1.6613349914550781,
+   -3.170905351638794,
+   -1.4588942527770996,
+   0.9400666356086731,
+   -0.03615153953433037,
+   1.0196645259857178
+  ],
+  "wall_s": 6.98,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 450,
+   "num_particles": 1024,
+   "best_cost": 0.025598011910915375,
+   "best_soft_cost": 0.0002633345138747245,
+   "final_plan_skeleton": [
+    "MoveFree(q0, traj1, q1)",
+    "Pick(cube0, grasp1, q1)",
+    "MoveHolding(cube0, grasp1, q1, traj2, q2)",
+    "Place(cube0, grasp1, pose1, floor, q2)"
+   ],
+   "found_solution": true
+  }
+ }
+]

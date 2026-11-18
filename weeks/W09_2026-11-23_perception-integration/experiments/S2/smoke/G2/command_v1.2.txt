@@ -1,0 +1,2 @@
+cd code/homeostasis_s2/experiments/w09/s2 && pixi run --frozen --manifest-path references/tiptop/pixi.toml python -X faulthandler g2bc_cutamp_pick.py --pick_state G2/g2a_pick_state.json --post_scan P3/dev/data/seed0/post_scan_proprioception.json --out G2/cutamp_v1.2 --goal on_floor  # started 2026-11-18T07:06:09-05:00
+exit=0
