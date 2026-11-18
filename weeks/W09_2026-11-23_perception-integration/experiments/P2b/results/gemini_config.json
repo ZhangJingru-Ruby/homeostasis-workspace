@@ -1,0 +1,9 @@
+{
+ "model": "gemini-robotics-er-2-preview",
+ "thinking_budget": 0,
+ "probe_cost_usd": 0.001895,
+ "reserve_per_call_usd": 0.005685,
+ "n_calls_planned": 256,
+ "projected_total_usd": 0.53888,
+ "cap_usd": 2.0
+}
