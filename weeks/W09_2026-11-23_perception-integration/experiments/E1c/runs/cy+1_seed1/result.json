@@ -1,0 +1,94 @@
+{
+ "seed": 1,
+ "arm": "R1",
+ "config": {
+  "seed": 1,
+  "arm": "R1",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": null,
+  "planner_patch": true,
+  "planner_belief_delta_mm": {
+   "cy": 1.0
+  },
+  "env_overrides": {},
+  "planner_dims": "true",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+  "video": false
+ },
+ "config_hash": "59d4d0dd77a5b7c393eed87d11b2cc24810f9f884cb454ac915150d705889ed4",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 1
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev/data/seed1"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "privileged_object_centric_observation + belief deltas (E1)",
+ "planner_belief_vs_truth": {
+  "config": {},
+  "obs": {
+   "cube0.pose_y": [
+    0.9009273648262024,
+    0.9019273519515991
+   ]
+  }
+ },
+ "plan_found": true,
+ "planning_time_s": 8.765,
+ "plan_length": 292,
+ "plan_actions_sha256": "290e263ebc97040bc3205b7577e08e4fa4c85279105b50c5ae6413d833997b3e",
+ "steps": 210,
+ "terminated": true,
+ "truncated": false,
+ "loop_exit": "terminated",
+ "success": true,
+ "outcome": "success",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 54,
+  "open_attempts_while_grasped": [
+   210
+  ],
+  "release_step": 210,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 0.45,
+   "center_minus_shelf_xy_mm": [
+    -55.53,
+    -17.31
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 0.45,
+   "center_minus_shelf_xy_mm": [
+    -55.53,
+    -17.31
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 0.45,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "outcome_detail": "success",
+ "wall_clock_s": 10.89
+}
