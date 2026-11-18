@@ -86,6 +86,12 @@ A4 is added under this same protocol only if a key arrives before the freeze; it
   - `detect.py` has no oracle tokens;
   - TiPToP prompt is used byte-identically (hash).
 
+## Amendment C′ (Ruby "go with C′" 2026-11-17, after the 3-arm result; pre-registered before any Gemini call)
+- `gemini-robotics-er-1.6-preview` is retired: `models.get` returns 404 NOT_FOUND [verified 2026-11-17]. A4 therefore runs **`gemini-robotics-er-2-preview`**, the successor. It is a preview alias with no dated snapshot, so it may drift; record `model_version` from each response. Every result is labeled "TiPToP pipeline, detector = Gemini-ER-2-preview (ER-1.6 retired)".
+- The call follows TiPToP `detect_and_translate`: contents [image (800-px resize), prompt], `temperature=None`, `thinking_budget=0`. If ER-2 rejects budget 0, use the lowest accepted budget and record it.
+- Price (aistudio.google.com/docs/pricing, 2026-11-17, paid Standard tier, valid until 2026-12-31): input $1.00/M, output **including thinking** $5.00/M. Cost = prompt_tokens × 1e-6 + (candidates + thoughts tokens) × 5e-6. Same process as OpenAI: 1-call probe → projection → hard cap $2.
+- Same 256 images, metrics, gates and selection rule. The matched set is unchanged: the images every arm processed.
+
 ## Out of scope (→ P2c)
 Cross-view association and 3D box fit, shelf layers (D3), map-level goal grounding, approach + re-scan, leakage perturbation test.
 
