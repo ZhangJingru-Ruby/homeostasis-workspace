@@ -1,4 +1,4 @@
-# Method freeze — W09 detector (DRAFT, effective only on Ruby's OK)
+# Method freeze — W09 detector · FROZEN (Ruby OK 2026-11-17)
 Source: `experiments/P2b/REPORT.md`. Selected by the predeclared rule of spec `sessions/2026-11-17_spec_p2b-detector-bakeoff.md` (`ccb9bf2`, amendment C′ `beb7707`).
 
 | item | frozen value |

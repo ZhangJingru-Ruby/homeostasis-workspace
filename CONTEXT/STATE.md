@@ -16,7 +16,8 @@ Q: when/where should a household robot intervene (WAIT / MOVE one object) to mai
 - Shelf3D-o1 seeds vary only cube ⇒ shelf n_eff = 1. Object renders as a book. Cube yaw always 0 (KinDER sampler); spawn [-1,1]², feasible r ≥ 0.30.
 - P2a: the "80% spawn square" figure was wrong (94–97%). The real cube blind spot was the P1 corners r 1.34–1.41 m. **Scan protocol `W09-P2-D6r2` = c_mid3_k16 (Ruby approved):** P1 + an extra 2π sweep with the wrist at +0.45 rad; 104 steps, 48 views; every feasible (cell, yaw) is seen at ≥200 px in ≥2 views (library + real-run validation + e2e). P1 acceptance still holds on seeds 0–2. S1b/S2 base images duplicate S1's ⇒ 64 unique images/episode. `experiments/P2a/blindring/REPORT.md`.
 - P2a OWLv2: large-patch14 (95e2693) and base-patch16 (cfd3195) run on sm_120 (157 / 42 ms); functional smoke only. transformers 5.x has no `post_process_object_detection` ⇒ our own decode.
-- Not verified: detector quality on KinDER views; cuRobo motion gen / cuTAMP solve; perceived-state planning.
+- P2b detector bake-off (dev only): **FROZEN Gemini-ER-2-preview**. Cube recall 0.98, cube FP 1.8%, box IoU 0.98, $0.52/256 calls. OWLv2-L 0.81 (fails G2), gpt-5.5 0.16 (poor localization). ER-1.6 retired (404). Shelf-class false positives 34/247 views and per-view goal atoms are unreliable ⇒ P2c must filter in 3D and ground the goal at the map level. `experiments/P2b/REPORT.md`, `docs/2026-11-17_method_freeze_detector.md`.
+- Not verified: cuRobo motion gen / cuTAMP solve; 3D fusion from detections; perceived-state planning.
 - W08 frozen: E2 custom RGB heuristic partial/negative (held-out 2/3, 35–44 mm); `homeostasis@4b35cf3`.
 
 ## Code / env (prpl-ws-0)
@@ -26,8 +27,8 @@ Q: when/where should a household robot intervene (WAIT / MOVE one object) to mai
 - No Gemini key. M2T2/FoundationStereo private repos (not needed yet). pro6000 status unknown.
 
 ## Next gate
-1. Ruby: Gemini key; ask Tom/Yixuan re M2T2 access.
-2. P2b spec (drafting): detector bake-off on dev seeds (OpenAI cap $2) → mask→3D fusion → cube pose + shelf layers → approach + re-scan.
+1. Ruby: ask Tom/Yixuan re M2T2 access. Gemini key in `~/.secrets/gemini.env`.
+2. P2c spec (drafting): mask→3D fusion, cube pose, shelf layers (D3), map-level goal grounding, 3D false-positive filter, approach + re-scan, leakage test.
 3. P3: perceived state → KinDER planner → execution, matched privileged vs perceived on held-out 10–19.
 4. Meeting deck: W08 contract + negative E2 → audit-driven redesign → P0/P1 visuals → P2/P3 results → asks (embodiment D4, M2T2, Gemini budget).
 
