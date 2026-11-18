@@ -1,0 +1,2 @@
+code/homeostasis/.venv/bin/python code/homeostasis_s2/experiments/w09/s2/g3_execute.py --workspace . --plans weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G2/cutamp_v1.2 --manifest weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/manifest.json --pick_state weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G2/g2a_pick_state.json --p3_root weeks/W09_2026-11-23_perception-integration/experiments/P3/dev --out weeks/W09_2026-11-23_perception-integration/experiments/S2/g3  # 2026-11-18T07:15:27-05:00
+exit=0

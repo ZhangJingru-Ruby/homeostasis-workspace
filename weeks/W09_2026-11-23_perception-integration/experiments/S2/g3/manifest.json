@@ -1,0 +1,35 @@
+{
+ "spec": "weeks/W09_2026-11-23_perception-integration/sessions/2026-11-18_spec_g3-execute-v1-2-trajectory-in-kinder.md (v1, pushed 6fcc1d8 before run)",
+ "inputs": "S2/smoke/G2/cutamp_v1.2/seed{0,1,2}/trajectories.npz (sha256 verified vs S2/smoke/manifest.json)",
+ "heads_at_manifest": {
+  "references/tiptop": "d8f5afdaa94a7432220c3042f9f80be5ab45aae8",
+  "references/tiptop/cutamp": "e206ab817599406abd709e8ba19f445889bd641c",
+  "references/tiptop/curobo": "b5fad1df2a3ac4d3e33e369918b7d62d0e59ebd1",
+  "code/kindergarden": "3f57bb6e07f89f8701e6b86410c773860ea9db2d",
+  "code/kinder-baselines": "0c13d8bb70d7edbb605db166dbfc82d1c2a432fd",
+  "code/homeostasis_s2": "d30fa12024c2fc7b220cf4481ea48b240fc8f5d8"
+ },
+ "cost_usd": 0,
+ "verdict": "3/3 pick+carry PASS; release rejected 3/3 (predicted)",
+ "sha256": {
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/REPORT.md": "877c99727f3ac74ba0e9d94736f13074925c39e99d72865f249bb628947a9e5c",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/command.txt": "20be7c7a5bf6fc0909adb72b521834e8bd774978b1969019b79e0a8053c0566d",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/logs/run.log": "ffa7762c4da78c9d42139670633776c61c9c8924afb17b0ef561279c32b405cc",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/logs/t0_provenance_before.log": "0d45e54a32d7c7df4bdd498d57a757ab553ead75b6e5f03dd05e4e5ee33a82d8",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/logs/t1_provenance_after.log": "cacb3031b3e0405acd31fc94393036f99c2b6d33f98b8e852ed27743e79ae729",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed0/overview.gif": "e73d2f347a23093d5cd47ef490c743af3b4b776179ef886851954a904be31914",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed0/overview.mp4": "c501561b69d60297c10fc014b19749cad03e453ed58ed1b168c93c1c9fe21df4",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed0/result.json": "3f4a10b5fff148b3dcd43cd11fbef40bf2d7f0b95f40d5b807bfbb41cc9acff0",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed0/steps.jsonl": "a92c33a5221bb35925a9deea9362c95f429c8c78d94e46d91b913d52ea430d9c",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed1/overview.gif": "a3c08d51501f2259b56f88598403f53e0c0386ef1f82e40652ff4b088e68d1d0",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed1/overview.mp4": "408bc836097ce886f713525f52fc6dad3ede960c92693eed1899aad6fde7318a",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed1/result.json": "f49eca512511c229259344b8b08fa1bb76cd2bb429aae7f6c19dc21e8354ff7c",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed1/steps.jsonl": "f100aff4bd9664dbee3dc019e6968280ff3b172a51e6833e2a3ba4146bcedafc",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed2/overview.gif": "a0d5f5473000dea7e375da689436370154c366f7b5140652f84b92f79eeb5b76",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed2/overview.mp4": "45e22aa4f3977451c400e22b523972e7fe331585ba8c8cde326358b99fe13864",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed2/result.json": "ff41d34c3860dcb790fe8a8866b487cbb36e35a6d44085eaccc3a6e74724138c",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/seed2/steps.jsonl": "a792cca95020fe3c64136883b6cab22fbe33fde4be36c23d76094185ef36a10c",
+  "weeks/W09_2026-11-23_perception-integration/experiments/S2/g3/summary.json": "0a27b872b3aa2089c04d04fa135260f0f74e2d1d4dcb7ef7d35c445ddb51bfc2",
+  "code/homeostasis_s2/experiments/w09/s2/g3_execute.py": "cbb305073d1dd734d059526ffa177b43e92721432901eee326e68781436b1369"
+ }
+}

@@ -1,0 +1,65 @@
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root[
+ {
+  "seed": 0,
+  "pick_pass": true,
+  "carry_pass": true,
+  "stop_reason": "stopped_after_open (per spec)",
+  "env_steps_total": 260,
+  "max_track_err": 8.149072527885437e-10,
+  "max_attach_drift_m": 1.0759899850216641e-07,
+  "max_cube_lift_m": 0.05783676207065582,
+  "wall_s": 81.67,
+  "exception": null,
+  "release": false,
+  "start_ok": true
+ },
+ {
+  "seed": 1,
+  "pick_pass": true,
+  "carry_pass": true,
+  "stop_reason": "stopped_after_open (per spec)",
+  "env_steps_total": 259,
+  "max_track_err": 9.313225746154785e-10,
+  "max_attach_drift_m": 1.252412458808291e-07,
+  "max_cube_lift_m": 0.05674016326665878,
+  "wall_s": 78.43,
+  "exception": null,
+  "release": false,
+  "start_ok": true
+ },
+ {
+  "seed": 2,
+  "pick_pass": true,
+  "carry_pass": true,
+  "stop_reason": "stopped_after_open (per spec)",
+  "env_steps_total": 235,
+  "max_track_err": 9.313225746154785e-10,
+  "max_attach_drift_m": 2.123415470123291e-07,
+  "max_cube_lift_m": 0.05816846936941147,
+  "wall_s": 69.52,
+  "exception": null,
+  "release": false,
+  "start_ok": true
+ }
+]
+
+real	3m50.173s
+user	3m57.355s
+sys	0m4.067s

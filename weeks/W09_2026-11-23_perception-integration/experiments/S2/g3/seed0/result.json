@@ -1,0 +1,88 @@
+{
+ "seed": 0,
+ "npz": "weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G2/cutamp_v1.2/seed0/trajectories.npz",
+ "npz_sha256": "19ced2a236c72bddea7b41e318ac4bfea768853e08f76001ce2018c2b3a5e544",
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "start": {
+  "nav_steps": 2,
+  "base": [
+   -0.23633810877799988,
+   -0.2674194276332855,
+   -0.36161821781008596
+  ],
+  "base_err": 2.9960358638447815e-09,
+  "q_err_vs_q_init": 8.742278012618954e-08,
+  "q_err_vs_traj0": 8.742278012618954e-08,
+  "max_action_mag": 0.2,
+  "ok": true
+ },
+ "grasp": {
+  "robot_grasp_active": 1.0,
+  "cube_grasp_active": 1.0,
+  "finger_state": 0.3300000000000001,
+  "q_moved": 0.0,
+  "ee_from_cube_xyz": [
+   -6.705522537231445e-06,
+   -1.3381242752075195e-05,
+   0.015324192121624947
+  ]
+ },
+ "release": {
+  "accepted": false,
+  "grasp_after_open": [
+   1.0,
+   1.0
+  ],
+  "cube_xyz": [
+   0.32439711689949036,
+   -0.4894925057888031,
+   0.032393231987953186
+  ],
+  "predicted": "rejected (Shelf3D _get_surface_object_names = {'shelf'})"
+ },
+ "segments": {
+  "00_Pick(cube0, grasp1, q1)": {
+   "waypoints": 137,
+   "env_steps": 136,
+   "max_err": 8.149072527885437e-10,
+   "start_err": 8.742278012618954e-08
+  },
+  "01_Pick(cube0, grasp1, q1)": {
+   "waypoints": 31,
+   "env_steps": 30,
+   "max_err": 0.0,
+   "start_err": 0.0
+  },
+  "03_Place(cube0, grasp1, pose1, floor, q2)": {
+   "waypoints": 31,
+   "env_steps": 30,
+   "max_err": 0.0,
+   "start_err": 0.0
+  },
+  "04_Place(cube0, grasp1, pose1, floor, q2)": {
+   "waypoints": 31,
+   "env_steps": 30,
+   "max_err": 0.0,
+   "start_err": 0.0
+  },
+  "05_Place(cube0, grasp1, pose1, floor, q2)": {
+   "waypoints": 31,
+   "env_steps": 30,
+   "max_err": 0.0,
+   "start_err": 0.0
+  }
+ },
+ "stop_reason": "stopped_after_open (per spec)",
+ "env_steps_total": 260,
+ "max_track_err": 8.149072527885437e-10,
+ "max_attach_drift_m": 1.0759899850216641e-07,
+ "cube_z0": 0.025,
+ "max_cube_lift_m": 0.05783676207065582,
+ "pick_pass": true,
+ "carry_pass": true,
+ "wall_s": 81.67
+}
