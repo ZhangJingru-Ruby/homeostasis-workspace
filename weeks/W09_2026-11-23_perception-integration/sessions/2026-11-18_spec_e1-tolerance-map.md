@@ -54,3 +54,19 @@ Source: `docs/plan2.0.md` §3 E1 (approved 2026-11-18) + P4 draft Part A. Frozen
 - **Q1 protocol:** R1 after-scan replay (**recommended**: it is the arm the gate is about) / R0 from reset (faster, but a different start pose than the closed loop).
 - **Q2 A2 compensation check** (9 runs, a few minutes): **yes** (it turns the heatmap into a mechanistic model and tells D3(b)/E3 that the budget is on Δz) / no.
 - **Q3 also report "clean" success:** **yes** (on the − side KinDER can succeed via collision revert, which would be a collision on a real robot) / official only.
+
+## Amendment E1b — cube half extents · 2026-11-18 · APPROVED by Ruby (E1 REPORT question 3), pre-registered before any E1b run
+Why: P3 arm R2 planned with **perceived** cube half extents (error ≤ 2.4 mm), and E1 A1/A2 perturbed only the shelf, so the real P3 margin is unknown.
+- **Facts [verified from code 2026-11-18]:**
+  - The pick target is cube pose × fixed `GRASP_TRANSFORM_TO_OBJECT` (no size term).
+  - The place formula uses `block_half_extents[0]` (hx) only.
+  - The planner sim builds the cube from `config.block_half_extents`; the obs carries `cube0.half_extent_{x,y,z}`; OnGround uses half_extent_z with atol 10 mm.
+- **Perturbation** (as R2 does): obs `cube0.half_extent_{x,y,z}` += δ **and** config `block_half_extents` += δ. The cube pose is unchanged; the real env keeps the true cube.
+- **Grid:** hx, hy, hz ∈ ±{1, 2, 3} mm, 18 cells. Plus one compensation cell (z −3, hx +3): predicted Δz = 0. (18 + 1) × seeds 0–2 = **57 runs**, $0.
+- **Predictions [hypothesis]:**
+  - **H4:** hx enters the place height with gain +1 (the book stands on its x extent), so Δz = δz + 2δs + 2.5δh + δhx.
+    - +1..+3: release gap = g0 + δhx, clean success.
+    - −1..−3: reverted steps (not clean); official success likely.
+    - Compensation cell: clean success with gap = g0.
+  - **H5:** hy and hz do not enter the place height; they change only the planner's collision model. ±3 mm gives 3/3 clean success, with gap = g0.
+- Metrics, acceptance and discipline are unchanged; clean and on-top are reported. The results are appended to the E1 REPORT and V6b/V6c are regenerated with the cube rows.
