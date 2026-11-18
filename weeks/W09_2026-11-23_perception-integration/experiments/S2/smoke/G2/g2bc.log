@@ -1,0 +1,40 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+2026-11-18 06:37:39 - cutamp.utils.collision - [34mDEBUG[0m - Created cuboid world for WorldConfig with 8 objects
+2026-11-18 06:37:39 - cutamp.utils.collision - [34mDEBUG[0m - Created WorldPrimitiveCollision collision checker
+2026-11-18 06:37:39 - cutamp.utils.collision - [34mDEBUG[0m - Created PrimitiveCollisionCost() with activation distance 0.0
+2026-11-18 06:37:39 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for cube0 in 0.002s
+2026-11-18 06:37:40 - cutamp.experiment_logger - [32mINFO[0m - Logging experiment to /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G2/cutamp/seed0
+2026-11-18 06:37:40 - cutamp.experiment_logger - [32mINFO[0m - Saved environment to /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G2/cutamp/seed0/tamp_env.yml
+2026-11-18 06:37:40 - cutamp.utils.collision - [34mDEBUG[0m - Created cuboid world for WorldConfig with 8 objects
+2026-11-18 06:37:40 - cutamp.utils.collision - [34mDEBUG[0m - Created WorldPrimitiveCollision collision checker
+2026-11-18 06:37:40 - cutamp.utils.collision - [34mDEBUG[0m - Created PrimitiveCollisionCost() with activation distance 0.0
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for cube0 in 0.002s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 0 spheres for floor in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for tidybot_base in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_board_0 in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_board_1 in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_board_2 in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_board_3 in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_support_left in 0.001s
+2026-11-18 06:37:40 - cutamp.utils.shapes - [34mDEBUG[0m - Sampled 50 spheres for shelf_support_right in 0.001s
+2026-11-18 06:37:40 - cutamp.tamp_world - [33mWARNING[0m - Initial state in collision for object 'cube0' with cost 0.0528213307261467
+timeout: the monitored command dumped core
+/bin/bash: line 1: 95638 Aborted                 timeout 1200 pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python g2bc_cutamp_pick.py --pick_state $OUT/g2a_pick_state.json --post_scan $W/P3/dev/data/seed0/post_scan_proprioception.json --out $OUT/cutamp
+
+real	0m5.294s
+user	0m2.435s
+sys	0m0.662s

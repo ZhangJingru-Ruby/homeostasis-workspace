@@ -1,0 +1,4 @@
+pixi run --frozen --manifest-path references/tiptop/pixi.toml cutamp-demo --disable_visualizer --experiment_root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G0prime --experiment_id i_default
+pixi run --frozen --manifest-path references/tiptop/pixi.toml cutamp-demo --env tetris_3 --num_initial_plans 1 --motion_plan --disable_visualizer --experiment_root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G0prime --experiment_id ii_tetris3_motion
+i exit=0
+ii exit=0

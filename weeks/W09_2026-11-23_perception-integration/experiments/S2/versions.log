@@ -1,0 +1,11 @@
+# 2026-11-18T04:49:44-05:00 pinned versions
+references/tiptop d8f5afdaa94a7432220c3042f9f80be5ab45aae8 v0.3.0 dirty=0
+references/tiptop/cutamp e206ab817599406abd709e8ba19f445889bd641c v0.0.6 dirty=0
+references/tiptop/curobo b5fad1df2a3ac4d3e33e369918b7d62d0e59ebd1 b5fad1d dirty=0
+code/kindergarden 3f57bb6e07f89f8701e6b86410c773860ea9db2d v0.2.5-6-g3f57bb6 dirty=0
+code/kinder-baselines 0c13d8bb70d7edbb605db166dbfc82d1c2a432fd 0c13d8b dirty=0
+code/homeostasis 3c997baa5419e21a25b9a768b23c999764e6f43e 3c997ba dirty=0
+cutamp-0.0.6.dist-info
+nvidia_curobo-0.0.post1.dev67.dist-info
+torch-2.7.1.dist-info
+warp_lang-1.12.0.dist-info

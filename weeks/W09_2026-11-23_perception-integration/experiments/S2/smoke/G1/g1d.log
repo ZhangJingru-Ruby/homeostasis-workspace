@@ -1,0 +1,89 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+Initial state in collision for object 'cube0' with cost 0.0708773285150528
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+{
+ "tool_from_ee": [
+  [
+   6.123234262925839e-17,
+   -1.0,
+   0.0,
+   -7.227063179016113e-07
+  ],
+  [
+   -1.0,
+   -6.123234262925839e-17,
+   -1.2246468525851679e-16,
+   -1.862645149230957e-09
+  ],
+  [
+   1.2246468525851679e-16,
+   7.49879952078994e-33,
+   -1.0,
+   0.010324008762836456
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "pad_midpoint_ee_m": [
+  -1.862645149230957e-09,
+  -7.227063179016113e-07,
+  0.010324008762836456
+ ],
+ "pad_axis_ee_m": [
+  0.09236147999763489,
+  -7.496774196624756e-05,
+  1.4901161193847656e-08
+ ],
+ "gripper_spheres_extent_tool_m": {
+  "min": [
+   -0.045000724494457245,
+   -0.08710107207298279,
+   -0.01500000711530447
+  ],
+  "max": [
+   0.04499927908182144,
+   0.08710107207298279,
+   0.13532400131225586
+  ]
+ },
+ "cutamp_robotiq_spheres_extent_tool_m": {
+  "n": 23,
+  "min": [
+   -0.03999999910593033,
+   -0.07912731170654297,
+   -0.010826301760971546
+  ],
+  "max": [
+   0.03999999910593033,
+   0.07912731170654297,
+   0.16999992728233337
+  ]
+ },
+ "tamp_world": {
+  "robot_name": "kinova_gen3",
+  "n_movables": 1,
+  "n_statics": 2,
+  "max_movable_spheres": 50
+ }
+}
+
+real	0m3.727s
+user	0m2.912s
+sys	0m0.705s

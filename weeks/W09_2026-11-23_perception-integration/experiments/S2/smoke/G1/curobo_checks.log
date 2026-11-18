@@ -1,0 +1,20 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml:8:1]
+  7 │     
+  8 │ ╭─▶ [system-requirements]
+  9 │ │   cuda = "12"
+ 10 │ ├─▶ libc = { family = "glibc", version = "2.31" }
+    · ╰──── declare these on the `platforms` entries instead
+ 11 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", platform = "linux-64", cuda
+        = "12", glibc = "2.31" }]
+
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+{"fk_max_pos_err_mm": 0.00029085906290923265, "fk_max_rot_err_deg": 0.02955191606924444, "ik_success": "20/20", "self_coll_init": {"q": [0.0, -0.35, -3.141592653589793, -2.5, 0.0, -0.87, 1.5707963267948966], "d_self": 0.0, "collision_free": true}}
+
+real	0m3.202s
+user	0m2.383s
+sys	0m0.714s

@@ -1,0 +1,2 @@
+pixi run --frozen --manifest-path references/tiptop/pixi.toml cutamp-demo --env book_shelf --robot panda --disable_visualizer --motion_plan --experiment_root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S2/smoke/G0 --experiment_id g0_book_shelf_panda
+exit=0

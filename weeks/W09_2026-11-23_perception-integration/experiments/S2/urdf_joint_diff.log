@@ -1,0 +1,22 @@
+# 2026-11-18T04:49:44-05:00 A=pybullet_helpers 0.1.2 kortex gen3_7dof.urdf (KinDER tidybot-kinova)  B=cuRobo b5fad1d kinova_gen3_7dof.urdf
+only in A: ['finger_joint', 'finger_tip_joint', 'gripper_inertia_base_joint', 'world_to_root']
+only in B: ['camera_module', 'color_module', 'depth_module', 'left_outer_knuckle_joint']
+end_effector SAME
+gripper_base_joint SAME
+joint_1 {'type': ('continuous', 'revolute'), 'lim': ((None, None), ('-6.0', '6.0'))}
+joint_2 SAME
+joint_3 {'type': ('continuous', 'revolute'), 'lim': ((None, None), ('-6.0', '6.0'))}
+joint_4 SAME
+joint_5 {'type': ('continuous', 'revolute'), 'lim': ((None, None), ('-6.0', '6.0'))}
+joint_6 SAME
+joint_7 {'type': ('continuous', 'revolute'), 'lim': ((None, None), ('-6.0', '6.0'))}
+left_inner_finger_joint {'type': ('revolute', 'fixed'), 'axis': ('1 0 0', None), 'lim': (('-0.8757', '0.8757'), None), 'mimic': ('finger_joint', None)}
+left_inner_finger_pad_joint {'axis': ('0 0 1', None)}
+left_inner_knuckle_joint {'type': ('revolute', 'fixed'), 'axis': ('1 0 0', None), 'lim': (('0', '0.8757'), None), 'mimic': ('finger_joint', None)}
+left_outer_finger_joint {'axis': ('1 0 0', None)}
+right_inner_finger_joint {'type': ('revolute', 'fixed'), 'axis': ('1 0 0', None), 'lim': (('-0.8757', '0.8757'), None), 'mimic': ('finger_joint', None)}
+right_inner_finger_pad_joint {'axis': ('0 0 1', None)}
+right_inner_knuckle_joint {'type': ('revolute', 'fixed'), 'axis': ('1 0 0', None), 'lim': (('0', '0.8757'), None), 'mimic': ('finger_joint', None)}
+right_outer_finger_joint {'axis': ('1 0 0', None)}
+right_outer_knuckle_joint {'type': ('revolute', 'fixed'), 'lim': (('0', '0.81'), ('0', '0.8')), 'mimic': ('finger_joint', None)}
+tool_frame_joint SAME
