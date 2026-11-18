@@ -1,4 +1,4 @@
-# Method freeze — W09 P2c perceived scene (DRAFT, effective on Ruby's OK; must be frozen before P3 held-out)
+# Method freeze — W09 P2c perceived scene · FROZEN (Ruby OK 2026-11-17)
 Source: `experiments/P2c/REPORT.md`. Spec `sessions/2026-11-17_spec_p2c-fusion.md` (`50f785b`).
 
 | item | frozen value |

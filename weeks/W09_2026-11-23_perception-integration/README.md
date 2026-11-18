@@ -6,5 +6,6 @@
 **P2a (2026-11-17) PASS:** scan protocol `W09-P2-D6r2` = c_mid3_k16 (Ruby approved). It replaces P1's blind spots: corners r 1.34–1.41 m in P1, and r≈0.3 m in the v1 choice. With it every feasible (cell, yaw) is seen at ≥200 px in ≥2 views. OWLv2 large/base installed in the pixi env and smoke-tested. `experiments/P2a/{blindring,owlv2}/REPORT.md`, spec `sessions/2026-11-17_spec_p2a-blindring-owlv2.md`.
 **Findings:** shelf n_eff = 1 (seeds vary cube only); object is a book; cube yaw always 0 in Shelf3D; the "80% spawn-square" blind-ring figure was not reproduced (94–97%).
 **P2b (2026-11-17) DONE:** detector FROZEN = Gemini-ER-2-preview (recall 0.98, FP 1.8%). OWLv2-L 0.81 and gpt-5.5 0.16 rejected. `experiments/P2b/REPORT.md`, `docs/2026-11-17_method_freeze_detector.md`, V4 grid.
-**Next:** P2c fusion (spec), P3 closed loop on held-out 10–19, slides.
+**P2c (2026-11-17) DONE/FROZEN:** perceived scene from scan; all dev targets met (cube 2 mm, shelf 4 mm, 0 phantoms). `experiments/P2c/REPORT.md`, V3 visuals.
+**Next:** P3 closed loop on held-out 10–19, then D3(b), then slides.
 **Code:** `code/homeostasis` branch `w09-perception` (03725dc, pushed 2026-11-17). Session: `sessions/2026-11-17_W09-plan-P0-P1.md`.

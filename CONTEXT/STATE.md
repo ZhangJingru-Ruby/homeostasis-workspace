@@ -1,4 +1,4 @@
-# STATE as of 2026-11-17 (W09 perception-integration: P0 + P1 + P2a done on prpl-ws-0)
+# STATE as of 2026-11-17 (W09 perception-integration: P0–P2c done on prpl-ws-0; P3 next)
 
 ## Canonical formulation (unchanged)
 Q: when/where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only; outcome vector (SR_G, Mess, AccessFailures, Moves), no approved scalar. Latest: W06 `docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md`. Science paused for engineering (Tom W07); W06 synthetic WHEN evidence unchanged.
@@ -17,7 +17,8 @@ Q: when/where should a household robot intervene (WAIT / MOVE one object) to mai
 - P2a: the "80% spawn square" figure was wrong (94–97%). The real cube blind spot was the P1 corners r 1.34–1.41 m. **Scan protocol `W09-P2-D6r2` = c_mid3_k16 (Ruby approved):** P1 + an extra 2π sweep with the wrist at +0.45 rad; 104 steps, 48 views; every feasible (cell, yaw) is seen at ≥200 px in ≥2 views (library + real-run validation + e2e). P1 acceptance still holds on seeds 0–2. S1b/S2 base images duplicate S1's ⇒ 64 unique images/episode. `experiments/P2a/blindring/REPORT.md`.
 - P2a OWLv2: large-patch14 (95e2693) and base-patch16 (cfd3195) run on sm_120 (157 / 42 ms); functional smoke only. transformers 5.x has no `post_process_object_detection` ⇒ our own decode.
 - P2b detector bake-off (dev only): **FROZEN Gemini-ER-2-preview**. Cube recall 0.98, cube FP 1.8%, box IoU 0.98, $0.52/256 calls. OWLv2-L 0.81 (fails G2), gpt-5.5 0.16 (poor localization). ER-1.6 retired (404). Shelf-class false positives 34/247 views and per-view goal atoms are unreliable ⇒ P2c must filter in 3D and ground the goal at the map level. `experiments/P2b/REPORT.md`, `docs/2026-11-17_method_freeze_detector.md`.
-- Not verified: cuRobo motion gen / cuTAMP solve; 3D fusion from detections; perceived-state planning.
+- P2c perceived scene (dev, 11 scans) **FROZEN**: cube error 2 mm, shelf error 4 mm, layer-1 error 3 mm, 0 phantoms, grounding 11/11, leakage test byte-identical. D3(a) is the known shelf model (prior); approach + re-scan not needed. Ablation: lift cleanup and the 3D filter are each sufficient; with both off there are 48 phantoms. Idealized sensing ⇒ an upper bound. `experiments/P2c/REPORT.md`, `docs/2026-11-17_method_freeze_p2c.md`.
+- Not verified: cuRobo motion gen / cuTAMP solve; perceived-state planning / execution.
 - W08 frozen: E2 custom RGB heuristic partial/negative (held-out 2/3, 35–44 mm); `homeostasis@4b35cf3`.
 
 ## Code / env (prpl-ws-0)
@@ -28,7 +29,7 @@ Q: when/where should a household robot intervene (WAIT / MOVE one object) to mai
 
 ## Next gate
 1. Ruby: ask Tom/Yixuan re M2T2 access. Gemini key in `~/.secrets/gemini.env`.
-2. P2c spec (drafting): mask→3D fusion, cube pose, shelf layers (D3), map-level goal grounding, 3D false-positive filter, approach + re-scan, leakage test.
+2. P3 spec (drafting): perceived scene → KinDER planner → execution on held-out 10–19 vs privileged (Gemini spend approved). Then D3(b), then slides.
 3. P3: perceived state → KinDER planner → execution, matched privileged vs perceived on held-out 10–19.
 4. Meeting deck: W08 contract + negative E2 → audit-driven redesign → P0/P1 visuals → P2/P3 results → asks (embodiment D4, M2T2, Gemini budget).
 
