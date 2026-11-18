@@ -1,0 +1,15 @@
+{
+ "note": "SHA256 of viz safety pack outputs (mp4 gitignored)",
+ "files": {
+  "../P3/heldout/viz/V5_seed10_R1_over_R2.gif": "3d2e9a7943b0b1c4c33dfc1024f090ee4eae16fdd8af669dbe9f8564dfb5f676",
+  "../P3/heldout/viz/V5_seed14_R1_over_R2.gif": "e1440095731c59ec38d2db70c5c3417aa8b1ea009b50a6a7a455381e5a2baff5",
+  "V2c_seed10_D6r2_map_progress.gif": "1692600ed9b9f648f09d325ba861d8a6baeef008e354dc0265ac2fb56fd0e8b4",
+  "V2c_seed10_D6r2_map_progress.mp4": "feb698967b7eabef87180c3030a275a24d85168fffca3ec7a06b9736d4fb0b97",
+  "V2c_seed10_D6r2_map_progress_final.png": "59f5f2ce792a712cf779962a2f3993a6070551606523af141cbfbaef5ffd7eea",
+  "V3_rerun_N_seed0_overview.png": "b51ac498a7796932c3529b4121543b4fb470eabe92a7642766b92439aad0c837",
+  "V3_rerun_N_seed0_shelf_closeup.png": "1b844844b0f1bb10048785a335416a57aa0a31f878dbe97b51ca0403326bf85f",
+  "V3_rerun_S_corner_a_overview.png": "b050971f83b571088c60aaa883aeca88ff8dc76bf38594f41cd083403feaba90",
+  "V5b_diag.json": "bd6a8d54bd0381634853e756caefdd8812bd8a3ee594d35edd3f8d92b39c0256",
+  "V5b_failure_anatomy.png": "bcda6f97db4d14244887368cde5c276d6e747a42c90872c83bbe6c4870025750"
+ }
+}

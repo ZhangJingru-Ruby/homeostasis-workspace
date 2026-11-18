@@ -1,0 +1,110 @@
+[
+ {
+  "seed": 0,
+  "factor": "z_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.023147391234754622
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ },
+ {
+  "seed": 1,
+  "factor": "z_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.023147391234754622
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ },
+ {
+  "seed": 2,
+  "factor": "z_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.023147391234754622
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ },
+ {
+  "seed": 0,
+  "factor": "yaw_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.02
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   -0.9999999999308822,
+   1.175736551296676e-05
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ },
+ {
+  "seed": 1,
+  "factor": "yaw_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.02
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   -0.9999999999308822,
+   1.175736551296676e-05
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ },
+ {
+  "seed": 2,
+  "factor": "yaw_only",
+  "planner": "unpatched",
+  "shelf_pos": [
+   2.0,
+   2.4,
+   0.02
+  ],
+  "shelf_quat": [
+   0.0,
+   0.0,
+   -0.9999999999308822,
+   1.175736551296676e-05
+  ],
+  "plan_found": false,
+  "exception": "AgentFailure: No plan found"
+ }
+]
