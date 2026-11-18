@@ -70,3 +70,16 @@ Why: P3 arm R2 planned with **perceived** cube half extents (error ≤ 2.4 mm), 
     - Compensation cell: clean success with gap = g0.
   - **H5:** hy and hz do not enter the place height; they change only the planner's collision model. ±3 mm gives 3/3 clean success, with gap = g0.
 - Metrics, acceptance and discipline are unchanged; clean and on-top are reported. The results are appended to the E1 REPORT and V6b/V6c are regenerated with the cube rows.
+
+## Amendment E1c — cube center belief · 2026-11-18 · APPROVED (Ruby: "1 yes"), pre-registered before any E1c run
+Why: S1 found post hoc (n = 13) that R2's release-gap residual = −0.99·δcx (δcx = perceived − true cube center x; r = −1.00) and proposed a mechanism: the book is grasped lying flat and placed standing on its x extent. This amendment tests that claim prospectively.
+- **Perturbation:** obs `cube0.pose_{x,y,z}` += δ. The cube pose enters the planner only through the obs; the config is unchanged and the real env keeps the true cube. Run via `run_episode`, arm R1 + D1, preset E1 cells `cx±k`, `cy±k`, `cz±k`.
+- **Grid:** cx, cy, cz ∈ ±{1, 2, 3} mm (18 cells), plus compensation cell (z +3, cx +3) with predicted Δz = 0. Dev seeds 0–2 → 57 runs, $0.
+- **Predictions [hypothesis]:**
+  - **H7:** cx enters the release gap with gain **−1**, i.e. gap = g0 − δcx.
+    - cx −1..−3: clean success, gap 1.4 / 2.4 / 3.4 mm.
+    - cx +1..+3: planned cube inside the board → reverted steps (not clean); official success likely (cf. E1 z −1..−3).
+    - Compensation cell (z +3, cx +3): clean, gap = g0.
+  - **H8:** cy and cz do not enter the release gap. The S1 fit intercept −0.03 mm with δcz ≈ −1.8 mm implies |gain| < 0.05. ±3 mm gives gap = g0 and clean 3/3. Risk noted: cz could change the grasp height; any grasp-side failure is reported with its mechanism.
+- Model under test for E2/E3: release gap = g0 + δz + 2δs + 2.5δh + δhx − δcx.
+- Outputs: `experiments/E1c/` (runs, results.json, REPORT.md).
