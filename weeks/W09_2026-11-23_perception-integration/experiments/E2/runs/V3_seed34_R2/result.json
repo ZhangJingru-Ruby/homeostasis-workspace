@@ -1,0 +1,116 @@
+{
+ "seed": 34,
+ "arm": "R2",
+ "config": {
+  "seed": 34,
+  "arm": "R2",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": "v1.1",
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {
+   "shelf_spacing": 0.22
+  },
+  "planner_dims": "default",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2",
+  "video": false
+ },
+ "config_hash": "2761e3727254cb2c94c368601c51af54b8aaad518e7fbb79a322ee62a9c3c0ba",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 34
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/E2/data/seed34"
+ },
+ "real_env_config_is_default": false,
+ "replay_matches_true_obs": true,
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "planner_belief_vs_truth": {
+  "config": {
+   "shelf_pose": [
+    "Pose(position=(2.0, 2.4, 0.02), orientation=(0.0, 0.0, 0.0, 1.0))",
+    "Pose(position=(2.001327596847646, 2.399583678872258, -0.015170763188470271), orientation=(0.0, 0.0, -0.00025508732561912545, 0.9999999674652277))"
+   ],
+   "shelf_spacing": [
+    "0.22",
+    "0.254"
+   ],
+   "block_half_extents": [
+    "(0.05, 0.025, 0.025)",
+    "(0.050514265675975445, 0.025170387810217687, 0.027199386122914074)"
+   ]
+  },
+  "obs": {
+   "shelf.pose_x": [
+    2.0,
+    2.0013275146484375
+   ],
+   "shelf.pose_y": [
+    2.4000000953674316,
+    2.399583578109741
+   ],
+   "shelf.pose_z": [
+    0.019999999552965164,
+    -0.015170763246715069
+   ],
+   "shelf.pose_qz": [
+    0.0,
+    -0.0002550873323343694
+   ],
+   "shelf.pose_qw": [
+    1.0,
+    0.9999999403953552
+   ],
+   "cube0.pose_x": [
+    -0.9919435381889343,
+    -0.9917674660682678
+   ],
+   "cube0.pose_y": [
+    0.7443538308143616,
+    0.7455987930297852
+   ],
+   "cube0.pose_z": [
+    0.02500000037252903,
+    0.023399807512760162
+   ],
+   "cube0.pose_qz": [
+    0.0,
+    -0.0001906967954710126
+   ],
+   "cube0.half_extent_x": [
+    0.05000000074505806,
+    0.05051426589488983
+   ],
+   "cube0.half_extent_y": [
+    0.02500000037252903,
+    0.02517038770020008
+   ],
+   "cube0.half_extent_z": [
+    0.02500000037252903,
+    0.027199385687708855
+   ]
+  }
+ },
+ "plan_found": false,
+ "outcome": "planning",
+ "exception": "AgentFailure: No plan found",
+ "planning_time_s": 67.894,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "wall_clock_s": 77.15
+}
