@@ -1,0 +1,195 @@
+{
+ "seed": 13,
+ "arm": "R2",
+ "config": {
+  "seed": 13,
+  "arm": "R2",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": "v1.1",
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "default",
+  "depth_noise": {
+   "model": "z2",
+   "sigma_mm": 0.0,
+   "k_mm_per_m2": 3.0,
+   "seed": 1
+  },
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+  "video": false
+ },
+ "config_hash": "cc3583405a426ad2d902d6e3b9a8f8743f20f0f6866e5b822daa5b526f0ab186",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 13
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout/data/seed13"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "planner_belief_vs_truth": {
+  "config": {
+   "shelf_pose": [
+    "Pose(position=(2.0, 2.4, 0.02), orientation=(0.0, 0.0, 0.0, 1.0))",
+    "Pose(position=(1.9967841903653083, 2.391038743232261, 0.024864387098354312), orientation=(0.0, 0.0, -0.00457787677373968, 0.9999895214672224))"
+   ],
+   "block_half_extents": [
+    "(0.05, 0.025, 0.025)",
+    "(0.0528222142019788, 0.028651370877773752, 0.027326872804285928)"
+   ]
+  },
+  "obs": {
+   "shelf.pose_x": [
+    2.0,
+    1.9967842102050781
+   ],
+   "shelf.pose_y": [
+    2.4000000953674316,
+    2.391038656234741
+   ],
+   "shelf.pose_z": [
+    0.019999999552965164,
+    0.02486438676714897
+   ],
+   "shelf.pose_qz": [
+    0.0,
+    -0.004577876999974251
+   ],
+   "shelf.pose_qw": [
+    1.0,
+    0.9999895095825195
+   ],
+   "cube0.pose_x": [
+    0.7295951843261719,
+    0.7302770614624023
+   ],
+   "cube0.pose_y": [
+    0.7106050252914429,
+    0.7098882794380188
+   ],
+   "cube0.pose_z": [
+    0.02500000037252903,
+    0.023063406348228455
+   ],
+   "cube0.pose_qz": [
+    0.0,
+    0.0010089508723467588
+   ],
+   "cube0.pose_qw": [
+    1.0,
+    0.999999463558197
+   ],
+   "cube0.half_extent_x": [
+    0.05000000074505806,
+    0.052822213619947433
+   ],
+   "cube0.half_extent_y": [
+    0.02500000037252903,
+    0.028651371598243713
+   ],
+   "cube0.half_extent_z": [
+    0.02500000037252903,
+    0.02732687257230282
+   ]
+  }
+ },
+ "plan_found": true,
+ "planning_time_s": 0.883,
+ "plan_length": 266,
+ "plan_actions_sha256": "17907fb3fe0504689be0326115c98fa9686e9860db5211b2e00c4d4c8d438b5b",
+ "steps": 267,
+ "terminated": false,
+ "truncated": false,
+ "loop_exit": "plan_exhausted: Ran out of planning steps, failure!",
+ "success": false,
+ "outcome": "execution",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": [
+   187,
+   189,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266
+  ]
+ },
+ "events": {
+  "grasp_step": 42,
+  "open_attempts_while_grasped": [
+   183,
+   184
+  ],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": 143.59,
+   "center_minus_shelf_xy_mm": [
+    126.85,
+    -155.95
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 46
+ },
+ "outcome_detail": "exec_release_refused",
+ "wall_clock_s": 16.81
+}

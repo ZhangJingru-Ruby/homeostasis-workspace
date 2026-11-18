@@ -1,0 +1,19 @@
+P2b cache entries: 0
+seed30 {'cached': 0, 'called': 64, 'cap': 0, 'boxes': 28} spent $0.128
+seed31 {'cached': 0, 'called': 128, 'cap': 0, 'boxes': 44} spent $0.252
+ERROR:tiptop.perception.gemini:Invalid JSON: I cannot help with this request because the objects required to complete the task "put the book on the shelf" are not present or visible in the current image scene.
+seed32 {'cached': 0, 'called': 192, 'cap': 0, 'boxes': 66} spent $0.379
+ERROR:tiptop.perception.gemini:Invalid JSON: I cannot help with this request because the objects required to complete the task "put the book on the shelf" are not present or visible in the current image.
+seed33 {'cached': 0, 'called': 256, 'cap': 0, 'boxes': 87} spent $0.505
+seed34 {'cached': 0, 'called': 320, 'cap': 0, 'boxes': 102} spent $0.629
+seed35 {'cached': 0, 'called': 384, 'cap': 0, 'boxes': 122} spent $0.755
+seed36 {'cached': 0, 'called': 448, 'cap': 0, 'boxes': 148} spent $0.882
+seed37 {'cached': 0, 'called': 512, 'cap': 0, 'boxes': 175} spent $1.009
+seed38 {'cached': 0, 'called': 576, 'cap': 0, 'boxes': 198} spent $1.136
+seed39 {'cached': 0, 'called': 640, 'cap': 0, 'boxes': 217} spent $1.261
+ERROR:tiptop.perception.gemini:Invalid JSON: I cannot help with this request because the objects required to complete the task "put the book on the shelf" are not present in the image.
+seed40 {'cached': 0, 'called': 704, 'cap': 0, 'boxes': 239} spent $1.387
+seed41 {'cached': 0, 'called': 768, 'cap': 0, 'boxes': 257} spent $1.513
+seed42 {'cached': 0, 'called': 832, 'cap': 0, 'boxes': 282} spent $1.640
+seed43 {'cached': 0, 'called': 896, 'cap': 0, 'boxes': 300} spent $1.765
+done {'cached': 0, 'called': 896, 'cap': 0, 'boxes': 300} spent $1.765 343.0s

@@ -1,0 +1,164 @@
+{
+ "floor": {
+  "normal": [
+   -0.0011094571952876915,
+   -0.000804059154406807,
+   0.9999990612963633
+  ],
+  "d": 0.002407615536562124
+ },
+ "goal_vote": {
+  "on['book', 'shelf']": 8,
+  "holding['book']": 3
+ },
+ "goal": {
+  "predicate": "on",
+  "args": [
+   "book",
+   "shelf"
+  ],
+  "bound": [
+   0,
+   1
+  ]
+ },
+ "cube": {
+  "pose": {
+   "position": [
+    -0.4874953865585939,
+    0.8768419360187214,
+    0.02791375419139402
+   ],
+   "quat_xyzw": [
+    0.0,
+    0.0,
+    -0.001209357187404267,
+    0.9999992687273292
+   ]
+  },
+  "yaw": -0.002418714964388613,
+  "half_extents": [
+   0.058279128728793594,
+   0.03828668399519364,
+   0.03015719431254489
+  ],
+  "n_points": 11224,
+  "n_top_points": 1200,
+  "method": "top-face min-area rect + floor-relative height",
+  "hypothesis": 0
+ },
+ "shelf": {
+  "pose": {
+   "position": [
+    1.99639202249579,
+    2.393363899983969,
+    0.023414995494141555
+   ],
+   "quat_xyzw": [
+    0.0,
+    0.0,
+    0.0004094229001694402,
+    0.9999999161864409
+   ]
+  },
+  "yaw": 0.0008188458232156748,
+  "icp_mean_residual_m": 0.005399367925031714,
+  "icp_inlier_frac_1cm": 0.947695752223397,
+  "layers": [
+   {
+    "name": "layer0",
+    "center_z": 0.023414995494141555,
+    "top_z": 0.029764995494141556
+   },
+   {
+    "name": "layer1",
+    "center_z": 0.29011499549414155,
+    "top_z": 0.29646499549414157
+   },
+   {
+    "name": "layer2",
+    "center_z": 0.5568149954941415,
+    "top_z": 0.5631649954941415
+   },
+   {
+    "name": "layer3",
+    "center_z": 0.8235149954941416,
+    "top_z": 0.8298649954941416
+   }
+  ],
+  "geometry_source": "a: known furniture model (config dims)",
+  "front_rule": true,
+  "front_flipped": false,
+  "n_points": 33086,
+  "n_icp_points": 16079,
+  "hypothesis": 1
+ },
+ "hypotheses": [
+  {
+   "id": 0,
+   "noun": "book",
+   "role": "movable",
+   "labels": {
+    "book": 6
+   },
+   "n_views": 6,
+   "n_points": 11224,
+   "centroid": [
+    -0.4903639266730611,
+    0.8825472151449345,
+    0.03869164762278126
+   ],
+   "extent_m": 0.11098717722831275,
+   "self_frac": 0.0,
+   "rejected": [],
+   "would_reject": []
+  },
+  {
+   "id": 1,
+   "noun": "shelf",
+   "role": "fixture",
+   "labels": {
+    "shelf": 3
+   },
+   "n_views": 3,
+   "n_points": 33086,
+   "centroid": [
+    2.0295155276998105,
+    2.3754521863112994,
+    0.3885614586567901
+   ],
+   "extent_m": 0.8073468715293093,
+   "self_frac": 0.0,
+   "rejected": [],
+   "would_reject": []
+  }
+ ],
+ "params": {
+  "floor_band_m": 0.01,
+  "voxel_m": 0.02,
+  "assoc_dist_m": 0.15,
+  "min_views": 2,
+  "movable_max_extent_m": 0.3,
+  "fixture_max_extent_m": 2.5,
+  "max_self_frac": 0.2,
+  "top_band_m": 0.01,
+  "ransac_iters": 300,
+  "ransac_thresh_m": 0.005,
+  "ransac_sample": 200000,
+  "icp_iters": 60,
+  "icp_voxel_m": 0.01,
+  "seed": 0,
+  "use_self_mask": true,
+  "use_floor_band": true,
+  "shelf_front_rule": true
+ },
+ "shelf_model": {
+  "width": 0.60198,
+  "depth": 0.254,
+  "height": 0.0127,
+  "spacing": 0.254,
+  "support_width": 0.0127,
+  "num_layers": 4
+ },
+ "filter_enabled": true
+}
