@@ -48,3 +48,7 @@ Format: time (EST) · evidence · options · choice + why · type (impl / propos
 - C1 fix (impl, adapter): shrink the planner cube's vertical extent by 2 × 5.0 mm (`bottom_comp_mm` = 5.0) so the sphere bottom equals the box bottom. Verified: excess 0.0 mm.
 - **C4 run #2 (`dev_seed0_R1_c1`, `f_c_run.py`): MC-v1 strict_clean, gap 3.302 mm (planned = executed), 0 reverts, 498 steps, cuTAMP P1 6.0 s + P2 7.8 s, nav-2 planning 0.75 s.** Residual risk: cuTAMP kinematic tolerance pos_err ≤ 5 mm lets the refined pose differ from the particle (here +0.3 mm above the 3 mm support tolerance).
 - SHA homeostasis: see next commit. Rollback: drop `--frame S/--bottom-comp-mm` (defaults reproduce fix #1).
+
+## 02:12 · CORRECTION — timestamps
+- The times in the headings above (01:05 … 05:20) were estimated, not read from the clock, and are wrong. The actual times (EST) are the git commit times: state reconciliation 01:04–01:09 (integration merge `5c01ed0` 01:09); spec v1 `46eeda1` 01:14; Phase A `e6e8c2a`/`75e6716` 01:21; GDR + amendment v1.1 `13a5d45`/`53b4001` 01:25; Phase B results `1a3e6f6` 01:32; Phase C ref + C2 `a79b283` 01:45; Level 2 `d58b105` 01:59; amendment v1.2 `fd9c853` 02:00; amendment v1.3 `d3b71f5`/`23ff636` 02:11. Content of the entries is unaffected. From now on headings use `date`.
+- Code note: `devval_v13` (started 02:11 with CODE_SHA `23ff636`) may have spawned later episodes from `570f2e8` (02:12), which only adds video/close-up rendering behind `--video`; the non-video path is byte-identical (diff reviewed).

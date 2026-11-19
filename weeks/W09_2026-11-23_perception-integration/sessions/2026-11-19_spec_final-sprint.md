@@ -79,3 +79,6 @@ Phase C reached Level 2 on dev seed 0 (privileged): hybrid strict_clean (gap 3.3
 - Dev validation v1.2 (`experiments/F/D_compare/devval/`): R1 seeds 1, 2 → H strict_clean (gaps 1.99 / 1.86 mm). **R2 seed 0 → P1 no plan after 466 s**: all 985 satisfying particles failed the final retract with INVALID_START_STATE_WORLD_COLLISION. The perceived cube (z −1.8 mm, half-z +2.1 mm) has its believed bottom 4.1 mm below the floor; with cuTAMP's 5 mm sphere padding it starts 1.1 mm inside the 8 mm-lowered planner floor. R2 seeds 1, 2 were aborted (same mechanism expected; logged, not hidden).
 - Changes: (i) P1 planner-floor margin 8 → 15 mm (covers believed cube-bottom errors ≤ 10 mm; the real floor is still checked by MC-v1 floor_ok); (ii) cuTAMP `max_motion_refine_attempts` = 25 per sub-problem, so the registered ≤ 60 s budget is enforced (v1.2 had no cap: 985 × 0.47 s).
 - Dev validation is re-run in full (R1 seeds 0–2, R2 seeds 0–2) with v1.3 before the freeze.
+
+## Correction (timestamps)
+The times written in the headers above were estimates and are wrong. The actual EST commit times are v1 01:14 (`46eeda1`), v1.1 01:25 (`53b4001`), v1.2 02:00 (`fd9c853`) and v1.3 02:11 (`d3b71f5`). The order and content are unchanged.
