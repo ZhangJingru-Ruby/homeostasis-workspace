@@ -4,16 +4,8 @@
 **Done** (all $0, local)
 - **A:** MC-v1 strict manipulation contract (evaluator-only). E1 loopholes reproduced; P3 regression 65/65 byte-identical; P3 re-scored R1 10/10, R2 10/10 strict.
 - **B:** guarded-descent release (GDR). Held-out strict 30/70 → 65/70 (GDR0) / 66/70 (GDR3); 81/81 dev predictions. Finding: the KinDER planner simulates the 5 mm rule internally (raise ≤ 4.55 mm).
-- **C:** hybrid cuTAMP-Kinova layer-2 placement executed in KinDER (Level 2). Fixes:
-  - OBB placement check (aabb bug for rotated boards);
-  - standing object frame (enclosed-layer insertion);
-  - held-start shim (base relocation);
-  - F6 explained (5 mm sphere padding).
-- **D:** frozen 5-arm comparison, held-out seeds 10–19, privileged + perceived (Level 4 at hybrid / n_eff = 1 scope). Strict clean:
-  - K 10/10 + 10/10;
-  - H-nat+GDR0 9/10 + 10/10;
-  - H-sym 7/10 + 1/10;
-  - H-nat 0 + 0.
+- **C:** hybrid cuTAMP-Kinova layer-2 placement executed in KinDER (Level 2). Fixes: OBB placement check (aabb bug for rotated boards); standing object frame (enclosed-layer insertion); held-start shim (base relocation). F6 explained (5 mm sphere padding).
+- **D:** frozen 5-arm comparison, held-out seeds 10–19, privileged + perceived (Level 4 at hybrid / n_eff = 1 scope). Strict clean: K 10/10 + 10/10; H-nat+GDR0 9/10 + 10/10; H-sym 7/10 + 1/10; H-nat 0 + 0.
 - Visuals: V9-0, V9-B1, V9-A, V9-B (real GIF + MP4 masters), V9-C (`../experiments/F/viz/INDEX.md`).
 
 **Problems on the way (kept on record)**
