@@ -26,3 +26,9 @@ Format: time (EST) · evidence · options · choice + why · type (impl / propos
 - Bug found and fixed in smoke: source extraction re-indented the method (patch target not found) → verified extracted source == inspect.getsource(pristine method).
 - Smoke (`B_place/smoke`): GDR0 ctrl sha 8fe33a4f (= P3), z+5 refused→released after 1 descent (gap 1.43 mm, IK err 0.011 mm), z−2 collision as predicted. GDR5: no plan on all cells.
 - Diagnosis (`B_place/diag_raise`): the planner simulates the release with the 5 mm rule; raise ≤ 4.55 mm. Options: (a) keep GDR5 and report it infeasible; (b) amend to r = 3 mm before any evaluation. Chose (b) (spec amendment v1.1) and keep (a)'s smoke on record. Type: impl / pre-registration amendment.
+
+## 03:45 · Phase B — results (DONE; GO for "validated improvement")
+- Dev 108 episodes: predictions 81/81; GDR0 sha == BASE 36/36. Held-out (frozen configs, run once) 210 episodes: strict_clean BASE 30/70 → GDR0 65/70 → GDR3 66/70; BASE == E3 (sha 70/70, outcome 70/70).
+- Residual failures diagnosed: 8 pick-phase reverts at σ 5 mm (same plan as BASE); 1 GDR0 descent_blocked (hand reaches the board before the book is within 5 mm) [interpretation]. Dev floor proxy −17.5 mm traced to the KinDER pick's fingertip (5 steps around the grasp), present in BASE too.
+- Decision: GDR3 is the improved placement candidate for any KinDER arm in Phase D, reported **beside** BASE (never replacing it). Type: impl (choice of reported variant); the method itself = proposed engineering change for Ruby (W10 option (a) prototype).
+- SHA: homeostasis `13a5d45` (GDR), configs `7adcc4f` (workspace), run `CODE_SHA`. Artifacts: `B_place/{REPORT.md,results_*.json,dev/,heldout/}`, `viz/V9-B1_gdr_vs_base.png`.

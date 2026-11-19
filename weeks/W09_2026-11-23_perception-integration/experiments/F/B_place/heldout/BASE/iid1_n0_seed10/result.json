@@ -1,0 +1,195 @@
+{
+ "seed": 10,
+ "arm": "R2",
+ "config": {
+  "seed": 10,
+  "arm": "R2",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": "v1.1",
+  "planner_patch": true,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "default",
+  "depth_noise": {
+   "model": "iid",
+   "sigma_mm": 1.0,
+   "k_mm_per_m2": 0.0,
+   "seed": 0
+  },
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+  "place_refinement": null,
+  "video": false
+ },
+ "config_hash": "68e8a16122026fcfbe5374966fec28d03906c9e690711337aaf31e713a0b10f0",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 10
+ },
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "patched": true,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout/data/seed10"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "planner_belief_vs_truth": {
+  "config": {
+   "shelf_pose": [
+    "Pose(position=(2.0, 2.4, 0.02), orientation=(0.0, 0.0, 0.0, 1.0))",
+    "Pose(position=(2.0023255566389326, 2.395486910406471, 0.02313967360603425), orientation=(0.0, 0.0, -0.0028129323073107643, 0.999996043698091))"
+   ],
+   "block_half_extents": [
+    "(0.05, 0.025, 0.025)",
+    "(0.052112859618997864, 0.026878654658547663, 0.02727818463347193)"
+   ]
+  },
+  "obs": {
+   "shelf.pose_x": [
+    2.0,
+    2.0023255348205566
+   ],
+   "shelf.pose_y": [
+    2.4000000953674316,
+    2.395486831665039
+   ],
+   "shelf.pose_z": [
+    0.019999999552965164,
+    0.023139674216508865
+   ],
+   "shelf.pose_qz": [
+    0.0,
+    -0.0028129322454333305
+   ],
+   "shelf.pose_qw": [
+    1.0,
+    0.9999960660934448
+   ],
+   "cube0.pose_x": [
+    0.9120033979415894,
+    0.9110223650932312
+   ],
+   "cube0.pose_y": [
+    -0.584636390209198,
+    -0.5845627784729004
+   ],
+   "cube0.pose_z": [
+    0.02500000037252903,
+    0.02309383824467659
+   ],
+   "cube0.pose_qz": [
+    0.0,
+    0.00040794035885483027
+   ],
+   "cube0.pose_qw": [
+    1.0,
+    0.9999999403953552
+   ],
+   "cube0.half_extent_x": [
+    0.05000000074505806,
+    0.05211285874247551
+   ],
+   "cube0.half_extent_y": [
+    0.02500000037252903,
+    0.026878654956817627
+   ],
+   "cube0.half_extent_z": [
+    0.02500000037252903,
+    0.02727818489074707
+   ]
+  }
+ },
+ "plan_found": true,
+ "planning_time_s": 0.645,
+ "plan_length": 264,
+ "plan_actions_sha256": "bb2279e6a2217c644f368cf4b6bc9e21c67257cf6d4100901adaf6668a066994",
+ "steps": 265,
+ "terminated": false,
+ "truncated": false,
+ "loop_exit": "plan_exhausted: Ran out of planning steps, failure!",
+ "success": false,
+ "outcome": "execution",
+ "reverts": {
+  "scan": 0,
+  "plan_exec": [
+   183,
+   185
+  ]
+ },
+ "events": {
+  "grasp_step": 39,
+  "open_attempts_while_grasped": [
+   179,
+   180
+  ],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": -7.789,
+   "center_minus_shelf_xy_mm": [
+    100.51,
+    -594.42
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 2
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": -7.789,
+   "top_minus_board3_bottom_mm": -205.335,
+   "center_shelf_frame_mm": [
+    100.51,
+    -594.42
+   ],
+   "center_z_m": 0.58019,
+   "support_margin_mm": -467.42
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": null
+  },
+  "at_first_open": {
+   "bottom_minus_board2_top_mm": 6.643,
+   "top_minus_board3_bottom_mm": -147.3,
+   "center_shelf_frame_mm": [
+    100.86,
+    -64.83
+   ],
+   "center_z_m": 0.61642,
+   "support_margin_mm": 62.17
+  },
+  "min_arm_aabb_z_mm": -0.91,
+  "grasped": true,
+  "released": false,
+  "released_before_first_open": false,
+  "n_reverts_manip": 2,
+  "official_env_success": false,
+  "steps": 264,
+  "step_budget": 500,
+  "grasp_success": true,
+  "carry_success": true,
+  "release_success": false,
+  "on_target_layer": false,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": false,
+  "failure_category": "release_refused"
+ },
+ "outcome_detail": "exec_release_refused",
+ "wall_clock_s": 7.77
+}
