@@ -1,0 +1,800 @@
+[
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 143,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 32
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 106
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 116
+   }
+  ],
+  "wall_s": 8.02,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 143,
+   "num_particles": 1024,
+   "best_cost": 0.005453208461403847,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing0",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    1.0,
+    -4.591690644396101e-49,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    -0.015
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    1.0000000000002687,
+    -4.5986726477014315e-06,
+    1.860947886400563
+   ],
+   [
+    0.9691091179849961,
+    -6.127966861253108e-06,
+    -0.24663254618664837,
+    2.0809151493786526
+   ],
+   [
+    -0.24663251638412476,
+    -3.218650817900231e-06,
+    -0.9691091775894165,
+    0.8135806634475435
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 158,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 32
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 106
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 118
+   }
+  ],
+  "wall_s": 6.78,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 158,
+   "num_particles": 1024,
+   "best_cost": 0.003981117159128189,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing1",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    1.0,
+    -4.591690644396101e-49,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    -1.1405412605185105e-25
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    1.0000000000002687,
+    -4.5986726477014315e-06,
+    1.8609479553806527
+   ],
+   [
+    0.9691091179849961,
+    -6.127966861253108e-06,
+    -0.24663254618664837,
+    2.0846146375714523
+   ],
+   [
+    -0.24663251638412476,
+    -3.218650817900231e-06,
+    -0.9691091775894165,
+    0.8281173011113848
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 161,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 33
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 177
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 43
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 41
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 161
+   }
+  ],
+  "wall_s": 6.96,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 161,
+   "num_particles": 1024,
+   "best_cost": 0.004546969663351774,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing2",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    1.0,
+    -4.591690644396101e-49,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.015
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    1.0000000000002687,
+    -4.5986726477014315e-06,
+    1.8609480243607426
+   ],
+   [
+    0.9691091179849961,
+    -6.127966861253108e-06,
+    -0.24663254618664837,
+    2.0883141257642523
+   ],
+   [
+    -0.24663251638412476,
+    -3.218650817900231e-06,
+    -0.9691091775894165,
+    0.8426539387752261
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 174,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 154
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 40
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 40
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 148
+   }
+  ],
+  "wall_s": 7.52,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 174,
+   "num_particles": 1024,
+   "best_cost": 0.00563195813447237,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing3",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    -1.0,
+    4.591690644396101e-49,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    -0.015
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    -1.0000000000002687,
+    4.5986726477014315e-06,
+    1.8609480243607426
+   ],
+   [
+    0.9691091179849961,
+    6.127966861253108e-06,
+    0.24663254618664837,
+    2.0883141257642523
+   ],
+   [
+    -0.24663251638412476,
+    3.218650817900231e-06,
+    0.9691091775894165,
+    0.8426539387752261
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 564,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 33
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 165
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 157
+   }
+  ],
+  "wall_s": 15.53,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 564,
+   "num_particles": 1024,
+   "best_cost": 0.003212816547602415,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing4",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    -1.0,
+    4.591690644396101e-49,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    1.1405412605185105e-25
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    -1.0000000000002687,
+    4.5986726477014315e-06,
+    1.8609479553806527
+   ],
+   [
+    0.9691091179849961,
+    6.127966861253108e-06,
+    0.24663254618664837,
+    2.0846146375714523
+   ],
+   [
+    -0.24663251638412476,
+    3.218650817900231e-06,
+    0.9691091775894165,
+    0.8281173011113848
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 601,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 32
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 163
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 149
+   }
+  ],
+  "wall_s": 11.27,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 601,
+   "num_particles": 1024,
+   "best_cost": 0.0028176915366202593,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "standing5",
+  "base": [
+   1.8622920513153076,
+   1.5524791479110718,
+   1.5707963705062866
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    0.0,
+    4.591690615651283e-49,
+    -1.0,
+    -0.005000000372529029
+   ],
+   [
+    0.0,
+    -1.0,
+    4.591690644396101e-49,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    0.015
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    5.113440666583156e-06,
+    -1.0000000000002687,
+    4.5986726477014315e-06,
+    1.860947886400563
+   ],
+   [
+    0.9691091179849961,
+    6.127966861253108e-06,
+    0.24663254618664837,
+    2.0809151493786526
+   ],
+   [
+    -0.24663251638412476,
+    3.218650817900231e-06,
+    0.9691091775894165,
+    0.8135806634475435
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+]

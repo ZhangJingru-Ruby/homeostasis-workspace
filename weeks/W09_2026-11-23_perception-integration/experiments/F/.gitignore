@@ -1,0 +1,3 @@
+# run-level videos: local masters, SHA256 in manifest.json; viz/ masters are tracked
+*.mp4
+!viz/*.mp4
