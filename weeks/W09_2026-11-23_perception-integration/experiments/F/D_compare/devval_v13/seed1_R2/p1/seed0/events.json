@@ -1,0 +1,36 @@
+[
+ {
+  "k": 0,
+  "type": "trajectory",
+  "label": "Pick(cube0, grasp1, q1)",
+  "dt": 0.02,
+  "n": 117
+ },
+ {
+  "k": 1,
+  "type": "trajectory",
+  "label": "Pick(cube0, grasp1, q1)",
+  "dt": 0.02,
+  "n": 31
+ },
+ {
+  "k": 2,
+  "type": "gripper",
+  "action": "close",
+  "label": "Pick(cube0, grasp1, q1)"
+ },
+ {
+  "k": 3,
+  "type": "trajectory",
+  "label": "GoToInitial(q0)",
+  "dt": 0.02,
+  "n": 31
+ },
+ {
+  "k": 4,
+  "type": "trajectory",
+  "label": "GoToInitial(q0)",
+  "dt": 0.02,
+  "n": 112
+ }
+]

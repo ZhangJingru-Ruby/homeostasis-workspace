@@ -82,3 +82,8 @@ Phase C reached Level 2 on dev seed 0 (privileged): hybrid strict_clean (gap 3.3
 
 ## Correction (timestamps)
 The times written in the headers above were estimates and are wrong. The actual EST commit times are v1 01:14 (`46eeda1`), v1.1 01:25 (`53b4001`), v1.2 02:00 (`fd9c853`) and v1.3 02:11 (`d3b71f5`). The order and content are unchanged.
+
+## Amendment v1.4 (02:17 EST) — dev-validation finding, before the freeze
+- Dev validation v1.3 (`experiments/F/D_compare/devval_v13/`): R1 seeds 0–2 → H strict 3/3 (gaps 1.83 / 2.09 / 0.90 mm). R2: plan 3/3; seeds 0 and 2 release refused (6.31 / 7.85 mm, as predicted in v1.2); **seed 1 silent revert in the P2 approach**: cube top 7.7 mm above board 3's underside, 14.6 mm in front of its edge.
+- Cause: the v1.0 compensation shrank the planner cube symmetrically, which also removed cuTAMP's 5 mm sphere margin at the cube TOP. The perceived shelf-z bias (+3.1 mm) then let the plan pass through the real board 3. A positive `world_activation_distance` is not an option: the placement sampler adds it to the placement height (F6 again).
+- Change: `comp_mode="bottom"`: shrink 5 mm at the support face only (model centre +2.5 mm; grasps and the held transform are re-expressed in the model frame). The sphere bottom still equals the true bottom, and the 5 mm margin is kept on every other face. Dev validation is re-run in full before the freeze.

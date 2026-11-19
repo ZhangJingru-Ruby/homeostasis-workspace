@@ -1,0 +1,262 @@
+[
+ {
+  "name": "seed10_R1",
+  "config": {
+   "seed": 10,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed11_R1",
+  "config": {
+   "seed": 11,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed12_R1",
+  "config": {
+   "seed": 12,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed13_R1",
+  "config": {
+   "seed": 13,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed14_R1",
+  "config": {
+   "seed": 14,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed15_R1",
+  "config": {
+   "seed": 15,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed16_R1",
+  "config": {
+   "seed": 16,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed17_R1",
+  "config": {
+   "seed": 17,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed18_R1",
+  "config": {
+   "seed": 18,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed19_R1",
+  "config": {
+   "seed": 19,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed10_R2",
+  "config": {
+   "seed": 10,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed11_R2",
+  "config": {
+   "seed": 11,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed12_R2",
+  "config": {
+   "seed": 12,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed13_R2",
+  "config": {
+   "seed": 13,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed14_R2",
+  "config": {
+   "seed": 14,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed15_R2",
+  "config": {
+   "seed": 15,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed16_R2",
+  "config": {
+   "seed": 16,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed17_R2",
+  "config": {
+   "seed": 17,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed18_R2",
+  "config": {
+   "seed": 18,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "seed19_R2",
+  "config": {
+   "seed": 19,
+   "arm": "R2",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ }
+]
