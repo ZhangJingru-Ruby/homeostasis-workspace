@@ -1,0 +1,1 @@
+{"seed": 10, "arm": "R1", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "strict_clean", "gap_gdr": 2.45, "MC": "release_refused", "gap": 6.884, "reverts": 0, "cutamp_s": 13.74, "K_MC": "strict_clean"}

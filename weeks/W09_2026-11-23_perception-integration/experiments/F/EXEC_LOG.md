@@ -60,3 +60,8 @@ Format: time (EST) · evidence · options · choice + why · type (impl / propos
 - v1.5 (`devval_v15/`): H-nat (native margins) release refused 6/6, as predicted. First H-nat+GDR0 pass showed 4/6 "max_descent 0 mm". **Bug** (mine): GDR used run_episode's 500-step cap, but hybrid episodes reach ~506 steps → GDR never ran. Fixed in `104d607` (step cap = episode budget 1000; honest label), tests 38/38. GDR re-executed from the same frozen plans: **6/6 strict** (R1: 1 descent, R2: 2 descents, 0 reverts). The buggy runs are kept.
 - K+GDR0 dev 6/6 (GDR never triggered; R2 margins ≤ 2 mm).
 - Freeze recorded in the spec at workspace `482d049`. Evaluation script `D_compare/eval/run_eval.sh` (sequential; held-out seeds 10–19 × R1/R2 × 5 arms).
+
+## 02:30 · V9-B selection rule (declared before the evaluation results are read)
+- Re-execute the frozen plans with `--video` (deterministic; MC-v1 must match the evaluation result, else the GIF is not used).
+- **Success pair:** the lowest-numbered held-out seed in D2 (perceived) where both K and H-nat+GDR0 are strict_clean. Fallback: D1.
+- **Informative failure:** the lowest-numbered held-out seed in D2 where H-sym or H-nat (no GDR) is not strict, shown next to K for the same seed. This is a real failure execution; no planning-only trace.
