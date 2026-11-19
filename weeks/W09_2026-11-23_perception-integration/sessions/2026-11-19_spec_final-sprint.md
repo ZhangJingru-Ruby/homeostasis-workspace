@@ -102,3 +102,17 @@ The times written in the headers above were estimates and are wrong. The actual 
   - H-nat+GDR0 releases after 1–3 descents with no new collisions.
   - H-sym: privileged mostly clean, perceived fragile (v1.3 dev R2: 0/3).
 - Dev validation v1.5 (H-nat + GDR0, R1/R2 seeds 0–2) runs before the freeze. H-sym dev evidence = `devval_v13/`.
+
+## FREEZE (02:29 EST) — Phase D evaluation, run once
+- Code frozen at homeostasis `w09-final` @ `104d6077999edb5125b8232920f8b41d1bbc1200` (includes fix `104d607`: the GDR step cap used run_episode's 500 instead of the episode budget. Implementation bug; the affected dev GDR runs were re-executed from the same frozen plans, and the buggy runs are kept as `exec_gdr_bug_stepcap500/`).
+- Dev validation summary (`devval_v13/` H-sym, `devval_v15/` H-nat ± GDR0 and K, `kgdr_devval/`):
+
+  | arm | R1 privileged (dev 0–2) | R2 perceived (dev 0–2) |
+  |---|---|---|
+  | K | 3/3 | 3/3 |
+  | K+GDR0 | 3/3 | 3/3 |
+  | H-sym | 3/3 | 0/3 (2 release refused, 1 revert) |
+  | H-nat | 0/3 (release refused) | 0/3 (release refused) |
+  | H-nat+GDR0 | 3/3 | 3/3 |
+
+- Evaluation: held-out seeds 10–19 × {R1, R2} × {K, K+GDR0, H-sym, H-nat, H-nat+GDR0}. Commands in `experiments/F/D_compare/eval/run_eval.sh`. No method change after this line.

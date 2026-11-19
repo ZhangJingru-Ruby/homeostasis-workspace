@@ -1,0 +1,6 @@
+{"seed": 0, "arm": "R1", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "strict_clean", "gap_gdr": 4.162, "MC": "release_refused", "gap": 8.164, "reverts": 0, "cutamp_s": 13.82, "K_MC": "strict_clean"}
+{"seed": 1, "arm": "R1", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "strict_clean", "gap_gdr": 2.974, "MC": "release_refused", "gap": 6.974, "reverts": 0, "cutamp_s": 13.77, "K_MC": "strict_clean"}
+{"seed": 2, "arm": "R1", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "release_refused", "gap_gdr": 6.777, "MC": "release_refused", "gap": 6.777, "reverts": 0, "cutamp_s": 30.33, "K_MC": "strict_clean"}
+{"seed": 0, "arm": "R2", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "release_refused", "gap_gdr": 11.167, "MC": "release_refused", "gap": 11.167, "reverts": 0, "cutamp_s": 15.31, "K_MC": "strict_clean"}
+{"seed": 1, "arm": "R2", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "release_refused", "gap_gdr": 10.525, "MC": "release_refused", "gap": 10.525, "reverts": 0, "cutamp_s": 16.31, "K_MC": "strict_clean"}
+{"seed": 2, "arm": "R2", "plan_found": true, "stop": "P2: release refused", "MC_gdr": "release_refused", "gap_gdr": 9.652, "MC": "release_refused", "gap": 9.652, "reverts": 0, "cutamp_s": 16.53, "K_MC": "strict_clean"}
