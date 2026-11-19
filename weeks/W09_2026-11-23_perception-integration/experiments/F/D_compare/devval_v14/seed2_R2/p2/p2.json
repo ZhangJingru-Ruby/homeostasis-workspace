@@ -1,0 +1,135 @@
+[
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": null,
+  "num_satisfying": 318,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 32
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 217
+   },
+   {
+    "k": 2,
+    "type": "trajectory",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+    "dt": 0.02,
+    "n": 104
+   },
+   {
+    "k": 3,
+    "type": "gripper",
+    "action": "open",
+    "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 5,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 120
+   }
+  ],
+  "wall_s": 7.95,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 318,
+   "num_particles": 1024,
+   "best_cost": 0.0034080701880156994,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+   ],
+   "found_solution": true
+  },
+  "case": "held",
+  "base": [
+   2.0960922241210938,
+   1.5633281469345093,
+   1.5708198547363281
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.32999998331069946,
+   1.5707963705062866
+  ],
+  "obj_from_grasp": [
+   [
+    4.475882416057326e-06,
+    -3.4865490672825467e-06,
+    -0.9999999933801555,
+    -0.005096882249184115
+   ],
+   [
+    0.00038741051264527425,
+    -0.9999999216473063,
+    3.4882828243562003e-06,
+    0.000116260261183281
+   ],
+   [
+    -0.9999999216433736,
+    -0.00038741713200185696,
+    -4.474531342860556e-06,
+    -0.003308730903074739
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "held_cube_world": [
+   [
+    -2.113188468610646e-05,
+    -0.9999999275956222,
+    -0.0003886039124319831,
+    2.0948505863815323
+   ],
+   [
+    0.9691080202631974,
+    -0.00011628645917223664,
+    0.2466368581152172,
+    2.096373556912681
+   ],
+   [
+    -0.24663685561641402,
+    -0.00037137051096298307,
+    0.9691080057350453,
+    0.8312999455564225
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+]

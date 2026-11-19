@@ -1,0 +1,14 @@
+{
+  "num_optimized_plans": 1,
+  "num_initial_plans": 0,
+  "num_skipped_plans": 0,
+  "num_satisfying_final": 395,
+  "num_particles": 1024,
+  "best_cost": 0.0036775930784642696,
+  "best_soft_cost": 0.0,
+  "final_plan_skeleton": [
+    "MoveHolding(cube0, grasp_held, q0, traj1, q1)",
+    "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+  ],
+  "found_solution": true
+}

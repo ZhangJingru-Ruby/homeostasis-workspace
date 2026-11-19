@@ -87,3 +87,18 @@ The times written in the headers above were estimates and are wrong. The actual 
 - Dev validation v1.3 (`experiments/F/D_compare/devval_v13/`): R1 seeds 0–2 → H strict 3/3 (gaps 1.83 / 2.09 / 0.90 mm). R2: plan 3/3; seeds 0 and 2 release refused (6.31 / 7.85 mm, as predicted in v1.2); **seed 1 silent revert in the P2 approach**: cube top 7.7 mm above board 3's underside, 14.6 mm in front of its edge.
 - Cause: the v1.0 compensation shrank the planner cube symmetrically, which also removed cuTAMP's 5 mm sphere margin at the cube TOP. The perceived shelf-z bias (+3.1 mm) then let the plan pass through the real board 3. A positive `world_activation_distance` is not an option: the placement sampler adds it to the placement height (F6 again).
 - Change: `comp_mode="bottom"`: shrink 5 mm at the support face only (model centre +2.5 mm; grasps and the held transform are re-expressed in the model frame). The sphere bottom still equals the true bottom, and the 5 mm margin is kept on every other face. Dev validation is re-run in full before the freeze.
+
+## Amendment v1.5 (02:23 EST) — anti-loop stop of the compensation line; final pre-freeze arm set
+- Dev validation v1.4 (`devval_v14/`): R1 seeds 0 and 2 → silent revert mid-approach (cube bottom −7.0 / −2.1 mm below the board-2 top at the stop) although the planned final gaps are fine (+1.12 / +1.96 mm; `p2/diag_place_gap.json`). [interpretation] With zero bottom padding, the true box's bottom edges and corners lie outside cuTAMP's sphere approximation and graze board 2's front edge. R2: seed 2 strict; seeds 0 and 1 release refused (6.15 / 6.51 mm).
+- **Anti-loop rule triggered.** Two materially different compensation variants (symmetric v1.3, bottom-only v1.4) each trade release failures for collision failures. The compensation line is stopped. Finding: removing cuTAMP's collision margin to fit KinDER's 5 mm release band makes transport fragile.
+- **Arms for the evaluation (pre-registered; all reported):**
+  - **K**, **K+GDR0** (KinDER bilevel, open-loop / + execution-layer GDR0).
+  - **H-sym** = v1.3 method (symmetric 5 mm compensation; cuTAMP-only release; the Level-2 method).
+  - **H-nat** = v1.5 method: native cuTAMP margins (no compensation).
+  - **H-nat+GDR0** = the same frozen H-nat plans, with KinDER's release band met by the shared GDR0 controller.
+  - The matched execution-layer comparison is **K+GDR0 vs H-nat+GDR0**. The cuTAMP-only comparison is **K vs H-sym**.
+- **Predictions [hypothesis]:**
+  - H-nat release_refused ≈ always (planned true gap = 5 mm padding + 0–3 mm sphere gap [+ perceived bias]).
+  - H-nat+GDR0 releases after 1–3 descents with no new collisions.
+  - H-sym: privileged mostly clean, perceived fragile (v1.3 dev R2: 0/3).
+- Dev validation v1.5 (H-nat + GDR0, R1/R2 seeds 0–2) runs before the freeze. H-sym dev evidence = `devval_v13/`.

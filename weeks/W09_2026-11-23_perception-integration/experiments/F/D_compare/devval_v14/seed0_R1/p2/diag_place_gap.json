@@ -1,0 +1,19 @@
+{
+ "frame": "S",
+ "dims": [
+  0.05000000074505806,
+  0.05000000074505806,
+  0.09500000149011611
+ ],
+ "n_spheres": 50,
+ "sphere_bottom_obj_m": -0.05249999836087227,
+ "box_bottom_obj_m": -0.052500000745058055,
+ "sphere_excess_below_box_mm": -0.0,
+ "obj_z_axis_world": [
+  0.0,
+  -1e-05,
+  1.0
+ ],
+ "planned_true_gap_mm": 1.124,
+ "planned_sphere_gap_mm": 1.124
+}

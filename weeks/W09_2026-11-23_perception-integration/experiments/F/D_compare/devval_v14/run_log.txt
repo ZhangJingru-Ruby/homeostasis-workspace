@@ -1,0 +1,6 @@
+{"seed": 0, "arm": "R1", "plan_found": true, "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=118", "MC": "never_attempted_release", "gap": -7.038, "reverts": 1, "cutamp_s": 16.15, "K_MC": "strict_clean"}
+{"seed": 1, "arm": "R1", "plan_found": true, "stop": null, "MC": "strict_clean", "gap": 1.963, "reverts": 0, "cutamp_s": 19.01, "K_MC": "strict_clean"}
+{"seed": 2, "arm": "R1", "plan_found": true, "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=165", "MC": "never_attempted_release", "gap": -2.118, "reverts": 1, "cutamp_s": 13.94, "K_MC": "strict_clean"}
+{"seed": 0, "arm": "R2", "plan_found": true, "stop": "P2: release refused", "MC": "release_refused", "gap": 6.153, "reverts": 0, "cutamp_s": 19.5, "K_MC": "strict_clean"}
+{"seed": 1, "arm": "R2", "plan_found": true, "stop": "P2: release refused", "MC": "release_refused", "gap": 6.506, "reverts": 0, "cutamp_s": 15.41, "K_MC": "strict_clean"}
+{"seed": 2, "arm": "R2", "plan_found": true, "stop": null, "MC": "strict_clean", "gap": 4.553, "reverts": 0, "cutamp_s": 13.84, "K_MC": "strict_clean"}

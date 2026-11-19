@@ -1,0 +1,131 @@
+{
+ "seed": 1,
+ "arm": "R2",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 119,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 149,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 150,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 180,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 293,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 336,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 516,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 546,
+   "stop": null
+  },
+  {
+   "phase": "P2:open",
+   "end_n": 547,
+   "grasp_after": true
+  }
+ ],
+ "stop": "P2: release refused",
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.752,
+ "B_err": 1.1920928955078125e-07,
+ "b_state_written": true,
+ "release_refused_at": 547,
+ "steps": 547,
+ "success": false,
+ "wall_s": 1.21,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 150,
+  "open_attempts_while_grasped": [
+   547
+  ],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": 6.506,
+   "center_minus_shelf_xy_mm": [
+    21.84,
+    -36.75
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 0
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": 6.506,
+   "top_minus_board3_bottom_mm": -147.494,
+   "center_shelf_frame_mm": [
+    21.84,
+    -36.75
+   ],
+   "center_z_m": 0.61626,
+   "support_margin_mm": 90.25
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": null
+  },
+  "at_first_open": {
+   "bottom_minus_board2_top_mm": 6.506,
+   "top_minus_board3_bottom_mm": -147.494,
+   "center_shelf_frame_mm": [
+    21.84,
+    -36.75
+   ],
+   "center_z_m": 0.61626,
+   "support_margin_mm": 90.25
+  },
+  "min_arm_aabb_z_mm": -3.18,
+  "grasped": true,
+  "released": false,
+  "released_before_first_open": false,
+  "n_reverts_manip": 0,
+  "official_env_success": false,
+  "steps": 547,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": true,
+  "release_success": false,
+  "on_target_layer": false,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": false,
+  "failure_category": "release_refused"
+ },
+ "outcome_detail": "exec_release_refused"
+}
