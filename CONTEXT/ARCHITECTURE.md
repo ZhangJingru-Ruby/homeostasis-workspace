@@ -1,6 +1,6 @@
 # Homeostasis Architecture Contract
 
-Updated: 2026-11-18 (W09 S1) | Status: maintained architecture map, **not** an approved architecture version ("architecture V1" remains unapproved; the W09 figure called **viz V1** is only a pipeline diagram)
+Updated: 2026-11-19 (W09 final sprint; `w09-final` @ `55dfc58`) | Status: maintained architecture map, **not** an approved architecture version ("architecture V1" remains unapproved; the W09 figure called **viz V1** is only a pipeline diagram)
 Source snapshot: `code/homeostasis@340fc48` (branch `w09-perception`); pinned `kindergarden@3f57bb6`, `kinder-baselines@0c13d8b` (both clean, read-only), `bilevel_planning==0.1.4`. Re-check SHAs before execution. Interfaces are documented in module docstrings: `pipeline/config.py`, `pipeline/episode.py`, `eval/kinder_probe.py`, `perception/*.py` (the earlier link to `docs/interfaces.md` was dangling: no such file).
 
 ## Ownership and data flow (W09 closed loop)
@@ -17,7 +17,9 @@ Source snapshot: `code/homeostasis@340fc48` (branch `w09-perception`); pinned `k
 | kinder-baselines bilevel planner (SESAME) | Plans from obs + `Shelf3DEnvConfig` | [verified] P3 R1/R2; E1 maps its tolerance. |
 | `pipeline/` (`EpisodeConfig`, `run_episode`) | One composable episode; E1/E2/E3 hooks as config fields | [verified] S1 A1–A4 (65-run regression, E1 parity, live scan); E2/E3 hooks smoke-tested only. |
 | `eval/kinder_probe.py` | Evaluator-only: reverted steps, release gap, on_top, clean | [verified] Reproduces E1 events/reverts (S1 A2). |
-| TiPToP / cuTAMP planner | Second planner for the two-planner comparison | [proposed] Feasibility work in progress (S2, other session). |
+| `eval/manipulation_contract.py` (MC-v1) | Evaluator-only strict contract: grasp/carry/release/on-target (support proxy)/penetration/arm-floor proxy/reverts → strict_clean; planner-agnostic | [verified] 15 tests; E1 cases reproduced; P3 regression 65/65 byte-identical (`experiments/F/A_contract`). |
+| `planning/place_refinement.py` (GDR) | Execution-layer guarded-descent release on the robot's own grasp state (+ optional D1 + raise patch) | [verified] Held-out 30/70 → 65–66/70 strict (`experiments/F/B_place`); off by default. Kinematic-sim proxy of contact-triggered release. |
+| TiPToP / cuTAMP planner | Second planner (Kinova-local manipulation; navigation shared with KinDER) | [verified at hybrid scope] cuTAMP v0.0.6 + cuRobo Kinova through a 6-patch runtime shim (`experiments/w09/s2/`, upstream untouched): pick at KinDER base A, held-start place on board 2 at B, executed in KinDER. Native margins need GDR to meet KinDER's 5 mm release band (`experiments/F`). |
 | Household homeostasis policy | WHEN/WHERE to intervene from public history | [proposed] Science paused (W07). |
 
 Validated path at this scope: KinDER RGB-D (idealized depth) + idealized proprioception → D6r2 scan → Gemini + SAM-2 (cached or fresh) → P2c v1.1 scene → perceived obs/config → KinDER bilevel planner (+D1) → open-loop execution in the same sim. Held-out 10/10 (P3), reproduced byte for byte by `run_episode` (S1). Scope limits: one static scene, one object, the default shelf (shelf n_eff = 1), known shelf dims (D3a).
@@ -38,7 +40,8 @@ Validated path at this scope: KinDER RGB-D (idealized depth) + idealized proprio
 | E1 belief perturbation | `planner_belief_delta_mm` | [verified] E1/E1b; one-sided ~4.5 mm place-height window. |
 | E2 shelf variation / E3 depth noise | `env_overrides` / `depth_noise` | [dashed] Implemented, smoke only. |
 | Live detection inside `run_episode` | pixi subprocess wrapper (paid) | [dashed] Command unit-tested; never executed from the pipeline. |
-| Two-planner comparison, homeostasis policy | — | [dotted] Proposed. |
+| Two-planner comparison (hybrid, shared nav) | `experiments/w09/f_c_run.py` + `f_c_kinder.py` | [verified] held-out 10–19, privileged + perceived, n = 10 per cell, shelf n_eff = 1 (`experiments/F/D_compare`). |
+| Homeostasis policy | — | [dotted] Proposed. |
 
 Figures use **solid** edges for paths validated at the stated scope, **dashed** for paths implemented without integration validation, **dotted** for future design. Caption each figure with source SHA, evidence scope and missing links. The current figure is `weeks/W09_2026-11-23_perception-integration/experiments/S1/viz/V1_pipeline.png`.
 
