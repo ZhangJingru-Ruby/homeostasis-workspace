@@ -74,3 +74,8 @@ Phase C reached Level 2 on dev seed 0 (privileged): hybrid strict_clean (gap 3.3
 - **Evaluation (run once after freeze):** P3 held-out seeds 10–19, D1 = R1 privileged, D2 = R2 perceived (cached scans + detections, $0). Same 10 scenes in both (cube pose varies; one shelf, shelf n_eff = 1).
 - **Metrics:** plan_found, grasp, carry (layer-2 arrival), release, on_target_layer, strict_clean, official, planning latency, execution steps, reverts, failure category, per seed.
 - **Predictions [hypothesis]:** D1: K strict 10/10 (P3 re-score), H plan-found ≥ 8/10 and strict ≥ 7/10. D2: K strict 10/10 (P3 re-score); H release_refused frequent, because H's planned gap (sphere gap 0–3 mm + kinematic tol) adds to the perceived Δz (+3.3–3.8 mm) ⇒ true gap ≈ 3–7 mm; H+GDR0 recovers most of these.
+
+## Amendment v1.3 (2026-11-19 06:00 EST) — dev-validation finding, before the freeze
+- Dev validation v1.2 (`experiments/F/D_compare/devval/`): R1 seeds 1, 2 → H strict_clean (gaps 1.99 / 1.86 mm). **R2 seed 0 → P1 no plan after 466 s**: all 985 satisfying particles failed the final retract with INVALID_START_STATE_WORLD_COLLISION. The perceived cube (z −1.8 mm, half-z +2.1 mm) has its believed bottom 4.1 mm below the floor; with cuTAMP's 5 mm sphere padding it starts 1.1 mm inside the 8 mm-lowered planner floor. R2 seeds 1, 2 were aborted (same mechanism expected; logged, not hidden).
+- Changes: (i) P1 planner-floor margin 8 → 15 mm (covers believed cube-bottom errors ≤ 10 mm; the real floor is still checked by MC-v1 floor_ok); (ii) cuTAMP `max_motion_refine_attempts` = 25 per sub-problem, so the registered ≤ 60 s budget is enforced (v1.2 had no cap: 985 × 0.47 s).
+- Dev validation is re-run in full (R1 seeds 0–2, R2 seeds 0–2) with v1.3 before the freeze.

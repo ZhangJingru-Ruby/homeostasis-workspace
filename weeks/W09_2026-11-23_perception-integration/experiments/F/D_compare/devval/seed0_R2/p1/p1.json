@@ -1,0 +1,42 @@
+[
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": 6,
+  "num_satisfying": 985,
+  "failure_reason": "Motion planning failed for 985/985 satisfying particle(s)",
+  "motion_plan_found": false,
+  "wall_s": 466.41,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 985,
+   "num_particles": 1024,
+   "best_cost": 0.002271429868414998,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveFree(q0, traj1, q1)",
+    "Pick(cube0, grasp1, q1)"
+   ],
+   "found_solution": false
+  },
+  "frame": "S",
+  "thetas": null,
+  "floor_drop": 0.008,
+  "base": [
+   -0.2365971803665161,
+   -0.268014132976532,
+   -0.3617420196533203
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+{
+ "seed": 0,
+ "arm": "R2",
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "planner_patch": {
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "32f8958ea62cb1ba5a4eeeffda3f07c209c88608637412d67b61d855a4c4a626"
+ },
+ "q_init": [
+  0.0,
+  -0.3499999940395355,
+  -3.1415927410125732,
+  -2.5,
+  0.0,
+  0.33000004291534424,
+  1.5707963705062866
+ ],
+ "planner_config": {
+  "shelf_pose": [
+   [
+    2.0018056799937427,
+    2.3995407825311545,
+    0.023147391234754622
+   ],
+   [
+    0.0,
+    0.0,
+    1.1757365512905529e-05,
+    0.9999999999308822
+   ]
+  ],
+  "shelf_width": 0.60198,
+  "shelf_depth": 0.254,
+  "shelf_height": 0.0127,
+  "shelf_spacing": 0.254,
+  "shelf_support_width": 0.0127,
+  "shelf_num_layers": 4,
+  "block_half_extents": [
+   0.05067141526136201,
+   0.025340035204270084,
+   0.027102130559605836
+  ]
+ },
+ "plan_obs_fields": {
+  "robot.pos_base_x": 0.0,
+  "robot.pos_base_y": 0.0,
+  "robot.pos_base_rot": 5.245366878625646e-07,
+  "robot.joint_1": 0.0,
+  "robot.joint_2": -0.3499999940395355,
+  "robot.joint_3": -3.1415927410125732,
+  "robot.joint_4": -2.5,
+  "robot.joint_5": 0.0,
+  "robot.joint_6": 0.33000004291534424,
+  "robot.joint_7": 1.5707963705062866,
+  "robot.finger_state": 0.0,
+  "robot.grasp_active": 0.0,
+  "robot.grasp_tf_x": 0.0,
+  "robot.grasp_tf_y": 0.0,
+  "robot.grasp_tf_z": 0.0,
+  "robot.grasp_tf_qx": 0.0,
+  "robot.grasp_tf_qy": 0.0,
+  "robot.grasp_tf_qz": 0.0,
+  "robot.grasp_tf_qw": 0.0,
+  "shelf.pose_x": 2.0018057823181152,
+  "shelf.pose_y": 2.399540901184082,
+  "shelf.pose_z": 0.02314739115536213,
+  "shelf.pose_qx": 0.0,
+  "shelf.pose_qy": 0.0,
+  "shelf.pose_qz": 1.1757365427911282e-05,
+  "shelf.pose_qw": 1.0,
+  "cube0.pose_x": 0.27364039421081543,
+  "cube0.pose_y": -0.4610844552516937,
+  "cube0.pose_z": 0.02299196645617485,
+  "cube0.pose_qx": 0.0,
+  "cube0.pose_qy": 0.0,
+  "cube0.pose_qz": -6.192593718878925e-05,
+  "cube0.pose_qw": 1.0,
+  "cube0.grasp_active": 0.0,
+  "cube0.object_type": -1.0,
+  "cube0.half_extent_x": 0.05067141354084015,
+  "cube0.half_extent_y": 0.025340035557746887,
+  "cube0.half_extent_z": 0.02710213139653206
+ },
+ "post_scan_obs_robot": {
+  "robot.pos_base_x": 0.0,
+  "robot.pos_base_y": 0.0,
+  "robot.pos_base_rot": 5.245366878625646e-07,
+  "robot.joint_1": 0.0,
+  "robot.joint_2": -0.3499999940395355,
+  "robot.joint_3": -3.1415927410125732,
+  "robot.joint_4": -2.5,
+  "robot.joint_5": 0.0,
+  "robot.joint_6": 0.33000004291534424,
+  "robot.joint_7": 1.5707963705062866,
+  "robot.finger_state": 0.0,
+  "robot.grasp_active": 0.0,
+  "robot.grasp_tf_x": 0.0,
+  "robot.grasp_tf_y": 0.0,
+  "robot.grasp_tf_z": 0.0,
+  "robot.grasp_tf_qx": 0.0,
+  "robot.grasp_tf_qy": 0.0,
+  "robot.grasp_tf_qz": 0.0,
+  "robot.grasp_tf_qw": 0.0
+ },
+ "K_plan_found": true,
+ "K_planning_time_s": 0.607,
+ "K_plan_sha256": "b76c5a770591513802333c5f6807ef5e7bc87495c73537203c1fcc29a3dd550a",
+ "nav1_actions": [
+  [
+   -0.1202225536108017,
+   -0.13365520536899567,
+   -0.18087127804756165,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   -0.11637462675571442,
+   -0.13435892760753632,
+   -0.18087126314640045,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "A": [
+  -0.2365971803665161,
+  -0.268014132976532,
+  -0.3617420196533203
+ ],
+ "B": [
+  1.8641165494918823,
+  1.5520199537277222,
+  1.5708198547363281
+ ],
+ "K_steps": 207,
+ "K_success": true,
+ "K_probe": {
+  "reverts": {
+   "scan": 0,
+   "plan_exec": []
+  },
+  "events": {
+   "grasp_step": 52,
+   "open_attempts_while_grasped": [
+    207
+   ],
+   "release_step": 207,
+   "at_release": {
+    "bottom_minus_layer2_top_mm": 4.531,
+    "center_minus_shelf_xy_mm": [
+     -136.63,
+     -80.79
+    ]
+   },
+   "final": {
+    "bottom_minus_layer2_top_mm": 4.531,
+    "center_minus_shelf_xy_mm": [
+     -136.63,
+     -80.79
+    ]
+   }
+  },
+  "metrics": {
+   "release_gap_mm": 4.531,
+   "on_top": true,
+   "clean": true,
+   "supported": true,
+   "n_reverts_plan_exec": 0
+  },
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 4.531,
+    "top_minus_board3_bottom_mm": -149.446,
+    "center_shelf_frame_mm": [
+     -136.63,
+     -80.79
+    ],
+    "center_z_m": 0.61429,
+    "support_margin_mm": 46.21
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": 2
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 4.531,
+    "top_minus_board3_bottom_mm": -149.446,
+    "center_shelf_frame_mm": [
+     -136.63,
+     -80.79
+    ],
+    "center_z_m": 0.61429,
+    "support_margin_mm": 46.21
+   },
+   "min_arm_aabb_z_mm": -1.01,
+   "grasped": true,
+   "released": true,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": true,
+   "steps": 207,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": true,
+   "on_target_layer": true,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  },
+  "outcome_detail": "success"
+ }
+}

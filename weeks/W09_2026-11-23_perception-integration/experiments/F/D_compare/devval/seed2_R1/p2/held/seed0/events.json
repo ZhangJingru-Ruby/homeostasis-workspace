@@ -1,0 +1,43 @@
+[
+ {
+  "k": 0,
+  "type": "trajectory",
+  "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+  "dt": 0.02,
+  "n": 33
+ },
+ {
+  "k": 1,
+  "type": "trajectory",
+  "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+  "dt": 0.02,
+  "n": 127
+ },
+ {
+  "k": 2,
+  "type": "trajectory",
+  "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+  "dt": 0.02,
+  "n": 31
+ },
+ {
+  "k": 3,
+  "type": "gripper",
+  "action": "open",
+  "label": "Place(cube0, grasp_held, pose1, shelf_board_2, q1)"
+ },
+ {
+  "k": 4,
+  "type": "trajectory",
+  "label": "GoToInitial(q0)",
+  "dt": 0.02,
+  "n": 31
+ },
+ {
+  "k": 5,
+  "type": "trajectory",
+  "label": "GoToInitial(q0)",
+  "dt": 0.02,
+  "n": 117
+ }
+]

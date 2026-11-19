@@ -1,0 +1,92 @@
+{
+ "seed": 0,
+ "arm": "R2",
+ "method": {
+  "frame": "S",
+  "bottom_comp_mm": 5.0,
+  "support_tol_m": 0.003,
+  "max_loop_s": 30.0,
+  "cutamp_seed": 0,
+  "placement_check": "obb",
+  "p1_floor_drop_m": 0.008,
+  "grasps": "standing_grasps (6: 2 finger flips x 3 offsets)"
+ },
+ "gdr": false,
+ "commands": [
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py ref --seed 0 --arm R2 --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/devval/seed0_R2/ref",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 6.03,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/devval/seed0_R2/ref.log"
+  },
+  {
+   "cmd": "pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python -X faulthandler cutamp_shelf.py p1 --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/devval/seed0_R2/ref --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/devval/seed0_R2/p1 --seeds 0 --frame S --bottom-comp-mm 5.0 --support-tol 0.003 --max-loop 30.0",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/s2",
+   "rc": 0,
+   "wall_s": 469.73,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/devval/seed0_R2/p1.log"
+  }
+ ],
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "K": {
+  "K_plan_found": true,
+  "K_success": true,
+  "K_steps": 207,
+  "K_planning_time_s": 0.607,
+  "K_plan_sha256": "b76c5a770591513802333c5f6807ef5e7bc87495c73537203c1fcc29a3dd550a",
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 4.531,
+    "top_minus_board3_bottom_mm": -149.446,
+    "center_shelf_frame_mm": [
+     -136.63,
+     -80.79
+    ],
+    "center_z_m": 0.61429,
+    "support_margin_mm": 46.21
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": 2
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 4.531,
+    "top_minus_board3_bottom_mm": -149.446,
+    "center_shelf_frame_mm": [
+     -136.63,
+     -80.79
+    ],
+    "center_z_m": 0.61429,
+    "support_margin_mm": 46.21
+   },
+   "min_arm_aabb_z_mm": -1.01,
+   "grasped": true,
+   "released": true,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": true,
+   "steps": 207,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": true,
+   "on_target_layer": true,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  }
+ },
+ "P1": {
+  "num_satisfying": 985,
+  "motion_plan_found": false,
+  "failure_reason": "Motion planning failed for 985/985 satisfying particle(s)",
+  "wall_s": 466.41,
+  "exception": null
+ },
+ "stop": "P1 (pick) no plan",
+ "cutamp_planning_wall_s": 466.41,
+ "plan_found": false
+}
