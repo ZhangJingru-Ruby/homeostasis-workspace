@@ -58,3 +58,8 @@ V9-0 contract diagram; V9-B1 GDR vs BASE (dev + held-out); V9-A comparison chart
 
 ## Artifacts / rollback
 `experiments/F/{A_contract,B_place,C_cutamp,D_compare,viz}`, one REPORT per phase + `experiments/F/REPORT.md` (summary). Rollback: everything lives on branch `w09-final` and under `experiments/F/`; `w09-perception` and `w09-s2-cutamp` are untouched.
+
+## Amendment v1.1 (2026-11-19 03:10 EST, before any Phase B evaluation run; smoke/diagnostic only)
+- Finding (`experiments/F/B_place/diag_raise/`, ctrl seed 0): raise 3 mm → plan, gap 3.435 mm; 4 mm → 4.432 mm; **4.6 mm and 5 mm → "No plan found"**. The KinDER bilevel planner simulates the release with the same 5 mm rule, so its own place step fails when g0 + r > 5 mm. A planner-side raise is therefore capped at 5 − g0 ≈ 4.55 mm.
+- Change: arm GDR5 → **GDR3** (raise r = 3 mm; planner-sim gap 3.44 mm). Δ = 4 mm and D = 40 mm unchanged.
+- Updated predictions (gap₀ = g0 + Δz + r): BASE clean iff 0 ≤ Δz < 4.55; GDR0 iff −0.45 ≤ Δz ≤ 44.55; **GDR3 iff −3.45 ≤ Δz ≤ 41.55**. Dev cells: ctrl, z+3, hx+3 clean in all arms; z+6, z+10, z+20 clean in GDR0/GDR3 only; z−2, hx−2 clean in GDR3 only; z−4 clean in none (GDR3 gap₀ −0.55 mm).

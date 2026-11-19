@@ -1,0 +1,94 @@
+[
+ {
+  "name": "ctrl_GDR0_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {},
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "ctrl_GDR5_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {},
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 5.0
+   }
+  }
+ },
+ {
+  "name": "z+5_GDR0_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {
+    "z": 5.0
+   },
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "z+5_GDR5_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {
+    "z": 5.0
+   },
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 5.0
+   }
+  }
+ },
+ {
+  "name": "z-2_GDR0_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {
+    "z": -2.0
+   },
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   }
+  }
+ },
+ {
+  "name": "z-2_GDR5_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "planner_belief_delta_mm": {
+    "z": -2.0
+   },
+   "place_refinement": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 5.0
+   }
+  }
+ }
+]

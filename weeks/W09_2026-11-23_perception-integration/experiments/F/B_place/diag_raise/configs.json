@@ -1,0 +1,35 @@
+[
+ {
+  "name": "ctrl_raise3.0_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "place_refinement": {
+    "raise_mm": 3.0
+   }
+  }
+ },
+ {
+  "name": "ctrl_raise4.0_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "place_refinement": {
+    "raise_mm": 4.0
+   }
+  }
+ },
+ {
+  "name": "ctrl_raise4.6_seed0",
+  "config": {
+   "seed": 0,
+   "arm": "R1",
+   "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/dev",
+   "place_refinement": {
+    "raise_mm": 4.6
+   }
+  }
+ }
+]
