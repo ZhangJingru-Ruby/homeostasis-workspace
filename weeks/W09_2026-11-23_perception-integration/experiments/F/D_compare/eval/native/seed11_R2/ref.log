@@ -1,0 +1,10 @@
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{"seed": 11, "arm": "R2", "K_plan_found": true, "K_success": true, "K_steps": 177, "A": [-1.2125908136367798, 0.001070286612957716, -0.003961244132369757], "B": [2.032273530960083, 1.5538443326950073, 1.5708177089691162], "K_planning_time_s": 0.585, "K_MC": "strict_clean", "nav1": 9}

@@ -1,0 +1,15 @@
+{
+ "note": "SHA256 of all F MP4s (run-level ones are gitignored, local on prpl-ws-0)",
+ "files": {
+  "C_cutamp/dev_seed0_R1/exec_full/overview_base_wrist.mp4": "bf6e6552419cc219f0d08abfd35196c698e90cbbba1df698b65ddcca68f06c9e",
+  "C_cutamp/dev_seed0_R1_c1/exec/overview_base_wrist.mp4": "b5d713b9ea53c9ecdc3c2bee9bfafe5e52709d14316ddb39451557eb29331ddb",
+  "viz/V9-B_master_HnatGDR_seed10_R2.mp4": "2d7873ec0078c23a042cf4653a6640d311b1bd8ef0233c5520483a61ca0f4402",
+  "viz/V9-B_master_Hnat_seed10_R2.mp4": "7c571ff58e2b1fb6bd02bad86a9afa3ec7f7f6eaa64794db5a84257a082008ef",
+  "viz/V9-B_master_K_seed10_R2.mp4": "71583d10e3c91c7e960b7ebd3ccf19214bb7ee097bec0fd902eebab140d103f7",
+  "viz/v9b_runs/HnatGDR_seed10_R2/closeup.mp4": "2d7873ec0078c23a042cf4653a6640d311b1bd8ef0233c5520483a61ca0f4402",
+  "viz/v9b_runs/HnatGDR_seed10_R2/overview_base_wrist.mp4": "6bbae711417e1e9b9f8ea3686a03bc8d9f4913ac450946ecdb0e31ab8f5d65ee",
+  "viz/v9b_runs/Hnat_seed10_R2/closeup.mp4": "7c571ff58e2b1fb6bd02bad86a9afa3ec7f7f6eaa64794db5a84257a082008ef",
+  "viz/v9b_runs/Hnat_seed10_R2/overview_base_wrist.mp4": "f493148ee554f415b5e49ad42b47529f41b7a50a7fa755c8ad901e6da4942083",
+  "viz/v9b_runs/K_seed10_R2/closeup.mp4": "71583d10e3c91c7e960b7ebd3ccf19214bb7ee097bec0fd902eebab140d103f7"
+ }
+}

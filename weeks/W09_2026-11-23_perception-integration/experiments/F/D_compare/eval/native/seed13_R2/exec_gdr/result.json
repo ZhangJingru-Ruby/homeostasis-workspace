@@ -1,0 +1,168 @@
+{
+ "seed": 13,
+ "arm": "R2",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 119,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 149,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 150,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 180,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 289,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 330,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 413,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 443,
+   "stop": null
+  },
+  {
+   "phase": "P2:open",
+   "end_n": 444,
+   "grasp_after": true
+  }
+ ],
+ "stop": "P2: release refused (gdr released)",
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.737,
+ "B_err": 0.0,
+ "b_state_written": true,
+ "release_refused_at": 444,
+ "gdr": {
+  "params": {
+   "step_mm": 4.0,
+   "max_descent_mm": 40.0,
+   "raise_mm": 0.0
+  },
+  "triggered": true,
+  "trigger_step": 444,
+  "steps": [
+   {
+    "n": 445,
+    "descent_mm": 4.0,
+    "ik_err_mm": 0.0019,
+    "blocked": false,
+    "released": false
+   },
+   {
+    "n": 447,
+    "descent_mm": 8.0,
+    "ik_err_mm": 0.0397,
+    "blocked": false,
+    "released": true
+   }
+  ],
+  "released": true,
+  "end": "released",
+  "total_descent_mm": 8.0
+ },
+ "steps": 448,
+ "success": true,
+ "wall_s": 1.78,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 150,
+  "open_attempts_while_grasped": [
+   444,
+   446,
+   448
+  ],
+  "release_step": 448,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 3.203,
+   "center_minus_shelf_xy_mm": [
+    16.41,
+    70.98
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 3.203,
+   "center_minus_shelf_xy_mm": [
+    16.41,
+    70.98
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 3.203,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": 3.203,
+   "top_minus_board3_bottom_mm": -150.794,
+   "center_shelf_frame_mm": [
+    16.41,
+    70.98
+   ],
+   "center_z_m": 0.61295,
+   "support_margin_mm": 56.02
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": 2
+  },
+  "at_first_open": {
+   "bottom_minus_board2_top_mm": 11.203,
+   "top_minus_board3_bottom_mm": -142.797,
+   "center_shelf_frame_mm": [
+    16.41,
+    71.02
+   ],
+   "center_z_m": 0.62095,
+   "support_margin_mm": 55.98
+  },
+  "min_arm_aabb_z_mm": -3.14,
+  "grasped": true,
+  "released": true,
+  "released_before_first_open": false,
+  "n_reverts_manip": 0,
+  "official_env_success": true,
+  "steps": 448,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": true,
+  "release_success": true,
+  "on_target_layer": true,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": true,
+  "failure_category": "strict_clean"
+ },
+ "outcome_detail": "success"
+}

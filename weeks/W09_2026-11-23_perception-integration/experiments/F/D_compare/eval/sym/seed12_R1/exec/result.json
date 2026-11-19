@@ -1,0 +1,137 @@
+{
+ "seed": 12,
+ "arm": "R1",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "privileged_object_centric_observation",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 120,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 150,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 151,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 181,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 292,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 337,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 566,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 607,
+   "stop": null
+  },
+  {
+   "phase": "P2:open",
+   "end_n": 608,
+   "grasp_after": false
+  }
+ ],
+ "stop": null,
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.739,
+ "B_err": 1.1920928955078125e-07,
+ "b_state_written": true,
+ "steps": 608,
+ "success": true,
+ "wall_s": 1.24,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 151,
+  "open_attempts_while_grasped": [
+   608
+  ],
+  "release_step": 608,
+  "at_release": {
+   "bottom_minus_layer2_top_mm": 3.022,
+   "center_minus_shelf_xy_mm": [
+    -127.63,
+    -23.88
+   ]
+  },
+  "final": {
+   "bottom_minus_layer2_top_mm": 3.022,
+   "center_minus_shelf_xy_mm": [
+    -127.63,
+    -23.88
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": 3.022,
+  "on_top": true,
+  "clean": true,
+  "supported": true,
+  "n_reverts_plan_exec": 0
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": 3.022,
+   "top_minus_board3_bottom_mm": -150.977,
+   "center_shelf_frame_mm": [
+    -127.63,
+    -23.88
+   ],
+   "center_z_m": 0.61277,
+   "support_margin_mm": 103.12
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": 2
+  },
+  "at_first_open": {
+   "bottom_minus_board2_top_mm": 3.022,
+   "top_minus_board3_bottom_mm": -150.977,
+   "center_shelf_frame_mm": [
+    -127.63,
+    -23.88
+   ],
+   "center_z_m": 0.61277,
+   "support_margin_mm": 103.12
+  },
+  "min_arm_aabb_z_mm": -3.68,
+  "grasped": true,
+  "released": true,
+  "released_before_first_open": false,
+  "n_reverts_manip": 0,
+  "official_env_success": true,
+  "steps": 608,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": true,
+  "release_success": true,
+  "on_target_layer": true,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": true,
+  "failure_category": "strict_clean"
+ },
+ "outcome_detail": "success"
+}

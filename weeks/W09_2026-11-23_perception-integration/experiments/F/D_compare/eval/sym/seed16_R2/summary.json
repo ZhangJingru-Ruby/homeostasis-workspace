@@ -1,0 +1,167 @@
+{
+ "seed": 16,
+ "arm": "R2",
+ "variant": "sym",
+ "method": {
+  "frame": "S",
+  "bottom_comp_mm": 5.0,
+  "comp_mode": "sym",
+  "support_tol_m": 0.003,
+  "max_loop_s": 30.0,
+  "cutamp_seed": 0,
+  "placement_check": "obb",
+  "p1_floor_drop_m": 0.015,
+  "max_motion_refine_attempts": 25,
+  "grasps": "standing_grasps (6: 2 finger flips x 3 offsets)"
+ },
+ "gdr": false,
+ "commands": [
+  {
+   "cmd": "pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python -X faulthandler cutamp_shelf.py p1 --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/ref --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p1 --seeds 0 --frame S --bottom-comp-mm 5.0 --comp-mode sym --support-tol 0.003 --max-loop 30.0 --floor-drop-p1 0.015 --max-refine 25",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/s2",
+   "rc": 0,
+   "wall_s": 9.18,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p1.log"
+  },
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py exec --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/ref --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --p1 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p1/seed0 --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/exec_p1",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 5.44,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/exec_p1.log"
+  },
+  {
+   "cmd": "pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python -X faulthandler cutamp_shelf.py p2 --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/ref --bstate /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/exec_p1/b_state.json --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p2 --seeds 0 --frame S --bottom-comp-mm 5.0 --comp-mode sym --support-tol 0.003 --max-loop 30.0 --floor-drop-p1 0.015 --max-refine 25",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/s2",
+   "rc": 0,
+   "wall_s": 11.06,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p2.log"
+  },
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py exec --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/ref --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --p1 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p1/seed0 --p2 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/p2/held/seed0 --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/exec",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 5.53,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/sym/seed16_R2/exec.log"
+  }
+ ],
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "K": {
+  "K_plan_found": true,
+  "K_success": true,
+  "K_steps": 203,
+  "K_planning_time_s": 0.595,
+  "K_plan_sha256": "884c11705e40270fbaec80d3286e4d3314883494b28b9a53516c62857d2b9964",
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 2.624,
+    "top_minus_board3_bottom_mm": -151.328,
+    "center_shelf_frame_mm": [
+     -120.26,
+     -30.74
+    ],
+    "center_z_m": 0.6124,
+    "support_margin_mm": 96.26
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": 2
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 2.624,
+    "top_minus_board3_bottom_mm": -151.328,
+    "center_shelf_frame_mm": [
+     -120.26,
+     -30.74
+    ],
+    "center_z_m": 0.6124,
+    "support_margin_mm": 96.26
+   },
+   "min_arm_aabb_z_mm": -0.69,
+   "grasped": true,
+   "released": true,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": true,
+   "steps": 203,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": true,
+   "on_target_layer": true,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  }
+ },
+ "P1": {
+  "num_satisfying": 985,
+  "motion_plan_found": true,
+  "failure_reason": null,
+  "wall_s": 5.87,
+  "exception": null
+ },
+ "P2": {
+  "num_satisfying": 412,
+  "motion_plan_found": true,
+  "failure_reason": null,
+  "wall_s": 7.75,
+  "exception": null
+ },
+ "exec": {
+  "stop": "P2: release refused",
+  "steps": 490,
+  "success": false,
+  "nav2_planning_time_s": 0.735,
+  "gdr": null,
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 6.179,
+    "top_minus_board3_bottom_mm": -147.82,
+    "center_shelf_frame_mm": [
+     -122.04,
+     -20.18
+    ],
+    "center_z_m": 0.61593,
+    "support_margin_mm": 106.82
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": null
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 6.179,
+    "top_minus_board3_bottom_mm": -147.82,
+    "center_shelf_frame_mm": [
+     -122.04,
+     -20.18
+    ],
+    "center_z_m": 0.61593,
+    "support_margin_mm": 106.82
+   },
+   "min_arm_aabb_z_mm": -3.13,
+   "grasped": true,
+   "released": false,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": false,
+   "steps": 490,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": false,
+   "on_target_layer": false,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": false,
+   "failure_category": "release_refused"
+  }
+ },
+ "stop": "P2: release refused",
+ "nav2_planning_time_s": 0.741,
+ "cutamp_planning_wall_s": 13.62,
+ "plan_found": true
+}

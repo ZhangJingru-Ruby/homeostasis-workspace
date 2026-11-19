@@ -1,0 +1,111 @@
+{
+ "seed": 19,
+ "arm": "R1",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "privileged_object_centric_observation",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 119,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 149,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 150,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 180,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 290,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 333,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 428,
+   "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=95"
+  }
+ ],
+ "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=95",
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.737,
+ "B_err": 1.1920928955078125e-07,
+ "b_state_written": true,
+ "steps": 428,
+ "success": false,
+ "wall_s": 1.09,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": [
+   428
+  ]
+ },
+ "events": {
+  "grasp_step": 150,
+  "open_attempts_while_grasped": [],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": -0.065,
+   "center_minus_shelf_xy_mm": [
+    108.02,
+    -112.98
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 1
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": -0.065,
+   "top_minus_board3_bottom_mm": -142.723,
+   "center_shelf_frame_mm": [
+    108.02,
+    -112.98
+   ],
+   "center_z_m": 0.61536,
+   "support_margin_mm": 14.02
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": 2
+  },
+  "at_first_open": null,
+  "min_arm_aabb_z_mm": -3.67,
+  "grasped": true,
+  "released": false,
+  "released_before_first_open": false,
+  "n_reverts_manip": 1,
+  "official_env_success": false,
+  "steps": 428,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": false,
+  "release_success": false,
+  "on_target_layer": false,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": false,
+  "failure_category": "never_attempted_release"
+ },
+ "outcome_detail": "exec_collision"
+}

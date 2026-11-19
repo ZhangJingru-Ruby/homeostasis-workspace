@@ -1,0 +1,250 @@
+{
+ "seed": 18,
+ "arm": "R1",
+ "variant": "native",
+ "method": {
+  "frame": "S",
+  "bottom_comp_mm": 0.0,
+  "comp_mode": "sym",
+  "support_tol_m": 0.003,
+  "max_loop_s": 30.0,
+  "cutamp_seed": 0,
+  "placement_check": "obb",
+  "p1_floor_drop_m": 0.015,
+  "max_motion_refine_attempts": 25,
+  "grasps": "standing_grasps (6: 2 finger flips x 3 offsets)"
+ },
+ "gdr": false,
+ "commands": [
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py ref --seed 18 --arm R1 --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 2.99,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref.log"
+  },
+  {
+   "cmd": "pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python -X faulthandler cutamp_shelf.py p1 --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p1 --seeds 0 --frame S --bottom-comp-mm 0.0 --comp-mode sym --support-tol 0.003 --max-loop 30.0 --floor-drop-p1 0.015 --max-refine 25",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/s2",
+   "rc": 0,
+   "wall_s": 9.3,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p1.log"
+  },
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py exec --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --p1 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p1/seed0 --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec_p1",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 2.48,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec_p1.log"
+  },
+  {
+   "cmd": "pixi run --frozen --manifest-path /home/robin/Ruby/homeostasis-workspace/references/tiptop/pixi.toml python -X faulthandler cutamp_shelf.py p2 --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref --bstate /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec_p1/b_state.json --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p2 --seeds 0 --frame S --bottom-comp-mm 0.0 --comp-mode sym --support-tol 0.003 --max-loop 30.0 --floor-drop-p1 0.015 --max-refine 25",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/s2",
+   "rc": 0,
+   "wall_s": 20.05,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p2.log"
+  },
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py exec --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --p1 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p1/seed0 --p2 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p2/held/seed0 --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 2.72,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec.log"
+  },
+  {
+   "cmd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/bin/python /home/robin/Ruby/homeostasis-workspace/code/homeostasis/experiments/w09/f_c_kinder.py exec --ref /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/ref --cache-root /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout --p1 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p1/seed0 --p2 /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/p2/held/seed0 --out /home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec_gdr --gdr",
+   "cwd": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis",
+   "rc": 0,
+   "wall_s": 3.39,
+   "log": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/D_compare/eval/native/seed18_R1/exec_gdr.log"
+  }
+ ],
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "K": {
+  "K_plan_found": true,
+  "K_success": true,
+  "K_steps": 183,
+  "K_planning_time_s": 0.594,
+  "K_plan_sha256": "1b0a4b44da2d0404dbe1d8442f914caebf16b4364dcb5845a8e05b87524da5a8",
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 0.449,
+    "top_minus_board3_bottom_mm": -153.534,
+    "center_shelf_frame_mm": [
+     -65.83,
+     -68.4
+    ],
+    "center_z_m": 0.61021,
+    "support_margin_mm": 58.6
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": 2
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 0.449,
+    "top_minus_board3_bottom_mm": -153.534,
+    "center_shelf_frame_mm": [
+     -65.83,
+     -68.4
+    ],
+    "center_z_m": 0.61021,
+    "support_margin_mm": 58.6
+   },
+   "min_arm_aabb_z_mm": 1.0,
+   "grasped": true,
+   "released": true,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": true,
+   "steps": 183,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": true,
+   "on_target_layer": true,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  }
+ },
+ "P1": {
+  "num_satisfying": 986,
+  "motion_plan_found": true,
+  "failure_reason": null,
+  "wall_s": 6.0,
+  "exception": null
+ },
+ "P2": {
+  "num_satisfying": 549,
+  "motion_plan_found": true,
+  "failure_reason": null,
+  "wall_s": 16.73,
+  "exception": null
+ },
+ "exec": {
+  "stop": "P2: release refused",
+  "steps": 575,
+  "success": false,
+  "nav2_planning_time_s": 0.749,
+  "gdr": null,
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 7.673,
+    "top_minus_board3_bottom_mm": -146.327,
+    "center_shelf_frame_mm": [
+     -180.69,
+     -49.38
+    ],
+    "center_z_m": 0.61742,
+    "support_margin_mm": 77.62
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": null
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 7.673,
+    "top_minus_board3_bottom_mm": -146.327,
+    "center_shelf_frame_mm": [
+     -180.69,
+     -49.38
+    ],
+    "center_z_m": 0.61742,
+    "support_margin_mm": 77.62
+   },
+   "min_arm_aabb_z_mm": -3.68,
+   "grasped": true,
+   "released": false,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": false,
+   "steps": 575,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": false,
+   "on_target_layer": false,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": false,
+   "failure_category": "release_refused"
+  }
+ },
+ "stop": "P2: release refused",
+ "exec_gdr": {
+  "stop": "P2: release refused (gdr released)",
+  "steps": 577,
+  "success": true,
+  "gdr": {
+   "params": {
+    "step_mm": 4.0,
+    "max_descent_mm": 40.0,
+    "raise_mm": 0.0
+   },
+   "triggered": true,
+   "trigger_step": 575,
+   "steps": [
+    {
+     "n": 576,
+     "descent_mm": 4.0,
+     "ik_err_mm": 0.0054,
+     "blocked": false,
+     "released": true
+    }
+   ],
+   "released": true,
+   "end": "released",
+   "total_descent_mm": 4.0
+  },
+  "contract": {
+   "version": "MC-v1",
+   "final": {
+    "bottom_minus_board2_top_mm": 3.671,
+    "top_minus_board3_bottom_mm": -150.328,
+    "center_shelf_frame_mm": [
+     -180.69,
+     -49.38
+    ],
+    "center_z_m": 0.61342,
+    "support_margin_mm": 77.62
+   },
+   "penetration": {
+    "max_penetration_mm": 0.0,
+    "link": 2
+   },
+   "at_first_open": {
+    "bottom_minus_board2_top_mm": 7.673,
+    "top_minus_board3_bottom_mm": -146.327,
+    "center_shelf_frame_mm": [
+     -180.69,
+     -49.38
+    ],
+    "center_z_m": 0.61742,
+    "support_margin_mm": 77.62
+   },
+   "min_arm_aabb_z_mm": -3.68,
+   "grasped": true,
+   "released": true,
+   "released_before_first_open": false,
+   "n_reverts_manip": 0,
+   "official_env_success": true,
+   "steps": 577,
+   "step_budget": 1000,
+   "grasp_success": true,
+   "carry_success": true,
+   "release_success": true,
+   "on_target_layer": true,
+   "penetration_ok": true,
+   "floor_ok": true,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  }
+ },
+ "nav2_planning_time_s": 0.743,
+ "cutamp_planning_wall_s": 22.73,
+ "plan_found": true
+}

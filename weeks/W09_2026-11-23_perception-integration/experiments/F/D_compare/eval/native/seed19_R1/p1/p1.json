@@ -1,0 +1,79 @@
+[
+ {
+  "seed": 0,
+  "support_tol": 0.003,
+  "n_grasps": 6,
+  "num_satisfying": 975,
+  "failure_reason": null,
+  "motion_plan_found": true,
+  "events": [
+   {
+    "k": 0,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 117
+   },
+   {
+    "k": 1,
+    "type": "trajectory",
+    "label": "Pick(cube0, grasp1, q1)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 2,
+    "type": "gripper",
+    "action": "close",
+    "label": "Pick(cube0, grasp1, q1)"
+   },
+   {
+    "k": 3,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 31
+   },
+   {
+    "k": 4,
+    "type": "trajectory",
+    "label": "GoToInitial(q0)",
+    "dt": 0.02,
+    "n": 111
+   }
+  ],
+  "wall_s": 5.91,
+  "overall_metrics": {
+   "num_optimized_plans": 1,
+   "num_initial_plans": 0,
+   "num_skipped_plans": 0,
+   "num_satisfying_final": 975,
+   "num_particles": 1024,
+   "best_cost": 0.0035948199220001698,
+   "best_soft_cost": 0.0,
+   "final_plan_skeleton": [
+    "MoveFree(q0, traj1, q1)",
+    "Pick(cube0, grasp1, q1)"
+   ],
+   "found_solution": true
+  },
+  "frame": "S",
+  "thetas": null,
+  "floor_drop": 0.015,
+  "max_refine": 25,
+  "base": [
+   -0.5617204904556274,
+   0.5335584282875061,
+   0.668954074382782
+  ],
+  "q_init": [
+   0.0,
+   -0.3499999940395355,
+   -3.1415927410125732,
+   -2.5,
+   0.0,
+   0.33000004291534424,
+   1.5707963705062866
+  ]
+ }
+]

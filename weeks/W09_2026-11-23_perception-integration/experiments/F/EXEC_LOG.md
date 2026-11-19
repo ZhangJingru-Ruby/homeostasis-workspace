@@ -65,3 +65,12 @@ Format: time (EST) · evidence · options · choice + why · type (impl / propos
 - Re-execute the frozen plans with `--video` (deterministic; MC-v1 must match the evaluation result, else the GIF is not used).
 - **Success pair:** the lowest-numbered held-out seed in D2 (perceived) where both K and H-nat+GDR0 are strict_clean. Fallback: D1.
 - **Informative failure:** the lowest-numbered held-out seed in D2 where H-sym or H-nat (no GDR) is not strict, shown next to K for the same seed. This is a real failure execution; no planning-only trace.
+
+## 02:53 · Phase D — evaluation done (frozen `104d607`, 02:28–02:53)
+- 60 hybrid + 20 K+GDR0 episodes. K plan sha == P3 20/20. Strict clean D1/D2: K 10/10 / 10/10; K+GDR0 10/10 / 10/10 (never triggered); H-sym 7/10 / 1/10; H-nat 0/10 / 0/10; H-nat+GDR0 9/10 / 10/10. All v1.2/v1.5 predictions held. Unexplained: D1 seed 12 H-nat transfer within 0.07 mm of board 2 despite 5 mm padding ([missing evidence]).
+
+## 03:07 · Visualization + wrap-up
+- V9-A / V9-C from `eval/results.json`. Palette: an ad-hoc order failed the validator (orange next to magenta) → reference order. Layout fixes after visual checks.
+- V9-B: rule-selected seed 10 (D2). Re-executions with `--video` reproduce the evaluation (K sha; MC, final geometry and steps for H-nat / H-nat+GDR0). **Correction before commit:** the first GIF label carried a hand-typed K gap of 3.47 mm, but the true value is 4.14 mm. Labels are now generated from the result JSONs (`viz/v9b_runs/labels.json`). The 16.8 MB → 3.7 MB GIF uses the board-2 close-up only; the two-view MP4 masters are kept.
+- pytest 175/175 at `55dfc58`. Upstream repos clean at pinned SHAs. No ledger changed (sprint /bin/bash; W09 total .672).
+- Reports: `REPORT.md` (handoff), `D_compare/REPORT.md`, `C_cutamp/REPORT.md` (corrected), `viz/INDEX.md`, `viz/SHA256SUMS.txt`, `manifest.json` (all F MP4s).

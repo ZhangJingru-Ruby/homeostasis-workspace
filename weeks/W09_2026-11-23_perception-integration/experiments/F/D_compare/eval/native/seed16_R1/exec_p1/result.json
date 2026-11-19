@@ -1,0 +1,99 @@
+{
+ "seed": 16,
+ "arm": "R1",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "privileged_object_centric_observation",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 118,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 148,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 149,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 179,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 289,
+   "stop": null
+  }
+ ],
+ "stop": "stopped after nav2 (stage p1)",
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.74,
+ "B_err": 0.0,
+ "b_state_written": true,
+ "steps": 298,
+ "success": false,
+ "wall_s": 0.98,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "events": {
+  "grasp_step": 149,
+  "open_attempts_while_grasped": [],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": 213.748,
+   "center_minus_shelf_xy_mm": [
+    -123.12,
+    -265.65
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 0
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": 213.748,
+   "top_minus_board3_bottom_mm": 68.991,
+   "center_shelf_frame_mm": [
+    -123.12,
+    -265.65
+   ],
+   "center_z_m": 0.82812,
+   "support_margin_mm": -138.65
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": null
+  },
+  "at_first_open": null,
+  "min_arm_aabb_z_mm": -3.68,
+  "grasped": true,
+  "released": false,
+  "released_before_first_open": false,
+  "n_reverts_manip": 0,
+  "official_env_success": false,
+  "steps": 298,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": false,
+  "release_success": false,
+  "on_target_layer": false,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": false,
+  "failure_category": "never_attempted_release"
+ },
+ "outcome_detail": "exec_other"
+}

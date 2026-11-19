@@ -1,0 +1,14 @@
+[
+ [
+  "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/viz/v9b_runs/K_seed10_R2/closeup.mp4",
+  "KinDER bilevel (K) | perceived R2 | held-out seed 10 | target: board 2 (enclosed layer)\nREAL execution: STRICT_CLEAN, release gap 4.14 mm, 0 reverts, 179 steps"
+ ],
+ [
+  "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/viz/v9b_runs/Hnat_seed10_R2/closeup.mp4",
+  "Hybrid cuTAMP-Kinova, native margins (H-nat) | perceived R2 | seed 10 | board 2\nREAL execution: RELEASE_REFUSED: gap 9.55 mm > 5 mm at the planned release, 0 reverts"
+ ],
+ [
+  "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/viz/v9b_runs/HnatGDR_seed10_R2/closeup.mp4",
+  "Same frozen cuTAMP plan + guarded-descent release (H-nat+GDR0) | perceived R2 | seed 10\nREAL execution: STRICT_CLEAN after 2 x 4 mm descents, gap 1.54 mm, 0 reverts, 465 steps"
+ ]
+]

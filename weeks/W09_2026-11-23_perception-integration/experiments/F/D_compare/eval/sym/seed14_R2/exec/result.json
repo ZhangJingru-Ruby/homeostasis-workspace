@@ -1,0 +1,111 @@
+{
+ "seed": 14,
+ "arm": "R2",
+ "label": "HYBRID cuTAMP-Kinova + shared KinDER navigation",
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "segments": [
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 111,
+   "stop": null
+  },
+  {
+   "phase": "P1:Pick(cube0, grasp1, q1)",
+   "end_n": 141,
+   "stop": null
+  },
+  {
+   "phase": "P1:close",
+   "end_n": 142,
+   "grasp_after": true
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 172,
+   "stop": null
+  },
+  {
+   "phase": "P1:GoToInitial(q0)",
+   "end_n": 285,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 326,
+   "stop": null
+  },
+  {
+   "phase": "P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1)",
+   "end_n": 367,
+   "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=41"
+  }
+ ],
+ "stop": "silent_revert P2:Place(cube0, grasp_held, pose1, shelf_board_2, q1) j=41",
+ "A_err": 0.0,
+ "nav2_planning_time_s": 0.727,
+ "B_err": 0.0,
+ "b_state_written": true,
+ "steps": 367,
+ "success": false,
+ "wall_s": 1.02,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": [
+   367
+  ]
+ },
+ "events": {
+  "grasp_step": 142,
+  "open_attempts_while_grasped": [],
+  "release_step": null,
+  "final": {
+   "bottom_minus_layer2_top_mm": 140.738,
+   "center_minus_shelf_xy_mm": [
+    195.4,
+    -129.37
+   ]
+  }
+ },
+ "metrics": {
+  "release_gap_mm": null,
+  "on_top": false,
+  "clean": false,
+  "supported": false,
+  "n_reverts_plan_exec": 1
+ },
+ "contract": {
+  "version": "MC-v1",
+  "final": {
+   "bottom_minus_board2_top_mm": 140.738,
+   "top_minus_board3_bottom_mm": 0.127,
+   "center_shelf_frame_mm": [
+    195.4,
+    -129.37
+   ],
+   "center_z_m": 0.75718,
+   "support_margin_mm": -2.37
+  },
+  "penetration": {
+   "max_penetration_mm": 0.0,
+   "link": 3
+  },
+  "at_first_open": null,
+  "min_arm_aabb_z_mm": -3.23,
+  "grasped": true,
+  "released": false,
+  "released_before_first_open": false,
+  "n_reverts_manip": 1,
+  "official_env_success": false,
+  "steps": 367,
+  "step_budget": 1000,
+  "grasp_success": true,
+  "carry_success": false,
+  "release_success": false,
+  "on_target_layer": false,
+  "penetration_ok": true,
+  "floor_ok": true,
+  "strict_clean": false,
+  "failure_category": "never_attempted_release"
+ },
+ "outcome_detail": "exec_collision"
+}
