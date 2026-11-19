@@ -1,0 +1,14 @@
+{
+ "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/A_contract/regression/dev": {
+  "ref": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S1/regression/dev",
+  "n": 15,
+  "n_pass": 15,
+  "fails": []
+ },
+ "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/F/A_contract/regression/heldout": {
+  "ref": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/S1/regression/heldout",
+  "n": 50,
+  "n_pass": 50,
+  "fails": []
+ }
+}

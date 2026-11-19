@@ -13,3 +13,10 @@ Format: time (EST) · evidence · options · choice + why · type (impl / propos
 ## 01:40 · Budget reconciliation
 - Evidence: W09 ledgers sum $5.672 (P2b gemini 0.5198 + openai 1.9922, P2c 0.1362, P3 held-out 1.2586, E2 1.7650; all rows priced). P0/P1/P2a: no paid calls (P2a OWLv2 local; openai SDK installed, no call).
 - Decision: STATE's "$1.765" understates W09 spend against a W09-wide cap; use $5.672 + $0.50 allowance for unlogged calls ⇒ remaining ≤ $3.83. Sprint plan = $0. Type: impl (budget accounting). Flag for Ruby at handoff.
+
+## 02:40 · Phase A — MC-v1 contract (DONE)
+- Evidence: KinDER release accepts any shelf link within 5 mm; E1 front-face / collision-masked "successes".
+- Options for the evaluator: (a) a new parallel evaluator; (b) extend `KinderProbe`. Choice (b) with a separate top-level `contract` key, because S1's E1-parity check compares the probe's `events` dict for equality. Type: impl.
+- Floor proxy first used all robot bodies → constant −1.0 mm (the mobile base's own bottom). Changed to the arm/gripper body only (before any comparison). Broadphase AABBs refreshed with `performCollisionDetection` (a reverted step can leave them at the rejected pose; KinDER's checks use getClosestPoints or refresh themselves).
+- Result: tests 15/15; E1 documented cases reproduced; regression 65/65 byte parity; P3 held-out R1 10/10, R2 10/10 strict_clean. New: R2 arm AABB dips 0.7–1.5 mm below the floor on all 13 runs (R1 ≥ +0.15 mm).
+- SHA: homeostasis `e6e8c2a`. Artifacts: `A_contract/CONTRACT.md`, `A_contract/{validation,regression}/`, `viz/V9-0_contract.png`. Rollback: revert `e6e8c2a`.

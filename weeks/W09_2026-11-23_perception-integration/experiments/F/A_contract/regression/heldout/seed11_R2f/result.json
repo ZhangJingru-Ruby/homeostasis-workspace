@@ -1,0 +1,109 @@
+{
+ "seed": 11,
+ "arm": "R2f",
+ "config": {
+  "seed": 11,
+  "arm": "R2f",
+  "scan": "replay_cached",
+  "detection": "cached",
+  "scene_params": "v1.0",
+  "planner_patch": false,
+  "planner_belief_delta_mm": {},
+  "env_overrides": {},
+  "planner_dims": "default",
+  "depth_noise": null,
+  "cache_root": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout",
+  "video": false
+ },
+ "config_hash": "4e8a7bb942925845e49a1de13aca2f5c58ca710ea5b95d7f35a05a53264abd25",
+ "agent": {
+  "max_abstract_plans": 10,
+  "samples_per_step": 3,
+  "max_skill_horizon": 1000,
+  "heuristic_name": "hff",
+  "planning_timeout": 60.0,
+  "seed": 11
+ },
+ "patched": false,
+ "scan": {
+  "scan_source": "/home/robin/Ruby/homeostasis-workspace/weeks/W09_2026-11-23_perception-integration/experiments/P3/heldout/data/seed11"
+ },
+ "real_env_config_is_default": true,
+ "replay_matches_true_obs": true,
+ "state_source": "perceived (P2c scene.json) + proprioception",
+ "planner_belief_vs_truth": {
+  "config": {
+   "shelf_pose": [
+    "Pose(position=(2.0, 2.4, 0.02), orientation=(0.0, 0.0, 0.0, 1.0))",
+    "Pose(position=(2.001806921870003, 2.3995409471669986, 0.02314730041732571), orientation=(0.0, 0.0, -0.9999999999428851, 1.0687827590807193e-05))"
+   ],
+   "block_half_extents": [
+    "(0.05, 0.025, 0.025)",
+    "(0.050415502093801856, 0.025543942356864906, 0.027205250749928522)"
+   ]
+  },
+  "obs": {
+   "shelf.pose_x": [
+    2.0,
+    2.0018069744110107
+   ],
+   "shelf.pose_y": [
+    2.4000000953674316,
+    2.399540901184082
+   ],
+   "shelf.pose_z": [
+    0.019999999552965164,
+    0.023147299885749817
+   ],
+   "shelf.pose_qz": [
+    0.0,
+    -1.0
+   ],
+   "shelf.pose_qw": [
+    1.0,
+    1.0687827852962073e-05
+   ],
+   "cube0.pose_x": [
+    -0.7428596019744873,
+    -0.7433090209960938
+   ],
+   "cube0.pose_y": [
+    -0.0014442751416936517,
+    -0.00078866962576285
+   ],
+   "cube0.pose_z": [
+    0.02500000037252903,
+    0.023250296711921692
+   ],
+   "cube0.pose_qz": [
+    0.0,
+    -0.0014134563971310854
+   ],
+   "cube0.pose_qw": [
+    1.0,
+    0.9999989867210388
+   ],
+   "cube0.half_extent_x": [
+    0.05000000074505806,
+    0.05041550099849701
+   ],
+   "cube0.half_extent_y": [
+    0.02500000037252903,
+    0.0255439430475235
+   ],
+   "cube0.half_extent_z": [
+    0.02500000037252903,
+    0.027205251157283783
+   ]
+  }
+ },
+ "plan_found": false,
+ "outcome": "planning",
+ "exception": "AgentFailure: No plan found",
+ "planning_time_s": 2.588,
+ "reverts": {
+  "scan": 0,
+  "plan_exec": []
+ },
+ "wall_clock_s": 10.58
+}
