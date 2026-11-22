@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="959.976pt" height="540pt" viewBox="0 0 959.976 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T08:38:53.776877</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 959.976 540 
+L 959.976 0 
+L 0 0 
+z
+" style="fill: #fbfaf7"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 172.79568 410.4 
+L 806.37984 410.4 
+L 806.37984 135 
+L 172.79568 135 
+z
+" style="fill: #fbfaf7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-weight: 500; font-size: 19px; font-family: 'Inter'; text-anchor: middle; fill: #637080" x="307.313836" y="428.280625" transform="rotate(-0 307.313836 428.280625)">Privileged scene</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-weight: 500; font-size: 19px; font-family: 'Inter'; text-anchor: middle; fill: #637080" x="671.861684" y="427.7225" transform="rotate(-0 671.861684 427.7225)">Perceived scene</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 172.79568 410.4 
+L 806.37984 410.4 
+" clip-path="url(#p9f060d193f)" style="fill: none; stroke: #e7e6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Inter'; text-anchor: end; fill: #1d2934" x="169.29568" y="415.12875" transform="rotate(-0 169.29568 415.12875)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 172.79568 286.345946 
+L 806.37984 286.345946 
+" clip-path="url(#p9f060d193f)" style="fill: none; stroke: #e7e6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Inter'; text-anchor: end; fill: #1d2934" x="169.29568" y="291.074696" transform="rotate(-0 169.29568 291.074696)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 172.79568 162.291892 
+L 806.37984 162.291892 
+" clip-path="url(#p9f060d193f)" style="fill: none; stroke: #e7e6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Inter'; text-anchor: end; fill: #1d2934" x="169.29568" y="167.020642" transform="rotate(-0 169.29568 167.020642)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 201.59496 410.4 
+L 296.377401 410.4 
+L 296.377401 162.291892 
+L 201.59496 162.291892 
+z
+" clip-path="url(#p9f060d193f)" style="fill: #426b99"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 566.142808 410.4 
+L 660.925249 410.4 
+L 660.925249 162.291892 
+L 566.142808 162.291892 
+z
+" clip-path="url(#p9f060d193f)" style="fill: #426b99"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Inter'; text-anchor: middle; fill: #426b99" x="248.98618" y="149.951149" transform="rotate(-0 248.98618 149.951149)">10/10</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Inter'; text-anchor: middle; fill: #426b99" x="613.534028" y="149.951149" transform="rotate(-0 613.534028 149.951149)">10/10</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 318.250271 410.4 
+L 413.032712 410.4 
+L 413.032712 187.102703 
+L 318.250271 187.102703 
+z
+" clip-path="url(#p9f060d193f)" style="fill: #228c7c"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 682.798119 410.4 
+L 777.58056 410.4 
+L 777.58056 162.291892 
+L 682.798119 162.291892 
+z
+" clip-path="url(#p9f060d193f)" style="fill: #228c7c"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Inter'; text-anchor: middle; fill: #228c7c" x="365.641492" y="174.761959" transform="rotate(-0 365.641492 174.761959)">9/10</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Inter'; text-anchor: middle; fill: #228c7c" x="730.18934" y="149.951149" transform="rotate(-0 730.18934 149.951149)">10/10</text>
+   </g>
+  </g>
+  <g id="patch_7">
+   <path d="M 172.79568 459 
+L 184.315392 459 
+L 184.315392 452.52 
+L 172.79568 452.52 
+z
+" style="fill: #426b99; stroke: #426b99; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 503.9874 459 
+L 515.507112 459 
+L 515.507112 452.52 
+L 503.9874 452.52 
+z
+" style="fill: #228c7c; stroke: #228c7c; stroke-linejoin: miter"/>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #c85b76" x="71.9982" y="53.9025" transform="rotate(-0 71.9982 53.9025)">01 / PLANNER COMPARISON</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 29px; font-family: 'Inter'; text-anchor: start; fill: #1d2934" x="71.9982" y="95.362969" transform="rotate(-0 71.9982 95.362969)">Two planners. Same robot. Same task.</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 14px; font-family: 'Inter'; text-anchor: start; fill: #637080" x="73.918152" y="129.56625" transform="rotate(-0 73.918152 129.56625)">Strict clean success  |  same TidyBot + Kinova  |  target shelf layer 2</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: middle; fill: #426b99" x="316.79208" y="457.38" transform="rotate(-0 316.79208 457.38)">KinDER bilevel + GDR</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: middle; fill: #228c7c" x="643.18392" y="457.38" transform="rotate(-0 643.18392 457.38)">Hybrid cuTAMP + GDR</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 11px; font-family: 'Inter'; text-anchor: start; fill: #637080" x="71.9982" y="491.702656" transform="rotate(-0 71.9982 491.702656)">Hybrid: KinDER navigation/base poses shared  •  one shelf configuration  •  GDR is identical for both planners</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #929aa2" x="71.9982" y="512.948867" transform="rotate(-0 71.9982 512.948867)">Source: F/D_compare/eval/results.json · held-out seeds 10–19 · n = 10 per arm/mode</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9f060d193f">
+   <rect x="172.79568" y="135" width="633.58416" height="275.4"/>
+  </clipPath>
+ </defs>
+</svg>
