@@ -1,0 +1,96 @@
+{
+ "ALL": {
+  "n_obs": 199,
+  "presence_recall": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "absent_fp_rate": [
+   0.0,
+   0.0,
+   0.055,
+   0,
+   66
+  ],
+  "zone_acc_given_detection": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "zone_level_fp_rate": [
+   0.0,
+   0.0,
+   0.0143,
+   0,
+   265
+  ],
+  "zone_level_recall": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "missed_true_zone_value": {},
+  "confusion": {
+   "AWAY|DESK|not_detected_covered": 66,
+   "AWAY|SHELF_SIDE|not_detected_covered": 66,
+   "DESK|DESK|detected": 105,
+   "DESK|SHELF_SIDE|not_detected_covered": 105,
+   "SHELF_SIDE|DESK|not_detected_covered": 28,
+   "SHELF_SIDE|SHELF_SIDE|detected": 28
+  }
+ },
+ "g1": {
+  "n_obs": 199,
+  "presence_recall": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "absent_fp_rate": [
+   0.0,
+   0.0,
+   0.055,
+   0,
+   66
+  ],
+  "zone_acc_given_detection": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "zone_level_fp_rate": [
+   0.0,
+   0.0,
+   0.0143,
+   0,
+   265
+  ],
+  "zone_level_recall": [
+   1.0,
+   0.9719,
+   1.0,
+   133,
+   133
+  ],
+  "missed_true_zone_value": {},
+  "confusion": {
+   "AWAY|DESK|not_detected_covered": 66,
+   "AWAY|SHELF_SIDE|not_detected_covered": 66,
+   "DESK|DESK|detected": 105,
+   "DESK|SHELF_SIDE|not_detected_covered": 105,
+   "SHELF_SIDE|DESK|not_detected_covered": 28,
+   "SHELF_SIDE|SHELF_SIDE|detected": 28
+  }
+ }
+}

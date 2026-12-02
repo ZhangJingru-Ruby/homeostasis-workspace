@@ -12,3 +12,6 @@ __pycache__/
 
 # bulk experiment data (H5/NPZ/RRD); tracked via manifest.json SHA256
 weeks/W09_2026-11-23_perception-integration/experiments/P1/data/
+
+# A5 bulk frames (RGB-D npz); tracked via manifest.json SHA256
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/A5/data/
