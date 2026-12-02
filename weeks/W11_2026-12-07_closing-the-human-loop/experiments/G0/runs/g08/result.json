@@ -1,0 +1,59 @@
+{
+ "env_id": "kinder/PrplLab3D-o1-v0",
+ "seed": 0,
+ "provenance": "privileged feasibility diagnostic",
+ "stages": {
+  "make_reset": {
+   "ok": true,
+   "s": 1.98,
+   "obs_dim": 38,
+   "objects": [
+    "robot",
+    "prpl_lab",
+    "cube0"
+   ]
+  },
+  "render": {
+   "ok": true,
+   "s": 0.45,
+   "cams": {
+    "base": {
+     "shape": [
+      360,
+      640,
+      3
+     ],
+     "depth_range_m": [
+      0.3223237097263336,
+      0.9373299479484558
+     ]
+    },
+    "wrist": {
+     "shape": [
+      360,
+      640,
+      3
+     ],
+     "depth_range_m": [
+      0.10004904866218567,
+      0.7769781351089478
+     ]
+    }
+   },
+   "note": "W09 simulator_camera_specs reused unchanged (base/wrist mounts from config)"
+  },
+  "plan": {
+   "ok": true,
+   "s": 2.86,
+   "plan_length": 232
+  },
+  "execute": {
+   "ok": true,
+   "s": 0.27,
+   "steps": 175,
+   "loop_exit": "terminated",
+   "env_goal_reached": true
+  }
+ },
+ "wall_clock_s": 5.65
+}

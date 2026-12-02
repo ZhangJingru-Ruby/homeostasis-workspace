@@ -1,0 +1,298 @@
+{
+ "name": "g04_o2_s2_cube1_L4",
+ "config": {
+  "name": "g04_o2_s2_cube1_L4",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 3
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ "provenance": "privileged feasibility diagnostic",
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 3,
+   "seed": 2,
+   "provenance": "privileged feasibility diagnostic",
+   "agent": "new",
+   "plan_found": true,
+   "planning_vs_real_env": {
+    "max_abs_diff": 0.0,
+    "pass": true
+   },
+   "planning_time_s": 1.462,
+   "plan_length": 280,
+   "plan_actions_sha256": "49b6939ce88737f5af5a3950d0c5049fbb4b4188b3d154fbca2769a64d6f0cd4",
+   "exec_time_s": 0.244,
+   "loop_exit": "plan_exhausted: Ran out of planning steps, failure!",
+   "env_terminated": false,
+   "env_truncated": false,
+   "last_step": 280,
+   "eval": {
+    "target": "cube1",
+    "board": 3,
+    "destination": "L4",
+    "steps": 280,
+    "n_reverts": 0,
+    "revert_steps": [],
+    "revert_steps_post_release": [],
+    "rows": [
+     0,
+     280
+    ],
+    "events": {
+     "grasp_step": 58,
+     "open_attempts_while_grasped": [
+      198
+     ],
+     "release_step": 198
+    },
+    "A1a_grasp_identity": {
+     "held_objects": [
+      "cube1"
+     ],
+     "nontarget_grasp_active": [],
+     "max_rise_m": {
+      "cube0": 0.0,
+      "cube1": 0.8724
+     },
+     "pass": true
+    },
+    "A1b_destination": {
+     "requested": "L4",
+     "target_region": "L4",
+     "regions": {
+      "cube0": {
+       "center": [
+        -0.47678,
+        -0.40302,
+        0.025
+       ],
+       "support_margin_mm": -2676.02,
+       "bottom_minus_board_top_mm": [
+        -26.35,
+        -293.05,
+        -559.75,
+        -826.45
+       ],
+       "region": "floor"
+      },
+      "cube1": {
+       "center": [
+        2.09411,
+        2.33357,
+        0.87732
+       ],
+       "support_margin_mm": 60.57,
+       "bottom_minus_board_top_mm": [
+        800.97,
+        534.27,
+        267.57,
+        0.87
+       ],
+       "region": "L4"
+      }
+     },
+     "pass": true
+    },
+    "A1c_nontarget": {
+     "nontargets": {
+      "cube0": {
+       "max_translation_mm": 0.0,
+       "max_rotation_deg": 0.0,
+       "n_samples": 281
+      }
+     },
+     "tol": {
+      "translation_mm": 5.0,
+      "rotation_deg": 2.0
+     },
+     "pass": true
+    },
+    "A1e_mc_v1_dest": {
+     "version": "MC-v1-dest(cube=cube1, board=3=L4)",
+     "final": {
+      "bottom_minus_board2_top_mm": 0.87,
+      "top_minus_board3_bottom_mm": -Infinity,
+      "center_shelf_frame_mm": [
+       94.11,
+       -66.43
+      ],
+      "center_z_m": 0.87732,
+      "support_margin_mm": 60.57
+     },
+     "penetration": {
+      "max_penetration_mm": 0.0,
+      "link": 3
+     },
+     "at_first_open": {
+      "bottom_minus_board2_top_mm": 0.87,
+      "top_minus_board3_bottom_mm": -Infinity,
+      "center_shelf_frame_mm": [
+       94.11,
+       -66.43
+      ],
+      "center_z_m": 0.87732,
+      "support_margin_mm": 60.57
+     },
+     "min_arm_aabb_z_mm": 1.0,
+     "grasped": true,
+     "released": true,
+     "released_before_first_open": false,
+     "n_reverts_manip": 0,
+     "official_env_success": null,
+     "steps": 280,
+     "step_budget": 500,
+     "grasp_success": true,
+     "carry_success": true,
+     "release_success": true,
+     "on_target_layer": true,
+     "penetration_ok": true,
+     "floor_ok": true,
+     "strict_clean": true,
+     "failure_category": "strict_clean",
+     "cube_cube_penetration_mm": {
+      "cube0": 0.0
+     }
+    },
+    "A1e_mc_v1_dest_w09_window": {
+     "n_reverts_manip": 0,
+     "strict_clean": true,
+     "failure_category": "strict_clean"
+    },
+    "cube_cube_ok": true,
+    "selective_strict": true,
+    "selective_strict_full_move": true
+   },
+   "outcome": "selective_strict",
+   "A1d_continuity": {
+    "prev_end_vs_pre_plan": null,
+    "planning_vs_real_env": {
+     "max_abs_diff": 0.0,
+     "pass": true
+    }
+   },
+   "end_snapshot": {
+    "cube0": [
+     -0.4767757315013672,
+     -0.4030177131717534,
+     0.025,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cube1": [
+     2.0941073894500732,
+     2.33357310295105,
+     0.8773220181465149,
+     0.49999108830028144,
+     -0.5000259570194973,
+     0.4999574116740302,
+     0.5000255397869596
+    ]
+   }
+  }
+ ],
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "initial_regions": {
+  "cube0": {
+   "center": [
+    -0.47678,
+    -0.40302,
+    0.025
+   ],
+   "support_margin_mm": -2676.02,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    -0.81617,
+    0.2002,
+    0.025
+   ],
+   "support_margin_mm": -2515.18,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  }
+ },
+ "initial_snapshot": {
+  "cube0": [
+   -0.4767757315013672,
+   -0.4030177131717534,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "cube1": [
+   -0.8161681157298062,
+   0.200201051931308,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "env_terminated_after_moves": false,
+ "final_regions": {
+  "cube0": {
+   "center": [
+    -0.47678,
+    -0.40302,
+    0.025
+   ],
+   "support_margin_mm": -2676.02,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    2.09411,
+    2.33357,
+    0.87732
+   ],
+   "support_margin_mm": 60.57,
+   "bottom_minus_board_top_mm": [
+    800.97,
+    534.27,
+    267.57,
+    0.87
+   ],
+   "region": "L4"
+  }
+ },
+ "n_reverts_total": 0,
+ "wall_clock_s": 3.13
+}

@@ -1,0 +1,21 @@
+g03_o2_s0_cube0_L3 3.36s [cube0->2: selective_strict plan=1.525s exec=0.241s steps=291 held=['cube0'] region=L3 nt={'cube1': 0.0} gap=0.445 rev=[212, 213] full=False gdr=None cont=None]
+g04_o2_s0_cube1_L4 3.47s [cube1->3: selective_strict plan=1.57s exec=0.248s steps=301 held=['cube1'] region=L4 nt={'cube0': 0.0} gap=0.87 rev=[] full=True gdr=None cont=None]
+g06_o2_s0_reuse_c1L3_c0L3 3.51s [cube1->2: selective_strict plan=0.694s exec=0.255s steps=308 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.445 rev=[229, 230] full=False gdr=None cont=None] [cube0->2: planning plan=0.001s exec=Nones steps=None held=None region=None nt={} gap=None rev=None full=None gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+g03_o3_s0_cube1_L3 3.62s [cube1->2: selective_strict plan=1.641s exec=0.268s steps=312 held=['cube1'] region=L3 nt={'cube0': 0.0, 'cube2': 0.0} gap=0.445 rev=[233, 234] full=False gdr=None cont=None]
+g06_o2_s0_new_c1L3_c0L2 6.27s [cube1->2: selective_strict plan=1.64s exec=0.268s steps=308 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.445 rev=[229, 230] full=False gdr=None cont=None] [cube0->1: selective_strict plan=2.425s exec=0.251s steps=293 held=['cube0'] region=L2 nt={'cube1': 0.0} gap=1.324 rev=[525] full=False gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+g03_o2_s1_cube1_L3 11.15s [cube1->2: selective_strict plan=9.166s exec=0.251s steps=299 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.45 rev=[219, 220] full=False gdr=None cont=None]
+g03_o2_s1_cube0_L3 10.5s [cube0->2: selective_strict plan=8.887s exec=0.25s steps=299 held=['cube0'] region=L3 nt={'cube1': 0.0} gap=0.45 rev=[219, 220] full=False gdr=None cont=None]
+g03_o3_s1_cube1_L3 11.27s [cube1->2: selective_strict plan=9.513s exec=0.278s steps=302 held=['cube1'] region=L3 nt={'cube0': 0.0, 'cube2': 0.0} gap=0.45 rev=[222, 223] full=False gdr=None cont=None]
+g03_o2_s2_cube0_L3 3.17s [cube0->2: selective_strict plan=1.547s exec=0.237s steps=283 held=['cube0'] region=L3 nt={'cube1': 0.0} gap=0.445 rev=[204, 205] full=False gdr=None cont=None]
+g06_o2_s1_reuse_c1L3_c0L3 10.41s [cube1->2: selective_strict plan=8.024s exec=0.252s steps=299 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.45 rev=[219, 220] full=False gdr=None cont=None] [cube0->2: planning plan=0.001s exec=Nones steps=None held=None region=None nt={} gap=None rev=None full=None gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+g04_o2_s2_cube1_L4 3.1s [cube1->3: selective_strict plan=1.456s exec=0.233s steps=280 held=['cube1'] region=L4 nt={'cube0': 0.0} gap=0.87 rev=[] full=True gdr=None cont=None]
+g06_o2_s1_new_c1L3_c0L2 13.69s [cube1->2: selective_strict plan=9.069s exec=0.257s steps=299 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.45 rev=[219, 220] full=False gdr=None cont=None] [cube0->1: collision_reverted plan=2.655s exec=0.26s steps=302 held=['cube0'] region=L2 nt={'cube1': 0.0} gap=1.33 rev=[484, 526] full=False gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+g06_o2_s2_new_c1L3_c0L2 5.31s [cube1->2: selective_strict plan=1.571s exec=0.245s steps=282 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.445 rev=[203, 204] full=False gdr=None cont=None] [cube0->1: selective_strict plan=1.77s exec=0.241s steps=268 held=['cube0'] region=L2 nt={'cube1': 0.0} gap=1.325 rev=[473, 474, 475] full=False gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+g04_o2_s0_cube1_L2 88.84s [cube1->1: selective_strict plan=2.605s exec=84.251s steps=301 held=['cube1'] region=L2 nt={'cube0': 0.0} gap=1.324 rev=[225] full=False gdr=None cont=None]
+g03_o2_s0_cube1_L3 89.08s [cube1->2: selective_strict plan=1.566s exec=85.61s steps=308 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.445 rev=[229, 230] full=False gdr=None cont=None]
+g06_o2_s0_new_c1L3_c0L3 181.9s [cube1->2: selective_strict plan=1.608s exec=85.162s steps=308 held=['cube1'] region=L3 nt={'cube0': 0.0} gap=0.445 rev=[229, 230] full=False gdr=None cont=None] [cube0->2: selective_strict plan=7.079s exec=86.075s steps=310 held=['cube0'] region=L3 nt={'cube1': 0.0} gap=0.444 rev=[] full=True gdr=None cont={'max_abs_diff': 0.0, 'pass': True}]
+25 jobs in 187.6s
+
+real	3m7.665s
+user	10m3.954s
+sys	0m38.834s

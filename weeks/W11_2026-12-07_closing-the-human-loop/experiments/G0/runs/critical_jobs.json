@@ -1,0 +1,413 @@
+[
+ {
+  "name": "g03_o2_s0_cube1_L3",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": true,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o2_s0_cube0_L3",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o3_s0_cube1_L3",
+  "num_cubes": 3,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s0_cube1_L2",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": true,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s0_cube1_L4",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 3
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g06_o2_s0_new_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": true,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s0_reuse_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "reuse",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s0_new_c1L3_c0L2",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g03_o2_s1_cube1_L3",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o2_s1_cube0_L3",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o3_s1_cube1_L3",
+  "num_cubes": 3,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s1_cube1_L2",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s1_cube1_L4",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 3
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g06_o2_s1_new_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s1_reuse_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "reuse",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s1_new_c1L3_c0L2",
+  "num_cubes": 2,
+  "seed": 1,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g03_o2_s2_cube1_L3",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o2_s2_cube0_L3",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g03_o3_s2_cube1_L3",
+  "num_cubes": 3,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s2_cube1_L2",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g04_o2_s2_cube1_L4",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 3
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ {
+  "name": "g06_o2_s2_new_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s2_reuse_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "reuse",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g06_o2_s2_new_c1L3_c0L2",
+  "num_cubes": 2,
+  "seed": 2,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 1
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ {
+  "name": "g04_o2_s0_cube1_L1",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 0
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ }
+]

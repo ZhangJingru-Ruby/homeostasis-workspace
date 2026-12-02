@@ -1,0 +1,20 @@
+{
+ "L2": {
+  "region": "L2",
+  "gap_mm": 1.324,
+  "selective_strict": true,
+  "plan_actions_sha256": "9bbeb87f52a5518da4479028e287a1e1b032659227ae884aafbf8b671548f1c6"
+ },
+ "L3": {
+  "region": "L3",
+  "gap_mm": 0.445,
+  "selective_strict": true,
+  "plan_actions_sha256": "c4ce3b09cb62c3e0ceeabe8c91982be20bd571a03b35421c3280e3c018f51db0"
+ },
+ "L4": {
+  "region": "L4",
+  "gap_mm": 0.87,
+  "selective_strict": true,
+  "plan_actions_sha256": "fb97cbe0f7321810fed5b6bebad455e33cfa4418ff53a14236ced3ee4e6b0b9d"
+ }
+}

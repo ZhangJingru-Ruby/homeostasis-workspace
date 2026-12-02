@@ -1,0 +1,1 @@
+[{"name": "smoke_o2_s0_cube1_L3", "num_cubes": 2, "seed": 0, "moves": [{"target": "cube1", "board": 2}], "agent_mode": "new", "gdr": true, "video": false}]

@@ -1,0 +1,64 @@
+{
+ "probe": "native_move_L2",
+ "seed": 0,
+ "provenance": "privileged feasibility diagnostic",
+ "init": {
+  "cube1": [
+   1.8622182607650757,
+   2.321669340133667,
+   0.6102030277252197,
+   -0.5000674061549056,
+   0.5000945262711478,
+   -0.4999083511434948,
+   -0.49992968960858203
+  ]
+ },
+ "patch_P1": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "initial_regions": {
+  "cube0": {
+   "center": [
+    0.27392,
+    -0.46043,
+    0.025
+   ],
+   "support_margin_mm": -2733.43,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    1.86222,
+    2.32167,
+    0.6102
+   ],
+   "support_margin_mm": 48.67,
+   "bottom_minus_board_top_mm": [
+    533.845,
+    267.145,
+    0.445,
+    -266.255
+   ],
+   "region": "L3"
+  }
+ },
+ "patch_P3": null,
+ "initial_abstract_state": [
+  "(HandEmpty robot)",
+  "(OnFixture cube1 shelf)",
+  "(OnGround cube0)"
+ ],
+ "plan_found": false,
+ "exception": "AssertionError: Abstract plans cannot be empty",
+ "planning_time_s": 0.001,
+ "wall_clock_s": 2.07
+}

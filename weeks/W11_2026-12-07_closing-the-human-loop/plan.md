@@ -1,12 +1,12 @@
-- [ ] G0.1: Record app/dependency SHAs, run W09 S1 regression byte-identity, read kinder-baselines Shelf3D operator and goal definitions
-- [ ] G0.2: Create and render 2-cube Shelf3D+ scene from base and wrist RGB-D
-- [ ] G0.3: Plan and execute a MOVE of one specified cube with another present (MC-v1 strict)
-- [ ] G0.4: Verify at least two distinct executable destination regions
-- [ ] G0.5: Document source-region limits and required Pick adaptation
-- [ ] G0.6: Run two consecutive MOVEs in one env instance without reset
-- [ ] G0.7: Insert visible human proxy into the rendering env; confirm off = byte-identical regression
-- [ ] G0.8: PrplLab3D startup, camera render, privileged plan attempt (2 h box, $0)
-- [ ] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts
+- [x] G0.1: Record app/dependency SHAs, run W09 S1 regression byte-identity, read kinder-baselines Shelf3D operator and goal definitions → PASS — regression 15/15 pre+post; `experiments/G0/ledger.md` (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.2: Create and render 2-cube Shelf3D+ scene from base and wrist RGB-D → PASS — o2/o3 all cubes visible; adapter patch A-1 (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.3: Plan and execute a MOVE of one specified cube with another present (MC-v1 strict) → PASS 9/9 (W09 MC window); full-move CONCERN (retreat reverts) (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.4: Verify at least two distinct executable destination regions → PASS — L3 3/3, L4 3/3, L2 2/3; L1/floor unsupported (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.5: Document source-region limits and required Pick adaptation → FAIL documented — shelf-sourced pick unsupported; layer→layer abstract (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.6: Run two consecutive MOVEs in one env instance without reset → PASS with new agent per MOVE; continuity diff 0.0 (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.7: Insert visible human proxy into the rendering env; confirm off = byte-identical regression → PASS/CONCERN — visible 9/64 views; non-colliding; regression unchanged (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [x] G0.8: PrplLab3D startup, camera render, privileged plan attempt (2 h box, $0) → PASS — plan + goal in 6 s of the 2 h box (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
+- [ ] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts → written (REPORT §scope, ledger, lens verdicts); **freeze pending Ruby's scientific review**
 - [ ] A1: Implement EnvAdapter capabilities and SceneBinding zones/placements
 - [ ] B1: Implement ResidentBehavior intentions with separate RNG streams
 - [ ] B2: Integrate HumanEmbodiment avatar motion and object holding

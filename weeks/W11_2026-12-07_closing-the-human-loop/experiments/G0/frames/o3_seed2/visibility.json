@@ -1,0 +1,733 @@
+{
+ "num_cubes": 3,
+ "seed": 2,
+ "protocol": "W09-P2-D6r2",
+ "n_views_saved": 64,
+ "env_steps": 104,
+ "per_cube": {
+  "cube0": {
+   "n_views_visible": 11,
+   "max_pixels": 5569,
+   "best_view": "11_S1_base_sweep_base"
+  },
+  "cube1": {
+   "n_views_visible": 10,
+   "max_pixels": 2927,
+   "best_view": "25_S1b_wrist_mid_wrist"
+  },
+  "cube2": {
+   "n_views_visible": 8,
+   "max_pixels": 2156,
+   "best_view": "25_S1b_wrist_mid_wrist"
+  }
+ },
+ "all_cubes_visible": true,
+ "provenance": "robot RGB-D frames; visibility counts = evaluator-only segmentation",
+ "wall_clock_s": 25.65,
+ "views": [
+  {
+   "view": "00_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 0,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "00_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 0,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "01_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 2,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "01_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 2,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "02_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 4,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "02_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 4,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "03_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 6,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "03_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 6,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "04_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 8,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "04_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 8,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "05_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 10,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "05_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 10,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "06_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 12,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 2592,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "06_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 12,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 271,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "07_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 14,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 1924,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "07_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 14,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "08_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 16,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 2280,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "08_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 16,
+   "pixels": {
+    "cube0": 3547,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "09_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 18,
+   "pixels": {
+    "cube0": 5108,
+    "cube1": 66,
+    "cube2": 1718
+   }
+  },
+  {
+   "view": "09_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 18,
+   "pixels": {
+    "cube0": 3039,
+    "cube1": 1246,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "10_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 20,
+   "pixels": {
+    "cube0": 4156,
+    "cube1": 0,
+    "cube2": 1529
+   }
+  },
+  {
+   "view": "10_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 20,
+   "pixels": {
+    "cube0": 2781,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "11_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 22,
+   "pixels": {
+    "cube0": 5569,
+    "cube1": 0,
+    "cube2": 1633
+   }
+  },
+  {
+   "view": "11_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 22,
+   "pixels": {
+    "cube0": 2866,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "12_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 24,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 491
+   }
+  },
+  {
+   "view": "12_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 24,
+   "pixels": {
+    "cube0": 1661,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "13_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 26,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "13_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 26,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "14_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 28,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "14_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 28,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "15_S1_base_sweep_base",
+   "camera": "base",
+   "phase": "S1_base_sweep",
+   "env_step": 30,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "15_S1_base_sweep_wrist",
+   "camera": "wrist",
+   "phase": "S1_base_sweep",
+   "env_step": 30,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "16_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 35,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "17_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 37,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "18_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 39,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "19_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 41,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "20_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 43,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "21_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 45,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "22_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 47,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 2204,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "23_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 49,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 1704,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "24_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 51,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 1963,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "25_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 53,
+   "pixels": {
+    "cube0": 2774,
+    "cube1": 2927,
+    "cube2": 2156
+   }
+  },
+  {
+   "view": "26_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 55,
+   "pixels": {
+    "cube0": 2462,
+    "cube1": 0,
+    "cube2": 1680
+   }
+  },
+  {
+   "view": "27_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 57,
+   "pixels": {
+    "cube0": 219,
+    "cube1": 0,
+    "cube2": 1685
+   }
+  },
+  {
+   "view": "28_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 59,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 999
+   }
+  },
+  {
+   "view": "29_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 61,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "30_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 63,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "31_S1b_wrist_mid_wrist",
+   "camera": "wrist",
+   "phase": "S1b_wrist_mid",
+   "env_step": 65,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "32_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 72,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "33_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 74,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "34_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 76,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "35_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 78,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "36_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 80,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "37_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 82,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "38_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 84,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "39_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 86,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "40_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 88,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "41_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 90,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "42_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 92,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "43_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 94,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "44_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 96,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "45_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 98,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "46_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 100,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  },
+  {
+   "view": "47_S2_wrist_lookup_wrist",
+   "camera": "wrist",
+   "phase": "S2_wrist_lookup",
+   "env_step": 102,
+   "pixels": {
+    "cube0": 0,
+    "cube1": 0,
+    "cube2": 0
+   }
+  }
+ ]
+}

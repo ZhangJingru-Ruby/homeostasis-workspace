@@ -1,0 +1,22 @@
+# G0.1 Assumption ledger — native Shelf3D planning model vs Shelf3D+ needs | 2026-12-01
+Read from source at the pinned SHAs (SHAS.md). KB = `kinder-baselines/kinder-bilevel-planning/src/kinder_bilevel_planning/env_models/kinematic3d/shelf3d.py`; SK = `kinder-baselines/kinder-models/src/kinder_models/kinematic3d/shelf3d/parameterized_skills.py`; KG = `kindergarden/src/kinder/envs/kinematic3d/shelf3d.py`; PH = `pybullet_helpers/utils.py` (venv). All [verified] by reading; consequences [verified] by the G0 runs cited.
+
+| # | Item | Source (line) | What it says | Consequence for Shelf3D+ | G0 evidence |
+|---|---|---|---|---|---|
+| 1 | Goal | KB 152–161 | every cube `OnFixture(cube, shelf)` + `HandEmpty` | cannot name one object natively → **P2** per-object goal wrapper | G0.3 9/9 |
+| 2 | OnFixture | KB 130–146 | \|dx\| ≤ 0.15, \|dy\| ≤ 0.25 of shelf origin, z > 0.3; **no layer** | layer is not symbolic: L2/L3/L4 all satisfy it; a cube already on any layer satisfies the goal → planner asserts `Abstract plans cannot be empty` | G0.5 native_move_L2; G0.6 reuse |
+| 3 | OnGround | KB 108–114 | z ≈ half_extent_z (±0.01) | only floor cubes are pickable symbolically | G0.5 native_holding: No plan |
+| 4 | Pick | KB 167–173 | pre {HandEmpty, OnGround(target)} | shelf-sourced pick blocked; dropping OnGround (P3) still no plan in 60 s ×3 seeds → controller-level gap | G0.5 |
+| 5 | Holding | KB 121–128 | z > 0.3 and finger open-ish and grasped_object == target | — | — |
+| 6 | Place | KB 183–192 | pre Holding; add OnFixture + HandEmpty | — | — |
+| 7 | Place height | SK 346–351 | absolute z = (spacing + height)·**2** + height/2 + half_extent[0] (board 2 hard-coded; shelf z ignored → W09 D1) | destination layer is not a parameter → **P1** makes the board index a parameter (default 2 = upstream numerics + D1) | G0.4; test_g0_shelfplus |
+| 8 | Place xy | SK 58–59, 311–316 | sampled offsets x ∈ [−0.15, 0.15], y ∈ [−0.05, 0.1] | carry can graze the side support (L2, seed 1: held cube vs shelf link 4, −0.45 mm) | G0.4 L2 2/3 |
+| 9 | Env termination | KG 240–256 | `goal_reached` = gripper not open AND **all** cubes z ≥ shelf_z + spacing − 0.05 | not a per-MOVE criterion (single MOVE with 2 cubes never terminates); terminates once all cubes are up; stepping after termination works and changes nothing | G0.6 post_terminal_noop 9/9 |
+| 10 | Initial poses | KG 186–194 | cubes sampled collision-free on the floor in [−1, 1]², z = half_extent_z | resident put-down on shelf needs a state override (`allow_state_access=True`, public `kinder.make` kwarg) | G0.5 |
+| 11 | Variants | `kinder/__init__.py` 340–356 | KinematicShelf3D-o{1,2,3,5,10} | o2/o3 exist; for a seed, oN+1 = oN + one cube (same cube0/cube1 poses) | G0.2 |
+| 12 | Boards | PH create_pybullet_shelf; KG 144–151 | 4 boards, centre z = shelf_z + i·(0.254 + 0.0127); tops 0.026 / 0.293 / 0.560 / 0.826 m | L1 (board 0) is floor level: OnFixture z > 0.3 unsatisfiable → No plan | G0.4 L1 |
+| 13 | Collision set | KG 213–215 | shelf + cubes only | any added body (human proxy) is invisible to collision checks and to the planner's sim | G0.7 |
+| 14 | Planner state | KB 59–63, 71–80 | models own an internal sim; goal bound at model construction | real env untouched by planning (max diff 0.0); one agent per MOVE (reuse keeps old goal) | G0.6 |
+| 15 | Post-release retreat | SK 425–429 → `kinematic3d/base_controllers.py` 223 `open_gripper`, 231 `lift` | lift path intersects the just-released cube (fingers −7…−15 mm) → 1–3 reverted steps, then a larger step passes | W09 never executed this phase (o1 episodes terminate at release); MC-v1 reported in two windows | G0.3 full-move 0/9 |
+
+**MC-v1 validity per destination (A1e).** `eval/manipulation_contract.py` hard-codes `TARGET_LINK, ABOVE_LINK = 2, 3` (line 36) and `cube0` (line 65; board refs 70–71). MC-v1 is therefore valid only for (cube0, board 2 = L3). G0 uses **MC-v1-dest(cube, board)**: `classify()` unchanged, tracker fields re-pointed to the target cube and target board k (ABOVE = k + 1; none for L4 → carry clearance vacuous). Keys named `*board2*` / `*board3*` in the output therefore mean *target board* / *board above*. Added for multi-object scenes: target-vs-other-cube penetration (≤ 0.5 mm), outside `classify()`. Gap window (−0.5, 5.0) mm and penetration 0.5 mm transfer unchanged because they are relative to the target board top and all boards share thickness 0.0127 m [interpretation].

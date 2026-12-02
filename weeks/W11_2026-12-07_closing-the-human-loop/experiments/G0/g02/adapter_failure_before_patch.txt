@@ -1,0 +1,1 @@
+base_rootADAPTER FAILURE (o2, unpatched): ValueError unexpected KinDER object ordering/schema

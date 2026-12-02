@@ -1,0 +1,19 @@
+{
+ "name": "g06_o2_s0_reuse_c1L3_c0L3",
+ "num_cubes": 2,
+ "seed": 0,
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 2
+  },
+  {
+   "target": "cube0",
+   "board": 2
+  }
+ ],
+ "agent_mode": "reuse",
+ "gdr": true,
+ "video": false,
+ "post_terminal_noop": true
+}

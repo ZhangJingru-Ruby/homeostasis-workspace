@@ -1,0 +1,149 @@
+{
+ "name": "g04_o2_s0_cube1_L1",
+ "config": {
+  "name": "g04_o2_s0_cube1_L1",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 0
+   }
+  ],
+  "agent_mode": "new",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": false
+ },
+ "provenance": "privileged feasibility diagnostic",
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 0,
+   "seed": 0,
+   "provenance": "privileged feasibility diagnostic",
+   "agent": "new",
+   "plan_found": false,
+   "outcome": "planning",
+   "exception": "AgentFailure: No plan found",
+   "planning_time_s": 70.971,
+   "A1d_continuity": {
+    "prev_end_vs_pre_plan": null,
+    "planning_vs_real_env": null
+   },
+   "end_snapshot": {
+    "cube0": [
+     0.2739233746429086,
+     -0.4604265724722594,
+     0.025,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cube1": [
+     -0.9669447289429418,
+     0.6265404784005448,
+     0.025,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  }
+ ],
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "initial_regions": {
+  "cube0": {
+   "center": [
+    0.27392,
+    -0.46043,
+    0.025
+   ],
+   "support_margin_mm": -2733.43,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    -0.96694,
+    0.62654,
+    0.025
+   ],
+   "support_margin_mm": -2665.95,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  }
+ },
+ "initial_snapshot": {
+  "cube0": [
+   0.2739233746429086,
+   -0.4604265724722594,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "cube1": [
+   -0.9669447289429418,
+   0.6265404784005448,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "env_terminated_after_moves": false,
+ "final_regions": {
+  "cube0": {
+   "center": [
+    0.27392,
+    -0.46043,
+    0.025
+   ],
+   "support_margin_mm": -2733.43,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    -0.96694,
+    0.62654,
+    0.025
+   ],
+   "support_margin_mm": -2665.95,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  }
+ },
+ "n_reverts_total": 0,
+ "wall_clock_s": 72.41
+}

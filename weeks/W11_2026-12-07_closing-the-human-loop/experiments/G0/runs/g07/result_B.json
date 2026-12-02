@@ -1,0 +1,51 @@
+{
+ "part": "B",
+ "teleport": {
+  "zone": "SHELF_SIDE",
+  "pose": [
+   2.75,
+   2.3,
+   0.881
+  ]
+ },
+ "outcome": "selective_strict",
+ "selective_strict": true,
+ "plan_actions_sha256": "c4ce3b09cb62c3e0ceeabe8c91982be20bd571a03b35421c3280e3c018f51db0",
+ "ref_plan_actions_sha256": "c4ce3b09cb62c3e0ceeabe8c91982be20bd571a03b35421c3280e3c018f51db0",
+ "plan_identical_to_proxy_free_run": true,
+ "revert_steps": [
+  229,
+  230
+ ],
+ "ref_revert_steps": [
+  229,
+  230
+ ],
+ "proxy_pixels_by_step": {
+  "0": {
+   "base": 0,
+   "wrist": 0
+  },
+  "60": {
+   "base": 0,
+   "wrist": 0
+  },
+  "150": {
+   "base": 0,
+   "wrist": 0
+  },
+  "200": {
+   "base": 0,
+   "wrist": 0
+  },
+  "227": {
+   "base": 0,
+   "wrist": 0
+  },
+  "300": {
+   "base": 0,
+   "wrist": 0
+  }
+ },
+ "wall_clock_s": 4.27
+}
