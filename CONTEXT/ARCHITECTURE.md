@@ -64,3 +64,18 @@ Status legend: all rows **dotted** (design) until G0/G1 evidence promotes them. 
 | PlanningSceneBuilder → ManipulationExecutor (W09 planner + D1 + GDR, pre-execution glance, cancel/replan) | reconstructed planning world from belief + D3a prior; targeted execution and scoped failure handling | belief, priors, robot state | truth |
 | Evaluator | A4 outcome vector + human-effort diagnostics + E4 diagnostic reruns; tier label (T0 sanity / T1 abstract / T2 visibility-filtered embodied / T3 sensor-grounded embodied) | everything | — |
 Tick order (turn-based v1): resident.step → observer.observe → tracker.update → policy.act → [MOVE: builder.build → executor.run, resident paused → observer.observe] → evaluator.record. Figures must show execution state, public observations, priors, belief, planning sim, evaluator-only data and the execution→observation feedback edge. W09 validated path stays the regression reference (S1 byte-identity with all W11 layers off).
+
+## W11 implemented status (2026-12-02, overnight sprint under Ruby's delegation; receipts in `weeks/W11_*/experiments/*/REPORT.md`)
+App: `homeostasis w11-integration` (= `w11-e0-frozen 14dd32f` + `w11-a5` + A6/A4/E1/E2/E3/RECON code), dev branch `w11-sg-loop` (in-loop reconstructed planning). W09 package, G0/G1 code untouched (`git diff w11-g1-frozen -- src experiments/w11/{g0,g1}` empty).
+| Component | Status | Scope of the receipt |
+|---|---|---|
+| ResidentBehavior / Executor / Embodiment (E0 subclasses; 5 families; awareness unaware / witnessed / informed) | **solid** | E0 582 + 56 runs; real A4 evaluate() 1794/1794 |
+| Observer vf (objects + human; privileged gating + sim identity) | **solid** (labelled privileged) | all main runs |
+| Observer `sg_human` (A5 detector on robot RGB-D, FK cameras) | **solid** for the human channel | A5 Stage 3: 54/54 = vf nominal; occluder/decoy stress |
+| ScheduledObserver (1 pose/tick) + A6 WorldTracker + pre-MOVE glance | **solid** at A6 scope | A6 124 runs; identity still vf |
+| A4 instance tracker (background depth + fusion + ambiguity sets) | **dashed** (not in the loop) | structural suite, seeds 0–2 |
+| HouseholdPolicy (G1 contenders, E1 A–E, BeliefDwell) | **solid** | E1 dev 806 + held-out |
+| PlanningSceneBuilder (perceived cube poses + declared shelf/cube priors, target by role) | **solid** for one MOVE (RECON slice 10/10 = privileged; one perception sample); in-loop `+recon` **dashed** until its receipt | `experiments/RECON/` |
+| MOVE planning in all main runs | **privileged** (true obs vector) | — |
+| EvaluatorE0 (A4 vector + effort components, no scalar) | **solid** | crosscheck + hand traces |
+Not implemented: S-Two-Object (per-object commitments, prioritisation, cross-object attribution; audit in `E0/multi_object_audit.md`), B5 resource interruption (judged not meaningful under 15-min turn-based ticks), object channel from sensors inside the loop.
