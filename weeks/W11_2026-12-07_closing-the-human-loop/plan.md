@@ -18,20 +18,20 @@
 - [x] B4: Implement probabilistic corrective relocation and habit self-cleanup → corrective relocation (q = 1.0 only; q < 1 not exercised) + self-cleanup + believed-tidy skip; corrective relocations observed 6 witnessed / 6 informed (receipt `experiments/E0/REPORT.md`, T2)
 - [x] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels → EvaluatorE0; real A4 evaluate() crosscheck 1794/1794 (+216/216 v2); effort components separate, no scalar (receipt `experiments/E0/REPORT.md`)
 - [x] A3: Verify persistent household execution across multiple MOVEs → persistence after env termination 6/6 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [ ] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity
+- [x] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity → C1–C7 × seeds 0–2: 0 dup/miss/switch on C1–C6; identical+unwatched → ambiguity sets (truth in set 12/12); position-only baseline 12 confident errors; adjacent pair = silent miss (unsupported); not in the decision loop (receipt `experiments/A4/REPORT.md`)
 - [x] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames → Stages 1–2 (nominal 80/80, capsule FP 10/20) + Stage 3 `sg_human` in the loop: 54/54 nominal runs identical to vf; occlusion → premature MOVEs 9/9 in both tiers (policy reads 'cannot see' as 'absent') (receipt `experiments/A5/REPORT.md`; human = sensor_grounded proxy-specific, objects vf, planning privileged)
-- [ ] A6: Implement pre-execution glance and stale-belief update, replan, or cancel
+- [x] A6: Implement pre-execution glance and stale-belief update, replan, or cancel → one pose/tick + WorldTracker + glance: 7/46 stale MOVEs correctly cancelled (resident had taken the object); without glance 7 attempts at an empty spot (receipt `experiments/A6/REPORT.md`; vf objects, privileged identity)
 - [ ] B5: Add discrete resource interruption where meaningful
-- [ ] B6: Render four scenario timelines from real traces (V8)
+- [x] B6: Render four scenario timelines from real traces (V8) → five families incl. silent release, Never vs Immediate on matched intentions (receipt `experiments/E0/viz/V-E0a_factorial_timelines.png`)
 - [x] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2) → T-compat 30/30, leakage 0, T-matched 0 mismatches, T-repro 59/59, H4 init-swap as predicted; Unaware: 0 helpful probes (trade-off finding); frozen `w11-e0-frozen` under overnight delegation (receipt `experiments/E0/REPORT.md`, `DESIGN_addendum_v1.1.md`)
-- [ ] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot
+- [x] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot → e1_eval_v1 + E1 spec/analysis pushed before held-out; dev block = runtime pilot (806 runs, 18.7 min) (receipt `sessions/2026-12-02_spec_e1-information-ablation.md`)
 - [ ] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3)
-- [ ] E2: Run preference-estimator comparison across evidence regimes if supported
-- [ ] E3: Run intervention-consequence comparison with negative controls if supported
+- [x] E2: Run preference-estimator comparison across evidence regimes if supported → replay on embodied histories (return-event 1.0; init swap 0.5), abstract sweep (frequency result set by declared θ-rest: caveat), embodied wrong-WHERE cost (receipt `experiments/E2/REPORT.md`; abstract ≠ embodied, WHERE ≠ L4 not embodied)
+- [x] E3: Run intervention-consequence comparison with negative controls if supported → 217 matched probes: unaware post-release MOVE = −1 transport +1 search (walk unchanged); awareness flips harm/help; harm needs a future resumption (receipt `experiments/E3/REPORT.md`)
 - [ ] E4: Run privileged diagnostic reruns on representative failure cases
-- [ ] V7: Build paired WAIT versus MOVE timelines from matched traces
+- [x] V7: Build paired WAIT versus MOVE timelines from matched traces → `slides/figures/V7_paired_wait_move.png` (4 matched runs, same intention sha)
 - [ ] V9: Build E1 ablation plot with paired differences and tier caption
-- [ ] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs
+- [x] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs → `slides/figures/V2_three_worlds_provenance.png` (planning world = truth in W11 runs; recon path dotted)
 - [ ] V10: Compile failure-mode coverage and E4 attribution table
 - [ ] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations
 - [ ] G5: Build deck and captions, run Mentor Lens review on every result slide, rehearse, list limitations and next steps
