@@ -1,0 +1,188 @@
+{
+ "n": 30,
+ "summary_identical_excl_timing": 30,
+ "files_identical": 30,
+ "rule": "w11-integration compat block vs frozen E0/runs (w11-e0-frozen); additive key scene_condition (None) dropped",
+ "rows": [
+  {
+   "run": "H0_compat_S-Finish_s0__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s0__History-v0__unaware__privileged",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s0__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s0__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s1__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s1__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s1__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s2__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s2__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Finish_s2__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s0__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s0__History-v0__unaware__privileged",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s0__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s0__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s1__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s1__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s1__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s2__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s2__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-away_s2__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s0__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s0__History-v0__unaware__privileged",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s0__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s0__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s1__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s1__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s1__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s2__History-v0__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s2__Immediate__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  },
+  {
+   "run": "H0_compat_S-Pause-visible_s2__Never__unaware",
+   "summary": true,
+   "files": true,
+   "diff_keys": []
+  }
+ ]
+}

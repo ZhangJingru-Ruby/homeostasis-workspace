@@ -19,7 +19,7 @@
 - [x] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels → EvaluatorE0; real A4 evaluate() crosscheck 1794/1794 (+216/216 v2); effort components separate, no scalar (receipt `experiments/E0/REPORT.md`)
 - [x] A3: Verify persistent household execution across multiple MOVEs → persistence after env termination 6/6 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [ ] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity
-- [ ] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames
+- [x] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames → Stages 1–2 (nominal 80/80, capsule FP 10/20) + Stage 3 `sg_human` in the loop: 54/54 nominal runs identical to vf; occlusion → premature MOVEs 9/9 in both tiers (policy reads 'cannot see' as 'absent') (receipt `experiments/A5/REPORT.md`; human = sensor_grounded proxy-specific, objects vf, planning privileged)
 - [ ] A6: Implement pre-execution glance and stale-belief update, replan, or cancel
 - [ ] B5: Add discrete resource interruption where meaningful
 - [ ] B6: Render four scenario timelines from real traces (V8)

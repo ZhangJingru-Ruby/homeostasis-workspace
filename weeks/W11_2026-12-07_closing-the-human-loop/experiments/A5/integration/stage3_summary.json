@@ -1,0 +1,1180 @@
+{
+ "n_runs": 90,
+ "n_sg_nominal": 54,
+ "human_value_agreement_sg_vs_vf_same_state": {
+  "agree": 3557,
+  "disagree": 322
+ },
+ "confusion_vf_to_sg": {
+  "DESK:not_detected_covered->unobserved": 174,
+  "SHELF_SIDE:not_detected_covered->detected": 148
+ },
+ "nominal_objects_identical": 54,
+ "nominal_action_sequences_identical": 54,
+ "nominal_outcomes_identical": 54,
+ "intention_sha_matches": 90,
+ "history_problems": 0,
+ "robot_side_writes": 0,
+ "stress": [
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 13,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 15,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 1,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 17,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 19,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 14,
+   "moves_sg": [
+    6
+   ],
+   "moves_vf": [
+    6
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 16,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    6
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    6
+   ],
+   "moves_vf": [
+    6
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [
+    6
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 3,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 13,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 16,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish:c2|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 11,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish:c2|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 14,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish:c2|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Finish:c2|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 19,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "harmful",
+   "class_vf_vs_never": "harmful",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 23,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "harmful",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    5
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "harmful",
+   "class_vf_vs_never": "harmful",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [
+    5
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "harmful",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 20,
+   "moves_sg": [
+    11
+   ],
+   "moves_vf": [
+    11
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 23,
+   "moves_sg": [
+    3,
+    10
+   ],
+   "moves_vf": [
+    11
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    11
+   ],
+   "moves_vf": [
+    11
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3,
+    10
+   ],
+   "moves_vf": [
+    11
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 19,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 23,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [],
+   "moves_vf": [],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "neutral",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "neutral",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|History-v0|unaware|sg_human+decoy_shelfside",
+   "n_human_disagreements": 22,
+   "moves_sg": [
+    13
+   ],
+   "moves_vf": [
+    13
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|History-v0|unaware|sg_human+occluder_desk",
+   "n_human_disagreements": 25,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [
+    13
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|History-v0|unaware|visibility_filtered+decoy_shelfside",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    13
+   ],
+   "moves_vf": [
+    13
+   ],
+   "first_action_divergence_tick": null,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|History-v0|unaware|visibility_filtered+occluder_desk",
+   "n_human_disagreements": 0,
+   "moves_sg": [
+    3,
+    12
+   ],
+   "moves_vf": [
+    13
+   ],
+   "first_action_divergence_tick": 3,
+   "class_vs_never": "trade-off",
+   "class_vf_vs_never": "trade-off",
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "a4_G4_vf": {
+    "success_rate": 1.0,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   }
+  }
+ ]
+}

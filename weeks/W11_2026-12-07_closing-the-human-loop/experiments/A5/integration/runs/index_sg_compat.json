@@ -1,0 +1,870 @@
+{
+ "wall_clock_s": 86.4,
+ "n": 27,
+ "runs": [
+  {
+   "run_id": "H0:compat:S-Finish:s0|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s0",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "wall_clock_s": 10.02,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s0",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "wall_clock_s": 13.03,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s0",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "wall_clock_s": 12.32,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s1",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "wall_clock_s": 9.86,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s1",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "wall_clock_s": 12.83,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 3
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s1",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "wall_clock_s": 10.21,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s2",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "wall_clock_s": 9.81,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s2",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "wall_clock_s": 12.23,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 3
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 0,
+    "robot_moves": 1,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Finish:s2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "wall_clock_s": 9.83,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s0",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "wall_clock_s": 13.31,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s0",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "wall_clock_s": 14.19,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s0",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "wall_clock_s": 11.06,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s1",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "wall_clock_s": 12.81,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s1",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "wall_clock_s": 14.88,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s1",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "wall_clock_s": 9.61,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s2",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "wall_clock_s": 11.61,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 1,
+    "robot_moves": 1,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 1
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s2",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "wall_clock_s": 14.36,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-away:s2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "wall_clock_s": 10.78,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s0",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "wall_clock_s": 10.77,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s0",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "wall_clock_s": 15.08,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s0",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "wall_clock_s": 9.86,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s1",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "wall_clock_s": 10.14,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s1",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "wall_clock_s": 15.11,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s1",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "wall_clock_s": 9.91,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|History-v0|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s2",
+   "policy": "History-v0",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "wall_clock_s": 10.4,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|Immediate|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s2",
+   "policy": "Immediate",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "wall_clock_s": 14.85,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": 1.0,
+    "mess_ticks": 0,
+    "access_failures": 1,
+    "robot_moves": 2,
+    "hits": 1,
+    "misses": 0,
+    "censored": 0,
+    "truncated": 0
+   },
+   "moves": 2
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|Never|unaware|sg_human",
+   "case_id": "H0:compat:S-Pause-visible:s2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "unaware",
+   "observer_mode": "sg_human",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "wall_clock_s": 10.88,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  }
+ ]
+}
