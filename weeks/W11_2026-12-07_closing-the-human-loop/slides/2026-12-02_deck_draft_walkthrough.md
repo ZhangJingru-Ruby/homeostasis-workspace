@@ -64,7 +64,11 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 - A wrong WHERE turns the robot's tidy into the resident's chore: 6 corrective relocations, or persistent Mess.
 - Caveat: the abstract sweep's frequency result is set by a declared rest time.
 
-### 12. What still breaks (failure atlas) — `experiments/E4/` V10 — **PENDING**
+### 12. What still breaks (failure atlas, E4) — `slides/figures/V10_failure_atlas.png`, `experiments/E4/REPORT.md`
+- Matched single-component replacements: true commitment removes **203/203** runs with access failures; a clear view restores the value of human history; true WHERE restores hits; resident awareness turns trade-offs into help.
+- Execution is not the bottleneck at this scope: 2 761 MOVEs all placed correctly (108 retreat reverts on one layout).
+- Unsupported, stated: adjacent objects (silent miss), clock confound (scripted onsets), shelf-sourced picks.
+- One sentence: "What breaks is what the robot cannot know, not what it cannot do."
 
 ### 13. What we learned and what comes next (science thread)
 - [interpretation] Help is a property of the *pair* (robot action, resident knowledge), not of the action. Next question: should the robot **tell** the resident, and when is it worth one message?
@@ -74,8 +78,9 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 ### Backup
 B1 E0 errata + H4 (`DESIGN_addendum_v1.1.md`) · B2 configs, seeds, SHAs (`sessions/2026-12-02_overnight-final-report.md`) · B3 A5 Stage 1–2 metrics · B4 evaluation distribution `e1_eval_v1` · B5 autonomous decisions requiring Ruby's approval.
 
-## Mentor Lens deck review (pre-freeze, draft)
-- Lens 2/3 per figure: provenance captions present on every figure listed above. V2 shows the planning world = truth for main runs. **PASS (draft).**
-- Lens 7: slides 5–7 and 13 carry the science thread. **PASS.**
-- Lens 8: one physical sentence on slides 1, 3, 5, 8, 9 so far; add to 7, 10, 11 when filled.
-- Open: E1 / V10 / in-loop RECON slides pending evidence → **not frozen**.
+## Mentor Lens deck review (pre-freeze, draft; 2026-12-02 ~09:00)
+- **Lens 2/3 per figure: PASS (draft).** Every figure caption states provenance (vf / sg / privileged planning / reconstructed), population, SHA. V2 shows that the planning world = truth in the main runs.
+- **Lens 7: PASS.** Science thread on slides 1, 5–7, 12–13.
+- **Lens 8: PASS.** One physical sentence on slides 1, 3, 5, 7, 8, 9, 10, 11, 12.
+- **Lens 6: CONCERN** to say aloud: E1 clock confound; RECON presence-gate confound; Unaware search rule drives the +1 search.
+- **Not frozen:** all delegated decisions await Ruby's review; G5 (build, rehearse) is Ruby's.

@@ -1,35 +1,26 @@
-# STATE as of 2026-12-02 (EST) — W11: G1 frozen; E0 Phase 2 done, Phase 3 runs in progress; A5 Stages 1–2 done
+# STATE as of 2026-12-02 ~09:00 EST — W11 overnight sprint (Ruby's delegation) done through E1/E2/E3, A4/A5/A6, RECON; awaiting Ruby's review
 ## Canonical formulation (unchanged)
 **Q:** when and where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only. Outcome vector: SR_G, Mess, AccessFailures, Moves; no approved scalar. Latest: W06 `docs/A4_Homeostasis_Simplified_Problem_Formulation_Oct31.md`.
 **W11 framing:** "Closing the Human Loop: From Manipulation to Assistance". **Meeting:** Mon 2026-12-07 ~22:30 CST (Tom, Yixuan).
-## Where we are (all $0, dev only, held-out seeds 10–19 untouched)
-- **G1** frozen as an interactive feasibility reference: tag `w11-g1-frozen` = `homeostasis@d6c65dd` (pushed). Not evidence that history-aware policies are better; not sensor-grounded planning.
-- **E0 (gate G2):** spec `sessions/2026-12-01_spec_e0-validity.md`; DESIGN `experiments/E0/DESIGN.md` (approved 2026-12-02); config `e0_dev_v1`; code `w11-e0 @ 36239cb`.
-  - Phase 2 [verified]:
-    - H2/H3 feasibility pass;
-    - EvaluatorE0 hand traces 16/16;
-    - real A4 `evaluate()` cross-check 342/342;
-    - T-compat 30/30 identical to G1;
-    - pytest 226/226;
-    - no existing file edited.
-  - Phase 3 in progress: `experiments/E0/runs/` (contenders + probes running at session end; uncommitted). The 4 declared Pause-away↔Away-Release pairs are confirmed indistinguishable.
-  - Errata in DESIGN text: §4 "identical initial observations" is false; §2 linger formula fails in 6/16 pairs.
-- **A5 Stages 1–2** (`experiments/A5/REPORT.md`, `w11-a5 @ 6dabf70`): proxy detector from robot RGB-D, nominal 80/80, absent FP 0/20 (FP ≤ 0.02 not established), white-capsule decoy 10/20 FP; exact-grey colour gate = rendering artefact. Stage 3 (`sg_human` observer mode) waits for the E0 freeze.
+## Where we are (all $0; dev + held-out seeds 10–19 used once by E1 after its freeze)
+- **Delegation record:** `weeks/W11_*/sessions/2026-12-02_overnight-sprint.md` and `2026-12-02_overnight-final-report.md`. Every choice there is **delegated, not approved**: Ruby must review the freeze, the distribution, H4 and the E1 protocol.
+- **E0 frozen** (`w11-e0-frozen = 14dd32f`): leakage 0, real A4 evaluate() 1794/1794, T-repro 59/59; H4 initialization swap as predicted; DESIGN addendum v1.1 (errata). **Unaware: 0/176 probe timings Pareto-help** (a MOVE removes the carry, adds a search). Witnessed: helpful and harmful timings coexist.
+- **E1 held-out** (1300 runs, `E1/REPORT.md`): human history removes **all** premature MOVEs in visible pauses (AF −1.0/case) at a Mess cost (linger +2.2/case). Nothing gained where commitment is hidden. **Clock confound:** scripted onsets at t0. Privileged residual.
+- **E3:** awareness flips consequences; harm requires a future resumption. **E2:** put-back events carry θ; initialization does not (abstract sweep caveat: fixed θ-rest).
+- **A5 Stage 3:** `sg_human` = vf on 54/54 nominal; occlusion → the policy reads "unseen" as "absent" (9/9 premature).
+- **A6:** 1 pose/tick + glance: 7/46 stale MOVEs correctly cancelled.
+- **A4:** ambiguity sets for lookalikes after unwatched intervals (vs 12 confident errors); adjacent objects = silent miss.
+- **RECON:** one MOVE planned in the perceived world = privileged 10/10 (one perception sample). In-loop: 30/30 full-MOVE; reconstruction refused 54/84 when the resident stands next to the object (confound: acts as a presence gate). **`sg_full+recon`** (human + objects + planning from robot sensors): 18/18 outcomes = the sg_human tier, 15/15 full-MOVE.
 ## Next steps (in order)
-1. Finish E0 Phase 3 when the runs complete:
-   - steps: repro → crosscheck → analyze → viz → `E0/REPORT.md` + `eval_distribution_proposal.md`, then commit the runs;
-   - commands: see the session note `sessions/2026-12-02_e0-phase2.md`;
-   - if the background runs died, rerun blocks `contenders`, `probes`, `probes_w`.
-2. Stage G review of E0 (stop condition: no stratum with both helpful and harmful timing) → Ruby freezes the eval distribution (`e0_dev_v2` if anything changes).
-3. A5 Stage 3, rebased on the E0 freeze; then E1 (does human history carry decision value?).
-4. Ruby to decide: whether to fix the DESIGN errata via an addendum; whether to add an H4 household (same initial observation as H2, θ = L4) as a true swap pair.
+1. Ruby: review the delegated decisions (final report §Decisions): E0 freeze + stop-condition reading, H4 / `e0_dev_v2`, `e1_eval_v1`, E1 analysis choices, B5 + S-Two-Object deferral.
+2. Deck: `slides/2026-12-02_deck_draft_walkthrough.md` → .pptx (Ruby). Figures in `slides/figures/` and `experiments/*/viz/`.
+3. Open science questions: randomized activity onsets (clock confound); policies that treat `unobserved` as unknown; informing the resident (awareness as a robot action); S-Two-Object spec.
 ## Known confounders / limits
-- One active object, 3 zones, L4 the only embodied destination, a deterministic scripted resident, a single env seed per dev case.
-- Observation = visibility-filtered (privileged segmentation gating, NOT perception); MOVE planning privileged.
-- Access counted at the actual take tick (declared); the first-attempt convention is reported as a sensitivity check.
+- One active object; 3 zones; L4 the only embodied WHERE; deterministic scripted resident; memory-first search rule (drives +1 search).
+- Main runs: objects vf (privileged gating + identity), planning privileged; sensor-grounded loop only on 9 dev cases, Unaware.
+- Env seed 19: 74 MOVEs placed correctly but post-release retreat reverted (full-MOVE metric only).
 ## Code / env (prpl-ws-0)
-- `code/homeostasis` branches: `w11-e0` (E0), `w11-a5` (A5), `w11-human-loop` (G1); all pushed.
-- Symbolic engine `homeostasis-at-home-backup @ d751a9c`: read-only, run from `E0/symbolic_export/` (gitignored, run with `/usr/bin/python3`).
-- Pinned deps: `homeostasis_s2 d30fa12`, `kindergarden 3f57bb6`, `kinder-baselines 0c13d8b`, `tiptop d8f5afd`. venv `code/homeostasis/.venv`.
+- `code/homeostasis`: `w11-e0` (= tag `w11-e0-frozen`); `w11-integration` (E0 + A5 + A4/A6/E1/E2/E3/RECON; worktree `code/homeostasis_int_worktree`); `w11-sg-loop` (in-loop recon + sg_full; worktree `code/homeostasis_dev_worktree`). All pushed. Final merged SHA in the final report.
+- Symbolic engine `homeostasis-at-home-backup @ d751a9c` (read-only). Pinned deps unchanged.
 ## Pointers
-W11 README; sessions `2026-12-01_e0-a5-execution.md`, `2026-12-02_e0-phase2.md`; `CONTEXT/MENTOR_LENS.md`; `CONTEXT/WORKFLOW.md`.
+W11 README; `sessions/2026-12-02_overnight-final-report.md`; `CONTEXT/MENTOR_LENS.md`; `CONTEXT/ARCHITECTURE.md` (W11 status table).

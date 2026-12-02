@@ -28,10 +28,10 @@
 - [x] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3) → 1300 held-out runs: human history removes all premature MOVEs in visible pauses (AF −1.0/case) at a Mess cost; clock confound (scripted onsets); privileged residual (receipt `experiments/E1/REPORT.md`; vf decision tier, privileged planning)
 - [x] E2: Run preference-estimator comparison across evidence regimes if supported → replay on embodied histories (return-event 1.0; init swap 0.5), abstract sweep (frequency result set by declared θ-rest: caveat), embodied wrong-WHERE cost (receipt `experiments/E2/REPORT.md`; abstract ≠ embodied, WHERE ≠ L4 not embodied)
 - [x] E3: Run intervention-consequence comparison with negative controls if supported → 217 matched probes: unaware post-release MOVE = −1 transport +1 search (walk unchanged); awareness flips harm/help; harm needs a future resumption (receipt `experiments/E3/REPORT.md`)
-- [ ] E4: Run privileged diagnostic reruns on representative failure cases
+- [x] E4: Run privileged diagnostic reruns on representative failure cases → matched single-component replacements (true commitment removes 203/203 AF runs; clear view, true WHERE, awareness, glance); execution 2 761 MOVEs placed (receipt `experiments/E4/REPORT.md`)
 - [x] V7: Build paired WAIT versus MOVE timelines from matched traces → `slides/figures/V7_paired_wait_move.png` (4 matched runs, same intention sha)
 - [x] V9: Build E1 ablation plot with paired differences and tier caption → `experiments/E1/viz/V9_E1_ablation_heldout.png` (+ dev replication)
 - [x] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs → `slides/figures/V2_three_worlds_provenance.png` (planning world = truth in W11 runs; recon path dotted)
-- [ ] V10: Compile failure-mode coverage and E4 attribution table
-- [ ] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations
+- [x] V10: Compile failure-mode coverage and E4 attribution table → `experiments/E4/viz/V10_failure_atlas.png` (implemented / detected-only / partial / unsupported)
+- [x] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations → T-repro 59/59; merged HEAD 4faa6f0 pytest 251/251 + E0 compat 30/30; tag w11-overnight-2026-12-02; claims in the final report (delegated freeze; Ruby review pending)
 - [ ] G5: Build deck and captions, run Mentor Lens review on every result slide, rehearse, list limitations and next steps
