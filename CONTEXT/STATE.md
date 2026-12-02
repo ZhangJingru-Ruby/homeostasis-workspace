@@ -14,14 +14,14 @@
 ## Next steps (in order)
 1. Ruby: review the delegated decisions (final report §Decisions): E0 freeze + stop-condition reading, H4 / `e0_dev_v2`, `e1_eval_v1`, E1 analysis choices, B5 + S-Two-Object deferral.
 2. Deck: `slides/2026-12-02_deck_draft_walkthrough.md` → .pptx (Ruby). Figures in `slides/figures/` and `experiments/*/viz/`.
-3. Open science questions: randomized activity onsets (clock confound); policies that treat `unobserved` as unknown; informing the resident (awareness as a robot action); S-Two-Object spec.
+3. Open science questions: wider or unbounded onset distributions (residual clock information); policies that treat `unobserved` as unknown; informing the resident (awareness as a robot action); S-Two-Object spec; layout-dependent execution (seeds 19 / 25).
 ## Known confounders / limits
 - One active object; 3 zones; L4 the only embodied WHERE; deterministic scripted resident; memory-first search rule (drives +1 search).
 - Main runs: objects vf (privileged gating + identity), planning privileged; sensor-grounded loop only on 9 dev cases, Unaware.
 - Execution is layout-dependent: env seed 19 retreat reverts (placement kept); env seed 25 `collision_reverted` (87/1003 onset MOVEs, placement lost).
 - E1 v1.1 onset control (fresh seeds 20–29): clock artefact partially supported; the human-history result replicates.
 ## Code / env (prpl-ws-0)
-- `code/homeostasis`: `w11-e0` (= tag `w11-e0-frozen`); `w11-integration` (E0 + A5 + A4/A6/E1/E2/E3/RECON; worktree `code/homeostasis_int_worktree`); `w11-sg-loop` (in-loop recon + sg_full; worktree `code/homeostasis_dev_worktree`). All pushed. Final merged SHA in the final report.
+- `code/homeostasis`: `w11-e0` (= tag `w11-e0-frozen`); `w11-integration` (E0 + A5 + A4/A6/E1/E2/E3/RECON; worktree `code/homeostasis_int_worktree`); `w11-sg-loop` (in-loop recon + sg_full; worktree `code/homeostasis_dev_worktree`). All pushed; final `w11-integration @ f0974f1`, freeze tag `w11-overnight-2026-12-02 = 4faa6f0`.
 - Symbolic engine `homeostasis-at-home-backup @ d751a9c` (read-only). Pinned deps unchanged.
 ## Pointers
 W11 README; `sessions/2026-12-02_overnight-final-report.md`; `CONTEXT/MENTOR_LENS.md`; `CONTEXT/ARCHITECTURE.md` (W11 status table).

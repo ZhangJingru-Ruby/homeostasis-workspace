@@ -121,12 +121,12 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 
 ## 8. Recovery information
 - **Application** (`ZhangJingru-Ruby/homeostasis`, all pushed and verified with `git ls-remote`):
-  - `w11-integration @ 4faa6f0` (+ onset commit `a65c7bc`);
+  - `w11-integration @ f0974f1` (final). Evidence-freeze tag `w11-overnight-2026-12-02` → `4faa6f0`; after the tag only 4 additive files changed: `a65c7bc` onset control, `b347ea4` demo GIF builder, `f0974f1` V10 row; pytest 251/251 on `f0974f1`;
   - `w11-sg-loop @ 66d2157`; `w11-e0 @ 14dd32f` (= tag `w11-e0-frozen`);
   - tag `w11-overnight-2026-12-02` → `4faa6f0`; G1 `w11-g1-frozen = d6c65dd`.
   - Worktrees: `code/homeostasis_int_worktree` (w11-integration), `code/homeostasis_dev_worktree` (w11-sg-loop); main checkout `code/homeostasis` on `w11-e0`.
 - **Workspace** (`homeostasis-workspace` main): see the last commit of this session (pushed).
-- **Running jobs:** none after the onset block (see §3b).
+- **Running jobs:** none. All background runs finished, and every manifest shows 0 failed / 0 pending.
 - **Exact next action (Ruby):** read §1, §3 and §7; approve or revise the delegated decisions; then build the deck from `slides/2026-12-02_deck_draft_walkthrough.md`.
 
 ## 3b. E1 v1.1 onset control (1300 runs, 0 failures; `experiments/E1/REPORT.md` §onset)
