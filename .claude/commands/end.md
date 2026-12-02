@@ -1,7 +1,7 @@
 ---
 description: End a session — archive, update state, commit & push
 ---
-1. Write `weeks/<current>/sessions/YYYY-MM-DD_<topic>.md` (≤30 lines): Goal · Discussed · Decided · Produced (paths) · Open / next. Facts only, tag uncertain claims.
+1. Write `weeks/<current>/sessions/YYYY-MM-DD_<topic>.md` (≤30 lines): Goal · Discussed · Decided · Produced (paths) · Open / next. Facts only, tag uncertain claims. For meaningful implementation or evidence changes add Mentor Lens verdicts (PASS / CONCERN / BLOCKER / NA per relevant lens, `CONTEXT/MENTOR_LENS.md`) and the failure-mode coverage status.
 2. **Rewrite** `CONTEXT/STATE.md` to reflect the new state (hard limit 40 lines; drop stale items — they live in the archive now).
 3. Append any new decisions to `CONTEXT/DECISIONS.md` (one line: `YYYY-MM-DD | decision | source path`).
 4. If the week's goal/outcome changed, update that week's `README.md` (≤15 lines) and its line in `CONTEXT/TIMELINE.md`.

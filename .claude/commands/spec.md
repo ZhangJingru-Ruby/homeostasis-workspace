@@ -13,6 +13,7 @@ Format (English, ≤60 lines, self-contained — an agent with no chat context m
 - **Inputs**: exact paths, refs/commits, configs, seeds
 - **Tasks**: numbered steps
 - **Constraints**: no paid API calls unless stated with a cost cap; no data deletion; keep experiments comparable (frozen config/seeds)
+- **Mentor Lens block** (≤8 lines, see `CONTEXT/MENTOR_LENS.md`): structural assumptions relied on; provenance of each input (observation / belief / prior / truth); structural stress tests; scientific question served; simpler alternative considered
 - **Acceptance criteria**: checkable
 - **Outputs**: exact paths (inside the current week's experiments/ or the code repo), plus a ≤40-line `REPORT.md` with: what was run (commands), results, deviations, what is [verified] vs not
 - **Stop conditions**: when to halt and report instead of improvising

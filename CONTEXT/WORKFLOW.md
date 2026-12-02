@@ -1,5 +1,5 @@
-# Homeostasis at Home — Unified Research SOP v2.0
-Effective: 2026-11-06 | Status: APPROVED WORKFLOW | Owner: Ruby
+# Homeostasis at Home — Unified Research SOP v2.1
+Effective: 2026-11-06 (v2.0); v2.1 2026-12-01 adds the Mentor Lens hooks (Ruby-approved W11 D7) | Status: APPROVED WORKFLOW | Owner: Ruby
 Applies to: ChatGPT Project research chats + VS Code/Work/Claude Code. This is the **single process reference**; CLAUDE.md stays the short operational entrypoint. No change to scientific formulation or code is authorized by this SOP.
 
 ## 1. Principles and source of truth
@@ -7,6 +7,7 @@ Applies to: ChatGPT Project research chats + VS Code/Work/Claude Code. This is t
 - **Two interfaces, not two memories**: ChatGPT and VS Code/Work may both conduct deep research. Neither is intrinsically confined to brainstorming or execution. Work is the *canonical context/index maintainer*.
 - **Research is not a task conveyor belt**: exploratory discussions may continue without a spec, implementation, or decision. Science before engineering; preserve competing hypotheses.
 - **No promotion of hypotheses**: advisor suggestions, user brainstorming and model proposals remain PROPOSED until Ruby explicitly APPROVES. Approval of an engineering smoke test does not imply approval of a scientific direction.
+- **Mentor Lens review**: `CONTEXT/MENTOR_LENS.md` is the canonical set of review principles distilled from advisor meetings (general case, information provenance, reconstruct-and-simulate, patch vs mechanism, minimal sufficient information, causal validity, science relevance, physical explanation). Apply its stage hooks (§4 below) with verdicts PASS / CONCERN / BLOCKER / NOT APPLICABLE; a BLOCKER stops promotion to a verified claim. Reference it, do not copy it.
 - **Evidence before interpretation**: distinguish verified / interpretation / hypothesis / missing evidence. Always distinguish source text, secondary summaries, implementation, and experimental validation.
 - **Keep context short**: STATE <=40 lines; week README <=15 lines; session checkpoint typically <=60 lines (longer formal analysis in docs/). A summary must link to source files.
 - **Data safety**: no secrets, private restricted labels or raw sensitive recordings in public exports; don't push excluded code, paid model requests, deletions, rebases or destructive operations without explicit approval. No force push.
@@ -16,6 +17,7 @@ Applies to: ChatGPT Project research chats + VS Code/Work/Claude Code. This is t
 |---|---|---|---|
 | `CLAUDE.md` | Short entrypoint to research rules and this SOP | Ruby-authorized revision only | SOP changes |
 | `CONTEXT/WORKFLOW.md` | Full cross-interface SOP | Ruby-authorized revision only | Workflow review |
+| `CONTEXT/MENTOR_LENS.md` | Canonical advisor-derived review lenses and stage hooks | Ruby-authorized revision only (Work maintains dated lesson appendices) | After advisor meetings |
 | `CONTEXT/STATE.md` | Short current research state, blockers, latest pointers | Work | `/end` or major approved milestone |
 | `CONTEXT/ARCHITECTURE.md` | Long-lived module/data-flow, provenance and mode-status map; code signatures stay in the application repo | Work | Reviewed architecture evidence or approved structural change |
 | `CONTEXT/TIMELINE.md` | One line per research week | Work | Week closure |
@@ -63,14 +65,15 @@ This is a *distilled reasoning checkpoint*, never an unreviewed transcript dump.
 
 ### D. DECISION GATE
 For consequential scientific direction, formulation, metric, architecture or implementation scope: offer 2–3 alternatives + strongest counterargument + recommendation + test/stop condition; wait for Ruby's explicit approval. Approved decisions can later be appended to DECISIONS by Work with a source link. Approval to discuss ≠ approval to implement. Independent audit, reading and drafting can proceed without this gate if non-destructive and within budget.
+Mentor Lens (before design): the proposal names its structural assumptions, the provenance of every input (observation / belief / prior / truth), the structural stress tests it will face, its scientific relevance and the simpler alternative considered.
 
 ### E. SPEC / EXECUTE (only when appropriate)
-Use existing `/spec <name>` in VS Code/Work to write `YYYY-MM-DD_spec_<name>.md` specifying input refs, code checkout/branch, allowed edits, prohibited changes, steps, verification, artifacts, acceptance criteria, rollback/stop conditions, and costs. Wait for `go` for code modifications, paid API work or other meaningful actions. Subagent use follows the Subagent policy in CLAUDE.md (large files → subagent summary; coding → main thread, never delegated; anything else → Ruby decides). When a subagent is used, delegate **question + evidence collection**, not conclusions as facts. When an agent fails, record the failure and perform bounded fallback or mark blocked.
+Use existing `/spec <name>` in VS Code/Work to write `YYYY-MM-DD_spec_<name>.md` specifying input refs, code checkout/branch, allowed edits, prohibited changes, steps, verification, artifacts, acceptance criteria, rollback/stop conditions, and costs. Wait for `go` for code modifications, paid API work or other meaningful actions. Each spec carries an ≤ 8-line Mentor Lens block (assumption ledger, provenance, stress tests, relevance, alternatives). During coding: audit new information paths, check that local fixes do not depend on hidden instance assumptions, keep component boundaries, no scope growth without justification. Subagent use follows the Subagent policy in CLAUDE.md (large files → subagent summary; coding → main thread, never delegated; anything else → Ruby decides). When a subagent is used, delegate **question + evidence collection**, not conclusions as facts. When an agent fails, record the failure and perform bounded fallback or mark blocked.
 The old practice of asking ChatGPT for a Claude prompt survives as: **research → approved decision → self-contained spec file**. A free-floating chat prompt is only a temporary draft; the checked-in spec is the executor's source of truth. Work may also author specs directly when Ruby begins there.
 
 ### F. EVIDENCE / SCIENTIFIC REVIEW
-Executor returns a concise evidence receipt: files/URLs, HEAD SHA, config, seeds, actual commands/tests, quantitative outputs, failed checks, missing data and claims not established. Mark `EVIDENCE_READY` but do not call it scientifically validated.
-ChatGPT *or* Work then reviews actual results, alternative explanations, leakage, metrics, matched-seed fairness, distribution and limitations; mark `REVIEWED`. If results change a research decision, seek new approval; do not silently overwrite history.
+Executor returns a concise evidence receipt: files/URLs, HEAD SHA, config, seeds, actual commands/tests, quantitative outputs, failed checks, missing data and claims not established. Mark `EVIDENCE_READY` but do not call it scientifically validated. For meaningful changes the receipt ends with Mentor Lens verdicts (PASS / CONCERN / BLOCKER / NA) per relevant lens, a failure-mode coverage table (implemented / detected-only / unsupported) and the leakage, regression and integration tests actually run.
+ChatGPT *or* Work then reviews actual results, alternative explanations, leakage, metrics, matched-seed fairness, distribution and limitations; mark `REVIEWED`. If results change a research decision, seek new approval; do not silently overwrite history. Before an experiment freeze: benchmark validity, matched comparisons, negative controls, reproducibility, confounders (lens 6).
 
 ### G. END (single canonical writer)
 In VS Code/Work, `/end`: review session notes and receipts; rewrite STATE <=40 lines only if meaningfully changed; append approved decisions with source refs; update week README <=15 lines and TIMELINE only when due; `git status` → stage only intended files → commit → push. Confirm commit SHA and remote result. On push rejection: fetch/diff/reconcile, never force.
@@ -89,7 +92,7 @@ Next session starts from remote, not from either assistant's prior-chat memory.
 - Wnn corresponds to work between meetings n-1 and n. Week creation/renaming follows confirmed meeting cadence; mark assumed dates as assumed.
 - Maintain one **weekly hub** chat: `W07 | HQ | Research & priorities`; optional focused chats: `W07 | R | Real user study`, `W07 | V | Benchmark validity`, `W07 | E | KinDER/TAMP`. Keep the count small; chats are *views*, not authoritative memory.
 - At meeting time: archive original notes/slack under `meeting/`; distinguish stated feedback from interpretation; update scientific questions; derive a realistic 1-week plan only after evidence review.
-- Before meeting: freeze only verified display claims and artifact versions; backup slides can include hypotheses labeled as such.
+- Before meeting: freeze only verified display claims and artifact versions; backup slides can include hypotheses labeled as such. Deck review against the Mentor Lens: claim scope and source provenance per figure, one physical sentence per mechanism, ≥ 1 science-thread slide, explicit limitations and evidence-based next steps.
 - After meeting: collect decisions and unresolved alternatives; the next week README and STATE are refreshed by Work.
 
 ## 7. ChatGPT Project configuration (copy the concise instructions below into the existing Homeostasis at home Project)

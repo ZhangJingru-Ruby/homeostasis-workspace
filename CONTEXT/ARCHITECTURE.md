@@ -52,3 +52,15 @@ Figures use **solid** edges for paths validated at the stated scope, **dashed** 
 3. Freeze configs and seeds before a comparison. Every new experiment is an `EpisodeConfig` (no new runner scripts), with evaluator-only inputs kept separate.
 4. Run the leakage/token tests and the narrowest integration smoke that crosses the changed boundary. For pipeline changes, re-run the S1 regression (`run_episode.py --preset P3`, `s1_check.py`): byte-identical action sha256 is required.
 5. Promote an edge dotted → dashed only with code evidence, and dashed → solid only with an execution receipt at the claimed scope. Structural changes need Ruby's approval; append only approved decisions to `DECISIONS.md`.
+
+## W11 proposed extension (2026-12-01, PROPOSED — approved plan, nothing implemented; see `weeks/W11_2026-12-07_closing-the-human-loop/docs/detailed_plan.md` §6)
+Status legend: all rows **dotted** (design) until G0/G1 evidence promotes them. Branch to be created: `w11-human-loop` from `w09-final @ 55dfc58`. Pinned deps unchanged until G0.1 re-check.
+| Component | Responsibility | Reads | Must never read |
+|---|---|---|---|
+| EnvAdapter / SceneBinding | Shelf3D+ execution, sensors, capability declaration; Zones (resident) vs Placements (object) ↔ geometry | execution world, declared geometry priors | — |
+| ResidentBehavior / ResidentExecutor / HumanEmbodiment | exogenous intentions + resident decisions; feasibility and actual outcomes of resident actions (access, search, corrective relocation, self-cleanup, interruption); visible kinematic avatar | private resident state, resident memory, permitted human observations; executor reads execution world for feasibility | robot belief; correctness labels of robot actions |
+| Observer (privileged / visibility-filtered / sensor-grounded) → WorldTracker | public observations; persistent instance ids, poses, timestamps, visibility, uncertainty (`ambiguous` allowed) | RGB-D, whitelisted proprioception, priors; sim truth only in the two flagged diagnostic modes | hidden resident state, sim instance ids |
+| HouseholdPolicy | WAIT / MOVE(o, ℓ) from PublicHistory | PublicHistory only | all private fields |
+| PlanningSceneBuilder → ManipulationExecutor (W09 planner + D1 + GDR, pre-execution glance, cancel/replan) | reconstructed planning world from belief + D3a prior; targeted execution and scoped failure handling | belief, priors, robot state | truth |
+| Evaluator | A4 outcome vector + human-effort diagnostics + E4 diagnostic reruns; tier label (T0 sanity / T1 abstract / T2 visibility-filtered embodied / T3 sensor-grounded embodied) | everything | — |
+Tick order (turn-based v1): resident.step → observer.observe → tracker.update → policy.act → [MOVE: builder.build → executor.run, resident paused → observer.observe] → evaluator.record. Figures must show execution state, public observations, priors, belief, planning sim, evaluator-only data and the execution→observation feedback edge. W09 validated path stays the regression reference (S1 byte-identity with all W11 layers off).

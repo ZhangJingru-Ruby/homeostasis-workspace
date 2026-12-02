@@ -15,6 +15,7 @@ Topic: personalized household robotics — autonomous intervention (tidying) und
 - Reproducibility: frozen configs/seeds, matched seeds, baselines + privileged oracles, public/private info boundary, saved traces. Negative results are valuable; never tune experiments to make a method look good.
 - Engineering success ≠ scientific validation. Avoid large uncontrolled refactors that break comparability.
 - Consequential decisions (formulation change, direction, architecture) → present options + recommendation, wait for ZJR. Reversible work (reading, extraction, drafts) → just do it.
+- **Mentor Lens** (`CONTEXT/MENTOR_LENS.md`, approved 2026-12-01): advisor-derived review lenses. Apply before `/spec` (assumption ledger, provenance, stress tests, relevance), during coding (new information paths, instance assumptions, boundaries), after implementation (tests + failure-mode coverage), before experiment freeze and before deck freeze; verdicts PASS / CONCERN / BLOCKER / NA. A BLOCKER blocks promotion to a verified claim.
 - Language: 讨论用中文 + English technical terms. Specs/prompts for execution: English. Math notation, tables, concrete examples welcome; no generic advice, no premature enthusiasm.
 
 ## Workspace map
@@ -23,6 +24,7 @@ CLAUDE.md            this file (auto-loaded)
 CONTEXT/STATE.md     ≤40 lines — current state. READ AT SESSION START.
 CONTEXT/TIMELINE.md  one line per week
 CONTEXT/DECISIONS.md one line per decision: date | decision | source
+CONTEXT/MENTOR_LENS.md canonical review lenses (read before /spec and before deck freeze)
 CONTEXT/sources/     raw source docs (not auto-read)
 weeks/Wnn_YYYY-MM-DD_topic/   Wnn = work between meeting n-1 and meeting n (meetings usually Mon ~22:30 CST)
   README.md          ≤15 lines: goal · done · feedback · outcome · key files

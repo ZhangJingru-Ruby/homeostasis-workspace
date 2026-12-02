@@ -1,0 +1,37 @@
+- [ ] G0.1: Record app/dependency SHAs, run W09 S1 regression byte-identity, read kinder-baselines Shelf3D operator and goal definitions
+- [ ] G0.2: Create and render 2-cube Shelf3D+ scene from base and wrist RGB-D
+- [ ] G0.3: Plan and execute a MOVE of one specified cube with another present (MC-v1 strict)
+- [ ] G0.4: Verify at least two distinct executable destination regions
+- [ ] G0.5: Document source-region limits and required Pick adaptation
+- [ ] G0.6: Run two consecutive MOVEs in one env instance without reset
+- [ ] G0.7: Insert visible human proxy into the rendering env; confirm off = byte-identical regression
+- [ ] G0.8: PrplLab3D startup, camera render, privileged plan attempt (2 h box, $0)
+- [ ] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts
+- [ ] A1: Implement EnvAdapter capabilities and SceneBinding zones/placements
+- [ ] B1: Implement ResidentBehavior intentions with separate RNG streams
+- [ ] B2: Integrate HumanEmbodiment avatar motion and object holding
+- [ ] A2: Implement selective manipulation and destination control through ManipulationExecutor
+- [ ] C3: Define PublicHistory schema, Observer modes, and leakage tests
+- [ ] C1: Complete the first autonomous human loop with one real embodied MOVE and a resident reaction (G1)
+- [ ] V1: Build closed-loop demo GIF from real frames with tier and mode caption
+- [ ] B3: Implement access attempts and memory-based search without global knowledge
+- [ ] B4: Implement probabilistic corrective relocation and habit self-cleanup
+- [ ] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels
+- [ ] A3: Verify persistent household execution across multiple MOVEs
+- [ ] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity
+- [ ] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames
+- [ ] A6: Implement pre-execution glance and stale-belief update, replan, or cancel
+- [ ] B5: Add discrete resource interruption where meaningful
+- [ ] B6: Render four scenario timelines from real traces (V8)
+- [ ] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2)
+- [ ] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot
+- [ ] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3)
+- [ ] E2: Run preference-estimator comparison across evidence regimes if supported
+- [ ] E3: Run intervention-consequence comparison with negative controls if supported
+- [ ] E4: Run privileged diagnostic reruns on representative failure cases
+- [ ] V7: Build paired WAIT versus MOVE timelines from matched traces
+- [ ] V9: Build E1 ablation plot with paired differences and tier caption
+- [ ] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs
+- [ ] V10: Compile failure-mode coverage and E4 attribution table
+- [ ] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations
+- [ ] G5: Build deck and captions, run Mentor Lens review on every result slide, rehearse, list limitations and next steps
