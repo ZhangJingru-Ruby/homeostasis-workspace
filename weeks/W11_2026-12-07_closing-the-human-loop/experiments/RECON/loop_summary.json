@@ -1,0 +1,669 @@
+{
+ "summary": {
+  "runs": 36,
+  "recon_attempts": 84,
+  "recon_fail": 54,
+  "moves": 30,
+  "full_move": 30,
+  "same_outcome_as_priv": 22,
+  "same_moves": 18,
+  "hist_problems": 0,
+  "fail:instance count 3 != 2 known ": 54
+ },
+ "rows": [
+  {
+   "run": "H0:S-Away-Release:s1:c2|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s1:c2|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s1:c2|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s1:c2|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     6,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     6,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     6,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     6,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|History-v0|unaware|sg_human+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|History-v0|unaware|visibility_filtered+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|Immediate|unaware|sg_human+recon",
+   "moves": [],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|Immediate|unaware|visibility_filtered+recon",
+   "moves": [],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Finish:c2|History-v0|unaware|sg_human+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish:c2|History-v0|unaware|visibility_filtered+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Finish:c2|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Finish:c2|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     4,
+     true
+    ],
+    [
+     13,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    12
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     4,
+     true
+    ],
+    [
+     13,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    12
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     11,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     11,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     11,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     11,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     10,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     10,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     10,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     10,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|History-v0|unaware|sg_human+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|History-v0|unaware|visibility_filtered+recon",
+   "moves": [],
+   "priv_moves": [],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|History-v0|unaware|sg_human+recon",
+   "moves": [
+    [
+     13,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     13,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|History-v0|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     13,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     13,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [],
+   "same_outcome": true
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|Immediate|unaware|sg_human+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ],
+   "same_outcome": false
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|Immediate|unaware|visibility_filtered+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "priv_moves": [
+    [
+     3,
+     true
+    ],
+    [
+     12,
+     true
+    ]
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ],
+   "same_outcome": false
+  }
+ ]
+}
