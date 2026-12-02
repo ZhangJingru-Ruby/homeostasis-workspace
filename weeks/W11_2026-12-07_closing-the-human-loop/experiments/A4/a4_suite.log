@@ -1,0 +1,24 @@
+0 C2_two_same_category dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+0 C3_occlusion_reappearance dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 3)] {'T1': 'tracked'}
+0 C5c_distinct_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T2', 'appearance', 'cube0', 2), ('T1', 'appearance', 'cube1', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+0 C7_adjacent_pair_unsupported dup 0 miss 4 fp 0 switch 0 amb ok/bad 0 0 last [] {}
+0 C6_moved_while_unobserved dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 2), ('T2', 'appearance', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+0 C4_identical_watched dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+0 C5a_identical_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube0', 2), ('T1|T2', 'ambiguous', 'cube1', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}
+0 C5b_identical_gap_no_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube1', 2), ('T1|T2', 'ambiguous', 'cube0', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}
+1 C2_two_same_category dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+1 C3_occlusion_reappearance dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 3)] {'T1': 'tracked'}
+1 C5c_distinct_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T2', 'appearance', 'cube0', 2), ('T1', 'appearance', 'cube1', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+1 C7_adjacent_pair_unsupported dup 0 miss 4 fp 0 switch 0 amb ok/bad 0 0 last [] {}
+1 C6_moved_while_unobserved dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 2), ('T2', 'appearance', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+1 C4_identical_watched dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+1 C5a_identical_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube0', 2), ('T1|T2', 'ambiguous', 'cube1', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}
+1 C5b_identical_gap_no_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube1', 2), ('T1|T2', 'ambiguous', 'cube0', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}
+2 C2_two_same_category dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+2 C3_occlusion_reappearance dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 3)] {'T1': 'tracked'}
+2 C5c_distinct_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T2', 'appearance', 'cube0', 2), ('T1', 'appearance', 'cube1', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+2 C7_adjacent_pair_unsupported dup 0 miss 4 fp 0 switch 0 amb ok/bad 0 0 last [] {}
+2 C6_moved_while_unobserved dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'appearance', 'cube1', 2), ('T2', 'appearance', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+2 C4_identical_watched dup 0 miss 0 fp 0 switch 0 amb ok/bad 0 0 last [('T1', 'position', 'cube1', 2), ('T2', 'position', 'cube0', 2)] {'T1': 'tracked', 'T2': 'tracked'}
+2 C5a_identical_unobserved_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube0', 2), ('T1|T2', 'ambiguous', 'cube1', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}
+2 C5b_identical_gap_no_exchange dup 0 miss 0 fp 0 switch 0 amb ok/bad 2 0 last [('T1|T2', 'ambiguous', 'cube1', 2), ('T1|T2', 'ambiguous', 'cube0', 2)] {'T1': 'ambiguous', 'T2': 'ambiguous'}

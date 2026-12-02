@@ -3,8 +3,9 @@ Authorization: Ruby's pasted "W11 Autonomous Overnight Research and Engineering 
 Started 07:21 EST. Start refs: workspace `main @ b8c7b8f`; app `w11-e0 @ 36239cb`, `w11-a5 @ 6dabf70`, G1 tag `w11-g1-frozen = d6c65dd`.
 
 ## Status (update at each milestone)
-- **Last verified milestone (07:55):** E0 Phase 3 complete + frozen. App `w11-e0 @ 14dd32f` = tag `w11-e0-frozen` (pushed). Receipt `experiments/E0/REPORT.md`.
-- Current task: Phase II A5 Stage 3 on `w11-integration` (worktree `code/homeostasis_int_worktree`, = w11-e0 + merge w11-a5 `b7a1b04`, uncommitted: sg_observer, runner hooks, run blocks, E1 drafts).
+- **Last verified milestones:** 07:47 E0 frozen (`w11-e0-frozen = 14dd32f`, ws `99a4843`) · 07:53 A5 Stage 3 (ws `98287a43`, app `c25d702`) · 07:58 A6 runs done (124, analysis pending E1 dev for budget comparison).
+- Current (08:01): E1 dev block running (806, 8 jobs) → `E1/runs_dev`; A4 suite seeds 0–2 running → `A4/`. App branch `w11-integration` (worktree `code/homeostasis_int_worktree`).
+- E1 budget: ≤ 3000 rollouts / 2.5 h; dev 806 started 07:43.
 - E0 budget used: 700/900 rollouts (incl. 59 repro), ≈ 35 min wall. CLOSED.
 - Stop status: RUNNING.
 
@@ -13,9 +14,9 @@ Started 07:21 EST. Start refs: workspace `main @ b8c7b8f`; app `w11-e0 @ 36239cb
 - [x] I.2 E0 REPORT + DESIGN addendum v1.1 + Stage G (stop condition NOT triggered: Witnessed Pause-visible c4 has helpful+harmful; Unaware 0 helpful = finding)
 - [x] I.3 H4 (e0_dev_v2): H2~H4 diverge at tick 6, 8/8 as predicted; H3 ≡ H4
 - [x] I.4 eval distribution `e1_eval_v1` frozen (E0/eval_distribution_proposal.md)
-- [ ] II A5 Stage 3 `sg_human` (code drafted; smoke 16/16 ticks agree, objects identical)
+- [x] II A5 Stage 3 `sg_human`: nominal 54/54 identical to vf; occluder → 9/9 premature MOVEs (both tiers); regression 30/30
 - [ ] V E1 spec + dev runs + selection freeze + held-out
-- [ ] III A6 stale-belief + glance; A4 correspondence
+- [~] III A6 done (7/46 stale MOVEs cancelled correctly); A4 suite running (C7 adjacent pair = silent miss)
 - [ ] IV remaining WP-B/C (B5, B6 timelines)
 - [ ] E2/E3/E4 as supported; VI figures, deck draft, final report
 
@@ -25,6 +26,8 @@ Started 07:21 EST. Start refs: workspace `main @ b8c7b8f`; app `w11-e0 @ 36239cb
 - D-c: E0 frozen; E1 distribution e1_eval_v1 = dev-grid ranges, H0 only, Unaware, seeds 10–19 × 5 families.
 
 ## Concerns / retries
+- **Provenance:** runner.py A6 hook edited at 07:49:55 while E1 dev + Stage 3 runs were importing it (additive; defaults identical; 0 errors). Regression rerun required after E1 held-out (compat 30 vs frozen E0).
+- A4: 2 harness bugs found on seed 0 (texture tint; restore removed texture) before the spec; params P unchanged.
 - Waiter loops matched their own command line via `pgrep -f` (fixed; no effect on runs).
 - REPORT numbers initially wrong in 3 places (probe class totals, tick-4 Bayes, repro n); corrected after recount.
 
