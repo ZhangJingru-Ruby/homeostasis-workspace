@@ -1,0 +1,22 @@
+{
+ "n_runs": 582,
+ "runs_with_problems": [],
+ "leakage_problems": 0,
+ "robot_side_writes": 0,
+ "memory_update_sources": {
+  "own_action": 2729,
+  "informed": 109,
+  "own_inspection": 578,
+  "witnessed": 96
+ },
+ "remember_initial_estimator": {
+  "correct_by_household": {
+   "H0": true,
+   "H2": false,
+   "H3": false
+  },
+  "accuracy": 0.3333333333333333
+ },
+ "theta_neq_where_H2": true,
+ "static_tests": "tests/test_e0_info.py (import graph, evaluator tokens, report keys, relabelling)"
+}

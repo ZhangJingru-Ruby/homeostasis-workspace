@@ -1,0 +1,13 @@
+# E0 → E1 evaluation distribution `e1_eval_v1` | 2026-12-02 (EST) | FROZEN under Ruby's overnight delegation (needs Ruby's retroactive review)
+Code: `homeostasis w11-integration experiments/w11/e1/e1_cases.py`. Justified by E0 structure (`REPORT.md`, T-opportunity, T-distinguish), **not by any policy's outcome**. The duration ranges are the E0 dev-grid ranges fixed in DESIGN §3 before any E0 rollout.
+| Item | Choice | Why (E0 evidence) |
+|---|---|---|
+| Families | uniform over S-Finish, S-Finish-linger, S-Pause-visible, S-Pause-away, S-Away-Release | each is a distinct commitment × visibility cell (V-E0a); Pause-* hold every harmful timing, Finish/linger only trade-off timings (V-E0b); Away-Release is indistinguishable from Pause-away before the return (T-distinguish 4/4) |
+| Durations | u = 2; S-Finish c ~ U{1..6}; linger c ~ U{2..6}, ℓ ~ U{1..3}; Pause-* p ~ U{1..6}, c ~ U{2..4}; Away-Release s ~ U{1..3}, c ~ U{2..4} | dev-grid ranges, every integer; p ≥ c and p < c both present (harmful window length = p + 1, V-E0b); linger with c ≤ ℓ + 1 (cleanup during linger, addendum E2) present |
+| Household | H0 only (θ(cube1) = L4 = WHERE) | the declared true-WHERE diagnostic condition isolates WHEN; WHERE ≠ L4 is not embodied (H2/H4 → offline E2) |
+| Awareness | Unaware (primary; A4 v1 semantics, cross-checkable) | Witnessed changes which timings are helpful (T-awareness) → E3 arm, not mixed into E1 |
+| Horizon / G | T = cleanup put under Never + 7; G = 4 ticks primary, 1 and 2 reported | DESIGN §3, §7 |
+| Sampling | held-out seeds 10–19 × 5 families = 50 cases; one draw per (seed, family) via `default_rng([seed, family_index, 7])`; env/planner seed = seed | matched across all E1 conditions (same intention sha per case) |
+| Dev set | the 31 H0 E0 grid cases (env seed 0) | method freeze / selection only |
+**Consequences the E1 analysis must respect.** (1) Under Unaware no MOVE is Pareto-better than WAIT (E0 T-causal), so E1 compares information conditions on a **trade-off front** (AccessFailures / searches vs Mess / transports), never on a dominance ranking or a scalar. (2) In the Pause-away / Away-Release region, the permitted histories cannot separate PARKED from RELEASED; a gain there for any public condition is suspect (leakage negative control). (3) Env seeds 10–19 have never been run; MOVE execution failures there are matched across conditions and reported as execution outcomes (E4), not decision outcomes.
+**Not decided here (Ruby):** population realism of the duration ranges (Exp W shapes rescaled); a multi-object distribution (S-Two-Object not implemented).

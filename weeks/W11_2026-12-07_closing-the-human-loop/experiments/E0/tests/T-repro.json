@@ -1,0 +1,243 @@
+{
+ "n": 59,
+ "identical": 59,
+ "rule": "every 10th run in sorted run-id order; timing fields excluded: wall_clock_s, planning_time_s, exec_time_s, wall_s, observation_wall_s",
+ "runs": [
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|History-v0|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c4|History-v0|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c4|MoveAt7|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c2|MoveAt5|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|MoveAt3|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c2:l1|History-v0|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c2:l3|Immediate|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|MoveAt4|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c6:l1|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c6:l3|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c6:l3|MoveAt8|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish:c2|History-v0|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish:c2|Never|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish:c3|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish:c4|MoveAt6|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Finish:c6|MoveAt5|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p1:c2|Immediate|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p1:c4|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p2:c2|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p2:c2|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p2:c4|MoveAt3|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|Immediate|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c4|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c4|MoveAt4|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p6:c2|Immediate|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p6:c2|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-away:p6:c4|MoveAt16|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p1:c2|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p1:c4|History-v0|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p1:c4|MoveAt3|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c2|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c2|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|MoveAt11|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|MoveAt9|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|MoveAt3|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|History-v0|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|MoveAt14|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|MoveAt7|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c2|MoveAt14|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c4|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c4|MoveAt15|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c4|MoveAt6|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Away-Release:s1:c4|History-v0|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Away-Release:s3:c2|Immediate|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Finish:c2|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Finish:c4|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Pause-away:p4:c4|Immediate|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H2:S-Pause-visible:p4:c4|History-v0|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Away-Release:s1:c4|Immediate|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Finish-linger:c4:l1|History-v0|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Finish:c2|Immediate|informed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Finish:c4|Never|unaware",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Pause-visible:p2:c4|History-v0|witnessed",
+   "identical_excl_timing": true
+  },
+  {
+   "run_id": "H3:S-Pause-visible:p4:c4|Immediate|witnessed",
+   "identical_excl_timing": true
+  }
+ ]
+}

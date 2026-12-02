@@ -1,0 +1,276 @@
+{
+ "n": 30,
+ "identical": 30,
+ "runs": [
+  {
+   "run_id": "H0:compat:S-Finish:s0|History-v0|unaware",
+   "g1": "S-Finish_History-v0_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|History-v0|unaware|privileged",
+   "g1": "S-Finish_History-v0_s0_privileged",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|History-v0|unaware",
+   "g1": "S-Finish_History-v0_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|History-v0|unaware",
+   "g1": "S-Finish_History-v0_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|Immediate|unaware",
+   "g1": "S-Finish_Immediate_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|Immediate|unaware",
+   "g1": "S-Finish_Immediate_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|Immediate|unaware",
+   "g1": "S-Finish_Immediate_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s0|Never|unaware",
+   "g1": "S-Finish_Never_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s1|Never|unaware",
+   "g1": "S-Finish_Never_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Finish:s2|Never|unaware",
+   "g1": "S-Finish_Never_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|History-v0|unaware",
+   "g1": "S-Pause-away_History-v0_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|History-v0|unaware|privileged",
+   "g1": "S-Pause-away_History-v0_s0_privileged",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|History-v0|unaware",
+   "g1": "S-Pause-away_History-v0_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|History-v0|unaware",
+   "g1": "S-Pause-away_History-v0_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|Immediate|unaware",
+   "g1": "S-Pause-away_Immediate_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|Immediate|unaware",
+   "g1": "S-Pause-away_Immediate_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|Immediate|unaware",
+   "g1": "S-Pause-away_Immediate_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s0|Never|unaware",
+   "g1": "S-Pause-away_Never_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s1|Never|unaware",
+   "g1": "S-Pause-away_Never_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-away:s2|Never|unaware",
+   "g1": "S-Pause-away_Never_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|History-v0|unaware",
+   "g1": "S-Pause-visible_History-v0_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|History-v0|unaware|privileged",
+   "g1": "S-Pause-visible_History-v0_s0_privileged",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|History-v0|unaware",
+   "g1": "S-Pause-visible_History-v0_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|History-v0|unaware",
+   "g1": "S-Pause-visible_History-v0_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|Immediate|unaware",
+   "g1": "S-Pause-visible_Immediate_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|Immediate|unaware",
+   "g1": "S-Pause-visible_Immediate_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|Immediate|unaware",
+   "g1": "S-Pause-visible_Immediate_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s0|Never|unaware",
+   "g1": "S-Pause-visible_Never_s0",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s1|Never|unaware",
+   "g1": "S-Pause-visible_Never_s1",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  },
+  {
+   "run_id": "H0:compat:S-Pause-visible:s2|Never|unaware",
+   "g1": "S-Pause-visible_Never_s2",
+   "metrics": true,
+   "intention_sha": true,
+   "moves": true,
+   "identical": true,
+   "diff": {}
+  }
+ ]
+}

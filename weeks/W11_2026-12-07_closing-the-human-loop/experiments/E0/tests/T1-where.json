@@ -1,0 +1,398 @@
+{
+ "tier": "T1 offline (abstract WHERE; never executed)",
+ "accuracy": {
+  "remember_initial": {
+   "H0": 1.0,
+   "H2": 0.0,
+   "H3": 0.0
+  },
+  "last_observed_layer_before_start": {
+   "H0": null,
+   "H2": 1.0,
+   "H3": 1.0
+  },
+  "fixed_where_L4": {
+   "H0": 1.0,
+   "H2": 0.0,
+   "H3": 1.0
+  }
+ },
+ "rows": [
+  {
+   "run_id": "H0:S-Away-Release:s1:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Away-Release:s1:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Away-Release:s3:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c2:l1|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c2:l3|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l1|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c4:l3|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c6:l1|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish-linger:c6:l3|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish:c1|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish:c3|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Finish:c6|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p1:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p1:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p2:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p2:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p4:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p6:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-away:p6:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p1:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p1:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p2:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c2|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p6:c4|Never|unaware",
+   "household": "H0",
+   "theta": "L4",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": null,
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Away-Release:s1:c4|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Away-Release:s3:c2|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Finish-linger:c4:l1|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Finish:c2|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Finish:c4|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Pause-away:p4:c4|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Pause-visible:p2:c4|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H2:S-Pause-visible:p4:c4|Never|unaware",
+   "household": "H2",
+   "theta": "L3",
+   "remember_initial": "L4",
+   "last_observed_layer_before_start": "L3",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Away-Release:s1:c4|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Away-Release:s3:c2|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Finish-linger:c4:l1|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Finish:c2|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Finish:c4|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Pause-away:p4:c4|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Pause-visible:p2:c4|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  },
+  {
+   "run_id": "H3:S-Pause-visible:p4:c4|Never|unaware",
+   "household": "H3",
+   "theta": "L4",
+   "remember_initial": "L3",
+   "last_observed_layer_before_start": "L4",
+   "where_convention": "L4"
+  }
+ ]
+}

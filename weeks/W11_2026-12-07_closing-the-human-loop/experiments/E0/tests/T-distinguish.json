@@ -1,0 +1,728 @@
+{
+ "definition": "Never, H0, Unaware; group cases by serialized public-history prefix (human, objects, robot) through tick t; Bayes accuracy of the hidden commitment of cube1 (HELD/PARKED/RELEASED) = sum_groups max-class count / N_t, equal case weights. Dev-grid quantity, not a population estimate.",
+ "per_tick": [
+  {
+   "tick": 0,
+   "n_cases": 31,
+   "n_groups": 1,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "HELD": 31
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 1,
+   "n_cases": 31,
+   "n_groups": 1,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "HELD": 31
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 2,
+   "n_cases": 31,
+   "n_groups": 1,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "HELD": 31
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 3,
+   "n_cases": 31,
+   "n_groups": 1,
+   "bayes_acc": 0.6452,
+   "base_rate": 0.6452,
+   "classes": {
+    "RELEASED": 11,
+    "PARKED": 20
+   },
+   "ambiguous_groups": [
+    {
+     "RELEASED": 11,
+     "PARKED": 20
+    }
+   ]
+  },
+  {
+   "tick": 4,
+   "n_cases": 31,
+   "n_groups": 3,
+   "bayes_acc": 0.6129,
+   "base_rate": 0.5806,
+   "classes": {
+    "RELEASED": 12,
+    "PARKED": 18,
+    "HELD": 1
+   },
+   "ambiguous_groups": [
+    {
+     "RELEASED": 6,
+     "PARKED": 10
+    },
+    {
+     "PARKED": 8,
+     "RELEASED": 6
+    }
+   ]
+  },
+  {
+   "tick": 5,
+   "n_cases": 31,
+   "n_groups": 6,
+   "bayes_acc": 0.7742,
+   "base_rate": 0.4516,
+   "classes": {
+    "RELEASED": 10,
+    "PARKED": 14,
+    "HELD": 7
+   },
+   "ambiguous_groups": [
+    {
+     "RELEASED": 5,
+     "PARKED": 8
+    },
+    {
+     "PARKED": 6,
+     "RELEASED": 2
+    }
+   ]
+  },
+  {
+   "tick": 6,
+   "n_cases": 31,
+   "n_groups": 10,
+   "bayes_acc": 0.8065,
+   "base_rate": 0.4194,
+   "classes": {
+    "RELEASED": 13,
+    "HELD": 10,
+    "PARKED": 8
+   },
+   "ambiguous_groups": [
+    {
+     "RELEASED": 5,
+     "PARKED": 4
+    },
+    {
+     "RELEASED": 2,
+     "PARKED": 4
+    }
+   ]
+  },
+  {
+   "tick": 7,
+   "n_cases": 31,
+   "n_groups": 15,
+   "bayes_acc": 0.871,
+   "base_rate": 0.3871,
+   "classes": {
+    "HELD": 11,
+    "RELEASED": 12,
+    "PARKED": 8
+   },
+   "ambiguous_groups": [
+    {
+     "RELEASED": 4,
+     "PARKED": 4
+    }
+   ]
+  },
+  {
+   "tick": 8,
+   "n_cases": 31,
+   "n_groups": 17,
+   "bayes_acc": 0.9355,
+   "base_rate": 0.5484,
+   "classes": {
+    "RELEASED": 17,
+    "HELD": 10,
+    "PARKED": 4
+   },
+   "ambiguous_groups": [
+    {
+     "PARKED": 2,
+     "RELEASED": 2
+    }
+   ]
+  },
+  {
+   "tick": 9,
+   "n_cases": 31,
+   "n_groups": 19,
+   "bayes_acc": 0.9677,
+   "base_rate": 0.6452,
+   "classes": {
+    "RELEASED": 20,
+    "HELD": 7,
+    "PARKED": 4
+   },
+   "ambiguous_groups": [
+    {
+     "PARKED": 2,
+     "RELEASED": 1
+    }
+   ]
+  },
+  {
+   "tick": 10,
+   "n_cases": 31,
+   "n_groups": 21,
+   "bayes_acc": 1.0,
+   "base_rate": 0.6452,
+   "classes": {
+    "RELEASED": 20,
+    "HELD": 11
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 11,
+   "n_cases": 31,
+   "n_groups": 24,
+   "bayes_acc": 1.0,
+   "base_rate": 0.8065,
+   "classes": {
+    "RELEASED": 25,
+    "HELD": 6
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 12,
+   "n_cases": 30,
+   "n_groups": 23,
+   "bayes_acc": 1.0,
+   "base_rate": 0.8,
+   "classes": {
+    "RELEASED": 24,
+    "HELD": 6
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 13,
+   "n_cases": 27,
+   "n_groups": 23,
+   "bayes_acc": 1.0,
+   "base_rate": 0.8519,
+   "classes": {
+    "RELEASED": 23,
+    "HELD": 4
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 14,
+   "n_cases": 25,
+   "n_groups": 22,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 25
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 15,
+   "n_cases": 22,
+   "n_groups": 21,
+   "bayes_acc": 1.0,
+   "base_rate": 0.8182,
+   "classes": {
+    "RELEASED": 18,
+    "HELD": 4
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 16,
+   "n_cases": 20,
+   "n_groups": 20,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 20
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 17,
+   "n_cases": 17,
+   "n_groups": 17,
+   "bayes_acc": 1.0,
+   "base_rate": 0.8824,
+   "classes": {
+    "RELEASED": 15,
+    "HELD": 2
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 18,
+   "n_cases": 14,
+   "n_groups": 14,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 14
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 19,
+   "n_cases": 12,
+   "n_groups": 12,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 12
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 20,
+   "n_cases": 10,
+   "n_groups": 10,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 10
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 21,
+   "n_cases": 6,
+   "n_groups": 6,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 6
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 22,
+   "n_cases": 6,
+   "n_groups": 6,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 6
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 23,
+   "n_cases": 2,
+   "n_groups": 2,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 2
+   },
+   "ambiguous_groups": []
+  },
+  {
+   "tick": 24,
+   "n_cases": 2,
+   "n_groups": 2,
+   "bayes_acc": 1.0,
+   "base_rate": 1.0,
+   "classes": {
+    "RELEASED": 2
+   },
+   "ambiguous_groups": []
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "Pause-away p2 c2 ~ Away-Release s1 c2",
+   "a": "H0:S-Pause-away:p2:c2",
+   "b": "H0:S-Away-Release:s1:c2",
+   "never_history_divergence_tick": 7,
+   "predicted_divergence_tick": 7,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 7,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 7,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "Pause-away p4 c4 ~ Away-Release s1 c4",
+   "a": "H0:S-Pause-away:p4:c4",
+   "b": "H0:S-Away-Release:s1:c4",
+   "never_history_divergence_tick": 9,
+   "predicted_divergence_tick": 9,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 4,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 9,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 9,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "Pause-away p4 c2 ~ Away-Release s3 c2",
+   "a": "H0:S-Pause-away:p4:c2",
+   "b": "H0:S-Away-Release:s3:c2",
+   "never_history_divergence_tick": 9,
+   "predicted_divergence_tick": 9,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 9,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 9,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "Pause-away p6 c4 ~ Away-Release s3 c4",
+   "a": "H0:S-Pause-away:p6:c4",
+   "b": "H0:S-Away-Release:s3:c4",
+   "never_history_divergence_tick": 11,
+   "predicted_divergence_tick": 11,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 4,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 11,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 11,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l1 ~ Pause-visible p1 c2",
+   "a": "H0:S-Finish-linger:c2:l1",
+   "b": "H0:S-Pause-visible:p1:c2",
+   "never_history_divergence_tick": 6,
+   "predicted_divergence_tick": 5,
+   "as_predicted": false,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l1 ~ Pause-visible p2 c2",
+   "a": "H0:S-Finish-linger:c2:l1",
+   "b": "H0:S-Pause-visible:p2:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l1 ~ Pause-visible p4 c2",
+   "a": "H0:S-Finish-linger:c2:l1",
+   "b": "H0:S-Pause-visible:p4:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l1 ~ Pause-visible p6 c2",
+   "a": "H0:S-Finish-linger:c2:l1",
+   "b": "H0:S-Pause-visible:p6:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l3 ~ Pause-visible p1 c2",
+   "a": "H0:S-Finish-linger:c2:l3",
+   "b": "H0:S-Pause-visible:p1:c2",
+   "never_history_divergence_tick": 6,
+   "predicted_divergence_tick": 5,
+   "as_predicted": false,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l3 ~ Pause-visible p2 c2",
+   "a": "H0:S-Finish-linger:c2:l3",
+   "b": "H0:S-Pause-visible:p2:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 6,
+   "as_predicted": false,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l3 ~ Pause-visible p4 c2",
+   "a": "H0:S-Finish-linger:c2:l3",
+   "b": "H0:S-Pause-visible:p4:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 7,
+   "as_predicted": false,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c2 l3 ~ Pause-visible p6 c2",
+   "a": "H0:S-Finish-linger:c2:l3",
+   "b": "H0:S-Pause-visible:p6:c2",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 7,
+   "as_predicted": false,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l1 ~ Pause-visible p1 c4",
+   "a": "H0:S-Finish-linger:c4:l1",
+   "b": "H0:S-Pause-visible:p1:c4",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l1 ~ Pause-visible p2 c4",
+   "a": "H0:S-Finish-linger:c4:l1",
+   "b": "H0:S-Pause-visible:p2:c4",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l1 ~ Pause-visible p4 c4",
+   "a": "H0:S-Finish-linger:c4:l1",
+   "b": "H0:S-Pause-visible:p4:c4",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l1 ~ Pause-visible p6 c4",
+   "a": "H0:S-Finish-linger:c4:l1",
+   "b": "H0:S-Pause-visible:p6:c4",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l3 ~ Pause-visible p1 c4",
+   "a": "H0:S-Finish-linger:c4:l3",
+   "b": "H0:S-Pause-visible:p1:c4",
+   "never_history_divergence_tick": 5,
+   "predicted_divergence_tick": 5,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 2,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 5,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l3 ~ Pause-visible p2 c4",
+   "a": "H0:S-Finish-linger:c4:l3",
+   "b": "H0:S-Pause-visible:p2:c4",
+   "never_history_divergence_tick": 6,
+   "predicted_divergence_tick": 6,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 3,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 7,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 6,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l3 ~ Pause-visible p4 c4",
+   "a": "H0:S-Finish-linger:c4:l3",
+   "b": "H0:S-Pause-visible:p4:c4",
+   "never_history_divergence_tick": 7,
+   "predicted_divergence_tick": 7,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 4,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 8,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 7,
+     "actions_identical_before_divergence": true
+    }
+   }
+  },
+  {
+   "pair": "linger c4 l3 ~ Pause-visible p6 c4",
+   "a": "H0:S-Finish-linger:c4:l3",
+   "b": "H0:S-Pause-visible:p6:c4",
+   "never_history_divergence_tick": 7,
+   "predicted_divergence_tick": 7,
+   "as_predicted": true,
+   "ticks_with_identical_history_but_different_commitment": 4,
+   "contenders": {
+    "Immediate": {
+     "history_divergence_tick": 8,
+     "actions_identical_before_divergence": true
+    },
+    "History-v0": {
+     "history_divergence_tick": 7,
+     "actions_identical_before_divergence": true
+    }
+   }
+  }
+ ]
+}

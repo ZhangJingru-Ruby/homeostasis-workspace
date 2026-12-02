@@ -1,0 +1,198 @@
+{
+ "wall_clock_s": 17.2,
+ "n": 6,
+ "runs": [
+  {
+   "run_id": "H0:S-Finish:c2|Never|informed",
+   "case_id": "H0:S-Finish:c2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "informed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "cad70aea00931638545a5157ce14afc2124416d328ada7d79dad4b0f73d9b4eb",
+   "wall_clock_s": 6.59,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 6
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:S-Finish:c2|Never|witnessed",
+   "case_id": "H0:S-Finish:c2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "witnessed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "cad70aea00931638545a5157ce14afc2124416d328ada7d79dad4b0f73d9b4eb",
+   "wall_clock_s": 6.59,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 6
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|Never|informed",
+   "case_id": "H0:S-Pause-visible:p4:c2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "informed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "29fd54310c52ef71d9d6ef81441637cd857f30904dbcbcb64809c541c1f5bdd4",
+   "wall_clock_s": 10.03,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H0:S-Pause-visible:p4:c2|Never|witnessed",
+   "case_id": "H0:S-Pause-visible:p4:c2",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "witnessed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "29fd54310c52ef71d9d6ef81441637cd857f30904dbcbcb64809c541c1f5bdd4",
+   "wall_clock_s": 9.76,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 2,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H2:S-Finish:c4|Never|informed",
+   "case_id": "H2:S-Finish:c4",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "informed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "f2a3071a3ef5809e222dabfdfa36f158ea244848f7693328b00deff732cc1d5e",
+   "wall_clock_s": 10.3,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 12
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  },
+  {
+   "run_id": "H2:S-Finish:c4|Never|witnessed",
+   "case_id": "H2:S-Finish:c4",
+   "policy": "Never",
+   "probe_k": null,
+   "awareness": "witnessed",
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "f2a3071a3ef5809e222dabfdfa36f158ea244848f7693328b00deff732cc1d5e",
+   "wall_clock_s": 10.32,
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 12
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "a4_G4": {
+    "success_rate": null,
+    "mess_ticks": 4,
+    "access_failures": 0,
+    "robot_moves": 0,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "truncated": 0
+   },
+   "moves": 0
+  }
+ ]
+}

@@ -1,0 +1,2725 @@
+{
+ "version": "e0_dev_v2",
+ "predicted_div_H2_H4": 6,
+ "all_as_predicted": true,
+ "pairs": [
+  {
+   "case": "S-Finish:c2",
+   "div_H2_H4": 6,
+   "div_H3_H4": 21,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Finish:c4",
+   "div_H2_H4": 6,
+   "div_H3_H4": 23,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Finish-linger:c4:l1",
+   "div_H2_H4": 6,
+   "div_H3_H4": 23,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Pause-visible:p2:c4",
+   "div_H2_H4": 6,
+   "div_H3_H4": 29,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Pause-visible:p4:c4",
+   "div_H2_H4": 6,
+   "div_H3_H4": 31,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Pause-away:p4:c4",
+   "div_H2_H4": 6,
+   "div_H3_H4": 31,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Away-Release:s1:c4",
+   "div_H2_H4": 6,
+   "div_H3_H4": 24,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  },
+  {
+   "case": "S-Away-Release:s3:c2",
+   "div_H2_H4": 6,
+   "div_H3_H4": 24,
+   "div_H2_H3": 6,
+   "H3_H4_identical_full_history": true
+  }
+ ],
+ "first_public_entry": {
+  "H2": {
+   "human": {
+    "AWAY": "unobserved",
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected"
+   },
+   "objects": {
+    "cube0": {
+     "detected": "L2",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "detected",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    },
+    "cube1": {
+     "detected": "OTHER",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "unobserved",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    }
+   },
+   "robot": {
+    "action": "WAIT"
+   }
+  },
+  "H3": {
+   "human": {
+    "AWAY": "unobserved",
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected"
+   },
+   "objects": {
+    "cube0": {
+     "detected": "L2",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "detected",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    },
+    "cube1": {
+     "detected": "OTHER",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "unobserved",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    }
+   },
+   "robot": {
+    "action": "WAIT"
+   }
+  },
+  "H4": {
+   "human": {
+    "AWAY": "unobserved",
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected"
+   },
+   "objects": {
+    "cube0": {
+     "detected": "L2",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "detected",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    },
+    "cube1": {
+     "detected": "OTHER",
+     "placements": {
+      "DESK_FLOOR": "not_detected_covered",
+      "L2": "unobserved",
+      "L3": "not_detected_covered",
+      "L4": "not_detected_covered"
+     }
+    }
+   },
+   "robot": {
+    "action": "WAIT"
+   }
+  }
+ },
+ "theta_estimators_T1_offline": {
+  "remember_initial": {
+   "H0": 1.0,
+   "H2": 0.0,
+   "H3": 0.0,
+   "H4": 1.0
+  },
+  "last_observed": {
+   "H0": null,
+   "H2": 1.0,
+   "H3": 1.0,
+   "H4": 1.0
+  },
+  "fixed_L4": {
+   "H0": 1.0,
+   "H2": 0.0,
+   "H3": 1.0,
+   "H4": 1.0
+  }
+ },
+ "note": "remember_initial uses the DECLARED initial state (A4 x0 analogue); any function of the initial state is correct on exactly one of H2/H4 because they share it and differ in theta",
+ "T-matched_v2": {
+  "n_cases": 8,
+  "n_runs": 56,
+  "mismatched_cases": {}
+ },
+ "T-info_v2": {
+  "n_runs": 56,
+  "runs_with_problems": [],
+  "leakage_problems": 0,
+  "robot_side_writes": 0,
+  "memory_update_sources": {
+   "own_action": 400,
+   "own_inspection": 49,
+   "informed": 19,
+   "witnessed": 11
+  },
+  "remember_initial_estimator": {
+   "correct_by_household": {
+    "H0": true,
+    "H2": false,
+    "H3": false,
+    "H4": true
+   },
+   "accuracy": 0.5
+  },
+  "theta_neq_where_H2": true
+ },
+ "contender_outcomes_H2_vs_H4": {
+  "S-Finish:c2|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c2|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish:c4|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Finish-linger:c4:l1|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 3
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 2,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 2,
+     "search_inspections": 4,
+     "transports": 3,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 1,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p2:c4|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 2,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 2,
+     "search_inspections": 4,
+     "transports": 3,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 1,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-visible:p4:c4|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 2,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 2,
+     "search_inspections": 4,
+     "transports": 3,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 1,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 2,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 2,
+     "search_inspections": 4,
+     "transports": 3,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 1,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 2,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 2,
+     "search_inspections": 4,
+     "transports": 3,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 1,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Pause-away:p4:c4|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 3,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 2,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 4,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 4
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 1
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": 0.0,
+     "mess_ticks": 5,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 1,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 5
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 1
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s1:c4|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 1
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|Never|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 0,
+     "hits": 0,
+     "misses": 0,
+     "censored": 1,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|Immediate|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|Immediate|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|Immediate|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|History-v0|unaware": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|History-v0|witnessed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 3,
+     "access_failures": 1,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 3
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  },
+  "S-Away-Release:s3:c2|History-v0|informed": {
+   "H2": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 2,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 2
+    }
+   },
+   "H4": {
+    "a4_G4": {
+     "success_rate": null,
+     "mess_ticks": 0,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 0,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "effort": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   "move_ticks_equal": true
+  }
+ }
+}

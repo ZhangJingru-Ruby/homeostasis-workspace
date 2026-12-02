@@ -1,0 +1,10 @@
+{
+ "command": "crosscheck.py --export E0/symbolic_export --out E0/crosscheck --runs E0/runs (v2: E0_CONFIG=e0_dev_v2, crosscheck_v2, runs_v2)",
+ "app": "homeostasis@14dd32f",
+ "sha256": {
+  "weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck/a4_inputs.json": "d14e26888602fc013e031fd5befc9a474ca3c7417bc43ac4ea2b8d02291857f3",
+  "weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck/a4_outputs.json": "05ab26948b9460eb5bb4ad93d915ec202a6205311b4b03a1c5e0ff5ca2285091",
+  "weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck_v2/a4_inputs.json": "a6c26b558bd4805f996cd0be961e83b6d17d358c13e0ffb9413702c56fec316e",
+  "weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck_v2/a4_outputs.json": "61523ce6f25d91574662bc9182a5f86e814ba56cda88f548ef919bf8dc9b0c09"
+ }
+}

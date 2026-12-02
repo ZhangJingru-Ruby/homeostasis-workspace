@@ -1,0 +1,808 @@
+{
+ "run_id": "H4:S-Away-Release:s1:c4|History-v0|witnessed",
+ "case_id": "H4:S-Away-Release:s1:c4",
+ "case_kind": "grid",
+ "household": "H4",
+ "family": "S-Away-Release",
+ "params": {
+  "s": 1,
+  "c": 4
+ },
+ "policy": "History-v0",
+ "probe_k": null,
+ "policy_tier": "contender",
+ "awareness": "witnessed",
+ "observer_mode": "visibility_filtered",
+ "T": 24,
+ "env_seed": 0,
+ "intervention_start": 8,
+ "config_version": "e0_dev_v2",
+ "tier": "T2-embodied, decision=visibility_filtered, planning=privileged",
+ "turn_based": true,
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "intention_sha": "07ff542f342f7c51b4cacbbeb16a48090d9b8cd42e4d987ea0ccc066a3655dd6",
+ "metrics_lite": {
+  "access_failures": 0,
+  "search_inspections": 1,
+  "retrievals": 0,
+  "cleanup_transports": 1,
+  "cleanup_unneeded": 1,
+  "not_found": 0,
+  "released_off_theta_ticks": 3,
+  "resident_transports": 1,
+  "moves": {
+   "attempted": 1,
+   "by_completion": {
+    "plan_completed": 1
+   },
+   "placement_success": 1,
+   "full_move_strict": 1
+  },
+  "final_placements": {
+   "cube0": "L2",
+   "cube1": "L4"
+  },
+  "final_phase": "done",
+  "script_unfinished": false
+ },
+ "e0": {
+  "a4": {
+   "1": {
+    "metrics": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "household": {
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0,
+     "scored": 1,
+     "unscored_pre_intervention": 1,
+     "unscored_robot_origin": 0,
+     "mess_minutes": 15,
+     "observation_mess_minutes": 30,
+     "mess_minutes_resident": 15,
+     "mess_minutes_robot": 0,
+     "mess_minutes_initial": 0,
+     "access_failures": 0,
+     "access_failures_fresh": 0,
+     "access_failures_resume": 0,
+     "access_failures_reaccess": 0,
+     "observation_access_failures": 0,
+     "robot_moves": 1,
+     "robot_displacements": 0,
+     "parked_disturbances": 0,
+     "reference": 1,
+     "HIT": 1,
+     "MISS": 0,
+     "CENSORED": 0,
+     "TRUNCATED": 0,
+     "PREEMPTED": 0,
+     "SUPPRESSED_ROBOT_ORIGIN": 0,
+     "EXTRA_ROBOT_ORIGIN": 0,
+     "PRE_INTERVENTION": 2,
+     "NO_OPPORTUNITY": 0
+    },
+    "objects": {
+     "cube0": {
+      "hits": 0,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 0,
+      "unscored_pre_intervention": 0,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 0,
+      "observation_mess_minutes": 0,
+      "mess_minutes_resident": 0,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 0,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 0,
+      "HIT": 0,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 0,
+      "NO_OPPORTUNITY": 0
+     },
+     "cube1": {
+      "hits": 1,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 1,
+      "unscored_pre_intervention": 1,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 15,
+      "observation_mess_minutes": 30,
+      "mess_minutes_resident": 15,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 1,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 1,
+      "HIT": 1,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 2,
+      "NO_OPPORTUNITY": 0
+     }
+    },
+    "opportunities": [
+     {
+      "object": "cube1",
+      "release_id": "i003_put:cube1",
+      "open_minute": 45,
+      "deadline": 60,
+      "scored": false,
+      "unscored_reason": "pre_intervention",
+      "outcome": "miss",
+      "resolved_minute": 60
+     },
+     {
+      "object": "cube1",
+      "release_id": "i013_end:cube1",
+      "open_minute": 180,
+      "deadline": 195,
+      "scored": true,
+      "unscored_reason": null,
+      "outcome": "hit",
+      "resolved_minute": 195
+     }
+    ],
+    "releases": [
+     {
+      "release_id": "i003_put:cube1",
+      "object": "cube1",
+      "minute": 45,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": "MISS",
+      "resolved_minute": 60
+     },
+     {
+      "release_id": "i007_put:cube1",
+      "object": "cube1",
+      "minute": 90,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": null,
+      "resolved_minute": null
+     },
+     {
+      "release_id": "i013_end:cube1",
+      "object": "cube1",
+      "minute": 180,
+      "cause": "end_in_place",
+      "reference": true,
+      "class": "HIT",
+      "sub_outcome": null,
+      "resolved_minute": 195
+     }
+    ],
+    "sensitivity_attempt": []
+   },
+   "2": {
+    "metrics": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "household": {
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0,
+     "scored": 1,
+     "unscored_pre_intervention": 1,
+     "unscored_robot_origin": 0,
+     "mess_minutes": 15,
+     "observation_mess_minutes": 30,
+     "mess_minutes_resident": 15,
+     "mess_minutes_robot": 0,
+     "mess_minutes_initial": 0,
+     "access_failures": 0,
+     "access_failures_fresh": 0,
+     "access_failures_resume": 0,
+     "access_failures_reaccess": 0,
+     "observation_access_failures": 0,
+     "robot_moves": 1,
+     "robot_displacements": 0,
+     "parked_disturbances": 0,
+     "reference": 1,
+     "HIT": 1,
+     "MISS": 0,
+     "CENSORED": 0,
+     "TRUNCATED": 0,
+     "PREEMPTED": 0,
+     "SUPPRESSED_ROBOT_ORIGIN": 0,
+     "EXTRA_ROBOT_ORIGIN": 0,
+     "PRE_INTERVENTION": 2,
+     "NO_OPPORTUNITY": 0
+    },
+    "objects": {
+     "cube0": {
+      "hits": 0,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 0,
+      "unscored_pre_intervention": 0,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 0,
+      "observation_mess_minutes": 0,
+      "mess_minutes_resident": 0,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 0,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 0,
+      "HIT": 0,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 0,
+      "NO_OPPORTUNITY": 0
+     },
+     "cube1": {
+      "hits": 1,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 1,
+      "unscored_pre_intervention": 1,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 15,
+      "observation_mess_minutes": 30,
+      "mess_minutes_resident": 15,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 1,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 1,
+      "HIT": 1,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 2,
+      "NO_OPPORTUNITY": 0
+     }
+    },
+    "opportunities": [
+     {
+      "object": "cube1",
+      "release_id": "i003_put:cube1",
+      "open_minute": 45,
+      "deadline": 75,
+      "scored": false,
+      "unscored_reason": "pre_intervention",
+      "outcome": "censored",
+      "resolved_minute": 75
+     },
+     {
+      "object": "cube1",
+      "release_id": "i013_end:cube1",
+      "open_minute": 180,
+      "deadline": 210,
+      "scored": true,
+      "unscored_reason": null,
+      "outcome": "hit",
+      "resolved_minute": 195
+     }
+    ],
+    "releases": [
+     {
+      "release_id": "i003_put:cube1",
+      "object": "cube1",
+      "minute": 45,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": "CENSORED",
+      "resolved_minute": 75
+     },
+     {
+      "release_id": "i007_put:cube1",
+      "object": "cube1",
+      "minute": 90,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": null,
+      "resolved_minute": null
+     },
+     {
+      "release_id": "i013_end:cube1",
+      "object": "cube1",
+      "minute": 180,
+      "cause": "end_in_place",
+      "reference": true,
+      "class": "HIT",
+      "sub_outcome": null,
+      "resolved_minute": 195
+     }
+    ],
+    "sensitivity_attempt": []
+   },
+   "4": {
+    "metrics": {
+     "success_rate": 1.0,
+     "mess_ticks": 1,
+     "access_failures": 0,
+     "robot_moves": 1,
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0
+    },
+    "household": {
+     "hits": 1,
+     "misses": 0,
+     "censored": 0,
+     "truncated": 0,
+     "scored": 1,
+     "unscored_pre_intervention": 1,
+     "unscored_robot_origin": 0,
+     "mess_minutes": 15,
+     "observation_mess_minutes": 30,
+     "mess_minutes_resident": 15,
+     "mess_minutes_robot": 0,
+     "mess_minutes_initial": 0,
+     "access_failures": 0,
+     "access_failures_fresh": 0,
+     "access_failures_resume": 0,
+     "access_failures_reaccess": 0,
+     "observation_access_failures": 0,
+     "robot_moves": 1,
+     "robot_displacements": 0,
+     "parked_disturbances": 0,
+     "reference": 1,
+     "HIT": 1,
+     "MISS": 0,
+     "CENSORED": 0,
+     "TRUNCATED": 0,
+     "PREEMPTED": 0,
+     "SUPPRESSED_ROBOT_ORIGIN": 0,
+     "EXTRA_ROBOT_ORIGIN": 0,
+     "PRE_INTERVENTION": 2,
+     "NO_OPPORTUNITY": 0
+    },
+    "objects": {
+     "cube0": {
+      "hits": 0,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 0,
+      "unscored_pre_intervention": 0,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 0,
+      "observation_mess_minutes": 0,
+      "mess_minutes_resident": 0,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 0,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 0,
+      "HIT": 0,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 0,
+      "NO_OPPORTUNITY": 0
+     },
+     "cube1": {
+      "hits": 1,
+      "misses": 0,
+      "censored": 0,
+      "truncated": 0,
+      "scored": 1,
+      "unscored_pre_intervention": 1,
+      "unscored_robot_origin": 0,
+      "mess_minutes": 15,
+      "observation_mess_minutes": 30,
+      "mess_minutes_resident": 15,
+      "mess_minutes_robot": 0,
+      "mess_minutes_initial": 0,
+      "access_failures": 0,
+      "access_failures_fresh": 0,
+      "access_failures_resume": 0,
+      "access_failures_reaccess": 0,
+      "observation_access_failures": 0,
+      "robot_moves": 1,
+      "robot_displacements": 0,
+      "parked_disturbances": 0,
+      "reference": 1,
+      "HIT": 1,
+      "MISS": 0,
+      "CENSORED": 0,
+      "TRUNCATED": 0,
+      "PREEMPTED": 0,
+      "SUPPRESSED_ROBOT_ORIGIN": 0,
+      "EXTRA_ROBOT_ORIGIN": 0,
+      "PRE_INTERVENTION": 2,
+      "NO_OPPORTUNITY": 0
+     }
+    },
+    "opportunities": [
+     {
+      "object": "cube1",
+      "release_id": "i003_put:cube1",
+      "open_minute": 45,
+      "deadline": 105,
+      "scored": false,
+      "unscored_reason": "pre_intervention",
+      "outcome": "censored",
+      "resolved_minute": 75
+     },
+     {
+      "object": "cube1",
+      "release_id": "i013_end:cube1",
+      "open_minute": 180,
+      "deadline": 240,
+      "scored": true,
+      "unscored_reason": null,
+      "outcome": "hit",
+      "resolved_minute": 195
+     }
+    ],
+    "releases": [
+     {
+      "release_id": "i003_put:cube1",
+      "object": "cube1",
+      "minute": 45,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": "CENSORED",
+      "resolved_minute": 75
+     },
+     {
+      "release_id": "i007_put:cube1",
+      "object": "cube1",
+      "minute": 90,
+      "cause": "put_release",
+      "reference": false,
+      "class": "PRE_INTERVENTION",
+      "sub_outcome": null,
+      "resolved_minute": null
+     },
+     {
+      "release_id": "i013_end:cube1",
+      "object": "cube1",
+      "minute": 180,
+      "cause": "end_in_place",
+      "reference": true,
+      "class": "HIT",
+      "sub_outcome": null,
+      "resolved_minute": 195
+     }
+    ],
+    "sensitivity_attempt": []
+   }
+  },
+  "effort": {
+   "episode": {
+    "transports": {
+     "retrieval": 0,
+     "cleanup_put": 1,
+     "cleanup_relocation": 0,
+     "corrective": 0
+    },
+    "zone_transitions": 11,
+    "task_trips": 4,
+    "search_inspections": 1,
+    "corrective_relocations": 0,
+    "self_cleanup_actions": 4,
+    "access_failures_household": 0,
+    "transports_total": 1,
+    "cleanup_skipped_believed_tidy": false,
+    "resumption": {},
+    "resumption_delay": 0,
+    "resumption_censored": false
+   },
+   "per_activity": {
+    "cube1#1": {
+     "transports": {
+      "retrieval": 0,
+      "cleanup_put": 1,
+      "cleanup_relocation": 0,
+      "corrective": 0
+     },
+     "zone_transitions": 5,
+     "task_trips": 2,
+     "search_inspections": 0,
+     "corrective_relocations": 0,
+     "self_cleanup_actions": 2,
+     "cleanup_skipped_believed_tidy": false,
+     "access_failures_household": 0
+    },
+    "cube1#2": {
+     "transports": {
+      "retrieval": 0,
+      "cleanup_put": 0,
+      "cleanup_relocation": 0,
+      "corrective": 0
+     },
+     "zone_transitions": 6,
+     "task_trips": 2,
+     "search_inspections": 1,
+     "corrective_relocations": 0,
+     "self_cleanup_actions": 2,
+     "cleanup_skipped_believed_tidy": false,
+     "access_failures_household": 0
+    }
+   },
+   "overlaps": "(a) shares events with (d) and (f); (b) task trips share events with (f); not netted"
+  },
+  "robot": [
+   {
+    "target": "cube1",
+    "dest": "L4",
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "plan_length": 298,
+    "tick": 13
+   }
+  ],
+  "translation": {
+   "eps_mismatches": [],
+   "x_mismatches": [],
+   "open_activities": [],
+   "episodes": [
+    {
+     "obj": "cube1",
+     "kind": "fetch",
+     "attempt_tick": 0,
+     "take_tick": 0
+    },
+    {
+     "obj": "cube1",
+     "kind": "cleanup",
+     "attempt_tick": 5,
+     "take_tick": 5
+    },
+    {
+     "obj": "cube1",
+     "kind": "fetch",
+     "attempt_tick": 8,
+     "take_tick": 8
+    },
+    {
+     "obj": "cube1",
+     "kind": "cleanup",
+     "attempt_tick": 16,
+     "take_tick": null
+    }
+   ]
+  }
+ },
+ "moves": [
+  {
+   "tick": 13,
+   "target": "cube1",
+   "dest": "L4",
+   "completion": "plan_completed",
+   "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+   "plan_found": true,
+   "plan_length": 298,
+   "step0": 288,
+   "last_step": 586,
+   "placement_success": true,
+   "full_move_strict": true,
+   "household_consequence": "cleanup_unneeded",
+   "outcome": "selective_strict",
+   "exception": null,
+   "planning_time_s": 1.448,
+   "exec_time_s": 0.251,
+   "wall_s": 1.706
+  }
+ ],
+ "history_problems": [],
+ "state_writes": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 10
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "env_flags": {
+  "n_terminated_steps": 416,
+  "env_steps_total": 813
+ },
+ "unreached_poses": 0,
+ "memory_changes": [
+  {
+   "tick": 0,
+   "obj": "cube1",
+   "from": "L4",
+   "to": "HELD",
+   "source": "own_action"
+  },
+  {
+   "tick": 3,
+   "obj": "cube1",
+   "from": "HELD",
+   "to": "DESK_FLOOR",
+   "source": "own_action"
+  },
+  {
+   "tick": 5,
+   "obj": "cube1",
+   "from": "DESK_FLOOR",
+   "to": "HELD",
+   "source": "own_action"
+  },
+  {
+   "tick": 6,
+   "obj": "cube1",
+   "from": "HELD",
+   "to": "L4",
+   "source": "own_action"
+  },
+  {
+   "tick": 8,
+   "obj": "cube1",
+   "from": "L4",
+   "to": "HELD",
+   "source": "own_action"
+  },
+  {
+   "tick": 11,
+   "obj": "cube1",
+   "from": "HELD",
+   "to": "DESK_FLOOR",
+   "source": "own_action"
+  },
+  {
+   "tick": 16,
+   "obj": "cube1",
+   "from": "DESK_FLOOR",
+   "to": null,
+   "source": "own_inspection"
+  },
+  {
+   "tick": 17,
+   "obj": "cube1",
+   "from": null,
+   "to": "L4",
+   "source": "own_inspection"
+  }
+ ],
+ "awareness_log": [
+  {
+   "tick": 13,
+   "condition": "witnessed",
+   "obj": "cube1",
+   "resident_zone": "AWAY",
+   "learned": null
+  }
+ ],
+ "behavior_log": [
+  {
+   "tick": 0,
+   "event": "activity_start",
+   "activity": "cube1#1"
+  },
+  {
+   "tick": 3,
+   "event": "release",
+   "activity": "cube1#1",
+   "cause": "put_release"
+  },
+  {
+   "tick": 8,
+   "event": "activity_start",
+   "activity": "cube1#2"
+  },
+  {
+   "tick": 12,
+   "event": "release",
+   "activity": "cube1#2",
+   "cause": "end_in_place"
+  }
+ ],
+ "intentions": {
+  "profile": "e0-explicit",
+  "object": "cube1",
+  "theta": {
+   "cube0": "L2",
+   "cube1": "L4"
+  },
+  "activities": [
+   {
+    "id": "cube1#1",
+    "family": "S-Finish",
+    "durations": {
+     "u1": 2,
+     "u2": 2,
+     "c": 2
+    },
+    "start": 0
+   },
+   {
+    "id": "cube1#2",
+    "family": "S-Away-Release",
+    "durations": {
+     "u1": 2,
+     "u2": 2,
+     "c": 4,
+     "s": 1
+    },
+    "start": 8
+   }
+  ]
+ },
+ "wall_clock_s": 12.95
+}

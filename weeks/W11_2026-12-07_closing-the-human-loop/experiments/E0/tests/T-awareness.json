@@ -1,0 +1,584 @@
+{
+ "n_comparisons": {
+  "witnessed": 135,
+  "informed": 94
+ },
+ "changed_component_counts": {
+  "informed:access_failures": 41,
+  "informed:cleanup_skipped_believed_tidy": 75,
+  "informed:corrective_relocations": 11,
+  "informed:mess_ticks": 15,
+  "informed:resumption_delay": 30,
+  "informed:search_inspections": 82,
+  "informed:self_cleanup_actions": 75,
+  "informed:task_trips": 79,
+  "informed:zone_transitions": 82,
+  "witnessed:access_failures": 44,
+  "witnessed:cleanup_skipped_believed_tidy": 55,
+  "witnessed:corrective_relocations": 6,
+  "witnessed:mess_ticks": 8,
+  "witnessed:resumption_delay": 39,
+  "witnessed:search_inspections": 74,
+  "witnessed:self_cleanup_actions": 55,
+  "witnessed:task_trips": 57,
+  "witnessed:zone_transitions": 57
+ },
+ "examples": {
+  "witnessed": [
+   {
+    "case": "H0:S-Pause-away:p1:c2",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c2:l1",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-away:p2:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H3:S-Pause-visible:p2:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p4:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c6:l1",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p6:c4",
+    "policy": "MoveAt",
+    "k": 3,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 4
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 4
+    }
+   },
+   {
+    "case": "H3:S-Away-Release:s1:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish:c6",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish:c2",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p2:c2",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c4:l3",
+    "policy": "MoveAt",
+    "k": 5,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    },
+    "witnessed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 2
+    }
+   }
+  ],
+  "informed": [
+   {
+    "case": "H0:S-Pause-away:p1:c2",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c2:l1",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-away:p2:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H3:S-Pause-visible:p2:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 2,
+     "task_trips": 5,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 2,
+     "task_trips": 3,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p6:c4",
+    "policy": "History-v0",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 2
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p4:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 1,
+     "search_inspections": 2,
+     "transports": 1,
+     "task_trips": 3,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c6:l1",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Pause-visible:p2:c4",
+    "policy": "History-v0",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 2
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 2
+    }
+   },
+   {
+    "case": "H0:S-Finish-linger:c6:l3",
+    "policy": "History-v0",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 5
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 5
+    }
+   },
+   {
+    "case": "H3:S-Away-Release:s1:c4",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 4,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 4,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 1,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish:c6",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   },
+   {
+    "case": "H0:S-Finish:c2",
+    "policy": "Immediate",
+    "k": null,
+    "unaware": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": 0,
+     "task_trips": 2,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 2,
+     "mess_ticks": 0
+    },
+    "informed": {
+     "access_failures": 0,
+     "search_inspections": 0,
+     "transports": 0,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,4039 @@
+{
+ "H0:S-Away-Release:s1:c2": {
+  "n_k": 3,
+  "classes": {
+   "trade-off": 3
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Away-Release:s1:c4": {
+  "n_k": 5,
+  "classes": {
+   "trade-off": 5
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Away-Release:s3:c2": {
+  "n_k": 5,
+  "classes": {
+   "trade-off": 5
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Away-Release:s3:c4": {
+  "n_k": 7,
+  "classes": {
+   "trade-off": 7
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c2:l1": {
+  "n_k": 2,
+  "classes": {
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c2:l3": {
+  "n_k": 2,
+  "classes": {
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c4:l1": {
+  "n_k": 4,
+  "classes": {
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c4:l3": {
+  "n_k": 4,
+  "classes": {
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c6:l1": {
+  "n_k": 6,
+  "classes": {
+   "trade-off": 6
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -6
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -5
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "miss"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish-linger:c6:l3": {
+  "n_k": 6,
+  "classes": {
+   "trade-off": 6
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -6
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -5
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "miss"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish:c1": {
+  "n_k": 1,
+  "classes": {
+   "trade-off": 1
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish:c2": {
+  "n_k": 2,
+  "classes": {
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish:c3": {
+  "n_k": 3,
+  "classes": {
+   "trade-off": 3
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish:c4": {
+  "n_k": 4,
+  "classes": {
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Finish:c6": {
+  "n_k": 6,
+  "classes": {
+   "trade-off": 6
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -6
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -5
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "miss"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 0,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p1:c2": {
+  "n_k": 4,
+  "classes": {
+   "harmful": 2,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 2,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p1:c4": {
+  "n_k": 6,
+  "classes": {
+   "harmful": 2,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 2,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p2:c2": {
+  "n_k": 5,
+  "classes": {
+   "harmful": 3,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 3,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p2:c4": {
+  "n_k": 7,
+  "classes": {
+   "harmful": 3,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 3,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p4:c2": {
+  "n_k": 7,
+  "classes": {
+   "harmful": 5,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 5,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p4:c4": {
+  "n_k": 9,
+  "classes": {
+   "harmful": 5,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 5,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p6:c2": {
+  "n_k": 9,
+  "classes": {
+   "harmful": 7,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 7,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-away:p6:c4": {
+  "n_k": 11,
+  "classes": {
+   "harmful": 7,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 15,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 16,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 7,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p1:c2": {
+  "n_k": 4,
+  "classes": {
+   "harmful": 2,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 2,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p1:c4": {
+  "n_k": 6,
+  "classes": {
+   "harmful": 2,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 2,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p2:c2": {
+  "n_k": 5,
+  "classes": {
+   "harmful": 3,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 3,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p2:c4": {
+  "n_k": 7,
+  "classes": {
+   "harmful": 3,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 10,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 3,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p4:c2": {
+  "n_k": 7,
+  "classes": {
+   "harmful": 5,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 5,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p4:c4": {
+  "n_k": 9,
+  "classes": {
+   "harmful": 5,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 11,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 12,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 5,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p6:c2": {
+  "n_k": 9,
+  "classes": {
+   "harmful": 7,
+   "trade-off": 2
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 7,
+  "has_helpful_and_harmful": false
+ },
+ "H0:S-Pause-visible:p6:c4": {
+  "n_k": 11,
+  "classes": {
+   "harmful": 7,
+   "trade-off": 4
+  },
+  "probes": [
+   {
+    "k": 3,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 4,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 5,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 6,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 7,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 8,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 9,
+    "class": "harmful",
+    "commitment_at_k": "PARKED",
+    "delta": {
+     "access_failures": 1,
+     "search_inspections": 1,
+     "transports": 1,
+     "task_trips": 1,
+     "resumption_delay": 1,
+     "self_cleanup_actions": 0,
+     "mess_ticks": 0
+    },
+    "scored_outcomes_G4": [
+     "censored"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 13,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -4
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 14,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -3
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 15,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -2
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   },
+   {
+    "k": 16,
+    "class": "trade-off",
+    "commitment_at_k": "RELEASED",
+    "delta": {
+     "access_failures": 0,
+     "search_inspections": 1,
+     "transports": -1,
+     "task_trips": 0,
+     "resumption_delay": 0,
+     "self_cleanup_actions": 0,
+     "mess_ticks": -1
+    },
+    "scored_outcomes_G4": [
+     "hit"
+    ],
+    "moved": true,
+    "move_ok": [
+     true
+    ]
+   }
+  ],
+  "helpful_window": 0,
+  "harmful_window": 7,
+  "has_helpful_and_harmful": false
+ }
+}

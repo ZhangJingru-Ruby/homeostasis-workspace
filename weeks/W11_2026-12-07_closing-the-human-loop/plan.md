@@ -14,16 +14,16 @@
 - [x] C3: Define PublicHistory schema, Observer modes, and leakage tests → 3 modes, token/import tests (policy suite partial: Never/Immediate/History-v0) (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [x] C1: Complete the first autonomous human loop with one real embodied MOVE and a resident reaction (G1) → 30 rollouts, 19 MOVEs (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [x] V1: Build closed-loop demo GIF from real frames with tier and mode caption → V-G1c (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [ ] B3: Implement access attempts and memory-based search without global knowledge
-- [ ] B4: Implement probabilistic corrective relocation and habit self-cleanup
-- [ ] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels
+- [x] B3: Implement access attempts and memory-based search without global knowledge → FRESH/RESUME/REACCESS access, R1 memory-first search; 563 MOVEs, searches/access failures logged per run (receipt `experiments/E0/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] B4: Implement probabilistic corrective relocation and habit self-cleanup → corrective relocation (q = 1.0 only; q < 1 not exercised) + self-cleanup + believed-tidy skip; corrective relocations observed 6 witnessed / 6 informed (receipt `experiments/E0/REPORT.md`, T2)
+- [x] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels → EvaluatorE0; real A4 evaluate() crosscheck 1794/1794 (+216/216 v2); effort components separate, no scalar (receipt `experiments/E0/REPORT.md`)
 - [x] A3: Verify persistent household execution across multiple MOVEs → persistence after env termination 6/6 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [ ] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity
 - [ ] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames
 - [ ] A6: Implement pre-execution glance and stale-belief update, replan, or cancel
 - [ ] B5: Add discrete resource interruption where meaningful
 - [ ] B6: Render four scenario timelines from real traces (V8)
-- [ ] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2)
+- [x] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2) → T-compat 30/30, leakage 0, T-matched 0 mismatches, T-repro 59/59, H4 init-swap as predicted; Unaware: 0 helpful probes (trade-off finding); frozen `w11-e0-frozen` under overnight delegation (receipt `experiments/E0/REPORT.md`, `DESIGN_addendum_v1.1.md`)
 - [ ] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot
 - [ ] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3)
 - [ ] E2: Run preference-estimator comparison across evidence regimes if supported
