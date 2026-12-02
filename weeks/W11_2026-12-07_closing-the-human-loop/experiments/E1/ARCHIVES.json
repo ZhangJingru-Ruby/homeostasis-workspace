@@ -1,0 +1,13 @@
+{
+ "note": "deterministic tar.gz of the raw run folders (gitignored); extract with tar -xzf",
+ "archives": {
+  "runs_dev.tar.gz": {
+   "sha256": "955c8ca1ceb4e3a56aedfaf5bae04986200029892692b867d65322fa6b6fc233",
+   "bytes": 3970760
+  },
+  "runs_heldout.tar.gz": {
+   "sha256": "171b4a4e1eaac09792c5e4d3f52d57b8d9eed435205c17342f97cb7932c85156",
+   "bytes": 6337794
+  }
+ }
+}
