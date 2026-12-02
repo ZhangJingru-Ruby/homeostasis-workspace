@@ -1,0 +1,316 @@
+{
+ "summary": {
+  "runs": 18,
+  "moves": 15,
+  "full_move": 15,
+  "hist_problems": 0,
+  "role_match": 15,
+  "role_checks": 15,
+  "recon_fail": 27,
+  "x_mismatch_runs": 0,
+  "same_moves_as_sg_human_recon": 18,
+  "same_outcome_as_sg_human_recon": 18,
+  "same_outcome_as_privileged": 11
+ },
+ "rows": [
+  {
+   "run": "H0:S-Away-Release:s1:c2|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    5
+   ],
+   "moves_privileged_vf": [
+    5
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Away-Release:s1:c2|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    4
+   ],
+   "moves_privileged_vf": [
+    3
+   ],
+   "recon_fail_ticks": [
+    3
+   ]
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    5
+   ],
+   "moves_privileged_vf": [
+    5
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Away-Release:s3:c4|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    4
+   ],
+   "moves_privileged_vf": [
+    3
+   ],
+   "recon_fail_ticks": [
+    3
+   ]
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     6,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    6
+   ],
+   "moves_privileged_vf": [
+    6
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l1|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    5
+   ],
+   "moves_privileged_vf": [
+    3
+   ],
+   "recon_fail_ticks": [
+    3,
+    4
+   ]
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|History-v0|unaware|sg_full+recon",
+   "moves": [],
+   "moves_sg_human_recon": [],
+   "moves_privileged_vf": [],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Finish-linger:c4:l3|Immediate|unaware|sg_full+recon",
+   "moves": [],
+   "moves_sg_human_recon": [],
+   "moves_privileged_vf": [
+    3
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "run": "H0:S-Finish:c2|History-v0|unaware|sg_full+recon",
+   "moves": [],
+   "moves_sg_human_recon": [],
+   "moves_privileged_vf": [],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Finish:c2|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     4,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    4
+   ],
+   "moves_privileged_vf": [
+    3
+   ],
+   "recon_fail_ticks": [
+    3
+   ]
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     5,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    5
+   ],
+   "moves_privileged_vf": [
+    5
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Pause-away:p4:c2|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     4,
+     true
+    ],
+    [
+     13,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    4,
+    13
+   ],
+   "moves_privileged_vf": [
+    3,
+    12
+   ],
+   "recon_fail_ticks": [
+    3,
+    12
+   ]
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     11,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    11
+   ],
+   "moves_privileged_vf": [
+    11
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Pause-visible:p2:c4|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     10,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    10
+   ],
+   "moves_privileged_vf": [
+    3,
+    10
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|History-v0|unaware|sg_full+recon",
+   "moves": [],
+   "moves_sg_human_recon": [],
+   "moves_privileged_vf": [],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c2|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    12
+   ],
+   "moves_privileged_vf": [
+    3,
+    12
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ]
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|History-v0|unaware|sg_full+recon",
+   "moves": [
+    [
+     13,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    13
+   ],
+   "moves_privileged_vf": [
+    13
+   ],
+   "recon_fail_ticks": []
+  },
+  {
+   "run": "H0:S-Pause-visible:p4:c4|Immediate|unaware|sg_full+recon",
+   "moves": [
+    [
+     12,
+     true
+    ]
+   ],
+   "moves_sg_human_recon": [
+    12
+   ],
+   "moves_privileged_vf": [
+    3,
+    12
+   ],
+   "recon_fail_ticks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+   ]
+  }
+ ]
+}
