@@ -22,3 +22,8 @@ weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/symbolic_export/
 # E0 run-level A4 crosscheck inputs/outputs (32 MB; regenerable: crosscheck.py --runs; sha256 in E0/crosscheck_manifest.json)
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck/a4_*.json
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/crosscheck_v2/a4_*.json
+
+# E1 raw run folders (large); committed as tar.gz archives with sha256 in E1/ARCHIVES.json
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_dev/
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_heldout/
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_robust/

@@ -1,0 +1,153 @@
+{
+ "per_policy": {
+  "BeliefDwell2": {
+   "runs": 31,
+   "move_decisions": 46,
+   "belief_stale": 46,
+   "glances": 46,
+   "decision_execute_verified": 39,
+   "moves_executed": 39,
+   "full_move_ok": 39,
+   "history_problems": 0,
+   "robot_side_writes": 0,
+   "decision_cancel": 7
+  },
+  "BeliefDwell2-noglance": {
+   "runs": 31,
+   "move_decisions": 46,
+   "belief_stale": 46,
+   "glances": 0,
+   "decision_execute_unverified_stale": 46,
+   "harness_blocked_stale_execution": 7,
+   "moves_executed": 39,
+   "full_move_ok": 39,
+   "history_problems": 0,
+   "robot_side_writes": 0
+  },
+  "BeliefDwell3": {
+   "runs": 31,
+   "move_decisions": 25,
+   "belief_fresh": 25,
+   "glances": 0,
+   "decision_execute": 25,
+   "moves_executed": 25,
+   "full_move_ok": 25,
+   "history_problems": 0,
+   "robot_side_writes": 0
+  },
+  "BeliefDwell3-noglance": {
+   "runs": 31,
+   "move_decisions": 25,
+   "belief_fresh": 25,
+   "glances": 0,
+   "decision_execute": 25,
+   "moves_executed": 25,
+   "full_move_ok": 25,
+   "history_problems": 0,
+   "robot_side_writes": 0
+  },
+  "full-obs E1-C2": {
+   "runs": 31,
+   "moves_executed": 46
+  },
+  "full-obs E1-C3": {
+   "runs": 31,
+   "moves_executed": 31
+  }
+ },
+ "effort_totals": {
+  "BeliefDwell2": {
+   "access_failures": 12,
+   "search_inspections": 39,
+   "transports": 16,
+   "task_trips": 70,
+   "resumption_delay": 12,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 39
+  },
+  "BeliefDwell2-noglance": {
+   "access_failures": 12,
+   "search_inspections": 39,
+   "transports": 16,
+   "task_trips": 70,
+   "resumption_delay": 12,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 39
+  },
+  "BeliefDwell3": {
+   "access_failures": 8,
+   "search_inspections": 25,
+   "transports": 22,
+   "task_trips": 66,
+   "resumption_delay": 8,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 66
+  },
+  "BeliefDwell3-noglance": {
+   "access_failures": 8,
+   "search_inspections": 25,
+   "transports": 22,
+   "task_trips": 66,
+   "resumption_delay": 8,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 66
+  },
+  "full-obs E1-C2": {
+   "access_failures": 16,
+   "search_inspections": 46,
+   "transports": 17,
+   "task_trips": 74,
+   "resumption_delay": 16,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 27
+  },
+  "full-obs E1-C3": {
+   "access_failures": 12,
+   "search_inspections": 31,
+   "transports": 24,
+   "task_trips": 70,
+   "resumption_delay": 12,
+   "self_cleanup_actions": 62,
+   "mess_ticks": 55
+  }
+ },
+ "cancel_cases": {
+  "BeliefDwell2": [
+   [
+    "S-Pause-away:p1:c4",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Pause-away:p1:c2",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Finish-linger:c2:l1",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Pause-visible:p1:c2",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Finish-linger:c2:l3",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Pause-visible:p1:c4",
+    5,
+    "target_moved"
+   ],
+   [
+    "S-Finish:c2",
+    5,
+    "target_moved"
+   ]
+  ]
+ }
+}
