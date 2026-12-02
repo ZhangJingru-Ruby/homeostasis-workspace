@@ -49,9 +49,12 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 - A6: with one pose per tick, 46/46 MOVE decisions rest on stale beliefs; one look before acting cancels 7 (the resident had taken the object). A glance verifies *where*, not *whether the resident is done*.
 - A4: lookalike objects after an unwatched interval → explicit ambiguity sets (truth in set 12/12) instead of 12 confident errors (position-only baseline). Adjacent objects are silently missed (unsupported).
 
-### 10. Reconstruct and simulate (Yixuan) — `experiments/RECON/` — in-loop part **PENDING**
-- One MOVE planned in a world built from the robot's own depth (cube poses perceived, shelf and cube size declared): outcome = privileged on 10/10 paired planner seeds (one perception sample).
-- In the loop: a resident standing next to the cube adds a cluster, so the robot refuses to plan and waits a tick. [fill counts from the loop runs]
+### 10. Reconstruct and simulate: closing the loop on the robot's own sensors (Yixuan) — `slides/figures/V-SG_sensor_grounded_loop.png`, `experiments/RECON/REPORT.md`
+- One MOVE planned in a world built from the robot's depth: cube poses perceived (1.3 / 2.1 mm), shelf and cube size declared. Outcome = privileged on 10/10 paired planner seeds (one perception sample).
+- Whole loop on robot sensors (`sg_full+recon`): human from A5, objects from A4 (tracker labels, no sim ids), planning world reconstructed.
+  - 18 runs; 15/15 MOVEs full-MOVE; 18/18 outcomes identical to the tier with privileged object perception.
+- Emergent failure: the robot cannot reconstruct the scene while the resident stands next to the object (54/84 attempts refused: an extra cluster). It waits, which *looks* like social caution but is a perception artefact (it skips harmful MOVEs only when the human happens to be adjacent).
+- One sentence: "The robot plans the move in the world it saw, and refuses when what it sees doesn't add up."
 
 ### 11. Where do things go? (E2) — `experiments/E2/viz/V-E2_preference_evidence.png`
 - Put-back events carry the preference (return-event correct 55/55 replayed embodied histories); initialization does not (H2/H4).
