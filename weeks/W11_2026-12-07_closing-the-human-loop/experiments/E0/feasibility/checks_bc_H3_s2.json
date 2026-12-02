@@ -1,0 +1,383 @@
+{
+ "hh": "H3",
+ "seed": 2,
+ "theta": {
+  "cube0": "L2",
+  "cube1": "L4"
+ },
+ "initial": {
+  "cube0": "L2",
+  "cube1": "L3"
+ },
+ "tier": "privileged diagnostic",
+ "c_initial_roundtrip": true,
+ "c_steps": [
+  {
+   "tick": 0,
+   "zone": "SHELF_SIDE",
+   "kind": "take",
+   "targets": [
+    "L3"
+   ],
+   "took": "cube1",
+   "put": null,
+   "placements": {
+    "cube0": "L2",
+    "cube1": "OTHER"
+   }
+  },
+  {
+   "tick": 1,
+   "zone": "DESK",
+   "kind": "put",
+   "targets": [
+    "DESK_FLOOR"
+   ],
+   "took": null,
+   "put": [
+    "cube1",
+    "DESK_FLOOR"
+   ],
+   "placements": {
+    "cube0": "L2",
+    "cube1": "DESK_FLOOR"
+   }
+  },
+  {
+   "tick": 2,
+   "zone": "DESK",
+   "kind": "take",
+   "targets": [
+    "DESK_FLOOR"
+   ],
+   "took": "cube1",
+   "put": null,
+   "placements": {
+    "cube0": "L2",
+    "cube1": "OTHER"
+   }
+  },
+  {
+   "tick": 3,
+   "zone": "SHELF_SIDE",
+   "kind": "put",
+   "targets": [
+    "L4"
+   ],
+   "took": null,
+   "put": [
+    "cube1",
+    "L4"
+   ],
+   "placements": {
+    "cube0": "L2",
+    "cube1": "L4"
+   }
+  }
+ ],
+ "c_sequence_ok": true,
+ "c_inspect_L2": {
+  "cube0": true,
+  "cube1": false
+ },
+ "c_other_layer_roundtrip": true,
+ "views": [
+  {
+   "label": "initial",
+   "resident_zone": "AWAY",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "detected",
+     "L4": "not_detected_covered"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "not_detected_covered",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 0,
+    "cube0": 284,
+    "cube1": 291
+   },
+   "unreached": []
+  },
+  {
+   "label": "initial",
+   "resident_zone": "SHELF_SIDE",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "detected",
+     "L4": "not_detected_covered"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 7513,
+    "cube0": 284,
+    "cube1": 291
+   },
+   "unreached": []
+  },
+  {
+   "label": "cube1@DESK_FLOOR",
+   "resident_zone": "AWAY",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "DESK_FLOOR"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "DESK_FLOOR"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "detected",
+     "L2": "unobserved",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "not_detected_covered",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 0,
+    "cube0": 284,
+    "cube1": 850
+   },
+   "unreached": []
+  },
+  {
+   "label": "cube1@L4",
+   "resident_zone": "AWAY",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L4"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L4"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "not_detected_covered",
+     "L4": "detected"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "not_detected_covered",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 0,
+    "cube0": 284,
+    "cube1": 293
+   },
+   "unreached": []
+  },
+  {
+   "label": "cube1@L4",
+   "resident_zone": "SHELF_SIDE",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L4"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L4"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "not_detected_covered",
+     "L4": "detected"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 7513,
+    "cube0": 284,
+    "cube1": 293
+   },
+   "unreached": []
+  },
+  {
+   "label": "cube1@L3",
+   "resident_zone": "AWAY",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "detected",
+     "L4": "not_detected_covered"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "not_detected_covered",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 0,
+    "cube0": 284,
+    "cube1": 291
+   },
+   "unreached": []
+  },
+  {
+   "label": "cube1@L3",
+   "resident_zone": "SHELF_SIDE",
+   "truth": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "observed": {
+    "cube0": "L2",
+    "cube1": "L3"
+   },
+   "values": {
+    "cube0": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "detected",
+     "L3": "not_detected_covered",
+     "L4": "not_detected_covered"
+    },
+    "cube1": {
+     "DESK_FLOOR": "not_detected_covered",
+     "L2": "unobserved",
+     "L3": "detected",
+     "L4": "not_detected_covered"
+    }
+   },
+   "human": {
+    "DESK": "not_detected_covered",
+    "SHELF_SIDE": "detected",
+    "AWAY": "unobserved"
+   },
+   "max_px": {
+    "proxy": 7513,
+    "cube0": 284,
+    "cube1": 291
+   },
+   "unreached": []
+  }
+ ],
+ "b_cube1_detected_correct": {
+  "initial|AWAY": true,
+  "initial|SHELF_SIDE": true,
+  "cube1@DESK_FLOOR|AWAY": true,
+  "cube1@L4|AWAY": true,
+  "cube1@L4|SHELF_SIDE": true,
+  "cube1@L3|AWAY": true,
+  "cube1@L3|SHELF_SIDE": true
+ },
+ "b_cube1_px": {
+  "initial|AWAY": 291,
+  "initial|SHELF_SIDE": 291,
+  "cube1@DESK_FLOOR|AWAY": 850,
+  "cube1@L4|AWAY": 293,
+  "cube1@L4|SHELF_SIDE": 293,
+  "cube1@L3|AWAY": 291,
+  "cube1@L3|SHELF_SIDE": 291
+ },
+ "b_cube0_px_L2": [
+  284,
+  284,
+  284,
+  284,
+  284,
+  284,
+  284
+ ],
+ "tau": 50,
+ "state_writes": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 6
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ }
+}

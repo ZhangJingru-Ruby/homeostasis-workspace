@@ -15,3 +15,6 @@ weeks/W09_2026-11-23_perception-integration/experiments/P1/data/
 
 # A5 bulk frames (RGB-D npz); tracked via manifest.json SHA256
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/A5/data/
+
+# E0 symbolic engine export (git archive of homeostasis-at-home-backup@d751a9c; reproducible from SHA)
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/symbolic_export/

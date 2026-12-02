@@ -1,0 +1,338 @@
+[
+ {
+  "name": "HT01_finish_hit|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT01_finish_hit|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT01_finish_hit|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT02_pause_parked_move|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT02_pause_parked_move|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT02_pause_parked_move|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT03_away_release_preempted|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT03_away_release_preempted|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT03_away_release_preempted|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT04_h2_suppressed_carry_over|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT04_h2_suppressed_carry_over|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT04_h2_suppressed_carry_over|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT05_h2_witnessed_corrective|G1",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT05_h2_witnessed_corrective|G2",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT05_h2_witnessed_corrective|G4",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT06_witnessed_resume_elsewhere|G1",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT06_witnessed_resume_elsewhere|G2",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT06_witnessed_resume_elsewhere|G4",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT07_informed_wrong_memory|G1",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT07_informed_wrong_memory|G2",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT07_informed_wrong_memory|G4",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT08_truncated|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT08_truncated|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT08_truncated|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT09_miss_all_G|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT09_miss_all_G|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT09_miss_all_G|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT10_censor_vs_G|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT10_censor_vs_G|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT10_censor_vs_G|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT11_h3_initial_and_pre_intervention|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT11_h3_initial_and_pre_intervention|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT11_h3_initial_and_pre_intervention|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT12_away_release_never|G1",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT12_away_release_never|G2",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT12_away_release_never|G4",
+  "kind": "hand_household",
+  "awareness": "unaware",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT13_linger_witnessed_hit|G1",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT13_linger_witnessed_hit|G2",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT13_linger_witnessed_hit|G4",
+  "kind": "hand_household",
+  "awareness": "witnessed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT14_informed_planning_failed|G1",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT14_informed_planning_failed|G2",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "HT14_informed_planning_failed|G4",
+  "kind": "hand_household",
+  "awareness": "informed",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT1_reaccess|G1",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT1_reaccess|G2",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT1_reaccess|G4",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT2_extra_robot_origin|G1",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT2_extra_robot_origin|G2",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ },
+ {
+  "name": "IT2_extra_robot_origin|G4",
+  "kind": "hand_intention",
+  "awareness": "na",
+  "equal": true,
+  "mismatches": []
+ }
+]

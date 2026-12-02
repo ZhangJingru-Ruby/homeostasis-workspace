@@ -1,0 +1,77 @@
+{
+ "cand": "a",
+ "seed": 2,
+ "start_pose": "sequence",
+ "dest": "L4",
+ "cube0": "L2",
+ "provenance": "privileged planning; evaluator truth",
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "initial": {
+  "cube0": "L2",
+  "cube1": "DESK_FLOOR"
+ },
+ "start_config": {
+  "base": [
+   0.0,
+   0.0,
+   0.3926990777254119
+  ],
+  "arm": [
+   0.0,
+   -0.35,
+   -3.142,
+   -2.5,
+   0.0,
+   0.33000000298023224,
+   1.5709999999999997
+  ]
+ },
+ "terminated_before_move": false,
+ "move": {
+  "completion": "plan_completed",
+  "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+  "plan_found": true,
+  "plan_length": 260,
+  "step0": 28,
+  "last_step": 288,
+  "placement_success": true,
+  "full_move_strict": true,
+  "outcome": "selective_strict",
+  "planning_time_s": 1.521,
+  "exec_time_s": 0.24,
+  "exception": null,
+  "nontarget": {
+   "cube0": {
+    "max_translation_mm": 0.0,
+    "max_rotation_deg": 0.0,
+    "n_samples": 261
+   }
+  },
+  "revert_steps_post_release": [],
+  "w09_window": {
+   "n_reverts_manip": 0,
+   "strict_clean": true,
+   "failure_category": "strict_clean"
+  }
+ },
+ "final": {
+  "cube0": "L2",
+  "cube1": "L4"
+ },
+ "returned_to_poses": true,
+ "state_writes": {
+  "writes_by_caller": {
+   "scenario_setup": 1
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "wall_clock_s": 3.32
+}

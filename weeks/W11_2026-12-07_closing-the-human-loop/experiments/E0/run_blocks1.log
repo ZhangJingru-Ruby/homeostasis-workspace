@@ -1,0 +1,169 @@
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s0|History-v0|unaware|privileged moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.58s
+H0:compat:S-Finish:s0|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.61s
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s0|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.87s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s0|Immediate|unaware moves=1 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 0, 'robot_moves': 1, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=9.96s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.57s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s1|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.51s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.67s
+H0:compat:S-Finish:s1|Immediate|unaware moves=1 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 0, 'robot_moves': 1, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=10.12s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s2|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.56s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Finish:s2|Immediate|unaware moves=1 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 0, 'robot_moves': 1, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=9.52s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-visible:s0|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.8s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-visible:s0|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=12.11s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-visible:s0|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.54s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-visible:s0|History-v0|unaware|privileged moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.55s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-visible:s1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.79s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-visible:s1|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.55s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-visible:s2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.56s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-visible:s1|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=12.42s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-visible:s2|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=11.88s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-visible:s2|History-v0|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.55s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-away:s0|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.56s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-away:s0|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=11.73s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-away:s0|History-v0|unaware moves=1 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 1, 'robot_moves': 1, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.61s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-away:s1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.75s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-away:s0|History-v0|unaware|privileged moves=1 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 1, 'robot_moves': 1, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.9s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+base_rootH0:compat:S-Pause-away:s2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.76s
+pybullet build time: Mar 13 2026 19:14:18
+H0:compat:S-Pause-away:s1|History-v0|unaware moves=1 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 1, 'robot_moves': 1, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.79s
+H0:compat:S-Pause-away:s1|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=11.98s
+H0:compat:S-Pause-away:s2|Immediate|unaware moves=2 G4={'success_rate': 1.0, 'mess_ticks': 0, 'access_failures': 1, 'robot_moves': 2, 'hits': 1, 'misses': 0, 'censored': 0, 'truncated': 0} wall=11.6s
+H0:compat:S-Pause-away:s2|History-v0|unaware moves=1 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 1, 'robot_moves': 1, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.56s
+[compat] 30 runs, wall 73.9 s
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish:c1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 1, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.02s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Finish:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.67s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish:c3|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 3, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.97s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.23s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish-linger:c2:l1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.33s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish-linger:c2:l3|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.5s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish:c6|Never|unaware moves=0 G4={'success_rate': 0.0, 'mess_ticks': 6, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 1, 'censored': 0, 'truncated': 0} wall=7.91s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish-linger:c4:l1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.33s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish-linger:c4:l3|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.37s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Finish-linger:c6:l1|Never|unaware moves=0 G4={'success_rate': 0.0, 'mess_ticks': 6, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 1, 'censored': 0, 'truncated': 0} wall=7.93s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish-linger:c6:l3|Never|unaware moves=0 G4={'success_rate': 0.0, 'mess_ticks': 6, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 1, 'censored': 0, 'truncated': 0} wall=7.9s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p1:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=8.57s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p1:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.47s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p2:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=8.7s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Pause-visible:p2:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.48s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p4:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.71s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.31s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Pause-visible:p6:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.57s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Pause-away:p1:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=8.62s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p6:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=11.06s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-away:p1:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.12s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-away:p2:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=8.99s
+base_rootpybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-away:p2:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.78s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Pause-away:p4:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.47s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Away-Release:s1:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.74s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Pause-away:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.26s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-away:p6:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.7s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-away:p6:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=11.26s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Away-Release:s1:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.53s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH0:S-Away-Release:s3:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=7.55s
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Away-Release:s3:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=8.62s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Finish:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.76s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Finish:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.24s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH2:S-Finish-linger:c4:l1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.43s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Pause-visible:p2:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=13.08s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Pause-visible:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=13.73s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Away-Release:s1:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.63s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Pause-away:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=13.34s
+pybullet build time: Mar 13 2026 19:14:18
+H2:S-Away-Release:s3:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=11.05s
+pybullet build time: Mar 13 2026 19:14:18
+H3:S-Finish:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.69s
+pybullet build time: Mar 13 2026 19:14:18
+H3:S-Finish:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.25s
+pybullet build time: Mar 13 2026 19:14:18
+base_rootH3:S-Finish-linger:c4:l1|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.23s
+pybullet build time: Mar 13 2026 19:14:18
+H3:S-Pause-visible:p2:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=12.68s
+pybullet build time: Mar 13 2026 19:14:18
+H3:S-Pause-visible:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=13.78s
+H3:S-Away-Release:s1:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.62s
+H3:S-Pause-away:p4:c4|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=13.85s
+H3:S-Away-Release:s3:c2|Never|unaware moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.58s
+[never] 47 runs, wall 118.4 s
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Finish:c2|Never|informed moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.59s
+H0:S-Finish:c2|Never|witnessed moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=6.59s
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+H0:S-Pause-visible:p4:c2|Never|witnessed moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=9.76s
+H0:S-Pause-visible:p4:c2|Never|informed moves=0 G4={'success_rate': None, 'mess_ticks': 2, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.03s
+H2:S-Finish:c4|Never|informed moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.3s
+H2:S-Finish:c4|Never|witnessed moves=0 G4={'success_rate': None, 'mess_ticks': 4, 'access_failures': 0, 'robot_moves': 0, 'hits': 0, 'misses': 0, 'censored': 1, 'truncated': 0} wall=10.32s
+[never_inv] 6 runs, wall 17.2 s

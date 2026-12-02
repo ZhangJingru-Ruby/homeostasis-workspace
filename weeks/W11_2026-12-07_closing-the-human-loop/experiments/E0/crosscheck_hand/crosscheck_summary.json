@@ -1,0 +1,22 @@
+{
+ "engine": "homeostasis-at-home-backup @ d751a9c (git archive export)",
+ "engine_file": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/E0/symbolic_export/src/homeostasis/__init__.py",
+ "n_items": 48,
+ "n_equal": 48,
+ "by_kind": {
+  "hand_household": [
+   42,
+   42
+  ],
+  "hand_intention": [
+   6,
+   6
+  ],
+  "run": [
+   0,
+   0
+  ]
+ },
+ "unaware_runs_equal": 0,
+ "mismatches": []
+}
