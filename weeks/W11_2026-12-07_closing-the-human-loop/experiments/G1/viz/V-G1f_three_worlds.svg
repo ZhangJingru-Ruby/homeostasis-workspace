@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="790" fill="#fcfcfb"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#0b0b0b">G1 three worlds and information paths, as implemented (d6c65dd)</text>
+<rect x="200" y="60" width="780" height="110" rx="8" fill="#f0efec" stroke="#52514e" stroke-width="1.2"/>
+<text x="210" y="80" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">1 · EXECUTION WORLD — KinDER Shelf3D-o2 (pybullet), one env for all 16 ticks</text>
+<text x="210" y="98" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">robot · shelf L1–L4 · cube0@L3 · cube1 · resident proxy (humanoid×0.25, visual-only, non-colliding)</text>
+<text x="210" y="113" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">env 'terminated' flag (all cubes up) is logged, never used for control</text>
+<text x="210" y="128" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">turn-based: resident acts, robot observes / decides / executes; resident paused during MOVE</text>
+<rect x="20" y="300" width="330" height="170" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<text x="30" y="320" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">RESIDENT (private, scripted)</text>
+<text x="30" y="338" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Behavior: scenario script, θ, u1 / p / u2 / c draws</text>
+<text x="30" y="353" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Memory: last put / seen; habitual = own θ</text>
+<text x="30" y="368" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Observation: only placements at its zone</text>
+<text x="30" y="383" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Executor: SOLE object-pose writer</text>
+<text x="30" y="398" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Embodiment: proxy pose + held cube</text>
+<text x="30" y="413" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">no robot labels, no global locations</text>
+<rect x="420" y="300" width="320" height="170" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<text x="430" y="320" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">2 · ROBOT PUBLIC WORLD</text>
+<text x="430" y="338" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Observer: 2 fixed poses S2-6, S2-1 (env.step)</text>
+<text x="430" y="353" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">detected / not_detected_covered /</text>
+<text x="430" y="368" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">unobserved — never absent</text>
+<text x="430" y="383" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">PublicHistory: whitelist + token test</text>
+<text x="430" y="398" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">Policy: Never / Immediate / History-v0</text>
+<text x="430" y="413" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">WHERE = L4 (declared convention)</text>
+<rect x="830" y="300" width="330" height="170" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<text x="840" y="320" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">3 · PLANNING WORLD</text>
+<text x="840" y="338" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">KinDER bilevel models' internal simulator</text>
+<text x="840" y="353" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">P1 layer place + P2 per-object goal (G0)</text>
+<text x="840" y="368" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">new planner per MOVE; GDR as W09</text>
+<text x="840" y="383" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">initialised from the TRUE observation vector</text>
+<text x="840" y="398" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">no reconstructed scene in G1</text>
+<rect x="420" y="560" width="320" height="110" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<text x="430" y="580" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">ManipulationExecutor (robot)</text>
+<text x="430" y="598" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">env.step only (no teleport)</text>
+<text x="430" y="613" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">completion: executed == plan length</text>
+<text x="430" y="628" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">placement (W09 window) and full-MOVE strict</text>
+<text x="430" y="643" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">reported separately</text>
+<rect x="860" y="560" width="300" height="110" rx="8" fill="#f0efec" stroke="#52514e" stroke-width="1.2"/>
+<text x="870" y="580" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">EVALUATOR (evaluator-only)</text>
+<text x="870" y="598" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">reads truth, θ, intentions, MOVE contracts</text>
+<text x="870" y="613" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">never reaches the policy (history token test)</text>
+<rect x="690" y="205" width="100" height="45" rx="8" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="700" y="225" font-size="12.5" fill="#0b0b0b" font-weight="600" text-anchor="start">detector</text>
+<text x="700" y="243" font-size="11" fill="#52514e" font-weight="400" text-anchor="start">(proposed)</text>
+<polyline points="215,170 90,300" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="90.0,300.0 100.5,296.3 93.3,289.3" fill="#0b0b0b"/>
+<text x="20" y="196" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">reads only local truth</text>
+<text x="20" y="210" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">at inspected placement</text>
+<polyline points="300,300 300,170" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="300.0,170.0 295.0,180.0 305.0,180.0" fill="#0b0b0b"/>
+<text x="308" y="225" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">writes object</text>
+<text x="308" y="239" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">poses (guard;</text>
+<text x="308" y="253" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">robot untouched)</text>
+<polyline points="470,170 470,300" fill="none" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="7 5"/>
+<polygon points="470.0,300.0 475.0,290.0 465.0,290.0" fill="#0b0b0b"/>
+<text x="478" y="232" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">segmentation-gated truth (≥50 px)</text>
+<text x="478" y="246" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">= visibility_filtered (privileged)</text>
+<polyline points="740,170 740,205" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="740.0,205.0 745.0,195.0 735.0,195.0" fill="#0b0b0b"/>
+<text x="748" y="192" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">RGB-D frames (saved)</text>
+<polyline points="740,250 740,300" fill="none" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="2 5"/>
+<polygon points="740.0,300.0 745.0,290.0 735.0,290.0" fill="#0b0b0b"/>
+<polyline points="940,170 940,300" fill="none" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="7 5"/>
+<polygon points="940.0,300.0 945.0,290.0 935.0,290.0" fill="#0b0b0b"/>
+<text x="948" y="240" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">true obs vector</text>
+<polyline points="590,470 590,560" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="590.0,560.0 595.0,550.0 585.0,550.0" fill="#0b0b0b"/>
+<text x="598" y="520" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">MOVE(o, L4)</text>
+<polyline points="1000,470 740,600" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="740.0,600.0 751.2,600.0 746.7,591.1" fill="#0b0b0b"/>
+<text x="905" y="540" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">plan</text>
+<polyline points="420,615 385,170" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<polygon points="385.0,170.0 380.8,180.4 390.8,179.6" fill="#0b0b0b"/>
+<text x="335" y="540" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">env.step</text>
+<polyline points="740,450 830,450" fill="none" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="2 5"/>
+<polygon points="830.0,450.0 820.0,445.0 820.0,455.0" fill="#0b0b0b"/>
+<text x="748" y="490" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">belief → reconstructed</text>
+<text x="748" y="503" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">scene (proposed)</text>
+<polyline points="980,115 1180,115 1180,610 1160,610" fill="none" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="7 5"/>
+<polygon points="1160.0,610.0 1170.0,615.0 1170.0,605.0" fill="#0b0b0b"/>
+<text x="990" y="105" font-size="10.5" fill="#0b0b0b" font-weight="400" text-anchor="start">truth (evaluator-only)</text>
+<rect x="20" y="700" width="1160" height="76" rx="6" fill="#ffffff" stroke="#e4e3df"/>
+<line x1="35" y1="718" x2="85" y2="718" stroke="#0b0b0b" stroke-width="1.8"/>
+<text x="92" y="722" font-size="11" fill="#0b0b0b" font-weight="400" text-anchor="start">implemented and tested in G1</text>
+<line x1="300" y1="718" x2="350" y2="718" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="357" y="722" font-size="11" fill="#0b0b0b" font-weight="400" text-anchor="start">implemented, privileged / diagnostic information</text>
+<line x1="680" y1="718" x2="730" y2="718" stroke="#0b0b0b" stroke-width="1.8" stroke-dasharray="2 5"/>
+<text x="737" y="722" font-size="11" fill="#0b0b0b" font-weight="400" text-anchor="start">proposed, NOT implemented</text>
+<text x="35" y="745" font-size="10.5" fill="#52514e" font-weight="400" text-anchor="start">V-G1f · code homeostasis w11-human-loop @ d6c65dd · post-MOVE feedback = the robot re-observes from the fixed poses after every MOVE (same Observer edges)</text>
+<text x="35" y="762" font-size="10.5" fill="#52514e" font-weight="400" text-anchor="start">decision tier = visibility_filtered (NOT perception); MOVE planning privileged; sensor-grounded human observation and belief-based planning scenes are proposed only</text>
+</svg>

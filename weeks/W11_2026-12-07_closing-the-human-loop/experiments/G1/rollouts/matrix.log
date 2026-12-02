@@ -1,0 +1,691 @@
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootS-Finish_Never_s2 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=7.97s
+pybullet build time: Mar 13 2026 19:14:18
+S-Finish_Never_s1 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.2s
+S-Finish_History-v0_s1 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.34s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootS-Finish_Never_s0 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.94s
+S-Finish_History-v0_s0 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.97s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+S-Finish_History-v0_s2 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=9.87s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+pybullet build time: Mar 13 2026 19:14:18
+S-Finish_Immediate_s2 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=0 search=1 ret=0 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['cleanup_unneeded'] wall=10.24s
+S-Finish_Immediate_s1 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=0 search=1 ret=0 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['cleanup_unneeded'] wall=10.48s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+pybullet build time: Mar 13 2026 19:14:18
+S-Pause-visible_Never_s0 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=10.83s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+S-Pause-visible_Never_s1 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=7.97s
+pybullet build time: Mar 13 2026 19:14:18
+S-Pause-visible_Never_s2 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=7.95s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootS-Pause-visible_History-v0_s0 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.72s
+S-Pause-visible_History-v0_s2 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.19s
+pybullet build time: Mar 13 2026 19:14:18
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootS-Pause-visible_History-v0_s1 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=9.04s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+S-Pause-away_Never_s0 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=9.72s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+S-Pause-visible_Immediate_s2 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=11.99s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+S-Pause-visible_Immediate_s1 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=12.66s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+S-Pause-visible_Immediate_s0 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=13.48s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+S-Pause-away_Never_s1 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.21s
+S-Pause-away_Never_s2 moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.17s
+pybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootpybullet build time: Mar 13 2026 19:14:18
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis chest
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis neck
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis right_shoulder
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_hip
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_ankle
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+urdfdom: no axis element for Joint, defaulting to (1,0,0) axis left_shoulder
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_root/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/robin/Ruby/homeostasis-workspace/code/homeostasis/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+S-Finish_History-v0_s0_privileged moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=8.84s
+S-Pause-away_Immediate_s1 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=12.65s
+S-Pause-away_History-v0_s0 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=1 search=1 ret=1 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=['access_failure+search+retrieval'] wall=10.8s
+S-Pause-away_History-v0_s1 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=1 search=1 ret=1 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=['access_failure+search+retrieval'] wall=10.42s
+S-Pause-away_Immediate_s2 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=12.35s
+S-Pause-away_History-v0_s2 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=1 search=1 ret=1 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=['access_failure+search+retrieval'] wall=10.15s
+S-Pause-visible_History-v0_s0_privileged moves={'attempted': 0, 'by_completion': {}, 'placement_success': 0, 'full_move_strict': 0} af=0 search=0 ret=0 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=[] wall=9.93s
+S-Pause-away_History-v0_s0_privileged moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=1 search=1 ret=1 cl_tr=1 cl_unneeded=0 off_theta=2 censored=False cons=['access_failure+search+retrieval'] wall=11.53s
+S-Finish_Immediate_s0 moves={'attempted': 1, 'by_completion': {'plan_completed': 1}, 'placement_success': 1, 'full_move_strict': 1} af=0 search=1 ret=0 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['cleanup_unneeded'] wall=37.97s
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+base_rootS-Pause-away_Immediate_s0 moves={'attempted': 2, 'by_completion': {'plan_completed': 2}, 'placement_success': 2, 'full_move_strict': 2} af=1 search=2 ret=1 cl_tr=0 cl_unneeded=1 off_theta=0 censored=False cons=['access_failure+search+retrieval', 'cleanup_unneeded'] wall=52.6s
+total wall 74.9

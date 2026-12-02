@@ -1,0 +1,24 @@
+# G1 information boundaries (as implemented at `homeostasis w11-human-loop @ d6c65dd`)
+Tiers: **priv** = simulator truth · **vf** = visibility_filtered (truth gated by evaluator-segmentation pixels; NOT perception) · **sg** = sensor_grounded (robot RGB-D frames) · **decl** = declared prior (config) · **private** = resident-internal. Code paths are relative to `experiments/w11/g1/household/`.
+
+| # | Data path | Source → destination | Tier | Who may read | Enforcement / test | Evidence |
+|---|---|---|---|---|---|---|
+| 1 | Initial locations cube0@L3, cube1@L4 | config → execution world (`guard.set_cube_poses(caller="scenario_setup")`) | decl | — | guard log; robot and other cubes bit-identical | `rollouts/*/summary.json: state_writes` |
+| 2 | Intentions: scenario, θ, u1/p/u2/c | `intentions` RNG stream → `ResidentBehavior` | private | resident modules, evaluator | history token test; policy signature + source test; resident import graph | `test_g1_household.py`; history_problems = 0 in 30/30 |
+| 3 | Resident memory (last put/seen, habitual = θ) | own actions and inspections → `ResidentMemory` | private | resident | no robot-action input exists (`Resident.step(t)`); relabelling test | `test_reactions_invariant_to_robot_labels` |
+| 4 | Resident local inspection | execution-world geometry at ONE placement of the current zone → `ResidentObservation` | priv (resident's own senses) | resident | `PermissionError` outside zone | `test_resident_query_limited_to_current_zone` |
+| 5 | Object pose writes (take / put / hold) | `ResidentExecutor` → execution world (pybullet `set_pose` of the named cube only; KinDER `_check_state_access` gate) | — | — | `StateWriteGuard`: `inner.set_state` blocked; writes only from scenario_setup / resident_executor; robot and non-target bit-identical | 0 robot-side writes, 0 violations in 30/30 rollouts, F1, persistence |
+| 6 | Proxy body pose | `HumanEmbodiment` → pybullet visual body (not a KinDER object, not in the collision set) | — | rendering; TruthAccess | proxy off ⇒ W09 path untouched | S1 regression 15/15 pre and post |
+| 7 | Robot RGB-D frames, 2 fixed poses (S2-6, S2-1) | execution world → robot cameras via `env.step` motions → saved PNG (seed-0 runs) | sg | nobody in G1 (policy reads `not_implemented`) | history field `sensor_grounded = not_implemented` | `rollouts/*_s0/frames/`, V-G1b |
+| 8 | Visibility gating | evaluator segmentation pixel counts (≥ 50 px) → Observer | vf (priv gating) | Observer only | mode label in every observation | `observations.jsonl` |
+| 9 | Zone / placement label of a visible entity | `TruthAccess` (privileged, explicit class) → Observer | priv inside vf | Observer only | flagged as privileged localisation and identity (sim ids) | `observer.py` |
+| 10 | Coverage map (which zones / placements are covered) | T3 calibration (privileged segmentation, proxy and cube placed at declared zones) → config | decl (derived from priv calibration) | Observer | turns a miss into `not_detected_covered` vs `unobserved`; `absent` is never produced | `obs_poses/selection.json`; `test_observer_never_emits_absent` |
+| 11 | Privileged observer mode | `TruthAccess` → Observer (all zones treated as covered) | priv | diagnostic rollouts only (`*_privileged`) | separate run names and mode label | 3 diagnostic rollouts |
+| 12 | PublicHistory | observation (stripped of `_diag`) + robot's own action + robot-side report + post-MOVE observation → Policy | vf | Policy | whitelist keys; forbidden-token test | history_problems = 0 in 30/30 |
+| 13 | WAIT / MOVE(o, L4) | Policy → Executor; WHERE = config `robot.where` | decl | Executor | policy source contains no resident / truth / θ access | `test_policy_reads_history_only` |
+| 14 | MOVE planning | true observation vector → KinDER bilevel models' internal sim (P1, P2) | **priv** | planner | as G0; planning never touches the real env (G0 A1d 0.0) | `moves_full.json` |
+| 15 | MOVE execution | Executor → `env.step` only | — | — | no `set_state` on the robot path (guard) | 0 robot-side writes |
+| 16 | Robot-side MOVE report | own executor → history: `completion`, `plan_found` only | robot-internal | Policy | no evaluator fields (token test) | `history.jsonl` |
+| 17 | Env `terminated` / `truncated` | KinDER goal flag → logged in `env_flags` | priv | nobody (not used for control) | scheduler ignores it | persistence; `env_flags.moves_after_termination` |
+| 18 | Evaluator | everything (truth, θ, phase, commitment, MOVE contracts) → trace / summary | priv | humans / REPORT only | never imported by policy, observer or resident | import-graph and token tests |
+Structural note [interpretation]: with three zones, "not detected in any covered zone" implies AWAY. That is a legitimate inference from the robot's own coverage, not leakage. AWAY does not reveal release: S-Pause-away and S-Finish both go AWAY.

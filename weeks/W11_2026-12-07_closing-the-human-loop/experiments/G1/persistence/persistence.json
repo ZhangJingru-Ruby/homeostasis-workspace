@@ -1,0 +1,182 @@
+[
+ {
+  "seed": 0,
+  "goal_reached_direct_after_setup": true,
+  "cycles": [
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 48,
+    "last_step": 346,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 27,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   },
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 393,
+    "last_step": 691,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 27,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   }
+  ],
+  "terminated_seen_before_first_relocation": [
+   1,
+   2,
+   3
+  ],
+  "env_steps_total": 718,
+  "truncated_seen": [],
+  "n_terminated_steps": 84,
+  "state_writes": {
+   "writes_by_caller": {
+    "scenario_setup": 1,
+    "resident_executor": 2
+   },
+   "violations": 0,
+   "robot_side_writes": 0,
+   "all_writes_robot_unchanged": true,
+   "all_writes_others_unchanged": true
+  },
+  "pass": true,
+  "wall_clock_s": 4.88
+ },
+ {
+  "seed": 1,
+  "goal_reached_direct_after_setup": true,
+  "cycles": [
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 48,
+    "last_step": 376,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 27,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   },
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 423,
+    "last_step": 751,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 27,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   }
+  ],
+  "terminated_seen_before_first_relocation": [
+   1,
+   2,
+   3
+  ],
+  "env_steps_total": 778,
+  "truncated_seen": [],
+  "n_terminated_steps": 84,
+  "state_writes": {
+   "writes_by_caller": {
+    "scenario_setup": 1,
+    "resident_executor": 2
+   },
+   "violations": 0,
+   "robot_side_writes": 0,
+   "all_writes_robot_unchanged": true,
+   "all_writes_others_unchanged": true
+  },
+  "pass": true,
+  "wall_clock_s": 5.29
+ },
+ {
+  "seed": 2,
+  "goal_reached_direct_after_setup": true,
+  "cycles": [
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 48,
+    "last_step": 308,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 28,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   },
+   {
+    "after_relocation": {
+     "cube0": "L3",
+     "cube1": "DESK_FLOOR"
+    },
+    "completion": "plan_completed",
+    "placement_success": true,
+    "full_move_strict": true,
+    "step0": 356,
+    "last_step": 616,
+    "env_terminated_at_move_end": true,
+    "terminated_during_post_observation": 28,
+    "final": {
+     "cube0": "L3",
+     "cube1": "L4"
+    }
+   }
+  ],
+  "terminated_seen_before_first_relocation": [
+   1,
+   2,
+   3
+  ],
+  "env_steps_total": 644,
+  "truncated_seen": [],
+  "n_terminated_steps": 86,
+  "state_writes": {
+   "writes_by_caller": {
+    "scenario_setup": 1,
+    "resident_executor": 2
+   },
+   "violations": 0,
+   "robot_side_writes": 0,
+   "all_writes_robot_unchanged": true,
+   "all_writes_others_unchanged": true
+  },
+  "pass": true,
+  "wall_clock_s": 4.82
+ }
+]

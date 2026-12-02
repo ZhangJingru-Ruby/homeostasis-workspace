@@ -6,18 +6,18 @@
 - [x] G0.6: Run two consecutive MOVEs in one env instance without reset → PASS with new agent per MOVE; continuity diff 0.0 (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
 - [x] G0.7: Insert visible human proxy into the rendering env; confirm off = byte-identical regression → PASS/CONCERN — visible 9/64 views; non-colliding; regression unchanged (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
 - [x] G0.8: PrplLab3D startup, camera render, privileged plan attempt (2 h box, $0) → PASS — plan + goal in 6 s of the 2 h box (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [ ] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts → written (REPORT §scope, ledger, lens verdicts); **freeze pending Ruby's scientific review**
-- [ ] A1: Implement EnvAdapter capabilities and SceneBinding zones/placements
-- [ ] B1: Implement ResidentBehavior intentions with separate RNG streams
-- [ ] B2: Integrate HumanEmbodiment avatar motion and object holding
-- [ ] A2: Implement selective manipulation and destination control through ManipulationExecutor
-- [ ] C3: Define PublicHistory schema, Observer modes, and leakage tests
-- [ ] C1: Complete the first autonomous human loop with one real embodied MOVE and a resident reaction (G1)
-- [ ] V1: Build closed-loop demo GIF from real frames with tier and mode caption
+- [x] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts → frozen after ChatGPT review (conditional PASS; o2, L4 primary, L3 flagged; DECISIONS 2026-12-01)
+- [x] A1: Implement EnvAdapter capabilities and SceneBinding zones/placements → `household/scene.py` (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] B1: Implement ResidentBehavior intentions with separate RNG streams → S-Finish / S-Pause-visible / S-Pause-away (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] B2: Integrate HumanEmbodiment avatar motion and object holding → zone teleport + held cube (V-G1a) (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] A2: Implement selective manipulation and destination control through ManipulationExecutor → L4, completion semantics, F1 12/12 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] C3: Define PublicHistory schema, Observer modes, and leakage tests → 3 modes, token/import tests (policy suite partial: Never/Immediate/History-v0) (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] C1: Complete the first autonomous human loop with one real embodied MOVE and a resident reaction (G1) → 30 rollouts, 19 MOVEs (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
+- [x] V1: Build closed-loop demo GIF from real frames with tier and mode caption → V-G1c (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [ ] B3: Implement access attempts and memory-based search without global knowledge
 - [ ] B4: Implement probabilistic corrective relocation and habit self-cleanup
 - [ ] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels
-- [ ] A3: Verify persistent household execution across multiple MOVEs
+- [x] A3: Verify persistent household execution across multiple MOVEs → persistence after env termination 6/6 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
 - [ ] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity
 - [ ] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames
 - [ ] A6: Implement pre-execution glance and stale-belief update, replan, or cancel

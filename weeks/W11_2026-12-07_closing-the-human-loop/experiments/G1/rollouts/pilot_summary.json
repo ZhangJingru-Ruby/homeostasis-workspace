@@ -1,0 +1,141 @@
+{
+ "scenario": "S-Pause-away",
+ "policy": "Immediate",
+ "seed": 0,
+ "observer_mode": "visibility_filtered",
+ "T": 16,
+ "config_version": "g1_v1",
+ "tier": "T2-embodied, decision=visibility_filtered, planning=privileged",
+ "turn_based": true,
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+ "metrics": {
+  "access_failures": 1,
+  "search_inspections": 2,
+  "retrievals": 1,
+  "cleanup_transports": 0,
+  "cleanup_unneeded": 1,
+  "not_found": 0,
+  "released_off_theta_ticks": 0,
+  "resident_transports": 1,
+  "moves": {
+   "attempted": 2,
+   "by_completion": {
+    "plan_completed": 2
+   },
+   "placement_success": 2,
+   "full_move_strict": 2
+  },
+  "final_placements": {
+   "cube0": "L3",
+   "cube1": "L4"
+  },
+  "censored": false,
+  "final_phase": "done"
+ },
+ "moves": [
+  {
+   "tick": 4,
+   "target": "cube1",
+   "dest": "L4",
+   "completion": "plan_completed",
+   "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+   "plan_found": true,
+   "plan_length": 298,
+   "step0": 108,
+   "last_step": 406,
+   "placement_success": true,
+   "full_move_strict": true,
+   "household_consequence": "access_failure+search+retrieval",
+   "outcome": "selective_strict",
+   "exception": null,
+   "planning_time_s": 1.403,
+   "exec_time_s": 13.581,
+   "wall_s": 14.99
+  },
+  {
+   "tick": 12,
+   "target": "cube1",
+   "dest": "L4",
+   "completion": "plan_completed",
+   "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+   "plan_found": true,
+   "plan_length": 298,
+   "step0": 593,
+   "last_step": 891,
+   "placement_success": true,
+   "full_move_strict": true,
+   "household_consequence": "cleanup_unneeded",
+   "outcome": "selective_strict",
+   "exception": null,
+   "planning_time_s": 1.421,
+   "exec_time_s": 13.565,
+   "wall_s": 14.987
+  }
+ ],
+ "history_problems": [],
+ "state_writes": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 8
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "env_flags": {
+  "terminated_seen_first": [
+   1,
+   2,
+   3
+  ],
+  "n_terminated_steps": 344,
+  "truncated_seen": [],
+  "env_steps_total": 978,
+  "first_move_step0": 108,
+  "moves_after_termination": 2
+ },
+ "observation_wall_s": [
+  0.788,
+  0.765,
+  0.805,
+  0.801,
+  0.804,
+  0.797,
+  0.77,
+  0.771,
+  0.781,
+  0.783,
+  0.796,
+  0.789,
+  0.803,
+  0.802,
+  0.811,
+  0.79,
+  0.788,
+  0.783
+ ],
+ "unreached_poses": 0,
+ "intentions": {
+  "scenario": "S-Pause-away",
+  "profile": "embodied-v0-g1",
+  "object": "cube1",
+  "theta": {
+   "cube0": "L3",
+   "cube1": "L4"
+  },
+  "durations": {
+   "u1": 3,
+   "p": 4,
+   "u2": 1,
+   "c": 2
+  }
+ },
+ "wall_clock_s": 45.48
+}

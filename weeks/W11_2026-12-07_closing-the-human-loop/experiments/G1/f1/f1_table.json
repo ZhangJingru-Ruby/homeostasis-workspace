@@ -1,0 +1,38 @@
+{
+ "a|start=seq": {
+  "n": 3,
+  "placement": 3,
+  "full_move": 3,
+  "plan_completed": 3,
+  "returned": 3,
+  "nontarget_max_mm": 0.0,
+  "pass_F1": true
+ },
+ "a|start=['S2', 6]": {
+  "n": 3,
+  "placement": 3,
+  "full_move": 3,
+  "plan_completed": 3,
+  "returned": 3,
+  "nontarget_max_mm": 0.0,
+  "pass_F1": true
+ },
+ "b|start=seq": {
+  "n": 3,
+  "placement": 3,
+  "full_move": 3,
+  "plan_completed": 3,
+  "returned": 3,
+  "nontarget_max_mm": 0.0,
+  "pass_F1": true
+ },
+ "b|start=['S2', 6]": {
+  "n": 3,
+  "placement": 3,
+  "full_move": 3,
+  "plan_completed": 3,
+  "returned": 3,
+  "nontarget_max_mm": 0.0,
+  "pass_F1": true
+ }
+}

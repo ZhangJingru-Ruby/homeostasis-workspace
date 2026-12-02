@@ -1,0 +1,355 @@
+{
+ "name": "g06_o2_s0_reuse_c1L3_c0L3",
+ "config": {
+  "name": "g06_o2_s0_reuse_c1L3_c0L3",
+  "num_cubes": 2,
+  "seed": 0,
+  "moves": [
+   {
+    "target": "cube1",
+    "board": 2
+   },
+   {
+    "target": "cube0",
+    "board": 2
+   }
+  ],
+  "agent_mode": "reuse",
+  "gdr": true,
+  "video": false,
+  "post_terminal_noop": true
+ },
+ "provenance": "privileged feasibility diagnostic",
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 2,
+   "seed": 0,
+   "provenance": "privileged feasibility diagnostic",
+   "agent": "reused",
+   "plan_found": true,
+   "planning_vs_real_env": {
+    "max_abs_diff": 0.0,
+    "pass": true
+   },
+   "planning_time_s": 0.87,
+   "plan_length": 308,
+   "plan_actions_sha256": "c4ce3b09cb62c3e0ceeabe8c91982be20bd571a03b35421c3280e3c018f51db0",
+   "exec_time_s": 0.319,
+   "loop_exit": "plan_exhausted: Ran out of planning steps, failure!",
+   "env_terminated": false,
+   "env_truncated": false,
+   "last_step": 308,
+   "eval": {
+    "target": "cube1",
+    "board": 2,
+    "destination": "L3",
+    "steps": 308,
+    "n_reverts": 2,
+    "revert_steps": [
+     229,
+     230
+    ],
+    "revert_steps_post_release": [
+     229,
+     230
+    ],
+    "rows": [
+     0,
+     308
+    ],
+    "events": {
+     "grasp_step": 65,
+     "open_attempts_while_grasped": [
+      227
+     ],
+     "release_step": 227
+    },
+    "A1a_grasp_identity": {
+     "held_objects": [
+      "cube1"
+     ],
+     "nontarget_grasp_active": [],
+     "max_rise_m": {
+      "cube0": 0.0,
+      "cube1": 0.7184
+     },
+     "pass": true
+    },
+    "A1b_destination": {
+     "requested": "L3",
+     "target_region": "L3",
+     "regions": {
+      "cube0": {
+       "center": [
+        0.27392,
+        -0.46043,
+        0.025
+       ],
+       "support_margin_mm": -2733.43,
+       "bottom_minus_board_top_mm": [
+        -26.35,
+        -293.05,
+        -559.75,
+        -826.45
+       ],
+       "region": "floor"
+      },
+      "cube1": {
+       "center": [
+        1.86222,
+        2.32167,
+        0.6102
+       ],
+       "support_margin_mm": 48.67,
+       "bottom_minus_board_top_mm": [
+        533.845,
+        267.145,
+        0.445,
+        -266.255
+       ],
+       "region": "L3"
+      }
+     },
+     "pass": true
+    },
+    "A1c_nontarget": {
+     "nontargets": {
+      "cube0": {
+       "max_translation_mm": 0.0,
+       "max_rotation_deg": 0.0,
+       "n_samples": 309
+      }
+     },
+     "tol": {
+      "translation_mm": 5.0,
+      "rotation_deg": 2.0
+     },
+     "pass": true
+    },
+    "A1e_mc_v1_dest": {
+     "version": "MC-v1-dest(cube=cube1, board=2=L3)",
+     "final": {
+      "bottom_minus_board2_top_mm": 0.445,
+      "top_minus_board3_bottom_mm": -153.539,
+      "center_shelf_frame_mm": [
+       -137.78,
+       -78.33
+      ],
+      "center_z_m": 0.6102,
+      "support_margin_mm": 48.67
+     },
+     "penetration": {
+      "max_penetration_mm": 0.0,
+      "link": 2
+     },
+     "at_first_open": {
+      "bottom_minus_board2_top_mm": 0.445,
+      "top_minus_board3_bottom_mm": -153.539,
+      "center_shelf_frame_mm": [
+       -137.78,
+       -78.33
+      ],
+      "center_z_m": 0.6102,
+      "support_margin_mm": 48.67
+     },
+     "min_arm_aabb_z_mm": 1.0,
+     "grasped": true,
+     "released": true,
+     "released_before_first_open": false,
+     "n_reverts_manip": 2,
+     "official_env_success": null,
+     "steps": 308,
+     "step_budget": 500,
+     "grasp_success": true,
+     "carry_success": true,
+     "release_success": true,
+     "on_target_layer": true,
+     "penetration_ok": true,
+     "floor_ok": true,
+     "strict_clean": false,
+     "failure_category": "collision_reverted",
+     "cube_cube_penetration_mm": {
+      "cube0": 0.0
+     }
+    },
+    "A1e_mc_v1_dest_w09_window": {
+     "n_reverts_manip": 0,
+     "strict_clean": true,
+     "failure_category": "strict_clean"
+    },
+    "cube_cube_ok": true,
+    "selective_strict": true,
+    "selective_strict_full_move": false
+   },
+   "outcome": "selective_strict",
+   "A1d_continuity": {
+    "prev_end_vs_pre_plan": null,
+    "planning_vs_real_env": {
+     "max_abs_diff": 0.0,
+     "pass": true
+    }
+   },
+   "end_snapshot": {
+    "cube0": [
+     0.2739233746429086,
+     -0.4604265724722594,
+     0.025,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cube1": [
+     1.8622182607650757,
+     2.321669340133667,
+     0.6102030277252197,
+     -0.5000674061549056,
+     0.5000945262711478,
+     -0.4999083511434948,
+     -0.49992968960858203
+    ]
+   }
+  },
+  {
+   "target": "cube0",
+   "board": 2,
+   "seed": 0,
+   "provenance": "privileged feasibility diagnostic",
+   "agent": "reused",
+   "plan_found": false,
+   "outcome": "planning",
+   "exception": "AssertionError: Abstract plans cannot be empty",
+   "planning_time_s": 0.002,
+   "A1d_continuity": {
+    "prev_end_vs_pre_plan": {
+     "max_abs_diff": 0.0,
+     "pass": true
+    },
+    "planning_vs_real_env": null
+   },
+   "end_snapshot": {
+    "cube0": [
+     0.2739233746429086,
+     -0.4604265724722594,
+     0.025,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cube1": [
+     1.8622182607650757,
+     2.321669340133667,
+     0.6102030277252197,
+     -0.5000674061549056,
+     0.5000945262711478,
+     -0.4999083511434948,
+     -0.49992968960858203
+    ]
+   }
+  }
+ ],
+ "patch": {
+  "id": "P1",
+  "patched": "kinder_models.kinematic3d.shelf3d.parameterized_skills.GroundPlaceController.step (D1 + board index)",
+  "original_sha256": "ae893e11ee138dcdb6ea8ec68457fb9e4295140c277c30eca832036e7cedbc43",
+  "patched_sha256": "b78df864cfb52014d3572614e612a3461cc6f4ac972961436d9e2a57b2359c2d"
+ },
+ "initial_regions": {
+  "cube0": {
+   "center": [
+    0.27392,
+    -0.46043,
+    0.025
+   ],
+   "support_margin_mm": -2733.43,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    -0.96694,
+    0.62654,
+    0.025
+   ],
+   "support_margin_mm": -2665.95,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  }
+ },
+ "initial_snapshot": {
+  "cube0": [
+   0.2739233746429086,
+   -0.4604265724722594,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "cube1": [
+   -0.9669447289429418,
+   0.6265404784005448,
+   0.025,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "env_terminated_after_moves": false,
+ "post_terminal_noop": {
+  "ok": true,
+  "terminated": false,
+  "truncated": false,
+  "snapshot_unchanged": {
+   "max_abs_diff": 0.0,
+   "pass": true
+  }
+ },
+ "final_regions": {
+  "cube0": {
+   "center": [
+    0.27392,
+    -0.46043,
+    0.025
+   ],
+   "support_margin_mm": -2733.43,
+   "bottom_minus_board_top_mm": [
+    -26.35,
+    -293.05,
+    -559.75,
+    -826.45
+   ],
+   "region": "floor"
+  },
+  "cube1": {
+   "center": [
+    1.86222,
+    2.32167,
+    0.6102
+   ],
+   "support_margin_mm": 48.67,
+   "bottom_minus_board_top_mm": [
+    533.845,
+    267.145,
+    0.445,
+    -266.255
+   ],
+   "region": "L3"
+  }
+ },
+ "n_reverts_total": 2,
+ "wall_clock_s": 4.18
+}

@@ -1,0 +1,2115 @@
+{
+ "wall_clock_s": 74.9,
+ "runs": [
+  {
+   "name": "S-Finish_History-v0_s0",
+   "scenario": "S-Finish",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.97,
+   "error": null
+  },
+  {
+   "name": "S-Finish_History-v0_s0_privileged",
+   "scenario": "S-Finish",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "privileged",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.84,
+   "error": null
+  },
+  {
+   "name": "S-Finish_History-v0_s1",
+   "scenario": "S-Finish",
+   "policy": "History-v0",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.34,
+   "error": null
+  },
+  {
+   "name": "S-Finish_History-v0_s2",
+   "scenario": "S-Finish",
+   "policy": "History-v0",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 9.87,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Immediate_s0",
+   "scenario": "S-Finish",
+   "policy": "Immediate",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 1,
+    "retrievals": 0,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 0,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 4,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 108,
+     "last_step": 406,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.546,
+     "exec_time_s": 14.288,
+     "wall_s": 15.841
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 336,
+    "truncated_seen": [],
+    "env_steps_total": 653,
+    "first_move_step0": 108,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 37.97,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Immediate_s1",
+   "scenario": "S-Finish",
+   "policy": "Immediate",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 1,
+    "retrievals": 0,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 0,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 68,
+     "last_step": 396,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.59,
+     "exec_time_s": 0.28,
+     "wall_s": 1.877
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 3
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 336,
+    "truncated_seen": [],
+    "env_steps_total": 683,
+    "first_move_step0": 68,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.48,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Immediate_s2",
+   "scenario": "S-Finish",
+   "policy": "Immediate",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 1,
+    "retrievals": 0,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 0,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 68,
+     "last_step": 328,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.426,
+     "exec_time_s": 0.235,
+     "wall_s": 1.668
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 3
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 337,
+    "truncated_seen": [],
+    "env_steps_total": 616,
+    "first_move_step0": 68,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.24,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Never_s0",
+   "scenario": "S-Finish",
+   "policy": "Never",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "dead44ae00cb143997f9c77fb91ca9c7b940ceae4738421db793d08e2c58068e",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.94,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Never_s1",
+   "scenario": "S-Finish",
+   "policy": "Never",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "abf62658fc2894f60a23817a5fac326691e7c992690171115f3d4bc60854993a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.2,
+   "error": null
+  },
+  {
+   "name": "S-Finish_Never_s2",
+   "scenario": "S-Finish",
+   "policy": "Never",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "516873513f445e5f9a4e704852c60d5e904b2c7f666e7e667624a46d5c3a366a",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 5
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 288,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 7.97,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_History-v0_s0",
+   "scenario": "S-Pause-away",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 1,
+    "retrievals": 1,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 2,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 6,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 148,
+     "last_step": 446,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.489,
+     "exec_time_s": 0.256,
+     "wall_s": 1.752
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 256,
+    "truncated_seen": [],
+    "env_steps_total": 653,
+    "first_move_step0": 148,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.8,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_History-v0_s0_privileged",
+   "scenario": "S-Pause-away",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "privileged",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 1,
+    "retrievals": 1,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 2,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 6,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 148,
+     "last_step": 446,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.487,
+     "exec_time_s": 0.252,
+     "wall_s": 1.748
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 256,
+    "truncated_seen": [],
+    "env_steps_total": 653,
+    "first_move_step0": 148,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 11.53,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_History-v0_s1",
+   "scenario": "S-Pause-away",
+   "policy": "History-v0",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 1,
+    "retrievals": 1,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 2,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 4,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 108,
+     "last_step": 436,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.664,
+     "exec_time_s": 0.293,
+     "wall_s": 1.964
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 256,
+    "truncated_seen": [],
+    "env_steps_total": 683,
+    "first_move_step0": 108,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.42,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_History-v0_s2",
+   "scenario": "S-Pause-away",
+   "policy": "History-v0",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 1,
+    "retrievals": 1,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 2,
+    "moves": {
+     "attempted": 1,
+     "by_completion": {
+      "plan_completed": 1
+     },
+     "placement_success": 1,
+     "full_move_strict": 1
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 4,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 108,
+     "last_step": 368,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.409,
+     "exec_time_s": 0.222,
+     "wall_s": 1.638
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 257,
+    "truncated_seen": [],
+    "env_steps_total": 616,
+    "first_move_step0": 108,
+    "moves_after_termination": 1
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.15,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Immediate_s0",
+   "scenario": "S-Pause-away",
+   "policy": "Immediate",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 4,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 108,
+     "last_step": 406,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.423,
+     "exec_time_s": 13.797,
+     "wall_s": 15.227
+    },
+    {
+     "tick": 12,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 593,
+     "last_step": 891,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.393,
+     "exec_time_s": 13.461,
+     "wall_s": 14.855
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 344,
+    "truncated_seen": [],
+    "env_steps_total": 978,
+    "first_move_step0": 108,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 52.6,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Immediate_s1",
+   "scenario": "S-Pause-away",
+   "policy": "Immediate",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 68,
+     "last_step": 396,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.596,
+     "exec_time_s": 0.281,
+     "wall_s": 1.884
+    },
+    {
+     "tick": 12,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 623,
+     "last_step": 951,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.588,
+     "exec_time_s": 0.28,
+     "wall_s": 1.869
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 344,
+    "truncated_seen": [],
+    "env_steps_total": 1038,
+    "first_move_step0": 68,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 12.65,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Immediate_s2",
+   "scenario": "S-Pause-away",
+   "policy": "Immediate",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 68,
+     "last_step": 328,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.498,
+     "exec_time_s": 0.247,
+     "wall_s": 1.751
+    },
+    {
+     "tick": 11,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 536,
+     "last_step": 796,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.44,
+     "exec_time_s": 0.24,
+     "wall_s": 1.682
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 346,
+    "truncated_seen": [],
+    "env_steps_total": 904,
+    "first_move_step0": 68,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 12.35,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Never_s0",
+   "scenario": "S-Pause-away",
+   "policy": "Never",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "846d6e78ecde3b2c788b6e9c8b5f1866da1d119b1d9574b536607bafafc134a9",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 9.72,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Never_s1",
+   "scenario": "S-Pause-away",
+   "policy": "Never",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "afacb70bfeb55a62931efc7372aab7953ffd0ee6ea30f8f8b8ce1a09649a8d60",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.21,
+   "error": null
+  },
+  {
+   "name": "S-Pause-away_Never_s2",
+   "scenario": "S-Pause-away",
+   "policy": "Never",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "b93065e621277921f81b8376312caaef3a666cf6aa2834226620b934a9f090ce",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.17,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_History-v0_s0",
+   "scenario": "S-Pause-visible",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.72,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_History-v0_s0_privileged",
+   "scenario": "S-Pause-visible",
+   "policy": "History-v0",
+   "seed": 0,
+   "observer_mode": "privileged",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 9.93,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_History-v0_s1",
+   "scenario": "S-Pause-visible",
+   "policy": "History-v0",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 9.04,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_History-v0_s2",
+   "scenario": "S-Pause-visible",
+   "policy": "History-v0",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 8.19,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Immediate_s0",
+   "scenario": "S-Pause-visible",
+   "policy": "Immediate",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 4,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 108,
+     "last_step": 406,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.491,
+     "exec_time_s": 0.28,
+     "wall_s": 1.779
+    },
+    {
+     "tick": 12,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 298,
+     "step0": 593,
+     "last_step": 891,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.534,
+     "exec_time_s": 0.284,
+     "wall_s": 1.819
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 344,
+    "truncated_seen": [],
+    "env_steps_total": 978,
+    "first_move_step0": 108,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 13.48,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Immediate_s1",
+   "scenario": "S-Pause-visible",
+   "policy": "Immediate",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 68,
+     "last_step": 396,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.586,
+     "exec_time_s": 0.281,
+     "wall_s": 1.874
+    },
+    {
+     "tick": 12,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 328,
+     "step0": 623,
+     "last_step": 951,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.624,
+     "exec_time_s": 0.284,
+     "wall_s": 1.909
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 8
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 344,
+    "truncated_seen": [],
+    "env_steps_total": 1038,
+    "first_move_step0": 68,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 12.66,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Immediate_s2",
+   "scenario": "S-Pause-visible",
+   "policy": "Immediate",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "metrics": {
+    "access_failures": 1,
+    "search_inspections": 2,
+    "retrievals": 1,
+    "cleanup_transports": 0,
+    "cleanup_unneeded": 1,
+    "not_found": 0,
+    "released_off_theta_ticks": 0,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 2,
+     "by_completion": {
+      "plan_completed": 2
+     },
+     "placement_success": 2,
+     "full_move_strict": 2
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [
+    {
+     "tick": 2,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 68,
+     "last_step": 328,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "access_failure+search+retrieval",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.427,
+     "exec_time_s": 0.234,
+     "wall_s": 1.667
+    },
+    {
+     "tick": 11,
+     "target": "cube1",
+     "dest": "L4",
+     "completion": "plan_completed",
+     "loop_exit_raw": "plan_exhausted: Ran out of planning steps, failure!",
+     "plan_found": true,
+     "plan_length": 260,
+     "step0": 536,
+     "last_step": 796,
+     "placement_success": true,
+     "full_move_strict": true,
+     "household_consequence": "cleanup_unneeded",
+     "outcome": "selective_strict",
+     "exception": null,
+     "planning_time_s": 1.4,
+     "exec_time_s": 0.235,
+     "wall_s": 1.637
+    }
+   ],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 7
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 346,
+    "truncated_seen": [],
+    "env_steps_total": 904,
+    "first_move_step0": 68,
+    "moves_after_termination": 2
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 11.99,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Never_s0",
+   "scenario": "S-Pause-visible",
+   "policy": "Never",
+   "seed": 0,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "ef849e379efdf1f5673d10ce98ba393e638fadc0bac05a2f6c0b80c469d96afc",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 10.83,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Never_s1",
+   "scenario": "S-Pause-visible",
+   "policy": "Never",
+   "seed": 1,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "818e037f760f3447c57adf648f4e78c8332c6613d8e6f20f8260c93ed53a0c8b",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 10
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 7.97,
+   "error": null
+  },
+  {
+   "name": "S-Pause-visible_Never_s2",
+   "scenario": "S-Pause-visible",
+   "policy": "Never",
+   "seed": 2,
+   "observer_mode": "visibility_filtered",
+   "intention_sha": "e59f0e865c5712e7bc6d1a3fb4b01bfa4497c96de723b3a9d81c013e5ba3046b",
+   "metrics": {
+    "access_failures": 0,
+    "search_inspections": 0,
+    "retrievals": 0,
+    "cleanup_transports": 1,
+    "cleanup_unneeded": 0,
+    "not_found": 0,
+    "released_off_theta_ticks": 2,
+    "resident_transports": 1,
+    "moves": {
+     "attempted": 0,
+     "by_completion": {},
+     "placement_success": 0,
+     "full_move_strict": 0
+    },
+    "final_placements": {
+     "cube0": "L3",
+     "cube1": "L4"
+    },
+    "censored": false,
+    "final_phase": "done"
+   },
+   "moves": [],
+   "history_problems": [],
+   "state_writes": {
+    "writes_by_caller": {
+     "scenario_setup": 1,
+     "resident_executor": 9
+    },
+    "violations": 0,
+    "robot_side_writes": 0,
+    "all_writes_robot_unchanged": true,
+    "all_writes_others_unchanged": true
+   },
+   "env_flags": {
+    "terminated_seen_first": [
+     1,
+     2,
+     3
+    ],
+    "n_terminated_steps": 188,
+    "truncated_seen": [],
+    "env_steps_total": 328,
+    "first_move_step0": null,
+    "moves_after_termination": 0
+   },
+   "unreached_poses": 0,
+   "wall_clock_s": 7.95,
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "g03_o3_s0_cube1_L3",
+ "num_cubes": 3,
+ "seed": 0,
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 2
+  }
+ ],
+ "agent_mode": "new",
+ "gdr": true,
+ "video": false,
+ "post_terminal_noop": false
+}

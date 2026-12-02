@@ -1,0 +1,19 @@
+{
+ "name": "g06_o2_s1_new_c1L3_c0L2",
+ "num_cubes": 2,
+ "seed": 1,
+ "moves": [
+  {
+   "target": "cube1",
+   "board": 2
+  },
+  {
+   "target": "cube0",
+   "board": 1
+  }
+ ],
+ "agent_mode": "new",
+ "gdr": true,
+ "video": false,
+ "post_terminal_noop": true
+}
