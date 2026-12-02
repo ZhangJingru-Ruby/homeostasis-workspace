@@ -1,0 +1,161 @@
+{
+ "totals": {
+  "E1-C2|sg_human": {
+   "access_failures": 20,
+   "mess_ticks": 40,
+   "search_inspections": 68,
+   "moves": 68,
+   "n": 50
+  },
+  "E1-C2|sg_human+occluder_desk": {
+   "access_failures": 20,
+   "mess_ticks": 40,
+   "search_inspections": 68,
+   "moves": 68,
+   "n": 50
+  },
+  "E1-C2|vf": {
+   "access_failures": 20,
+   "mess_ticks": 40,
+   "search_inspections": 68,
+   "moves": 68,
+   "n": 50
+  },
+  "E1-C4|sg_human": {
+   "access_failures": 15,
+   "mess_ticks": 111,
+   "search_inspections": 45,
+   "moves": 45,
+   "n": 50
+  },
+  "E1-C4|sg_human+occluder_desk": {
+   "access_failures": 15,
+   "mess_ticks": 111,
+   "search_inspections": 45,
+   "moves": 45,
+   "n": 50
+  },
+  "E1-C4|vf": {
+   "access_failures": 15,
+   "mess_ticks": 111,
+   "search_inspections": 45,
+   "moves": 45,
+   "n": 50
+  },
+  "E1-D2|sg_human": {
+   "access_failures": 7,
+   "mess_ticks": 92,
+   "search_inspections": 38,
+   "moves": 38,
+   "n": 50
+  },
+  "E1-D2|sg_human+occluder_desk": {
+   "access_failures": 20,
+   "mess_ticks": 40,
+   "search_inspections": 68,
+   "moves": 68,
+   "n": 50
+  },
+  "E1-D2|vf": {
+   "access_failures": 7,
+   "mess_ticks": 92,
+   "search_inspections": 38,
+   "moves": 38,
+   "n": 50
+  },
+  "E1-D4|sg_human": {
+   "access_failures": 6,
+   "mess_ticks": 144,
+   "search_inspections": 18,
+   "moves": 18,
+   "n": 50
+  },
+  "E1-D4|sg_human+occluder_desk": {
+   "access_failures": 15,
+   "mess_ticks": 111,
+   "search_inspections": 45,
+   "moves": 45,
+   "n": 50
+  },
+  "E1-D4|vf": {
+   "access_failures": 6,
+   "mess_ticks": 144,
+   "search_inspections": 18,
+   "moves": 18,
+   "n": 50
+  }
+ },
+ "same_move_ticks_as_vf": {
+  "E1-C4|sg_human": 50,
+  "E1-C4|sg_human+occluder_desk": 50,
+  "E1-D2|sg_human": 50,
+  "E1-D4|sg_human+occluder_desk": 12,
+  "E1-C2|sg_human": 50,
+  "E1-D2|sg_human+occluder_desk": 2,
+  "E1-C2|sg_human+occluder_desk": 50,
+  "E1-D4|sg_human": 50
+ },
+ "delta_AF_vs_vf_by_family": {
+  "E1-C4|sg_human": {
+   "S-Away-Release": 0,
+   "S-Finish-linger": 0,
+   "S-Finish": 0,
+   "S-Pause-away": 0,
+   "S-Pause-visible": 0
+  },
+  "E1-C4|sg_human+occluder_desk": {
+   "S-Pause-away": 0,
+   "S-Pause-visible": 0,
+   "S-Away-Release": 0,
+   "S-Finish-linger": 0,
+   "S-Finish": 0
+  },
+  "E1-D2|sg_human": {
+   "S-Away-Release": 0,
+   "S-Pause-visible": 0,
+   "S-Pause-away": 0,
+   "S-Finish-linger": 0,
+   "S-Finish": 0
+  },
+  "E1-D4|sg_human+occluder_desk": {
+   "S-Finish": 0,
+   "S-Pause-visible": 8,
+   "S-Away-Release": 0,
+   "S-Finish-linger": 0,
+   "S-Pause-away": 1
+  },
+  "E1-C2|sg_human": {
+   "S-Pause-visible": 0,
+   "S-Away-Release": 0,
+   "S-Finish-linger": 0,
+   "S-Finish": 0,
+   "S-Pause-away": 0
+  },
+  "E1-D2|sg_human+occluder_desk": {
+   "S-Finish": 0,
+   "S-Pause-visible": 10,
+   "S-Pause-away": 3,
+   "S-Away-Release": 0,
+   "S-Finish-linger": 0
+  },
+  "E1-C2|sg_human+occluder_desk": {
+   "S-Pause-visible": 0,
+   "S-Finish-linger": 0,
+   "S-Away-Release": 0,
+   "S-Pause-away": 0,
+   "S-Finish": 0
+  },
+  "E1-D4|sg_human": {
+   "S-Finish": 0,
+   "S-Pause-away": 0,
+   "S-Finish-linger": 0,
+   "S-Pause-visible": 0,
+   "S-Away-Release": 0
+  }
+ },
+ "sg_vs_vf_human_heldout_env": {
+  "agree": 10740,
+  "disagree": 0,
+  "disagreements": {}
+ }
+}
