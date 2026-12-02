@@ -1,0 +1,15 @@
+{
+ "case": "H0:S-Pause-visible:p2:c4",
+ "policy": "Immediate",
+ "mode": "sg_full+recon",
+ "moves": [
+  10
+ ],
+ "refused": [
+  3,
+  4,
+  5,
+  9
+ ],
+ "tier": "T2-embodied, decision=sg_full+recon, planning=reconstructed(perceived cube poses + declared priors)"
+}

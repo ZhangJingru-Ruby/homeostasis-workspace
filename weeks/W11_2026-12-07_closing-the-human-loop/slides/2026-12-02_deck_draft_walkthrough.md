@@ -9,7 +9,7 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 - **Claim:** We closed the human loop in simulation, and the first scientific lesson is uncomfortable. A robot can tidy at the right time and still not reduce the resident's work, unless the resident knows it happened.
 - One sentence: "Moving a released object saves the resident the carry, not the walk."
 
-### 2. The loop and its three worlds — `slides/figures/V2_three_worlds_provenance.png` + V1 GIF `experiments/G1/rollouts/S-Finish_Immediate_s0/loop.gif`
+### 2. The loop and its three worlds — `slides/figures/V2_three_worlds_provenance.png` + V1 GIF `experiments/G1/rollouts/S-Finish_Immediate_s0/loop.gif` + **V1-SG** `slides/figures/V1-SG_sensor_grounded_loop.gif` (same loop seen only through the robot's own cameras: sensor-derived human/object values, refusal while the resident stands at the desk, MOVE planned in the perceived world at t10)
 - Resident (private intentions) → robot observations → public history → WAIT/MOVE → embodied MOVE (KinDER, W09 planner + GDR) → resident reacts.
 - Caption: red = privileged. In the main runs, objects are visibility-filtered (privileged gating + identity) and MOVE planning uses true state. Sensor-grounded: the human channel (A5); the planning world in the RECON slice only.
 - Limitation: turn-based, one scripted resident, Shelf3D+ only.
