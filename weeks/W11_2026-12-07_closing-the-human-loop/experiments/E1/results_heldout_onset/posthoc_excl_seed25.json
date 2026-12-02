@@ -1,0 +1,36 @@
+{
+ "note": "POST-HOC sensitivity, not predeclared: env seed 25 excluded (all 87 MOVE placement failures, collision_reverted)",
+ "n_cases": 45,
+ "fronts_at_b": {
+  "A": {
+   "0": 143,
+   "2": 143,
+   "6": 87,
+   "10": 87
+  },
+  "B": {
+   "0": 143,
+   "2": 102,
+   "6": 76,
+   "10": 49
+  },
+  "C": {
+   "0": 143,
+   "2": 143,
+   "6": 143,
+   "10": 140
+  },
+  "D": {
+   "0": 143,
+   "2": 143,
+   "6": 110,
+   "10": 49
+  },
+  "E": {
+   "0": 0,
+   "2": 0,
+   "6": 0,
+   "10": 0
+  }
+ }
+}

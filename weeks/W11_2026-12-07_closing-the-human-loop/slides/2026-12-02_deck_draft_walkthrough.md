@@ -40,7 +40,7 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 - Five information conditions, one threshold template each, equal grids, no tuning. Held-out: 50 cases (seeds 10–19), 1300 embodied runs; dev → held-out replication.
 - **Human history removes every premature MOVE when the pause is visible** (Pause-visible: access failures 10 → 0 for k = 2). Elsewhere it buys nothing (Away-Release, negative control) or costs Mess (linger +2.2 per case: the resident is visible but already done).
 - On the front, human history dominates object history for access-failure budgets 2–19 (AF ≤ 10: Mess 55 vs 155). The privileged commitment reference still reaches Mess 0 at AF 0, the residual no public signal closes.
-- **Caveat on screen:** clock-only does best at low budgets because every scripted activity starts at t0 (a construction artefact; needs randomized onsets).
+- **Clock confound, tested:** clock-only looked best at low budgets because every scripted activity started at t0. With randomized onsets (fresh seeds 20–29) that advantage vanishes at the lowest budgets, partly persists at AF ≤ 6, and the human-history result replicates (`V9_E1_ablation_heldout_onset.png`).
 - One sentence: "Watching the resident helps only when what they are doing shows whether they are done."
 
 ### 8. Seeing the human with the robot's own camera (A5) — `experiments/A5/viz/V-A5f_closed_loop_decision_effects.png` (+ V-A5a)
@@ -66,7 +66,7 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 
 ### 12. What still breaks (failure atlas, E4) — `slides/figures/V10_failure_atlas.png`, `experiments/E4/REPORT.md`
 - Matched single-component replacements: true commitment removes **203/203** runs with access failures; a clear view restores the value of human history; true WHERE restores hits; resident awareness turns trade-offs into help.
-- Execution is not the bottleneck at this scope: 2 761 MOVEs all placed correctly (108 retreat reverts on one layout).
+- Execution is reliable on average but layout-dependent: 2 761 MOVEs placed correctly in the main sets (108 retreat reverts on seed 19); env seed 25 lost placement in 87 onset-control MOVEs.
 - Unsupported, stated: adjacent objects (silent miss), clock confound (scripted onsets), shelf-sourced picks.
 - One sentence: "What breaks is what the robot cannot know, not what it cannot do."
 

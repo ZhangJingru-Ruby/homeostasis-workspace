@@ -1,11 +1,11 @@
-# W11 overnight sprint — final report | 2026-12-02, 07:21 → ~09:40 EST | Work (Claude Code) under Ruby's delegation, $0
+# W11 overnight sprint — final report | 2026-12-02, 07:21 → ~09:25 EST | Work (Claude Code) under Ruby's delegation, $0
 Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **[verified]** against the REPORT it cites unless tagged. **Nothing here is an approved scientific conclusion**: all freezes and protocol choices were delegated and need Ruby's review (§7).
 
 ## 1. Executive summary
 - **Accomplished.** The whole approved W11 target scope was executed except B5 (judged not meaningful) and S-Two-Object (deferred), plus two stretch items: a reconstructed planning world and a fully sensor-grounded loop.
-  - Phase I: E0 frozen. Phase II: A5 Stage 3. Phase III: A6, A4, RECON. Phase IV: B3/B4/C2 receipts. Phase V: E1 dev + held-out + robust + onset control, E2, E3, E4. Figures for every V-item; deck draft.
+  - Phase I: E0 frozen. Phase II: A5 Stage 3. Phase III: A6, A4, RECON. Phase IV: B3/B4/C2 receipts. Phase V: E1 dev + held-out + robust + onset control (fresh seeds 20–29), E2, E3, E4. Figures for every V-item; deck draft.
   - ≈ 4 900 embodied rollouts (E0 incl. H4 and repro 700; E1 3 806 incl. onset control; A5 Stage 3 + 3 regression reruns 180; A6 124; RECON 74), 0 failed runs in every manifest.
-- **Why it ended.** The approved target scope was complete at ~09:40 EST, well before the 19:00 deadline. The remaining items are Ruby's decisions (review, deck build) or deferred by stated reason. No stop condition fired; no blocker.
+- **Why it ended.** The approved target scope was complete at ~09:25 EST, well before the 19:00 deadline. The remaining items are Ruby's decisions (review, deck build) or deferred by stated reason. No stop condition fired; no blocker.
 - **Critical milestones.**
   - G2 (E0 validity): **PASS (delegated freeze)**.
   - G3 (E1): **executed, held-out once after the freeze**.
@@ -14,7 +14,7 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 - **Headline findings [this benchmark].**
   1. Under an unaware resident, no robot MOVE timing is a pure help: a correct tidy saves the carry but adds a search (E0 0/176; E3 100/100).
   2. Human observation history helps only where behaviour reveals the commitment: it removes every premature MOVE in visible pauses, costs Mess where it misleads (linger), and is worth nothing once the desk is occluded (E1).
-  3. Failures are informational, not manipulative (E4: true commitment removes 203/203 access-failure runs; 2 761 MOVEs placed correctly).
+  3. Failures are mostly informational (E4: true commitment removes 203/203 access-failure runs). Execution is reliable on average but layout-dependent: 2 761 MOVEs placed correctly in the main sets, while env seed 25 lost placement in 87 MOVEs of the onset control.
 
 ## 2. Engineering results
 | Capability | Status | Evidence |
@@ -42,7 +42,7 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 - **Clock confound** (scripted onsets) → onset control v1.1 (§3b).
 - Does not establish: population rates, aware residents, sensor-grounded objects in E1, richer policies.
 
-**E1 v1.1 onset control** (`e1_eval_v2_onset`, fresh held-out seeds 20–29). Result: **PENDING — see §3b.**
+**E1 v1.1 onset control** (`e1_eval_v2_onset`, fresh held-out seeds 20–29): clock artefact **partially supported**; human-history effect replicated (§3b).
 
 **E2 preference.** Put-back events identify θ (return-event 55/55 on embodied histories); initialization does not (H2/H4 0.5). Frequency in the abstract sweep is set by a declared θ-rest constant (caveat). A wrong WHERE converts a robot MOVE into 6 corrective relocations or persistent Mess.
 
@@ -52,7 +52,7 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 - PARKED and resumed → harmful (68/68 unaware; 17/17 witnessed, but no failure or search);
 - PARKED, never resumed → trade-off 8/8.
 
-**E4 attribution.** True commitment removes 203/203 AF runs; clear view restores human-history value; true WHERE restores hits; execution: 2 761 MOVEs placed (108 retreat reverts on env seed 19). Bottleneck = information.
+**E4 attribution.** True commitment removes 203/203 AF runs; clear view restores human-history value; true WHERE restores hits. Execution: 2 761 MOVEs placed (108 retreat reverts on env seed 19), but env seed 25 reverted placement in 87/1003 onset-control MOVEs. Bottleneck = information, with layout-dependent execution failures (2 of 20 held-out layouts).
 
 **A5 / A6 / A4 / RECON.**
 - A5: the sensor says "cannot see" under occlusion, yet the policy reads it as "absent" (9/9 put-tick MOVEs; 4 of them on PARKED objects ×2 tiers).
@@ -112,6 +112,7 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 12. **Branch topology:** `w11-integration` (E0 + A5 + everything), `w11-sg-loop` merged into it; tag `w11-overnight-2026-12-02`.
 
 **Process incidents (honest):**
+- The final report header time was written ahead of the real clock and has been corrected; the sprint ended at ~09:25 EST.
 - A runner hook was edited at 07:49 while E1 dev / Stage 3 jobs imported it. Additive, 0 errors; regression 30/30 afterwards.
 - Several report numbers were wrong on first write and corrected after recount (E0 probe totals, tick-4 Bayes, repro n; A4 ambiguity count; E1 H-c comparison; E4 MOVE coverage).
 - The A4 harness texture bug was found on seed 0 before evaluation.
@@ -128,4 +129,8 @@ Control file `sessions/2026-12-02_overnight-sprint.md`. Every number below is **
 - **Running jobs:** none after the onset block (see §3b).
 - **Exact next action (Ruby):** read §1, §3 and §7; approve or revise the delegated decisions; then build the deck from `slides/2026-12-02_deck_draft_walkthrough.md`.
 
-## 3b. E1 v1.1 onset control — PENDING
+## 3b. E1 v1.1 onset control (1300 runs, 0 failures; `experiments/E1/REPORT.md` §onset)
+- **Predeclared readout** (min Mess at AF ≤ b): b = 0: A = B = C = D = 157; b = 2: A 157, B 115, C 157, D 157; b = 6: A 100, B 84, C 157, D 123.
+- **Verdict:** the clock advantage at the lowest budgets was a scripted-onset artefact (gone at b ≤ 2). Bounded onsets still leave elapsed-time information at b = 6, so the criterion fails there: **partially supported**.
+- Human history replicates on fresh seeds (Pause-visible AF −1.0 per case; linger Mess +1.9).
+- New execution failure: env seed 25, 87/1003 MOVEs `collision_reverted` (placement lost), matched across conditions; a post-hoc sensitivity without seed 25 gives the same pattern.

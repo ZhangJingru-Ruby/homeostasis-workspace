@@ -18,7 +18,8 @@
 ## Known confounders / limits
 - One active object; 3 zones; L4 the only embodied WHERE; deterministic scripted resident; memory-first search rule (drives +1 search).
 - Main runs: objects vf (privileged gating + identity), planning privileged; sensor-grounded loop only on 9 dev cases, Unaware.
-- Env seed 19: 74 MOVEs placed correctly but post-release retreat reverted (full-MOVE metric only).
+- Execution is layout-dependent: env seed 19 retreat reverts (placement kept); env seed 25 `collision_reverted` (87/1003 onset MOVEs, placement lost).
+- E1 v1.1 onset control (fresh seeds 20–29): clock artefact partially supported; the human-history result replicates.
 ## Code / env (prpl-ws-0)
 - `code/homeostasis`: `w11-e0` (= tag `w11-e0-frozen`); `w11-integration` (E0 + A5 + A4/A6/E1/E2/E3/RECON; worktree `code/homeostasis_int_worktree`); `w11-sg-loop` (in-loop recon + sg_full; worktree `code/homeostasis_dev_worktree`). All pushed. Final merged SHA in the final report.
 - Symbolic engine `homeostasis-at-home-backup @ d751a9c` (read-only). Pinned deps unchanged.
