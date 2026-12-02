@@ -36,9 +36,12 @@ Headline → the loop and what is real vs privileged → the benchmark is valid 
 - Unaware: 0/176 probe timings Pareto-dominate WAIT; harmful = every MOVE while parked.
 - Witnessed: helpful timings exist (10/41), next to harmful ones in the same cells.
 
-### 7. Does human information matter? (E1, primary) — `experiments/E1/viz/V9_E1_ablation_heldout.png` — **PENDING held-out analysis**
-- Conditions A–E, matched grids, held-out seeds 10–19 (50 cases), no tuning, constrained fronts + paired contrasts.
-- Fill from `E1/REPORT.md`. Mandatory caveats: clock ≈ time since activity start (every episode starts at t0); E is privileged; Unaware.
+### 7. Does human information matter? (E1, primary) — `experiments/E1/viz/V9_E1_ablation_heldout.png`, `E1/REPORT.md`
+- Five information conditions, one threshold template each, equal grids, no tuning. Held-out: 50 cases (seeds 10–19), 1300 embodied runs; dev → held-out replication.
+- **Human history removes every premature MOVE when the pause is visible** (Pause-visible: access failures 10 → 0 for k = 2). Elsewhere it buys nothing (Away-Release, negative control) or costs Mess (linger +2.2 per case: the resident is visible but already done).
+- On the front, human history dominates object history for access-failure budgets 2–19 (AF ≤ 10: Mess 55 vs 155). The privileged commitment reference still reaches Mess 0 at AF 0, the residual no public signal closes.
+- **Caveat on screen:** clock-only does best at low budgets because every scripted activity starts at t0 (a construction artefact; needs randomized onsets).
+- One sentence: "Watching the resident helps only when what they are doing shows whether they are done."
 
 ### 8. Seeing the human with the robot's own camera (A5) — `experiments/A5/viz/V-A5f_closed_loop_decision_effects.png` (+ V-A5a)
 - Detector from robot RGB-D: nominal 80/80; human-sized decoy 10/20 FP. In the loop: 54/54 runs identical to vf.

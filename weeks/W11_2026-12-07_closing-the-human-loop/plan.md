@@ -25,12 +25,12 @@
 - [x] B6: Render four scenario timelines from real traces (V8) → five families incl. silent release, Never vs Immediate on matched intentions (receipt `experiments/E0/viz/V-E0a_factorial_timelines.png`)
 - [x] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2) → T-compat 30/30, leakage 0, T-matched 0 mismatches, T-repro 59/59, H4 init-swap as predicted; Unaware: 0 helpful probes (trade-off finding); frozen `w11-e0-frozen` under overnight delegation (receipt `experiments/E0/REPORT.md`, `DESIGN_addendum_v1.1.md`)
 - [x] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot → e1_eval_v1 + E1 spec/analysis pushed before held-out; dev block = runtime pilot (806 runs, 18.7 min) (receipt `sessions/2026-12-02_spec_e1-information-ablation.md`)
-- [ ] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3)
+- [x] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3) → 1300 held-out runs: human history removes all premature MOVEs in visible pauses (AF −1.0/case) at a Mess cost; clock confound (scripted onsets); privileged residual (receipt `experiments/E1/REPORT.md`; vf decision tier, privileged planning)
 - [x] E2: Run preference-estimator comparison across evidence regimes if supported → replay on embodied histories (return-event 1.0; init swap 0.5), abstract sweep (frequency result set by declared θ-rest: caveat), embodied wrong-WHERE cost (receipt `experiments/E2/REPORT.md`; abstract ≠ embodied, WHERE ≠ L4 not embodied)
 - [x] E3: Run intervention-consequence comparison with negative controls if supported → 217 matched probes: unaware post-release MOVE = −1 transport +1 search (walk unchanged); awareness flips harm/help; harm needs a future resumption (receipt `experiments/E3/REPORT.md`)
 - [ ] E4: Run privileged diagnostic reruns on representative failure cases
 - [x] V7: Build paired WAIT versus MOVE timelines from matched traces → `slides/figures/V7_paired_wait_move.png` (4 matched runs, same intention sha)
-- [ ] V9: Build E1 ablation plot with paired differences and tier caption
+- [x] V9: Build E1 ablation plot with paired differences and tier caption → `experiments/E1/viz/V9_E1_ablation_heldout.png` (+ dev replication)
 - [x] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs → `slides/figures/V2_three_worlds_provenance.png` (planning world = truth in W11 runs; recon path dotted)
 - [ ] V10: Compile failure-mode coverage and E4 attribution table
 - [ ] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations
