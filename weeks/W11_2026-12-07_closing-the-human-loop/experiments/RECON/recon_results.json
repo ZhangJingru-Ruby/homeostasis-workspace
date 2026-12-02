@@ -1,0 +1,502 @@
+{
+ "views": [
+  [
+   "S1b",
+   6
+  ],
+  [
+   "S2",
+   6
+  ],
+  [
+   "S2",
+   1
+  ],
+  [
+   "S2",
+   2
+  ]
+ ],
+ "rows": [
+  {
+   "seed": 0,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 296,
+   "exception": null,
+   "wall_s": 1.8,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 0,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 296,
+   "exception": null,
+   "wall_s": 1.8,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 1,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 328,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 1,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 328,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 2,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 262,
+   "exception": null,
+   "wall_s": 1.7,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 2,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 262,
+   "exception": null,
+   "wall_s": 1.7,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 3,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 304,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 3,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 304,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 4,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 279,
+   "exception": null,
+   "wall_s": 1.7,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 4,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 279,
+   "exception": null,
+   "wall_s": 1.7,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 5,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 288,
+   "exception": null,
+   "wall_s": 2.1,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 5,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 287,
+   "exception": null,
+   "wall_s": 2.1,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 6,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 320,
+   "exception": null,
+   "wall_s": 2.1,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 6,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 320,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 7,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": false,
+   "full_move_strict": false,
+   "outcome": "collision_reverted",
+   "plan_length": 293,
+   "exception": null,
+   "wall_s": 1.8,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 7,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": false,
+   "full_move_strict": false,
+   "outcome": "collision_reverted",
+   "plan_length": 293,
+   "exception": null,
+   "wall_s": 2.1,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 8,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 310,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 8,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 310,
+   "exception": null,
+   "wall_s": 1.9,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 9,
+   "mode": "privileged",
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 328,
+   "exception": null,
+   "wall_s": 2.0,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  },
+  {
+   "seed": 9,
+   "mode": "reconstructed",
+   "estimate_error_mm": {
+    "cube1": 1.3,
+    "cube0": 2.1
+   },
+   "estimate_xyz_error_mm": {
+    "cube1": [
+     0.2,
+     1.2,
+     0.3
+    ],
+    "cube0": [
+     1.0,
+     -1.8,
+     -0.3
+    ]
+   },
+   "n_views": {
+    "cube1": 3,
+    "cube0": 2
+   },
+   "plan_found": true,
+   "completion": "plan_completed",
+   "placement_success": true,
+   "full_move_strict": true,
+   "outcome": "selective_strict",
+   "plan_length": 328,
+   "exception": null,
+   "wall_s": 2.1,
+   "final_cube1": "L4",
+   "final_cube0": "L3"
+  }
+ ]
+}

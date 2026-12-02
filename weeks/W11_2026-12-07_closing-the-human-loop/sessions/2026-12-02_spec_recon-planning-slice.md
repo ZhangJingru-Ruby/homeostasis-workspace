@@ -10,3 +10,11 @@ Execution is open loop in the true env; MC-v1 scores it. Paired privileged run p
 **Acceptance.** Report plan-found / completion / placement / full-MOVE for reconstructed vs privileged, and estimate errors (evaluator-only). Success is not required: a failure is a reported limitation.
 **Not claimed.** Integration into the household loop (beliefs from A6/A4 over time), perceived shelf (it is a prior), noisy depth, resident present near the cube, yawed cubes, any shelf-sourced pick.
 **Mentor Lens (pre).** 1: two cubes on slots, static room, idealized depth. 2: cube poses perceived; fixture and object model declared; identity by role. 3: this is the lens. 5: four fixed views, no active scan. Stop: any simulator pose or id entering the planner obs (checked: every cube pose field is overwritten).
+
+## Addendum v1.1 (08:25 EST, before the in-loop runs): reconstructed planning inside the household loop
+Code `homeostasis w11-sg-loop @ 62c172e` (dev worktree, branched from w11-integration `5cb91d2`). Mode flag `+recon`:
+- Before tick 0 (declared calibration): empty-scene depth at the 4 recon view poses (cubes off-stage, resident AWAY).
+- At every MOVE: visit the views → A4 clusters → fit_cube → perceived obs → plan. If the instance count ≠ the declared number of household objects, or nothing is on DESK_FLOOR, the MOVE becomes WAIT (logged).
+- Runs: 9 H0 E0-subset cases × {Immediate, History-v0} × {vf+recon, sg_human+recon} = 36 (`experiments/RECON/loop_runs/`), compared with the matched vf and sg_human nominal runs (privileged planning).
+- Smoke (S-Finish c2, Immediate): tick 3 → 3 instances, the resident next to the cube adds a cluster → WAIT; tick 4 → MOVE from the perceived world, full-MOVE.
+Slice result already in (`RECON/recon_results.json`): reconstructed = privileged on 10/10 paired seeds (9 full-MOVE; seed 7 `collision_reverted` in both). **One perception sample**: deterministic scene, fixed placements, identical estimate errors 1.3 / 2.1 mm.
