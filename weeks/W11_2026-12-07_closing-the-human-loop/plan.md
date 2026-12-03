@@ -14,8 +14,9 @@
 - [x] G3.2 Typed public events + reference accumulator + decision update trace
 - [x] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
 - [x] G5.2 PrplLab3D slice or labelled fallback
-- [ ] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
+- [x] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
 - [x] G6.2 GIFs 01–06 with visual QA
 - [x] G6.3 Figures 1–8
-- [ ] G7 Evidence dossier + slide-ready deck content
-- [ ] Final report + STATE/DECISIONS/README + push
+- [x] G7 Evidence dossier + slide-ready deck content
+- [x] Final report + STATE/DECISIONS/README + push
+- [ ] Ruby: review P2 REPORT §6 decisions + Phase I claims; freeze deck (Mentor Lens)

@@ -1,14 +1,10 @@
-# W11 · 2026-12-07 · Closing the Human Loop: From Manipulation to Assistance
-**Goal:** interactive system: scripted visible resident → permitted observations → public-history WAIT/MOVE → embodied MOVE (W09 stack) → resident reactions; E0 validity + E1 information ablation (does human observation history carry decision value?). Env: Shelf3D+.
-**Question:** under what observable information conditions can an autonomous household robot decide when, where and whether to intervene in ways that actually help the resident?
-**Plan (APPROVED 2026-12-01, D1–D8):** `docs/detailed_plan.md`; checklist `plan.md` (35/37 with receipts; B5 deferred, G5 = Ruby). Mentor feedback (2026-11-23): close the human loop first; identity across views; reconstruct-and-simulate; patch vs mechanism → `CONTEXT/MENTOR_LENS.md`.
-**Done 12-01:** G0 (`experiments/G0/REPORT.md`), G1 vertical slice (`G1/REPORT.md`, tag `w11-g1-frozen`), A5 Stages 1–2, E0 Phase 0–2.
-**Done 12-02 (overnight sprint under Ruby's delegation; record `sessions/2026-12-02_overnight-sprint.md`, report `sessions/2026-12-02_overnight-final-report.md`):**
-- E0 frozen: leakage 0, A4 evaluate() 1794/1794, repro 59/59, H4 init swap; **Unaware: no MOVE timing Pareto-helps**.
-- E1 held-out (1300 runs): human history removes all premature MOVEs only in visible pauses, at a Mess cost; occluded desk ⇒ worth nothing; clock confound.
-- E2 (put-backs reveal θ), E3 (awareness flips consequences), E4 (failures are informational).
-- A5 Stage 3, A6 glance, A4 ambiguity sets, RECON (perceived-world planning; `sg_full` loop on robot sensors).
-**12-03 (Work):** Ruby's realignment brief → ERL skills installed (`.claude/skills/README.md`), Notion source archived, learner-ready decision brief `docs/2026-12-03_learner-ready_decision_brief.md` (gap map, WP1–4, minimum scope, 8 open decisions) — PROPOSED, awaiting Ruby.
-**Outcome:** EVIDENCE_READY, not reviewed. Ruby must review the delegated decisions (final report §Decisions) before any claim is frozen for the deck.
-**Code:** `homeostasis w11-integration @ 4faa6f0` (tag `w11-overnight-2026-12-02`); `w11-e0-frozen = 14dd32f`; `w11-sg-loop @ 66d2157`; G1 `w11-g1-frozen = d6c65dd`. Symbolic engine `d751a9c` (read-only).
-**Key files:** `experiments/{E0,E1,E2,E3,E4,A4,A5,A6,RECON}/REPORT.md` · figures `slides/figures/` + `experiments/*/viz/` · deck draft `slides/2026-12-02_deck_draft_walkthrough.md` · specs `sessions/2026-12-02_spec_*.md`.
+# W11 · 2026-12-07 · Closing the Human Loop → Learner-ready Homeostasis system
+**Goal:** Phase I (12-01/02): scripted visible resident + public-history WAIT/MOVE on real MOVEs, E0–E4 diagnostics. Phase II (12-03): an activity-grounded, measurable, learner-ready system (Ruby GO, D1–D11).
+**Plans:** Phase I `docs/detailed_plan.md` (checklist archived `docs/plan_phase1_archive.md`); Phase II `docs/2026-12-03_phase2_engineering_plan.md`, spec `sessions/2026-12-03_spec_phase2-sprint.md`, checklist `plan.md`.
+**Done 12-01/02 (Phase I, delegated overnight, NOT reviewed):** G0, G1 (`w11-g1-frozen`), E0 (`w11-e0-frozen`), E1–E4, A4–A6, RECON; report `sessions/2026-12-02_overnight-final-report.md`.
+**Done 12-03 (Phase II, autonomous, EVIDENCE_READY):** hh2 engine (Reading + Interrupted Cooking, multi-object, W07 ΔE_H/M_h meter, 4 households, EpisodeSeries + reference accumulator), Shelf3D+ embodied loop, PrplLab3D audit + slice (29/29 strict), GIFs 00–06, figures 1–8 + M, deck draft; pytest 273/273; tag `w11-p2-2026-12-03 = 3adbec2`.
+**Key findings (Phase II):** same MOVE = +15.8 s search/retrieval (future A) vs clearing removed (B); eq.-1 effort vs burden disagree for unaware, habitually tidying residents; robot MOVEs censor WHEN evidence; WHERE evidence is viewpoint-limited (calibrated T1 = embodied 12/12); counter-sourced PrplLab3D picks unsupported.
+**Feedback:** Mentor feedback 2026-11-23 → `CONTEXT/MENTOR_LENS.md`.
+**Outcome:** EVIDENCE_READY; Ruby to decide P2 REPORT §6 (tidy in C_H, calibrated coverage, WHEN censoring, PrplLab3D skill) and review Phase I claims before deck freeze.
+**Key files:** `sessions/2026-12-03_phase2-final-report.md` · `experiments/P2/REPORT.md` · `docs/2026-12-03_phase2_evidence_dossier.md` · `docs/2026-12-03_human-model-literature-check.md` · `experiments/P2/demo/` (GIFs) · `experiments/P2/figures/` · `slides/phase2_deck/` + `slides/2026-12-07_phase2_storyboard.md`.
+**Code:** `homeostasis w11-learner-ready` (worktree `code/homeostasis_p2_worktree`); Phase I `w11-integration @ f0974f1`, `w11-sg-loop @ 66d2157`.

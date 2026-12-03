@@ -79,3 +79,16 @@ App: `homeostasis w11-integration` (= `w11-e0-frozen 14dd32f` + `w11-a5` + A6/A4
 | MOVE planning in all main runs | **privileged** (true obs vector) | — |
 | EvaluatorE0 (A4 vector + effort components, no scalar) | **solid** | crosscheck + hand traces |
 Not implemented: S-Two-Object (per-object commitments, prioritisation, cross-object attribution; audit in `E0/multi_object_audit.md`), B5 resource interruption (judged not meaningful under 15-min turn-based ticks), object channel from sensors inside the loop.
+
+## W11 Phase II status (2026-12-03, autonomous sprint under Ruby's approved plan D1–D11; receipt `weeks/W11_*/experiments/P2/REPORT.md`)
+App `homeostasis w11-learner-ready` (tag `w11-p2-2026-12-03 = 3adbec2`), package `experiments/w11/p2/hh2`; frozen W11 code untouched. Contract: `weeks/W11_*/docs/2026-12-03_phase2_engineering_plan.md` §2.
+| Component | Status | Scope of the receipt |
+|---|---|---|
+| HouseholdProfile ×4 / ActivityProgram (Reading, Interrupted Cooking) / ResidentController + HumanExecutor + TimeModel | **solid** | T1 + T2 Shelf3D+ + T2-prpl; 22 tests |
+| WorldPort: SymbolicWorld · ShelfWorld (o5) · PrplWorld (o2) | **solid** at stated capabilities | guard 0 violations; embodied = symbolic on matched runs |
+| PublicHistory v2 typed events · HouseholdBelief + BeliefStore (reference counts) | **solid** (T1, T2) | isolation test; calibrated T1 = T2 in 12/12 episodes |
+| Policies Never/Immediate/WaitK/BeliefRef (+ ProbeMove probe, OracleRelease privileged) | **solid** | WAIT/MOVE only; INFORM/ASK interface-only (dotted) |
+| EffortBurdenMeter (W07 eq. 1–5) beside frozen A4 | **solid** (simulated seconds, uncalibrated) | hand tests; 80 matched scenarios per policy |
+| Observation in hh2: vf (Shelf3D+), privileged (PrplLab3D), sensor-grounded | vf **solid**; prpl privileged; sg **dotted** in hh2 (W11 sg loop = reference) | — |
+| Planning in hh2 runs | **privileged** | RECON slice remains the perceived-world reference |
+| PrplLab3D countertop-sourced manipulation | **unsupported** | G1-A: 0/18 strict after 2 repairs |
