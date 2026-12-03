@@ -41,3 +41,46 @@ Status: (a), (b) **approved by Ruby** (Work chat, 2026-12-03; DECISIONS.md). Con
      - Acceptance: G3_v2 and G4_v2 reproduce byte-identically under the new default.
   2. Flip only the argparse defaults (`run_series.py:32`, `run_meter.py:99`). This leaves the `episode.py` default declared, so new code could silently use it.
   - After either option: regenerate fig6 and deck slides 9, 10 and 13 from G3_v2. Suggest batching this with (c) and the Phase I review so the deck is rendered once.
+
+## Update 2026-12-03 (later): Ruby go — option 1 implemented + reaction-variant sensitivity
+**Implementation [verified]** (app `w11-learner-ready` `31d14f2`, analysis `942001c`):
+- Changes:
+  - `[observation] slot_coverage` in the binding: Shelf3D+ points to the calibration file; PrplLab3D states `"declared"` explicitly.
+  - `SymbolicObserver(binding)` reads it and raises if the binding states nothing, if the calibration does not match the binding's slots, or if the Shelf3D+ file is applied to PrplLab3D.
+  - Scripts default to `--coverage calibrated`.
+- Acceptance checks:
+  - G3_v2 `series.json` and G4_v2 `meter_rows.jsonl` / `meter_summary.json` reproduce **byte-identically** under the new default.
+  - `--coverage declared` reproduces G3/G4 v1 exactly; the only difference is the added `coverage` provenance key, which the v1 outputs predate.
+  - pytest 277/277 (`experiments/P2/G6/pytest_full_31d14f2.txt`, +4 tests).
+
+**Reaction variant.** `Resident(cleanup_reaction="search"|"trust")`. Default `search` = v1. With `trust`, when self-cleanup finds the object missing at the remembered placement, the resident believes it is at θ[0] and stops; a later acquire may still search. `paired()` refuses Never/π pairs built from different resident models.
+
+**Result.** G4 setup: T1, calibrated coverage, 80 matched scenarios per policy. Output: `experiments/P2/G4_reaction_trust/` (`meter_summary.json` + `decomposition.json`).
+
+| policy | ΔE_H s: search → trust | ΔM_h: search → trust |
+|---|---|---|
+| Never (control) | 0 → 0 (identical, C_H 3.3, M_h 0.119) | 0 → 0 |
+| Immediate | −26.5 → −14.0 | +0.058 → **−0.029** |
+| WaitK | −18.1 → −9.5 | +0.049 → **−0.006** |
+| OracleRelease (privileged) | −7.4 → **+3.3** (= bound C_H(Never)) | +0.088 → +0.038 |
+
+Completion is never worse than Never (0/240) and there are 0 leaks. TimeModel sensitivity: WaitK ΔE_H stays negative under trust in all 6 variants (−6.5 … −14.9 s).
+
+**Decomposition [verified, `decomposition.json`].** Mean seconds an object is released and off-θ:
+- Oracle: book 14.9, mug 12.6 and spice 23.9 are identical under both reactions. The bowl goes from 540 to 1499 s.
+- All 39/39 oracle bowl placements are unacceptable, because the bowl's Θ = {L2} and the robot's destinations are {L4, L3}.
+- Immediate: book 335 → 780 and spice 293 → 563. Its WHERE-blind default L4 is unacceptable for 27/57 book and 29/53 spice placements.
+
+**Reading.**
+- [verified at T1] Under eq. 1 the oracle's effort sign flips with the reaction model. "A correct intervention saves no eq.-1 seconds" is a property of the *search* resident, not of eq. 1 alone. With a trusting resident the oracle reaches the upper bound C_H(Never).
+- [verified] The reaction model decides on which axis the robot's WHERE errors appear:
+  - A *search* resident finds and repairs them. The cost shows in C_H (find/recover), and burden gets repaired.
+  - A *trust* resident leaves them in place. The cost shows in M_h, and Immediate/WaitK then *increase* burden relative to Never.
+- [interpretation] Neither ΔE_H nor M_h ranks policies independently of how the resident reacts to a missing object. That supports reporting the pair with no scalar, and it makes the reaction model an explicit human parameter (or an uncertainty) for any learner study.
+- [verified confounder] The privileged oracle is WHEN-privileged but not capability-aware: it moves the bowl although no robot destination is acceptable for it. Under trust, its entire burden loss relative to search comes from the bowl.
+- [missing evidence] Which reaction, or mixture of reactions, real residents show. `trust` is a declared, binary variant with no human data behind it.
+
+**Proposals (not implemented; changes a baseline or a household dimension → Ruby):**
+- (i) A capability-aware privileged reference: an oracle that moves only objects that have an acceptable robot destination.
+- (ii) Make the reaction model a household dimension, or a source of uncertainty, in the learner-study design.
+- (iii) Change the slide 9 message to "the sign of a correct intervention under eq. 1 depends on how the resident reacts to a missing object; the reaction decides whether robot WHERE errors cost effort or burden".

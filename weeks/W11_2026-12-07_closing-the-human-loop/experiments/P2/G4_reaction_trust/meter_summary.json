@@ -1,0 +1,1315 @@
+{
+ "tier": "T1-symbolic",
+ "coverage": "calibrated",
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "households": [
+  "H_AA",
+  "H_AB",
+  "H_BA",
+  "H_BB"
+ ],
+ "summary": {
+  "Never": {
+   "n": 80,
+   "mean_C_H_s": 3.3,
+   "mean_by_cat_s": {
+    "find": 0.0,
+    "retrieve": 0.0,
+    "clear": 3.3,
+    "recover": 0.0
+   },
+   "mean_tidy_s": 30.26,
+   "mean_dE_H_s": 0.0,
+   "mean_M_h": 0.1186,
+   "mean_dM_h": 0.0,
+   "sign_pattern_dE_dM": {
+    "dE0/dM0": 80
+   },
+   "completed": 70,
+   "abandoned": 10,
+   "incomplete": 0,
+   "completion_worse_than_never": 0,
+   "mean_moves_placed": 0,
+   "mean_mess_s": 2277.3,
+   "max_overlap_s": 0,
+   "leak": 0
+  },
+  "Immediate": {
+   "n": 80,
+   "mean_C_H_s": 17.34,
+   "mean_by_cat_s": {
+    "find": 10.85,
+    "retrieve": 5.81,
+    "clear": 0.0,
+    "recover": 0.68
+   },
+   "mean_tidy_s": 16.77,
+   "mean_dE_H_s": -14.04,
+   "mean_M_h": 0.1474,
+   "mean_dM_h": -0.0288,
+   "sign_pattern_dE_dM": {
+    "dE-/dM+": 29,
+    "dE-/dM-": 31,
+    "dE0/dM+": 11,
+    "dE0/dM-": 7,
+    "dE0/dM0": 2
+   },
+   "completed": 70,
+   "abandoned": 10,
+   "incomplete": 0,
+   "completion_worse_than_never": 0,
+   "mean_moves_placed": 2.62,
+   "mean_mess_s": 2830.0,
+   "max_overlap_s": 0.0,
+   "leak": 0
+  },
+  "WaitK": {
+   "n": 80,
+   "mean_C_H_s": 12.77,
+   "mean_by_cat_s": {
+    "find": 7.7,
+    "retrieve": 3.87,
+    "clear": 0.59,
+    "recover": 0.6
+   },
+   "mean_tidy_s": 21.99,
+   "mean_dE_H_s": -9.47,
+   "mean_M_h": 0.1249,
+   "mean_dM_h": -0.0063,
+   "sign_pattern_dE_dM": {
+    "dE-/dM+": 15,
+    "dE-/dM-": 23,
+    "dE-/dM0": 4,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 14
+   },
+   "completed": 70,
+   "abandoned": 10,
+   "incomplete": 0,
+   "completion_worse_than_never": 0,
+   "mean_moves_placed": 1.89,
+   "mean_mess_s": 2398.3,
+   "max_overlap_s": 0.0,
+   "leak": 0
+  },
+  "OracleRelease": {
+   "n": 80,
+   "mean_C_H_s": 0.0,
+   "mean_by_cat_s": {
+    "find": 0.0,
+    "retrieve": 0.0,
+    "clear": 0.0,
+    "recover": 0.0
+   },
+   "mean_tidy_s": 16.87,
+   "mean_dE_H_s": 3.3,
+   "mean_M_h": 0.0807,
+   "mean_dM_h": 0.0379,
+   "sign_pattern_dE_dM": {
+    "dE+/dM+": 12,
+    "dE+/dM-": 13,
+    "dE0/dM+": 43,
+    "dE0/dM-": 12
+   },
+   "completed": 70,
+   "abandoned": 10,
+   "incomplete": 0,
+   "completion_worse_than_never": 0,
+   "mean_moves_placed": 1.62,
+   "mean_mess_s": 1549.9,
+   "max_overlap_s": 0,
+   "leak": 0
+  }
+ },
+ "by_household": {
+  "H_AA": {
+   "Never": {
+    "n": 20,
+    "mean_C_H_s": 1.5,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 1.5,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 37.13,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0971,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 20
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 1864.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 20,
+    "mean_C_H_s": 13.82,
+    "mean_by_cat_s": {
+     "find": 8.29,
+     "retrieve": 5.54,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 18.82,
+    "mean_dE_H_s": -12.32,
+    "mean_M_h": 0.0904,
+    "mean_dM_h": 0.0067,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 7,
+     "dE-/dM-": 8,
+     "dE0/dM+": 5
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.6,
+    "mean_mess_s": 1735.2,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 20,
+    "mean_C_H_s": 11.57,
+    "mean_by_cat_s": {
+     "find": 6.61,
+     "retrieve": 4.06,
+     "clear": 0.9,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 30.29,
+    "mean_dE_H_s": -10.07,
+    "mean_M_h": 0.0834,
+    "mean_dM_h": 0.0137,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 3,
+     "dE-/dM-": 5,
+     "dE-/dM0": 3,
+     "dE0/dM+": 2,
+     "dE0/dM-": 1,
+     "dE0/dM0": 6
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.6,
+    "mean_mess_s": 1601.6,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 20,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 19.42,
+    "mean_dE_H_s": 1.5,
+    "mean_M_h": 0.0912,
+    "mean_dM_h": 0.0059,
+    "sign_pattern_dE_dM": {
+     "dE+/dM+": 2,
+     "dE+/dM-": 3,
+     "dE0/dM+": 10,
+     "dE0/dM-": 5
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.6,
+    "mean_mess_s": 1751.7,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "H_AB": {
+   "Never": {
+    "n": 20,
+    "mean_C_H_s": 2.21,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 2.21,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 44.78,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0325,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 20
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 623.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 20,
+    "mean_C_H_s": 21.58,
+    "mean_by_cat_s": {
+     "find": 14.34,
+     "retrieve": 6.64,
+     "clear": 0.0,
+     "recover": 0.6
+    },
+    "mean_tidy_s": 25.06,
+    "mean_dE_H_s": -19.37,
+    "mean_M_h": 0.2456,
+    "mean_dM_h": -0.2132,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 1,
+     "dE-/dM-": 15,
+     "dE0/dM-": 4
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.85,
+    "mean_mess_s": 4716.0,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 20,
+    "mean_C_H_s": 12.47,
+    "mean_by_cat_s": {
+     "find": 7.37,
+     "retrieve": 3.32,
+     "clear": 1.48,
+     "recover": 0.3
+    },
+    "mean_tidy_s": 34.45,
+    "mean_dE_H_s": -10.25,
+    "mean_M_h": 0.1452,
+    "mean_dM_h": -0.1128,
+    "sign_pattern_dE_dM": {
+     "dE-/dM-": 8,
+     "dE-/dM0": 1,
+     "dE0/dM-": 5,
+     "dE0/dM0": 6
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.45,
+    "mean_mess_s": 2788.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 20,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 24.72,
+    "mean_dE_H_s": 2.21,
+    "mean_M_h": 0.0933,
+    "mean_dM_h": -0.0608,
+    "sign_pattern_dE_dM": {
+     "dE+/dM-": 3,
+     "dE0/dM+": 10,
+     "dE0/dM-": 7
+    },
+    "completed": 20,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.6,
+    "mean_mess_s": 1791.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "H_BA": {
+   "Never": {
+    "n": 20,
+    "mean_C_H_s": 2.1,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 2.1,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 21.9,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.1868,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 20
+    },
+    "completed": 14,
+    "abandoned": 6,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 3585.7,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 20,
+    "mean_C_H_s": 14.62,
+    "mean_by_cat_s": {
+     "find": 9.09,
+     "retrieve": 5.54,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 10.77,
+    "mean_dE_H_s": -12.52,
+    "mean_M_h": 0.0553,
+    "mean_dM_h": 0.1314,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 13,
+     "dE-/dM-": 1,
+     "dE0/dM+": 6
+    },
+    "completed": 14,
+    "abandoned": 6,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.5,
+    "mean_mess_s": 1062.4,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 20,
+    "mean_C_H_s": 10.68,
+    "mean_by_cat_s": {
+     "find": 6.99,
+     "retrieve": 3.69,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 10.77,
+    "mean_dE_H_s": -8.58,
+    "mean_M_h": 0.07,
+    "mean_dM_h": 0.1168,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 7,
+     "dE-/dM-": 3,
+     "dE0/dM+": 10
+    },
+    "completed": 14,
+    "abandoned": 6,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.15,
+    "mean_mess_s": 1343.2,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 20,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 11.57,
+    "mean_dE_H_s": 2.1,
+    "mean_M_h": 0.0578,
+    "mean_dM_h": 0.129,
+    "sign_pattern_dE_dM": {
+     "dE+/dM+": 6,
+     "dE+/dM-": 1,
+     "dE0/dM+": 13
+    },
+    "completed": 14,
+    "abandoned": 6,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.6,
+    "mean_mess_s": 1109.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "H_BB": {
+   "Never": {
+    "n": 20,
+    "mean_C_H_s": 7.38,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 7.38,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 17.21,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.1581,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 20
+    },
+    "completed": 16,
+    "abandoned": 4,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 3036.3,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 20,
+    "mean_C_H_s": 19.32,
+    "mean_by_cat_s": {
+     "find": 11.68,
+     "retrieve": 5.54,
+     "clear": 0.0,
+     "recover": 2.1
+    },
+    "mean_tidy_s": 12.45,
+    "mean_dE_H_s": -11.94,
+    "mean_M_h": 0.1983,
+    "mean_dM_h": -0.0401,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 8,
+     "dE-/dM-": 7,
+     "dE0/dM-": 3,
+     "dE0/dM0": 2
+    },
+    "completed": 16,
+    "abandoned": 4,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.55,
+    "mean_mess_s": 3806.7,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 20,
+    "mean_C_H_s": 16.36,
+    "mean_by_cat_s": {
+     "find": 9.83,
+     "retrieve": 4.43,
+     "clear": 0.0,
+     "recover": 2.1
+    },
+    "mean_tidy_s": 12.45,
+    "mean_dE_H_s": -8.98,
+    "mean_M_h": 0.2011,
+    "mean_dM_h": -0.0429,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 5,
+     "dE-/dM-": 7,
+     "dE0/dM+": 3,
+     "dE0/dM-": 3,
+     "dE0/dM0": 2
+    },
+    "completed": 16,
+    "abandoned": 4,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.35,
+    "mean_mess_s": 3860.2,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 20,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 11.77,
+    "mean_dE_H_s": 7.38,
+    "mean_M_h": 0.0806,
+    "mean_dM_h": 0.0775,
+    "sign_pattern_dE_dM": {
+     "dE+/dM+": 4,
+     "dE+/dM-": 6,
+     "dE0/dM+": 10
+    },
+    "completed": 16,
+    "abandoned": 4,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.7,
+    "mean_mess_s": 1547.5,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  }
+ },
+ "by_program_variant": {
+  "cooking/future_A": {
+   "Never": {
+    "n": 14,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 48.87,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0649,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 14
+    },
+    "completed": 14,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 1246.6,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 14,
+    "mean_C_H_s": 20.33,
+    "mean_by_cat_s": {
+     "find": 12.95,
+     "retrieve": 7.38,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 23.57,
+    "mean_dE_H_s": -20.33,
+    "mean_M_h": 0.2693,
+    "mean_dM_h": -0.2044,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 2,
+     "dE-/dM-": 12
+    },
+    "completed": 14,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 4,
+    "mean_mess_s": 5170.9,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 14,
+    "mean_C_H_s": 17.51,
+    "mean_by_cat_s": {
+     "find": 11.18,
+     "retrieve": 6.33,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 34.11,
+    "mean_dE_H_s": -17.51,
+    "mean_M_h": 0.1798,
+    "mean_dM_h": -0.1148,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 2,
+     "dE-/dM-": 7,
+     "dE-/dM0": 3,
+     "dE0/dM-": 1,
+     "dE0/dM0": 1
+    },
+    "completed": 14,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.86,
+    "mean_mess_s": 3451.6,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 14,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 23.57,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.1758,
+    "mean_dM_h": -0.1109,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 2,
+     "dE0/dM-": 12
+    },
+    "completed": 14,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2,
+    "mean_mess_s": 3375.9,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "cooking/future_B": {
+   "Never": {
+    "n": 25,
+    "mean_C_H_s": 10.56,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 10.56,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 29.74,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.1628,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 25
+    },
+    "completed": 25,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 3126.0,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 25,
+    "mean_C_H_s": 25.92,
+    "mean_by_cat_s": {
+     "find": 16.38,
+     "retrieve": 7.38,
+     "clear": 0.0,
+     "recover": 2.16
+    },
+    "mean_tidy_s": 17.29,
+    "mean_dE_H_s": -15.36,
+    "mean_M_h": 0.1908,
+    "mean_dM_h": -0.028,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 11,
+     "dE-/dM-": 14
+    },
+    "completed": 25,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 3,
+    "mean_mess_s": 3663.0,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 25,
+    "mean_C_H_s": 24.73,
+    "mean_by_cat_s": {
+     "find": 14.41,
+     "retrieve": 6.49,
+     "clear": 1.9,
+     "recover": 1.92
+    },
+    "mean_tidy_s": 20.4,
+    "mean_dE_H_s": -14.17,
+    "mean_M_h": 0.1749,
+    "mean_dM_h": -0.0121,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 9,
+     "dE-/dM-": 13,
+     "dE0/dM-": 1,
+     "dE0/dM0": 2
+    },
+    "completed": 25,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2.56,
+    "mean_mess_s": 3357.4,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 25,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 17.6,
+    "mean_dE_H_s": 10.56,
+    "mean_M_h": 0.1553,
+    "mean_dM_h": 0.0075,
+    "sign_pattern_dE_dM": {
+     "dE+/dM+": 12,
+     "dE+/dM-": 13
+    },
+    "completed": 25,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2,
+    "mean_mess_s": 2981.4,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "reading/finish": {
+   "Never": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 30.6,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0512,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 10
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 983.6,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 18.8,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.1046,
+    "mean_dM_h": -0.0534,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 5,
+     "dE0/dM-": 4,
+     "dE0/dM0": 1
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 2008.6,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 26.18,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0882,
+    "mean_dM_h": -0.037,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 1,
+     "dE0/dM-": 3,
+     "dE0/dM0": 6
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0.5,
+    "mean_mess_s": 1693.4,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 18.8,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0015,
+    "mean_dM_h": 0.0497,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 10
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 28.6,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "reading/mug": {
+   "Never": {
+    "n": 11,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 20.73,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.2303,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 11
+    },
+    "completed": 11,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 4421.5,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 11,
+    "mean_C_H_s": 23.33,
+    "mean_by_cat_s": {
+     "find": 13.94,
+     "retrieve": 9.39,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 10.0,
+    "mean_dE_H_s": -23.33,
+    "mean_M_h": 0.0792,
+    "mean_dM_h": 0.1511,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 9,
+     "dE-/dM-": 2
+    },
+    "completed": 11,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 3.55,
+    "mean_mess_s": 1520.5,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 11,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 16.71,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0879,
+    "mean_dM_h": 0.1424,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 8,
+     "dE0/dM-": 1,
+     "dE0/dM0": 2
+    },
+    "completed": 11,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.55,
+    "mean_mess_s": 1687.1,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 11,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 10.0,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0064,
+    "mean_dM_h": 0.2239,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 11
+    },
+    "completed": 11,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2,
+    "mean_mess_s": 123.0,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "reading/pause_abandon": {
+   "Never": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 22.95,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0774,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 10
+    },
+    "completed": 0,
+    "abandoned": 10,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 1486.8,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 14.1,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0602,
+    "mean_dM_h": 0.0173,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 6,
+     "dE0/dM-": 3,
+     "dE0/dM0": 1
+    },
+    "completed": 0,
+    "abandoned": 10,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 1155.5,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 14.1,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0602,
+    "mean_dM_h": 0.0173,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 6,
+     "dE0/dM-": 3,
+     "dE0/dM0": 1
+    },
+    "completed": 0,
+    "abandoned": 10,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 1155.5,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 14.1,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0013,
+    "mean_dM_h": 0.0762,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 10
+    },
+    "completed": 0,
+    "abandoned": 10,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 24.0,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  },
+  "reading/pause_resume": {
+   "Never": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 22.95,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.069,
+    "mean_dM_h": 0.0,
+    "sign_pattern_dE_dM": {
+     "dE0/dM0": 10
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 0,
+    "mean_mess_s": 1324.2,
+    "max_overlap_s": 0,
+    "leak": 0
+   },
+   "Immediate": {
+    "n": 10,
+    "mean_C_H_s": 19.76,
+    "mean_by_cat_s": {
+     "find": 12.38,
+     "retrieve": 7.38,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 14.1,
+    "mean_dE_H_s": -19.76,
+    "mean_M_h": 0.0733,
+    "mean_dM_h": -0.0043,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 7,
+     "dE-/dM-": 3
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 2,
+    "mean_mess_s": 1406.7,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "WaitK": {
+    "n": 10,
+    "mean_C_H_s": 15.81,
+    "mean_by_cat_s": {
+     "find": 9.9,
+     "retrieve": 5.9,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 18.52,
+    "mean_dE_H_s": -15.81,
+    "mean_M_h": 0.0654,
+    "mean_dM_h": 0.0035,
+    "sign_pattern_dE_dM": {
+     "dE-/dM+": 4,
+     "dE-/dM-": 3,
+     "dE-/dM0": 1,
+     "dE0/dM0": 2
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1.5,
+    "mean_mess_s": 1256.0,
+    "max_overlap_s": 0.0,
+    "leak": 0
+   },
+   "OracleRelease": {
+    "n": 10,
+    "mean_C_H_s": 0.0,
+    "mean_by_cat_s": {
+     "find": 0.0,
+     "retrieve": 0.0,
+     "clear": 0.0,
+     "recover": 0.0
+    },
+    "mean_tidy_s": 14.1,
+    "mean_dE_H_s": 0.0,
+    "mean_M_h": 0.0016,
+    "mean_dM_h": 0.0673,
+    "sign_pattern_dE_dM": {
+     "dE0/dM+": 10
+    },
+    "completed": 10,
+    "abandoned": 0,
+    "incomplete": 0,
+    "completion_worse_than_never": 0,
+    "mean_moves_placed": 1,
+    "mean_mess_s": 31.5,
+    "max_overlap_s": 0,
+    "leak": 0
+   }
+  }
+ },
+ "timemodel_sensitivity": {
+  "base": {
+   "Never_mean_C_H_s": 3.3,
+   "WaitK_mean_C_H_s": 12.77,
+   "WaitK_mean_dE_H_s": -9.47,
+   "WaitK_mean_dM_h": -0.0063,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 15,
+    "dE-/dM-": 23,
+    "dE-/dM0": 4,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 14
+   }
+  },
+  "v_walk=0.7": {
+   "Never_mean_C_H_s": 3.91,
+   "WaitK_mean_C_H_s": 14.83,
+   "WaitK_mean_dE_H_s": -10.92,
+   "WaitK_mean_dM_h": -0.004,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 17,
+    "dE-/dM-": 20,
+    "dE-/dM0": 5,
+    "dE0/dM+": 15,
+    "dE0/dM-": 10,
+    "dE0/dM0": 13
+   }
+  },
+  "v_walk=1.4": {
+   "Never_mean_C_H_s": 2.89,
+   "WaitK_mean_C_H_s": 11.05,
+   "WaitK_mean_dE_H_s": -8.16,
+   "WaitK_mean_dM_h": -0.0024,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 17,
+    "dE-/dM-": 21,
+    "dE-/dM0": 3,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 15
+   }
+  },
+  "t_inspect=2": {
+   "Never_mean_C_H_s": 3.3,
+   "WaitK_mean_C_H_s": 9.77,
+   "WaitK_mean_dE_H_s": -6.47,
+   "WaitK_mean_dM_h": -0.0041,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 15,
+    "dE-/dM-": 21,
+    "dE-/dM0": 5,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 15
+   }
+  },
+  "t_inspect=8": {
+   "Never_mean_C_H_s": 3.3,
+   "WaitK_mean_C_H_s": 18.17,
+   "WaitK_mean_dE_H_s": -14.87,
+   "WaitK_mean_dM_h": -0.004,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 16,
+    "dE-/dM-": 21,
+    "dE-/dM0": 5,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 14
+   }
+  },
+  "handling=5": {
+   "Never_mean_C_H_s": 4.55,
+   "WaitK_mean_C_H_s": 14.47,
+   "WaitK_mean_dE_H_s": -9.92,
+   "WaitK_mean_dM_h": -0.0041,
+   "WaitK_sign_pattern": {
+    "dE-/dM+": 16,
+    "dE-/dM-": 22,
+    "dE-/dM0": 4,
+    "dE0/dM+": 15,
+    "dE0/dM-": 9,
+    "dE0/dM0": 14
+   }
+  }
+ },
+ "cleanup_reaction": "trust"
+}
