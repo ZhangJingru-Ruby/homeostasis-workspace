@@ -6,7 +6,7 @@
 ## Where we are (all $0)
 - **Overnight sprint 12-02 (delegated, NOT reviewed):** E0 frozen (Unaware: no MOVE timing Pareto-helps); E1 held-out 1300 runs (human history removes premature MOVEs only in visible pauses, Mess cost; clock confound; onset control partially supports artefact); E2 put-backs carry θ; E3 awareness flips consequences; E4 failure atlas; A4/A5/A6; RECON + `sg_full` 18/18. Record: `weeks/W11_*/sessions/2026-12-02_overnight-final-report.md` §7 decisions need Ruby.
 - **12-03 realignment (Ruby's brief → Work):** `weeks/W11_*/docs/2026-12-03_learner-ready_decision_brief.md`: gap map (persistent households, activity requirements, multi-object, action-time model, ΔE_H/M_h meter, PrplLab3D = unsupported/partial), long-term architecture with a learner slot, WP1 activity engine (Reading, Interrupted Cooking) · WP2 episodes + meter · WP3 PrplLab3D slice · WP4 demo suite (W03-layout renderer), minimum scope, acceptance A1–A7, 8 open decisions. **No code changed; awaiting "go".**
-- **Tools:** ERL Research Skills installed (13/28 in `.claude/skills/`, clone in `references/erl-skills @ 9d50603`); discovery to be confirmed at next session start (`/research-plan-grill`).
+- **Tools:** ERL Research Skills installed (13/28 in `.claude/skills/`, clone in `references/erl-skills @ 9d50603`); discovery verified (11/13 listed; `rai-*-flow` routers via `/` only).
 ## Next steps (in order)
 1. Ruby: answer brief §7 (scope, effort units, PrplLab3D placements, clear-region semantics, correction events, INFORM, episode series, ticks) and review overnight §7 decisions.
 2. `/spec learner-ready-sprint` (Mentor Lens) → branch `w11-learner-ready` from `w11-integration @ f0974f1` → WP4 renderer + WP1 programs first (brief §5–6).
