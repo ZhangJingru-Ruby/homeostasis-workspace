@@ -1,37 +1,21 @@
-- [x] G0.1: Record app/dependency SHAs, run W09 S1 regression byte-identity, read kinder-baselines Shelf3D operator and goal definitions → PASS — regression 15/15 pre+post; `experiments/G0/ledger.md` (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.2: Create and render 2-cube Shelf3D+ scene from base and wrist RGB-D → PASS — o2/o3 all cubes visible; adapter patch A-1 (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.3: Plan and execute a MOVE of one specified cube with another present (MC-v1 strict) → PASS 9/9 (W09 MC window); full-move CONCERN (retreat reverts) (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.4: Verify at least two distinct executable destination regions → PASS — L3 3/3, L4 3/3, L2 2/3; L1/floor unsupported (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.5: Document source-region limits and required Pick adaptation → FAIL documented — shelf-sourced pick unsupported; layer→layer abstract (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.6: Run two consecutive MOVEs in one env instance without reset → PASS with new agent per MOVE; continuity diff 0.0 (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.7: Insert visible human proxy into the rendering env; confirm off = byte-identical regression → PASS/CONCERN — visible 9/64 views; non-colliding; regression unchanged (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.8: PrplLab3D startup, camera render, privileged plan attempt (2 h box, $0) → PASS — plan + goal in 6 s of the 2 h box (receipt `experiments/G0/REPORT.md`, privileged diagnostic)
-- [x] G0.9: Freeze Shelf3D+ scope block and assumption ledger in experiments/G0/REPORT.md with lens verdicts → frozen after ChatGPT review (conditional PASS; o2, L4 primary, L3 flagged; DECISIONS 2026-12-01)
-- [x] A1: Implement EnvAdapter capabilities and SceneBinding zones/placements → `household/scene.py` (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] B1: Implement ResidentBehavior intentions with separate RNG streams → S-Finish / S-Pause-visible / S-Pause-away (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] B2: Integrate HumanEmbodiment avatar motion and object holding → zone teleport + held cube (V-G1a) (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] A2: Implement selective manipulation and destination control through ManipulationExecutor → L4, completion semantics, F1 12/12 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] C3: Define PublicHistory schema, Observer modes, and leakage tests → 3 modes, token/import tests (policy suite partial: Never/Immediate/History-v0) (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] C1: Complete the first autonomous human loop with one real embodied MOVE and a resident reaction (G1) → 30 rollouts, 19 MOVEs (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] V1: Build closed-loop demo GIF from real frames with tier and mode caption → V-G1c (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] B3: Implement access attempts and memory-based search without global knowledge → FRESH/RESUME/REACCESS access, R1 memory-first search; 563 MOVEs, searches/access failures logged per run (receipt `experiments/E0/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] B4: Implement probabilistic corrective relocation and habit self-cleanup → corrective relocation (q = 1.0 only; q < 1 not exercised) + self-cleanup + believed-tidy skip; corrective relocations observed 6 witnessed / 6 informed (receipt `experiments/E0/REPORT.md`, T2)
-- [x] C2: Implement Evaluator A4 vector plus human-effort diagnostics with tier labels → EvaluatorE0; real A4 evaluate() crosscheck 1794/1794 (+216/216 v2); effort components separate, no scalar (receipt `experiments/E0/REPORT.md`)
-- [x] A3: Verify persistent household execution across multiple MOVEs → persistence after env termination 6/6 (receipt `experiments/G1/REPORT.md`, T2: decision visibility_filtered, planning privileged)
-- [x] A4: Run multi-view instance correspondence structural suite (five cases) and report ambiguity → C1–C7 × seeds 0–2: 0 dup/miss/switch on C1–C6; identical+unwatched → ambiguity sets (truth in set 12/12); position-only baseline 12 confident errors; adjacent pair = silent miss (unsupported); not in the decision loop (receipt `experiments/A4/REPORT.md`)
-- [x] A5: Demonstrate one sensor-grounded human observation on rendered RGB-D frames → Stages 1–2 (nominal 80/80, capsule FP 10/20) + Stage 3 `sg_human` in the loop: 54/54 nominal runs identical to vf; occlusion → premature MOVEs 9/9 in both tiers (policy reads 'cannot see' as 'absent') (receipt `experiments/A5/REPORT.md`; human = sensor_grounded proxy-specific, objects vf, planning privileged)
-- [x] A6: Implement pre-execution glance and stale-belief update, replan, or cancel → one pose/tick + WorldTracker + glance: 7/46 stale MOVEs correctly cancelled (resident had taken the object); without glance 7 attempts at an empty spot (receipt `experiments/A6/REPORT.md`; vf objects, privileged identity)
-- [ ] B5: Add discrete resource interruption where meaningful
-- [x] B6: Render four scenario timelines from real traces (V8) → five families incl. silent release, Never vs Immediate on matched intentions (receipt `experiments/E0/viz/V-E0a_factorial_timelines.png`)
-- [x] E0: Run benchmark validity checks and record leakage, causal, and reproducibility results (G2) → T-compat 30/30, leakage 0, T-matched 0 mismatches, T-repro 59/59, H4 init-swap as predicted; Unaware: 0 helpful probes (trade-off finding); frozen `w11-e0-frozen` under overnight delegation (receipt `experiments/E0/REPORT.md`, `DESIGN_addendum_v1.1.md`)
-- [x] C4: Freeze experiment configs, seeds, and sampling rules after runtime pilot → e1_eval_v1 + E1 spec/analysis pushed before held-out; dev block = runtime pilot (806 runs, 18.7 min) (receipt `sessions/2026-12-02_spec_e1-information-ablation.md`)
-- [x] E1: Run matched information ablation A to E with WHERE fixed, held-out seeds (G3) → 1300 held-out runs: human history removes all premature MOVEs in visible pauses (AF −1.0/case) at a Mess cost; clock confound (scripted onsets); privileged residual (receipt `experiments/E1/REPORT.md`; vf decision tier, privileged planning)
-- [x] E2: Run preference-estimator comparison across evidence regimes if supported → replay on embodied histories (return-event 1.0; init swap 0.5), abstract sweep (frequency result set by declared θ-rest: caveat), embodied wrong-WHERE cost (receipt `experiments/E2/REPORT.md`; abstract ≠ embodied, WHERE ≠ L4 not embodied)
-- [x] E3: Run intervention-consequence comparison with negative controls if supported → 217 matched probes: unaware post-release MOVE = −1 transport +1 search (walk unchanged); awareness flips harm/help; harm needs a future resumption (receipt `experiments/E3/REPORT.md`)
-- [x] E4: Run privileged diagnostic reruns on representative failure cases → matched single-component replacements (true commitment removes 203/203 AF runs; clear view, true WHERE, awareness, glance); execution 2 761 MOVEs placed (receipt `experiments/E4/REPORT.md`)
-- [x] V7: Build paired WAIT versus MOVE timelines from matched traces → `slides/figures/V7_paired_wait_move.png` (4 matched runs, same intention sha)
-- [x] V9: Build E1 ablation plot with paired differences and tier caption → `experiments/E1/viz/V9_E1_ablation_heldout.png` (+ dev replication)
-- [x] V2: Draw three-worlds provenance diagram with solid, dashed, dotted edges and SHAs → `slides/figures/V2_three_worlds_provenance.png` (planning world = truth in W11 runs; recon path dotted)
-- [x] V10: Compile failure-mode coverage and E4 attribution table → `experiments/E4/viz/V10_failure_atlas.png` (implemented / detected-only / partial / unsupported)
-- [x] G4: Inspect raw traces, run reproducibility checks, freeze evidence, claims, and visualizations → T-repro 59/59; merged HEAD 4faa6f0 pytest 251/251 + E0 compat 30/30; tag w11-overnight-2026-12-02; claims in the final report (delegated freeze; Ruby review pending)
-- [ ] G5: Build deck and captions, run Mentor Lens review on every result slide, rehearse, list limitations and next steps
+- [x] G0.1 Recover state, verify refs (workspace 1ce2b5f, app f0974f1, tags), create branch w11-learner-ready
+- [x] G0.2 Archive Phase I checklist (docs/plan_phase1_archive.md); write Phase II plan + architecture contract + decision record
+- [x] G0.3 Write Phase II execution spec + sprint checkpoint; commit + push
+- [ ] G1-A PrplLab3D capability audit (T1–T4 × 3 dev seeds) + capability table + slice decision
+- [ ] G1-B W03-layout renderer + standard GIF from a reproduced frozen G1 rollout
+- [ ] G2.1 HouseholdProfile + ActivityProgram + SceneBinding v2 (regions, slots, routes, clear regions)
+- [ ] G2.2 ResidentController + HumanExecutor primitives + TimeModel action records
+- [ ] G2.3 Reading program (finish / pause / leave-for-mug / resume / search / put-back)
+- [ ] G2.4 Interrupted Cooking program (spice + bowl; futures A/B; footprint clear region)
+- [ ] G2.5 Multi-object commitments + attribution tests; private-boundary tests
+- [ ] G4.1 EffortBurdenMeter (C_H, ΔE_H, D_h, M_h) + hand-computed tests
+- [ ] G4.2 Matched Never / Immediate / WaitK examples (symbolic) + sensitivity
+- [ ] G3.1 Four households (timing × placement) + EpisodeSeries + isolation/repro tests
+- [ ] G3.2 Typed public events + reference accumulator + decision update trace
+- [ ] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
+- [ ] G5.2 PrplLab3D slice or labelled fallback
+- [ ] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
+- [ ] G6.2 GIFs 01–06 with visual QA
+- [ ] G6.3 Figures 1–8
+- [ ] G7 Evidence dossier + slide-ready deck content
+- [ ] Final report + STATE/DECISIONS/README + push
