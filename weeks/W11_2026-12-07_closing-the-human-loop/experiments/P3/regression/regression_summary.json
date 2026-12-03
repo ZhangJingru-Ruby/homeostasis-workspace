@@ -1,0 +1,17 @@
+{
+ "app_sha": "0c0f478",
+ "pytest": "301 passed at 0c0f478 (pytest_full_0c0f478.txt) and at e499270 (pytest_full_e499270.txt): 278 legacy + 16 WP4 + 7 WP3",
+ "frozen_code_identity": "git diff d4f7574 HEAD -- src experiments/w11/{g0,g1,e0,a4,a5,a6,e1,e2,e3,e4,recon}: empty",
+ "frozen_tags": {
+  "w11-p2-2026-12-03": "3adbec2",
+  "w11-overnight-2026-12-02": "4faa6f0",
+  "w11-e0-frozen": "14dd32f",
+  "w11-g1-frozen": "d6c65dd"
+ },
+ "G4_v2_reproduction": "run_meter.py --seeds 100 119 (default calibrated coverage): meter_rows.jsonl and meter_summary.json byte-identical to experiments/P2/G4_v2",
+ "G3_v2_reproduction": "run_series.py --episodes 6 --seed0 100: series.json byte-identical; 336/384 episode files byte-identical; 48 summary.json differ only in wall_s and the cleanup_reaction field added in Phase II (31d14f2, present at d4f7574) after G3_v2 (8ff5951) was written",
+ "embodied_reproduction": "8 P2 G6 demo episodes re-run for V01-V04: C_H, M_h, intentions sha, MOVE list identical (runs/suite/manifest.json)",
+ "phase1_reproduction": "sg_full+recon case H0:S-Pause-visible:p2:c4 Immediate: moves, history, A4 vector identical to experiments/RECON/demo/run (GIF06 v2 receipt)",
+ "not_rerun": "E0 T-compat and W09 S1 (code identity verified instead, as in P2)",
+ "seeds_used_P3": "dev 100-119 only (reused P2 dev namespace); reserved 1000-1099 unopened; check_seed unchanged"
+}

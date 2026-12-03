@@ -92,3 +92,18 @@ App `homeostasis w11-learner-ready` (tag `w11-p2-2026-12-03 = 3adbec2`), package
 | Observation in hh2: vf (Shelf3D+), privileged (PrplLab3D), sensor-grounded | vf **solid**; prpl privileged; sg **dotted** in hh2 (W11 sg loop = reference) | — |
 | Planning in hh2 runs | **privileged** | RECON slice remains the perceived-world reference |
 | PrplLab3D countertop-sourced manipulation | **unsupported** | G1-A: 0/18 strict after 2 repairs |
+
+## W11 Phase III status (2026-12-03, autonomous sprint under Ruby's GO WP1–WP5; receipts `weeks/W11_*/experiments/P3/WP*/REPORT.md`)
+App `homeostasis w11-p3` (from `w11-learner-ready @ d4f7574`); frozen code paths (`src`, g0/g1/e0/a4–a6/e1–e4/recon) unchanged; p2-v1 defaults reproduce G3_v2/G4_v2.
+| Component | Status | Scope of the receipt |
+|---|---|---|
+| PrplLab3D CounterPick skill (geometry-derived front approach, top-down collision-checked approach, lift/retreat, execution-consistent plan validation) | **solid** (privileged planning) | planner matrix 30/30 strict + 9/9 refusals; hh2 countertop loop 28/28 strict |
+| `PrplCounterWorld` + `prpl_lab3d_p3_counter` binding (workspace = real countertop) | **solid** (privileged obs + planning) | 36/36 runs |
+| Observer T3-sg (A5 human + A4 depth clusters, S0-seeded identity, 5-state incl. ambiguous, positive-evidence absence) | **solid** at WP3 scope (Shelf3D+) | 405 epochs, 0 wrong identities / 642 reports |
+| Reconstructed planning input (NaN-built: proprioception + declared priors + perceived poses; ledger; refusal) + local look | **solid** at WP3 scope | 6/6 strict MOVEs; truth-perturbation test |
+| RECON `perceived_obs` (copy of the true vector + overwrite) | **superseded** for hh2 (leaks unperceived objects' truth); kept for Phase I reproducibility | audit WP3 §1 |
+| IntervalLedger v1 (WHEN evidence contract) beside the frozen reference accumulator | **solid** (hand tests + frozen-history replay) | WP4 |
+| Post-MOVE observation | default none (p2-v1, docstring fixed); `p2-v1+pmo` opt-in | WP4 |
+| HD video (record-then-render, EGL in a separate process) | **solid** | WP2 |
+| Sequential-activity scenario (`cooking_seq`) | **candidate** extension (not approved benchmark) | WP5 |
+Unsupported: counter→floor, cabinets/drawers, held-object inference in T3-sg, PrplLab3D sensor tier, real robot.

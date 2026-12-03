@@ -3,15 +3,15 @@ Authorization: Ruby GO 2026-12-03 (W11 Phase III "Closing the Reality Gap", WP1�
 
 | Field | Value |
 |---|---|
-| Current workstream | WP3 matched sg/vf loop running · WP2 suite rendering · next WP5 |
-| App | `homeostasis w11-p3` @ see latest push (worktree `code/homeostasis_p3_worktree`) |
-| Workspace | latest push on main |
+| Current workstream | DONE — STOPPED 14:00 UTC: complete eligible scope executed and verified (mandatory stop condition) |
+| App | `homeostasis w11-p3` @ 0c0f478 (pushed) |
+| Workspace | final commit of this sprint on main (pushed) |
 | Active spec | `sessions/2026-12-03_spec_phase3-sprint.md` v1.0 |
-| Completed capabilities | WP1 CounterPick: planner-integrated matrix 30/30 strict + 9/9 refusals; stage F countertop hh2 loop running (25+/36). WP4: IntervalLedger v1, L1–L5 documented, pmo mode, horizon audit (0/400), 16 tests, receipt `experiments/P3/WP4/`. WP2: record-then-render EGL pipeline, 1080p30 H.264. WP3: sensor observer + reconstructed planning + 7 tests |
-| Running jobs | `runs/suite` (make_suite.py), `runs/wp3_sg` (run_sg_loop.py), `runs/wp1_F_matrix` (done?) |
+| Completed capabilities | WP1–WP5 (receipts `experiments/P3/WP*/REPORT.md`); final report `sessions/2026-12-03_phase3-final-report.md` |
+| Running jobs | none |
 | Blockers | none |
-| Retry counts | WP1 CounterPick: 2 evidence repairs (execution-consistent validation; approach-region sampling) → success. WP3 grasp pose: 1 repair (instance-mask points) |
-| Fallbacks | WP1 floor-staging slice kept (not needed) |
-| Media status | V01–V05 HD rendering; GIF06 fix pending |
-| Next eligible action | WP5 scenario mechanism; then WP1/WP3 receipts |
-| Remaining time | ≈ 10.8 h (13:10 UTC) |
+| Retry counts | WP1 CounterPick: evidence repairs within budget → established; WP3 grasp pose: 2/2 (repair 2 succeeded) |
+| Fallbacks | WP1 floor-staging slice not needed (kept) |
+| Media status | V01–V08 1080p30 + GIF06 v2; machine QA; no human visual QA |
+| Next eligible action | Ruby: review Phase III (evidence package §5), Phase I review, deck freeze |
+| Remaining time | 10.0 h unused |

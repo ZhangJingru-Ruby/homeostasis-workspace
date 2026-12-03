@@ -1,0 +1,847 @@
+{
+ "generated_by": "experiments/w11/p3/hdvideo/media_manifest.py",
+ "encoder": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, +faststart; GIF previews 1280 px / 15 fps palettegen(diff)+paletteuse(bayer 4)",
+ "videos": [
+  {
+   "name": "V01_human_mechanism",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V01_human_mechanism_presentation.mp4",
+   "sha256": "0c85b9511875695bd693a3587886ec424e359f3e442743fb5651cb7646e69d3e",
+   "pushed": true,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-mug_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 Shelf3D+ vf observation \u00b7 privileged planning",
+   "claim": "resident primitives (navigate, inspect, take, carry, use, park, fetch 2nd object) from actual execution",
+   "limits": "scripted resident; visual-only proxy; simulated seconds",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 1325,
+     "duration_s": 44.166667,
+     "size_MB": 3.09
+    },
+    "frames": {
+     "decoded_frames": 1325,
+     "distinct_frames": 496,
+     "static_fraction": 0.626,
+     "longest_hold_s": 2.97,
+     "seconds_with_motion": 21,
+     "median_distinct_fps_in_motion": 26.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_reading-mug_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ],
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V01_human_mechanism_presentation.gif",
+    "sha256": "8898467393449dcba7e9dc40890ca46d7ff3d70490dd44a67a30cfd070a88b28",
+    "MB": 5.73
+   },
+   "path_pushed": "media/V01_human_mechanism_presentation.mp4"
+  },
+  {
+   "name": "V01_human_mechanism",
+   "mode": "inspection",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V01_human_mechanism_inspection.mp4",
+   "sha256": "818acd98b009e7f2e3bf46d87bb350389e12680c86632c9b9b94dc65cdc48cef",
+   "pushed": false,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-mug_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 Shelf3D+ vf observation \u00b7 privileged planning",
+   "claim": "resident primitives (navigate, inspect, take, carry, use, park, fetch 2nd object) from actual execution",
+   "limits": "scripted resident; visual-only proxy; simulated seconds",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 1325,
+     "duration_s": 44.166667,
+     "size_MB": 2.83
+    },
+    "frames": {
+     "decoded_frames": 1325,
+     "distinct_frames": 495,
+     "static_fraction": 0.626,
+     "longest_hold_s": 2.97,
+     "seconds_with_motion": 21,
+     "median_distinct_fps_in_motion": 26.0,
+     "min_distinct_fps_in_motion": 7
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_reading-mug_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ]
+  },
+  {
+   "name": "V02_reading",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V02_reading_presentation.mp4",
+   "sha256": "b8b3046dffd5123e3be5efb80c5e9c815988abadbab6525631eecde60e3cb212",
+   "pushed": true,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-finish_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-pause_resume_Never_s101/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_BA_reading-pause_abandon_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "three Reading timelines (finish, pause-resume, abandon) with a passive robot",
+   "limits": "scripted; 3 episodes",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 3006,
+     "duration_s": 100.2,
+     "size_MB": 7.19
+    },
+    "frames": {
+     "decoded_frames": 3006,
+     "distinct_frames": 1048,
+     "static_fraction": 0.651,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 45,
+     "median_distinct_fps_in_motion": 23.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_reading-finish_Never_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_reading-pause_resume_Never_s101",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_BA_reading-pause_abandon_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ],
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V02_reading_presentation.gif",
+    "sha256": "5525ab203dc09a5c8f2cedbdc5872899b8432ebe1b6ae0a90a6fa84de13f8e42",
+    "MB": 12.68
+   },
+   "path_pushed": "media/V02_reading_presentation.mp4"
+  },
+  {
+   "name": "V02_reading",
+   "mode": "inspection",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V02_reading_inspection.mp4",
+   "sha256": "6624c256341b388eeac2b926500a6eaf346475a996c2762f4883825492192c9e",
+   "pushed": false,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-finish_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_reading-pause_resume_Never_s101/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_BA_reading-pause_abandon_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "three Reading timelines (finish, pause-resume, abandon) with a passive robot",
+   "limits": "scripted; 3 episodes",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 3006,
+     "duration_s": 100.2,
+     "size_MB": 6.7
+    },
+    "frames": {
+     "decoded_frames": 3006,
+     "distinct_frames": 1039,
+     "static_fraction": 0.654,
+     "longest_hold_s": 3.03,
+     "seconds_with_motion": 46,
+     "median_distinct_fps_in_motion": 23.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_reading-finish_Never_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_reading-pause_resume_Never_s101",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_BA_reading-pause_abandon_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ]
+  },
+  {
+   "name": "V03_cooking",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V03_cooking_presentation.mp4",
+   "sha256": "5b1632553caa9a5d8e08f11964d725e29f4228352af7183f8ffc448b5e947ff4",
+   "pushed": true,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_A_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_B_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "Interrupted Cooking futures A/B with a passive robot",
+   "limits": "scripted futures",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 4294,
+     "duration_s": 143.133333,
+     "size_MB": 10.19
+    },
+    "frames": {
+     "decoded_frames": 4294,
+     "distinct_frames": 1510,
+     "static_fraction": 0.648,
+     "longest_hold_s": 2.97,
+     "seconds_with_motion": 67,
+     "median_distinct_fps_in_motion": 21.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_cooking-future_A_Never_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_cooking-future_B_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ],
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V03_cooking_presentation.gif",
+    "sha256": "d069693e3e2362b0c76a1f6e5aea11119282338c5552b63431e9da961d04d00b",
+    "MB": 18.3
+   },
+   "path_pushed": "media/V03_cooking_presentation.mp4"
+  },
+  {
+   "name": "V03_cooking",
+   "mode": "inspection",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V03_cooking_inspection.mp4",
+   "sha256": "4b6fe4389da9d7f99d1b22e8a03d3ae1bbfbf57e8348103b82c5dca7ea206182",
+   "pushed": false,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_A_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_B_Never_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "Interrupted Cooking futures A/B with a passive robot",
+   "limits": "scripted futures",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 4294,
+     "duration_s": 143.133333,
+     "size_MB": 9.34
+    },
+    "frames": {
+     "decoded_frames": 4294,
+     "distinct_frames": 1499,
+     "static_fraction": 0.651,
+     "longest_hold_s": 2.97,
+     "seconds_with_motion": 67,
+     "median_distinct_fps_in_motion": 21.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_cooking-future_A_Never_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_cooking-future_B_Never_s100",
+     "identical_to_frozen_P2": true
+    }
+   ]
+  },
+  {
+   "name": "V04_consequences",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V04_consequences_presentation.mp4",
+   "sha256": "fae91e50a6c48b0f18d52230a206a750e065ff901d3bb8c148c3e853f51bd337",
+   "pushed": true,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_A_ProbeMove_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_B_ProbeMove_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "the same MOVE (spice \u2192 shelf) costs retrieval in future A and saves clearing in future B",
+   "limits": "probe policy (experimenter-chosen object)",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 5483,
+     "duration_s": 182.766667,
+     "size_MB": 13.6
+    },
+    "frames": {
+     "decoded_frames": 5483,
+     "distinct_frames": 2337,
+     "static_fraction": 0.574,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 96,
+     "median_distinct_fps_in_motion": 28.0,
+     "min_distinct_fps_in_motion": 6
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_cooking-future_A_ProbeMove_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_cooking-future_B_ProbeMove_s100",
+     "identical_to_frozen_P2": true
+    }
+   ],
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V04_consequences_presentation.gif",
+    "sha256": "0d282098ddd8e9d4d5f8431e9e522d1e9005aa60948e1dd860a87bcd1d7c7981",
+    "MB": 23.34
+   },
+   "path_pushed": "media/V04_consequences_presentation.mp4"
+  },
+  {
+   "name": "V04_consequences",
+   "mode": "inspection",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V04_consequences_inspection.mp4",
+   "sha256": "3fc312aa28548947bf53c5aca8dce8fccdfeff5b5e7dd5941b8e7d3811f3090f",
+   "pushed": false,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_A_ProbeMove_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/shelf3d_H_AA_cooking-future_B_ProbeMove_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2 vf \u00b7 privileged planning",
+   "claim": "the same MOVE (spice \u2192 shelf) costs retrieval in future A and saves clearing in future B",
+   "limits": "probe policy (experimenter-chosen object)",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 5483,
+     "duration_s": 182.766667,
+     "size_MB": 12.24
+    },
+    "frames": {
+     "decoded_frames": 5483,
+     "distinct_frames": 2208,
+     "static_fraction": 0.597,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 93,
+     "median_distinct_fps_in_motion": 27.0,
+     "min_distinct_fps_in_motion": 6
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "shelf3d_H_AA_cooking-future_A_ProbeMove_s100",
+     "identical_to_frozen_P2": true
+    },
+    {
+     "tag": "shelf3d_H_AA_cooking-future_B_ProbeMove_s100",
+     "identical_to_frozen_P2": true
+    }
+   ]
+  },
+  {
+   "name": "V05_prpl_countertop",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V05_prpl_countertop_presentation.mp4",
+   "sha256": "f7fde86206af83e9f3558c6302e9dce4cbe0e0559fb66bc64c2a12cca18ce0f6",
+   "pushed": true,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_B_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_A_ProbeMove_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2-prpl-counter \u00b7 privileged observation + planning",
+   "claim": "cooking on the real PrplLab3D countertop; strict counter\u2192counter MOVEs",
+   "limits": "privileged; cube proxies",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 5380,
+     "duration_s": 179.333333,
+     "size_MB": 9.56
+    },
+    "frames": {
+     "decoded_frames": 5380,
+     "distinct_frames": 1447,
+     "static_fraction": 0.731,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 59,
+     "median_distinct_fps_in_motion": 28.0,
+     "min_distinct_fps_in_motion": 6
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_B_Never_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       6.0,
+       0.057611
+      ],
+      "now": [
+       6.0,
+       0.057611
+      ]
+     }
+    },
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       4.0,
+       0.039954
+      ],
+      "now": [
+       4.0,
+       0.039954
+      ]
+     }
+    },
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       7.0,
+       0.063618
+      ],
+      "now": [
+       7.0,
+       0.063618
+      ]
+     }
+    }
+   ],
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V05_prpl_countertop_presentation.gif",
+    "sha256": "6f46a17c9ba267e5f4127a7f980d4da4c898f24d00704ab98b2ca0bd516cb80b",
+    "MB": 16.79
+   },
+   "path_pushed": "media/V05_prpl_countertop_presentation.mp4"
+  },
+  {
+   "name": "V05_prpl_countertop",
+   "mode": "inspection",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/suite/V05_prpl_countertop_inspection.mp4",
+   "sha256": "3423a2bfc80bf013267dab1a21770e10cda64ee4ea7c304a0af82a7288b3c07c",
+   "pushed": false,
+   "source_traces": [
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_B_Never_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100/trace.pkl",
+    "experiments/w11/p3/runs/suite/episodes/prpl_counter_H_AA_cooking-future_A_ProbeMove_s100/trace.pkl"
+   ],
+   "code_sha_render": "0d77496",
+   "tier": "T2-prpl-counter \u00b7 privileged observation + planning",
+   "claim": "cooking on the real PrplLab3D countertop; strict counter\u2192counter MOVEs",
+   "limits": "privileged; cube proxies",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 5380,
+     "duration_s": 179.333333,
+     "size_MB": 8.14
+    },
+    "frames": {
+     "decoded_frames": 5380,
+     "distinct_frames": 1438,
+     "static_fraction": 0.733,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 59,
+     "median_distinct_fps_in_motion": 27.0,
+     "min_distinct_fps_in_motion": 6
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "reproduction": [
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_B_Never_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       6.0,
+       0.057611
+      ],
+      "now": [
+       6.0,
+       0.057611
+      ]
+     }
+    },
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       4.0,
+       0.039954
+      ],
+      "now": [
+       4.0,
+       0.039954
+      ]
+     }
+    },
+    {
+     "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s100",
+     "vs_stageF": {
+      "identical": true,
+      "stageF": [
+       7.0,
+       0.063618
+      ],
+      "now": [
+       7.0,
+       0.063618
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "V06_sensor_loop",
+   "mode": "presentation",
+   "path_local": "experiments/w11/p3/runs/extra/V06_sensor_loop_presentation.mp4",
+   "sha256": "cd96a33cd53a3b6a9f3ae4be0781fabeaab4738659b59ccb7fded6ce4227481d",
+   "pushed": true,
+   "source_traces": [
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp3_sg/vf/shelf3d_H_AA_cooking-future_B_WaitK_s100/trace.pkl",
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp3_sg/sg/shelf3d_sg_H_AA_cooking-future_B_WaitK_s100/trace.pkl"
+   ],
+   "code_sha_render": null,
+   "tier": "T3-sg (sensor-derived observation, reconstructed planning) vs T2 vf/privileged",
+   "claim": "complete sensor-derived observation \u2192 reconstructed planning \u2192 strict MOVE \u2192 resident reaction",
+   "limits": "one case; lookalike cubes; calibration step privileged",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 5687,
+     "duration_s": 189.566667,
+     "size_MB": 13.19
+    },
+    "frames": {
+     "decoded_frames": 5687,
+     "distinct_frames": 2229,
+     "static_fraction": 0.608,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 84,
+     "median_distinct_fps_in_motion": 30.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "gif_preview_local": {
+    "path": "experiments/w11/p3/runs/extra/V06_sensor_loop_presentation.gif",
+    "sha256": "59c274383526bb02170c6dc3f8e5cb3be83021af58848f67e23af29a678fa7d7",
+    "MB": 21.61
+   },
+   "path_pushed": "media/V06_sensor_loop_presentation.mp4"
+  },
+  {
+   "name": "V06_sensor_loop",
+   "mode": "inspection",
+   "path_local": "experiments/w11/p3/runs/extra/V06_sensor_loop_inspection.mp4",
+   "sha256": "e71b0f4b6017483fcc83d1c0f768e3bda1b3a59eafb82d017053ad175314722c",
+   "pushed": true,
+   "source_traces": [
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp3_sg/sg/shelf3d_sg_H_AA_cooking-future_B_WaitK_s100/trace.pkl"
+   ],
+   "code_sha_render": null,
+   "tier": "T3-sg (sensor-derived observation, reconstructed planning) vs T2 vf/privileged",
+   "claim": "complete sensor-derived observation \u2192 reconstructed planning \u2192 strict MOVE \u2192 resident reaction",
+   "limits": "one case; lookalike cubes; calibration step privileged",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 2703,
+     "duration_s": 90.1,
+     "size_MB": 5.92
+    },
+    "frames": {
+     "decoded_frames": 2703,
+     "distinct_frames": 986,
+     "static_fraction": 0.635,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 44,
+     "median_distinct_fps_in_motion": 25.5,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "path_pushed": "media/V06_sensor_loop_inspection.mp4"
+  },
+  {
+   "name": "V07_wp5_sequential",
+   "mode": "presentation",
+   "path_local": "experiments/w11/p3/runs/extra/V07_wp5_sequential_presentation.mp4",
+   "sha256": "7c6d912b6b6ef0d0c364cbd819ee34379f657c4811d0e12b873a600927bc04f3",
+   "pushed": true,
+   "source_traces": [
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp5_demo/shelf3d_H_BB_seq-reading_then_cooking_Never_s107/trace.pkl",
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp5_demo/shelf3d_H_BB_seq-reading_then_cooking_OracleRelease-capable_s107/trace.pkl"
+   ],
+   "code_sha_render": null,
+   "tier": "T2 vf \u00b7 privileged reference policy",
+   "claim": "candidate scenario: leftovers cost 29.5 s clearing; the reference avoids it",
+   "limits": "candidate scenario; reaction trust; privileged oracle",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 7301,
+     "duration_s": 243.366667,
+     "size_MB": 17.78
+    },
+    "frames": {
+     "decoded_frames": 7301,
+     "distinct_frames": 3206,
+     "static_fraction": 0.561,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 131,
+     "median_distinct_fps_in_motion": 29.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "gif_preview_local": {
+    "path": "experiments/w11/p3/runs/extra/V07_wp5_sequential_presentation.gif",
+    "sha256": "dbd4c9e1a747de4baf30fee4501cdd77c6e53a933e001fc6655a7a36796f5faf",
+    "MB": 30.74
+   },
+   "path_pushed": "media/V07_wp5_sequential_presentation.mp4"
+  },
+  {
+   "name": "V08_countertop_move",
+   "mode": "presentation",
+   "path_local": "experiments/w11/p3/runs/extra/V08_countertop_move_presentation.mp4",
+   "sha256": "2f63f3e500281e75124bac3ba06e56169b318a2c6fa318f85389ae50013a8ff7",
+   "pushed": true,
+   "source_traces": [
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp1_F_matrix/prpl_counter_H_AA_cooking-future_B_ProbeMove_s101/trace.pkl"
+   ],
+   "code_sha_render": null,
+   "tier": "T2-prpl-counter \u00b7 privileged",
+   "claim": "one strict counter\u2192counter MOVE inside the hh2 loop",
+   "limits": "privileged planning",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 1912,
+     "duration_s": 63.733333,
+     "size_MB": 3.3
+    },
+    "frames": {
+     "decoded_frames": 1912,
+     "distinct_frames": 535,
+     "static_fraction": 0.72,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 21,
+     "median_distinct_fps_in_motion": 25.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "gif_preview_local": {
+    "path": "experiments/w11/p3/runs/extra/V08_countertop_move_presentation.gif",
+    "sha256": "e0fe1c23416daefdeae92115c5d68746dab1373062afeba79e55cb9a54d23b26",
+    "MB": 6.05
+   },
+   "path_pushed": "media/V08_countertop_move_presentation.mp4"
+  },
+  {
+   "name": "V08_countertop_move",
+   "mode": "inspection",
+   "path_local": "experiments/w11/p3/runs/extra/V08_countertop_move_inspection.mp4",
+   "sha256": "cbf68cc646722df5241e8358d729092a93157f3c99e030717166bfe9d7a802cb",
+   "pushed": true,
+   "source_traces": [
+    "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/wp1_F_matrix/prpl_counter_H_AA_cooking-future_B_ProbeMove_s101/trace.pkl"
+   ],
+   "code_sha_render": null,
+   "tier": "T2-prpl-counter \u00b7 privileged",
+   "claim": "one strict counter\u2192counter MOVE inside the hh2 loop",
+   "limits": "privileged planning",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 1912,
+     "duration_s": 63.733333,
+     "size_MB": 2.77
+    },
+    "frames": {
+     "decoded_frames": 1912,
+     "distinct_frames": 526,
+     "static_fraction": 0.725,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 21,
+     "median_distinct_fps_in_motion": 25.0,
+     "min_distinct_fps_in_motion": 5
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "path_pushed": "media/V08_countertop_move_inspection.mp4"
+  },
+  {
+   "name": "GIF06_v2_sensor_grounded_loop",
+   "mode": "presentation",
+   "path_local": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/gif06_v2/GIF06_v2_sensor_grounded_loop.mp4",
+   "sha256": "0984a6e75584867cd2f6e2e1f376028e702d81f47dddfb8a899eca1ea32e6d94",
+   "pushed": true,
+   "source_traces": [
+    "re-run of Phase I case H0:S-Pause-visible:p2:c4 (Immediate), sg_full+recon"
+   ],
+   "code_sha_render": "dc4d540",
+   "tier": "T2 sg_full+recon (Phase I)",
+   "claim": "Phase I reference sensor loop, provenance text no longer truncated",
+   "limits": "native 1400\u00d7750; sparse source frames",
+   "qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1400,
+     "height": 750,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 711,
+     "duration_s": 23.7,
+     "size_MB": 0.8
+    },
+    "frames": {
+     "decoded_frames": 711,
+     "distinct_frames": 52,
+     "static_fraction": 0.927,
+     "longest_hold_s": 1.6,
+     "seconds_with_motion": 3,
+     "median_distinct_fps_in_motion": 10.0,
+     "min_distinct_fps_in_motion": 8
+    }
+   },
+   "qa_status": "machine QA (decoded: format, cadence, holds) + agent frame inspection; no human visual QA",
+   "gif_preview_local": {
+    "path": "/home/robin/Ruby/homeostasis-workspace/code/homeostasis_p3_worktree/experiments/w11/p3/runs/gif06_v2/GIF06_v2_sensor_grounded_loop.gif",
+    "sha256": "3de1d381faaf70fafca294e8b81b202f0a19535e02f8af553c33782b344ab2e4",
+    "MB": 2.25
+   },
+   "path_pushed": "media/GIF06_v2_sensor_grounded_loop.mp4"
+  }
+ ],
+ "keyframes_pushed": [
+  "media/keyframes/prpl_counter_H_AA_cooking-future_A_ProbeMove_s100_presentation_key3_f921.png",
+  "media/keyframes/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100_presentation_key2_f538.png",
+  "media/keyframes/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100_presentation_key3_f921.png",
+  "media/keyframes/shelf3d_H_AA_cooking-future_A_ProbeMove_s100_presentation_key3_f1104.png",
+  "media/keyframes/shelf3d_H_AA_cooking-future_B_ProbeMove_s100_presentation_key3_f1104.png",
+  "media/keyframes/shelf3d_H_AA_reading-mug_Never_s100_presentation_key1_f188.png",
+  "media/keyframes/shelf3d_H_BB_seq-reading_then_cooking_Never_s107_presentation_key1_f218.png",
+  "media/keyframes/shelf3d_sg_H_AA_cooking-future_B_WaitK_s100_inspection_key2_f1638.png"
+ ],
+ "local_only_policy": "GIF previews (6-23 MB) and inspection MP4s except V06/V08 stay local (paths + sha256)"
+}
