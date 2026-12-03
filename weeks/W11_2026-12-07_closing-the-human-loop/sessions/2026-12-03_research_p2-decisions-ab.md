@@ -104,3 +104,14 @@ Completion is never worse than Never (0/240) and there are 0 leaks. TimeModel se
 - [hypothesis, untested] The existing `awareness="informed"` mode would remove that search cost. INFORM as a robot action is outside the approved action space (D6 placeholder).
 
 **Deck:** slide 9 now carries the reaction message with figR (`figures/figR_reaction_sensitivity.png`); figM moved to a backup slide. Slides 10 and 13 updated to the approved decisions: fig6 from G3_v2, and slide 13 lists what was decided and what is open. The storyboard and speaker notes are updated.
+
+## Update 2026-12-03 (later): §6c decided, reaction model deferred
+- Ruby: the reaction model (search vs trust) is decided within the learner-study design, not now.
+- Ruby: WHEN censoring is part of the problem definition. Written up as formulation addendum F1 (`docs/2026-12-03_formulation-addendum-F1_when-censoring.md`):
+  - MOVE right-censors τ;
+  - exploration happens through WAIT/MOVE, with no new action;
+  - R1: censored intervals are data;
+  - R2: report censored vs resolved intervals;
+  - R3: report outcomes per episode index (operationalisation proposed).
+- [verified, code] The reference accumulator's `p_return` drops censored intervals (complete-case). This is now a documented limitation of the reference counts; the G3 results are unchanged.
+- Deck slide 13 updated.

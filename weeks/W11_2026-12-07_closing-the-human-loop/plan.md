@@ -24,5 +24,6 @@
 - [x] Reaction-variant sensitivity (search vs trust) → `experiments/P2/G4_reaction_trust/` (app `942001c`)
 - [x] Capability-aware oracle (Ruby go) → `experiments/P2/G4_oracle_capable/` (app `7f9372e`)
 - [x] Deck: slide 9 = reaction message + figR (Ruby go); fig6 from G3_v2; slides 10/13 + backups updated; storyboard
-- [ ] Ruby: reaction model as household dimension? §6c WHEN censoring, §6d PrplLab3D skill, Phase I review; freeze deck (Mentor Lens)
+- [x] Ruby: reaction model → learner-study design; §6c → formulation addendum F1 (`docs/2026-12-03_formulation-addendum-F1_when-censoring.md`); deck slide 13 updated
+- [ ] Ruby: §6d PrplLab3D skill, Phase I review; freeze deck (Mentor Lens)
 - [ ] Ruby: §6c WHEN censoring, §6d PrplLab3D skill, Phase I claims review; freeze deck (Mentor Lens)

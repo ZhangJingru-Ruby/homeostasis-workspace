@@ -1,6 +1,7 @@
-# STATE as of 2026-12-03 — W11 Phase II EVIDENCE_READY; §6a (tidy ∉ C_H) + §6b (calibrated default, implemented) decided; reaction sensitivity done; (c)(d) + Phase I review pending
-## Canonical formulation (unchanged)
+# STATE as of 2026-12-03 — W11 Phase II EVIDENCE_READY; §6a/b/c decided (F1 formulation addendum); capable oracle + reaction sensitivity done; §6d + Phase I review pending
+## Canonical formulation (W07 + addendum F1, 2026-12-03)
 **Q:** when and where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only. Outcomes reported as a pair: **ΔE_H** (W07 eq. 1–2, human seconds of find/retrieve/clear/recover saved vs a passive robot) and **M_h** (eq. 3–5, time-averaged preference burden, set-valued Θ_h); A4 vector kept (frozen evaluator). No scalar.
+**F1 (Ruby 12-03):** robot MOVEs right-censor WHEN evidence (τ unobservable after MOVE) → WHEN learning includes exploration via WAIT/MOVE; censored intervals are data (R1), report censored vs resolved (R2), outcomes per episode index (R3). `weeks/W11_*/docs/2026-12-03_formulation-addendum-F1_when-censoring.md`.
 **Objective of record (Tom, W07):** real robot that puts objects away when and where the resident wants, learned from limited observation; system = engineering contribution.
 **Meeting:** Mon 2026-12-07 ~22:30 CST (Tom, Yixuan). Deck draft: `weeks/W11_*/slides/phase2_deck/` + storyboard `slides/2026-12-07_phase2_storyboard.md`.
 ## Where we are (all $0, dev seeds 100–199; 1000–1099 reserved, unopened)
@@ -11,9 +12,9 @@
 - **PrplLab3D:** floor→counter LEFT/RIGHT strict 9/9; counter-sourced 0/18 strict after 2 repairs (stopped); slice with floor staging proxy 36/36 runs, 29/29 strict MOVEs.
 - **Phase I (12-02 overnight, delegated):** E0–E4, A4–A6, RECON still unreviewed by Ruby (`sessions/2026-12-02_overnight-final-report.md`).
 ## Next steps (in order)
-1. Ruby: reaction model as household dimension in the learner study? (decision note)
-2. Ruby: §6c WHEN censoring = exploration? §6d PrplLab3D countertop pick skill? Phase I delegated claims review.
-3. Freeze the deck (Mentor Lens) after 1–2; re-render only if 2 changes slide 13.
+1. Ruby: §6d PrplLab3D countertop pick skill? Phase I delegated claims review.
+2. Freeze the deck (Mentor Lens).
+3. Learner-study design: reaction model dimension, exploration method, censored-data estimator (F1 R1–R3).
 3. After the meeting: learner study design on the reserved partition; sensor-grounded objects inside hh2.
 ## Known confounders / limits
 - Seconds simulated (TimeModel declared, uncalibrated); scripted resident and designed futures; cube proxies; proxy non-colliding (no safety claim).
