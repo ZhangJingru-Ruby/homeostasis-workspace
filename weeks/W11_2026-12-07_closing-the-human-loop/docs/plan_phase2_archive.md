@@ -1,0 +1,29 @@
+- [x] G0.1 Recover state, verify refs (workspace 1ce2b5f, app f0974f1, tags), create branch w11-learner-ready
+- [x] G0.2 Archive Phase I checklist (docs/plan_phase1_archive.md); write Phase II plan + architecture contract + decision record
+- [x] G0.3 Write Phase II execution spec + sprint checkpoint; commit + push
+- [x] G1-A PrplLab3D capability audit (T1–T4 × 3 dev seeds) + capability table + slice decision
+- [x] G1-B W03-layout renderer + standard GIF from a reproduced frozen G1 rollout
+- [x] G2.1 HouseholdProfile + ActivityProgram + SceneBinding v2 (regions, slots, routes, clear regions)
+- [x] G2.2 ResidentController + HumanExecutor primitives + TimeModel action records
+- [x] G2.3 Reading program (finish / pause / leave-for-mug / resume / search / put-back)
+- [x] G2.4 Interrupted Cooking program (spice + bowl; futures A/B; footprint clear region)
+- [x] G2.5 Multi-object commitments + attribution tests; private-boundary tests
+- [x] G4.1 EffortBurdenMeter (C_H, ΔE_H, D_h, M_h) + hand-computed tests
+- [x] G4.2 Matched Never / Immediate / WaitK examples (symbolic) + sensitivity
+- [x] G3.1 Four households (timing × placement) + EpisodeSeries + isolation/repro tests
+- [x] G3.2 Typed public events + reference accumulator + decision update trace
+- [x] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
+- [x] G5.2 PrplLab3D slice or labelled fallback
+- [x] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
+- [x] G6.2 GIFs 01–06 with visual QA
+- [x] G6.3 Figures 1–8
+- [x] G7 Evidence dossier + slide-ready deck content
+- [x] Final report + STATE/DECISIONS/README + push
+- [x] Ruby: §6a tidy NOT in C_H; §6b calibrated coverage = default T1 (2026-12-03)
+- [x] Implement §6b default (binding-level, app `31d14f2`; G3_v2/G4_v2 byte-identical; pytest 277/277)
+- [x] Reaction-variant sensitivity (search vs trust) → `experiments/P2/G4_reaction_trust/` (app `942001c`)
+- [x] Capability-aware oracle (Ruby go) → `experiments/P2/G4_oracle_capable/` (app `7f9372e`)
+- [x] Deck: slide 9 = reaction message + figR (Ruby go); fig6 from G3_v2; slides 10/13 + backups updated; storyboard
+- [x] Ruby: reaction model → learner-study design; §6c → formulation addendum F1 (`docs/2026-12-03_formulation-addendum-F1_when-censoring.md`); deck slide 13 updated
+- [ ] Ruby: §6d PrplLab3D skill, Phase I review; freeze deck (Mentor Lens)
+- [ ] Ruby: §6c WHEN censoring, §6d PrplLab3D skill, Phase I claims review; freeze deck (Mentor Lens)

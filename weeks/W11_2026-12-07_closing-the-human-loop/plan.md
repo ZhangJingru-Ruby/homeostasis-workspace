@@ -1,29 +1,31 @@
-- [x] G0.1 Recover state, verify refs (workspace 1ce2b5f, app f0974f1, tags), create branch w11-learner-ready
-- [x] G0.2 Archive Phase I checklist (docs/plan_phase1_archive.md); write Phase II plan + architecture contract + decision record
-- [x] G0.3 Write Phase II execution spec + sprint checkpoint; commit + push
-- [x] G1-A PrplLab3D capability audit (T1–T4 × 3 dev seeds) + capability table + slice decision
-- [x] G1-B W03-layout renderer + standard GIF from a reproduced frozen G1 rollout
-- [x] G2.1 HouseholdProfile + ActivityProgram + SceneBinding v2 (regions, slots, routes, clear regions)
-- [x] G2.2 ResidentController + HumanExecutor primitives + TimeModel action records
-- [x] G2.3 Reading program (finish / pause / leave-for-mug / resume / search / put-back)
-- [x] G2.4 Interrupted Cooking program (spice + bowl; futures A/B; footprint clear region)
-- [x] G2.5 Multi-object commitments + attribution tests; private-boundary tests
-- [x] G4.1 EffortBurdenMeter (C_H, ΔE_H, D_h, M_h) + hand-computed tests
-- [x] G4.2 Matched Never / Immediate / WaitK examples (symbolic) + sensitivity
-- [x] G3.1 Four households (timing × placement) + EpisodeSeries + isolation/repro tests
-- [x] G3.2 Typed public events + reference accumulator + decision update trace
-- [x] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
-- [x] G5.2 PrplLab3D slice or labelled fallback
-- [x] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
-- [x] G6.2 GIFs 01–06 with visual QA
-- [x] G6.3 Figures 1–8
-- [x] G7 Evidence dossier + slide-ready deck content
-- [x] Final report + STATE/DECISIONS/README + push
-- [x] Ruby: §6a tidy NOT in C_H; §6b calibrated coverage = default T1 (2026-12-03)
-- [x] Implement §6b default (binding-level, app `31d14f2`; G3_v2/G4_v2 byte-identical; pytest 277/277)
-- [x] Reaction-variant sensitivity (search vs trust) → `experiments/P2/G4_reaction_trust/` (app `942001c`)
-- [x] Capability-aware oracle (Ruby go) → `experiments/P2/G4_oracle_capable/` (app `7f9372e`)
-- [x] Deck: slide 9 = reaction message + figR (Ruby go); fig6 from G3_v2; slides 10/13 + backups updated; storyboard
-- [x] Ruby: reaction model → learner-study design; §6c → formulation addendum F1 (`docs/2026-12-03_formulation-addendum-F1_when-censoring.md`); deck slide 13 updated
-- [ ] Ruby: §6d PrplLab3D skill, Phase I review; freeze deck (Mentor Lens)
-- [ ] Ruby: §6c WHEN censoring, §6d PrplLab3D skill, Phase I claims review; freeze deck (Mentor Lens)
+- [x] P3.0 Verify refs (workspace 9afa60f, app d4f7574, tag w11-p2-2026-12-03 = 3adbec2, w11-sg-loop 66d2157, f0974f1); create branch w11-p3 (worktree code/homeostasis_p3_worktree)
+- [x] P3.0 Archive Phase II checklist → docs/plan_phase2_archive.md (stale duplicate §6c/§6d lines resolved: §6c decided 12-03 → F1; §6d decided 12-03 by Phase III GO → WP1)
+- [ ] P3.0 Phase III spec + checkpoint + DECISIONS line; commit + push
+- [ ] WP1.1 Root-cause decomposition of counter-sourced failures (10 stages; planning vs execution vs symbolic)
+- [ ] WP1.2 Application-side CounterPick skill (front approach, collision-checked arm, lift + retreat)
+- [ ] WP1.3 Stages A–C: grasp · grasp+lift+retreat · counter→counter strict (≥ 3 seeds)
+- [ ] WP1.4 Stages D–E: selective with 2nd object · both directions, multiple sources · negative controls
+- [ ] WP1.5 Capability matrix + receipt (or documented boundary + floor-staging fallback)
+- [ ] WP1.6 PrplLab3D countertop activity workspace via SceneBinding/WorldPort + Interrupted Cooking loop (only if C–E established)
+- [ ] WP2.1 Rendering-bottleneck diagnosis recorded
+- [ ] WP2.2 HD renderer v2 (native ≥ 1920×1080, 30 fps constant, H.264 yuv420p CRF 18) + presentation / inspection modes
+- [ ] WP2.3 Dense capture (every env step of robot MOVEs; route-interpolated resident walks; explicit idle compression)
+- [ ] WP2.4 Regenerate suite (human mechanism, Reading, Cooking, consequences, PrplLab3D, sensor loop incl. GIF06 fix, new P3)
+- [ ] WP2.5 GIF previews (1280×720, 15 fps, palettegen) + frame-level QA + keyframes + media manifest
+- [ ] WP4.1 Verify parked→pending interval-start loss with hand-built public-event sequences
+- [ ] WP4.2 Temporal event contract + interval ledger (identity, start, observations, resolution / censor kind) as a versioned accumulator; reference accumulator kept
+- [ ] WP4.3 Post-MOVE observation: verify; contract fix or versioned mode (frozen protocol unchanged)
+- [ ] WP4.4 Horizon accounting audit (meter + resident records) + tested convention, original protocol kept
+- [ ] WP4.5 Hand-computable tests (11 cases) + F1 clarification proposal if needed
+- [ ] WP3.1 Interface audit: Phase I perception outputs → hh2 observation / planning inputs
+- [ ] WP3.2 Sensor-derived observer mode for hh2 (detected / not-detected-covered / unobserved / ambiguous / stale) with privileged-field list
+- [ ] WP3.3 RECON provenance ledger + truth-perturbation test; reconstructed planning input from allowed observations + declared priors
+- [ ] WP3.4 Multi-object structural tests (distinct, identical, occluded, adjacent, moved unwatched, moved from grasp location)
+- [ ] WP3.5 Pre-execution glance + separated outcome categories
+- [ ] WP3.6 hh2 closed loop with sensor-derived observations (+ matched privileged case) + video
+- [ ] WP5.1 Scenario mechanisms via ActivityProgram/requirements (≥ 1 physically interpretable, effort-positive candidate)
+- [ ] WP5.2 Bounded diagnostic matrix (Never / WaitK / privileged reference / probe) + paired visualization, or negative finding
+- [ ] P3.9 Full tests, legacy regression, frozen-tag integrity, frozen-run reproduction, provenance, reserved-seed check
+- [ ] P3.10 Evidence package (capability matrix, videos, diagrams, contract, headroom, architecture, failure atlas) + media inventory
+- [ ] P3.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
+- [ ] Ruby: review Phase III evidence; Phase I claims review; deck freeze (Mentor Lens)
