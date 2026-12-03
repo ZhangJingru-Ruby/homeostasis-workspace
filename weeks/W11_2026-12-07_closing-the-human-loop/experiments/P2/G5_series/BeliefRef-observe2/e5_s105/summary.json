@@ -1,0 +1,118 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BB",
+ "episode_id": 5,
+ "seed": 105,
+ "policy": "BeliefRef-observe2",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-embodied(KinDER Shelf3D+ o5; planning privileged)",
+ "observer_tier": "T2 visibility_filtered (robot RGB-D views at 2 fixed poses; seg-pixel gating; sim identity = privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "f9b4a731e78448ec",
+ "intentions": {
+  "household": "H_BB",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 190.592,
+    "params": {
+     "variant": "future_B",
+     "cook1_s": 248.716,
+     "away_s": 777.967,
+     "cook2_s": 433.936
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 317.315
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "f9b4a731e78448ec"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 14.76,
+  "by_category_s": {
+   "activity": 764.4,
+   "clear": 14.76,
+   "idle": 968.559
+  },
+  "counts": {
+   "activity": 17,
+   "clear": 4,
+   "idle": 2
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 14.76,
+  "overlap_s": 0.0,
+  "distance_m": 56.508
+ },
+ "burden": {
+  "M_h": 0.201744,
+  "integral_D_s": 968.372,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 811.462,
+   "bowl": 3062.027
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 3873.489,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 0
+  },
+  "search_inspections": 0,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "bowl",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 3240.0,
+   "tier": "T2-embodied(KinDER Shelf3D+ o5; planning privileged)",
+   "cube": "cube3",
+   "completion": "plan_completed",
+   "placed": true,
+   "final_placement": "L4",
+   "placement_success": true,
+   "full_move_strict": true,
+   "plan_length": 286,
+   "env_steps": 286,
+   "robot_time_s": 28.6,
+   "planning_time_s": 1.635,
+   "exec_time_s": 0.25,
+   "nontarget_displacement_mm": {
+    "book": 0.0,
+    "mug": 0.0,
+    "spice": 0.0
+   },
+   "outcome": "selective_strict",
+   "policy_why": "P(return | 1440s) = 0.00 < 0.25 (n=8); default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 30.653
+}

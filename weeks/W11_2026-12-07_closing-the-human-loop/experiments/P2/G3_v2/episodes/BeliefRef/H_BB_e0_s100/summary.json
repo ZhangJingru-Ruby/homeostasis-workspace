@@ -1,0 +1,139 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BB",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "BeliefRef",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(slot coverage calibrated from T2 renders; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "e125144c6c59e952",
+ "intentions": {
+  "household": "H_BB",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 82.803,
+    "params": {
+     "variant": "future_A",
+     "cook1_s": 438.776,
+     "away_s": 1421.357,
+     "cook2_s": 439.195
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 591.175
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "e125144c6c59e952"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 23.76,
+  "by_category_s": {
+   "activity": 971.479,
+   "find": 16.38,
+   "idle": 1504.16,
+   "retrieve": 7.38
+  },
+  "counts": {
+   "activity": 20,
+   "find": 4,
+   "idle": 2,
+   "retrieve": 2
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 23.76,
+  "overlap_s": 0.0,
+  "distance_m": 65.268
+ },
+ "burden": {
+  "M_h": 0.240661,
+  "integral_D_s": 1155.174,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 2310.347,
+   "bowl": 2310.347
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 4620.694,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 0,
+   "bowl": 0
+  },
+  "search_inspections": 3,
+  "moves_attempted": 4,
+  "moves_placed": 4
+ },
+ "moves": [
+  {
+   "target": "bowl",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 840.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  },
+  {
+   "target": "spice",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 900.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  },
+  {
+   "target": "bowl",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 2760.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  },
+  {
+   "target": "spice",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 2820.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}

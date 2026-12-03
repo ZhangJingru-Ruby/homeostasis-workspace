@@ -1,0 +1,106 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 2,
+ "seed": 102,
+ "policy": "BeliefRef",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(slot coverage calibrated from T2 renders; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "76a621472200cae4",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 92.574,
+    "params": {
+     "variant": "finish",
+     "read1_s": 540.831,
+     "read2_s": 445.073,
+     "pause_s": 203.493
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 139.141
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "76a621472200cae4"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 8.38,
+  "by_category_s": {
+   "activity": 579.085,
+   "find": 8.38,
+   "idle": 231.715,
+   "tidy": 27.874
+  },
+  "counts": {
+   "activity": 7,
+   "find": 2,
+   "idle": 2,
+   "tidy": 3
+  },
+  "tidy_s_not_in_eq1": 27.874,
+  "C_H_plus_tidy_s_diagnostic": 36.254,
+  "overlap_s": 0.0,
+  "distance_m": 56.508
+ },
+ "burden": {
+  "M_h": 0.003025,
+  "integral_D_s": 14.522,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 58.088,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "completed",
+   "detail": "finished in one sitting"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 58.088,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 1,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "book",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 720.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "P(return | 0s) = 0.00 < 0.25 (n=2); default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}

@@ -1,0 +1,106 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BA",
+ "episode_id": 4,
+ "seed": 104,
+ "policy": "BeliefRef",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(slot coverage calibrated from T2 renders; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "f7d53bf32cf11dc9",
+ "intentions": {
+  "household": "H_BA",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 130.984,
+    "params": {
+     "variant": "pause_abandon",
+     "read1_s": 438.046,
+     "read2_s": 403.039,
+     "pause_s": 1327.549
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 516.513
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "f7d53bf32cf11dc9"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 8.38,
+  "by_category_s": {
+   "activity": 476.3,
+   "find": 8.38,
+   "idle": 1975.046,
+   "tidy": 27.874
+  },
+  "counts": {
+   "activity": 7,
+   "find": 2,
+   "idle": 3,
+   "tidy": 3
+  },
+  "tidy_s_not_in_eq1": 27.874,
+  "C_H_plus_tidy_s_diagnostic": 36.254,
+  "overlap_s": 0.0,
+  "distance_m": 56.508
+ },
+ "burden": {
+  "M_h": 0.0,
+  "integral_D_s": 0.0,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "abandoned",
+   "detail": "did not come back to the book"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 0.0,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 1,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "book",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 900.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}
