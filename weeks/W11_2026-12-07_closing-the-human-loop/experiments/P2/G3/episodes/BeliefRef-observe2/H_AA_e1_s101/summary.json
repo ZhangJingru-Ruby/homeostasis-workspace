@@ -1,0 +1,94 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 1,
+ "seed": 101,
+ "policy": "BeliefRef-observe2",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(coverage-gated truth; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "f48afffb42926c11",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 316.536,
+    "params": {
+     "variant": "future_B",
+     "cook1_s": 266.242,
+     "away_s": 259.691,
+     "cook2_s": 427.841
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 132.817
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "f48afffb42926c11"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 6.0,
+  "by_category_s": {
+   "activity": 775.831,
+   "clear": 6.0,
+   "idle": 709.044,
+   "tidy": 57.014
+  },
+  "counts": {
+   "activity": 17,
+   "clear": 2,
+   "idle": 3,
+   "tidy": 11
+  },
+  "tidy_s_not_in_eq1": 57.014,
+  "C_H_plus_tidy_s_diagnostic": 63.014,
+  "overlap_s": 0.0,
+  "distance_m": 84.762
+ },
+ "burden": {
+  "M_h": 0.055282,
+  "integral_D_s": 265.353,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 902.099,
+   "bowl": 159.311
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 1061.41,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 0.003
+}

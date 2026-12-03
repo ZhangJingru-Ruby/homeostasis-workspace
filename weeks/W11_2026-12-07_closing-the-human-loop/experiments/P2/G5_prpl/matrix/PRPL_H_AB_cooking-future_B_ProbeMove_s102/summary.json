@@ -1,0 +1,117 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AB",
+ "episode_id": 0,
+ "seed": 102,
+ "policy": "ProbeMove",
+ "policy_tier": "probe(experimenter-chosen object; public trigger)",
+ "awareness": "unaware",
+ "world_tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+ "observer_tier": "T2-prpl PRIVILEGED observation (sim truth, full coverage; no calibrated observation poses)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "2713540eba3569e1",
+ "intentions": {
+  "household": "H_AB",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 331.754,
+    "params": {
+     "variant": "future_B",
+     "cook1_s": 325.364,
+     "away_s": 388.661,
+     "cook2_s": 395.08
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 297.935
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "2713540eba3569e1"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 9.465,
+  "by_category_s": {
+   "activity": 777.707,
+   "find": 9.465,
+   "idle": 1018.35,
+   "tidy": 27.202
+  },
+  "counts": {
+   "activity": 17,
+   "find": 3,
+   "idle": 3,
+   "tidy": 8
+  },
+  "tidy_s_not_in_eq1": 27.202,
+  "C_H_plus_tidy_s_diagnostic": 36.667,
+  "overlap_s": 0.0,
+  "distance_m": 37.93
+ },
+ "burden": {
+  "M_h": 0.043059,
+  "integral_D_s": 206.685,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "spice": 96.908,
+   "bowl": 316.462
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 413.37,
+  "SR_at_T": {
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 2,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "STAGING",
+   "t": 780.0,
+   "tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+   "cube": "cube0",
+   "placed": true,
+   "robot_time_s": 25.9,
+   "planning_time_s": 2.76,
+   "completion": "plan_completed",
+   "plan_length": 259,
+   "env_steps": 259,
+   "final_placement": "COUNTER_RIGHT",
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "nontarget_displacement_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "full_move_strict": true,
+   "exec_time_s": 0.38,
+   "policy_why": "probe: resident absent 2 epochs"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 3.149
+}

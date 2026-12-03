@@ -1,0 +1,173 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AB",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "WaitK",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+ "observer_tier": "T2-prpl PRIVILEGED observation (sim truth, full coverage; no calibrated observation poses)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "3a67225c0deaeff6",
+ "intentions": {
+  "household": "H_AB",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 259.038,
+    "params": {
+     "variant": "future_B",
+     "cook1_s": 459.276,
+     "away_s": 342.867,
+     "cook2_s": 474.649
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 359.54
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "3a67225c0deaeff6"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 29.395,
+  "by_category_s": {
+   "activity": 988.188,
+   "find": 18.93,
+   "idle": 961.445,
+   "recover": 6.0,
+   "retrieve": 4.465,
+   "tidy": 14.272
+  },
+  "counts": {
+   "activity": 16,
+   "find": 6,
+   "idle": 3,
+   "recover": 2,
+   "retrieve": 2,
+   "tidy": 3
+  },
+  "tidy_s_not_in_eq1": 14.272,
+  "C_H_plus_tidy_s_diagnostic": 43.667,
+  "overlap_s": 0.0,
+  "distance_m": 37.93
+ },
+ "burden": {
+  "M_h": 0.075338,
+  "integral_D_s": 361.622,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "spice": 335.712,
+   "bowl": 387.532
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 723.244,
+  "SR_at_T": {
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 4,
+  "moves_attempted": 3,
+  "moves_placed": 3
+ },
+ "moves": [
+  {
+   "target": "bowl",
+   "dest": "COUNTER_RIGHT",
+   "source": "STAGING",
+   "t": 1020.0,
+   "tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+   "cube": "cube1",
+   "placed": true,
+   "robot_time_s": 23.8,
+   "planning_time_s": 2.83,
+   "completion": "plan_completed",
+   "plan_length": 238,
+   "env_steps": 238,
+   "final_placement": "COUNTER_RIGHT",
+   "grasped_sequence": [
+    "cube1"
+   ],
+   "nontarget_displacement_mm": {
+    "spice": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "full_move_strict": true,
+   "exec_time_s": 0.35,
+   "policy_why": "resident absent 5 epochs"
+  },
+  {
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "STAGING",
+   "t": 1080.0,
+   "tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+   "cube": "cube0",
+   "placed": true,
+   "robot_time_s": 23.5,
+   "planning_time_s": 2.98,
+   "completion": "plan_completed",
+   "plan_length": 235,
+   "env_steps": 235,
+   "final_placement": "COUNTER_RIGHT",
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "nontarget_displacement_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "full_move_strict": true,
+   "exec_time_s": 0.34,
+   "policy_why": "resident absent 6 epochs"
+  },
+  {
+   "target": "bowl",
+   "dest": "COUNTER_RIGHT",
+   "source": "STAGING",
+   "t": 1860.0,
+   "tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+   "cube": "cube1",
+   "placed": true,
+   "robot_time_s": 23.4,
+   "planning_time_s": 2.76,
+   "completion": "plan_completed",
+   "plan_length": 234,
+   "env_steps": 234,
+   "final_placement": "COUNTER_RIGHT",
+   "grasped_sequence": [
+    "cube1"
+   ],
+   "nontarget_displacement_mm": {
+    "spice": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "full_move_strict": true,
+   "exec_time_s": 0.34,
+   "policy_why": "resident absent 5 epochs"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 9.617
+}

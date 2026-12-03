@@ -1,0 +1,241 @@
+{
+ "GIF01_human_mechanism": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/GIF01_human_mechanism.gif",
+  "gif_size": [
+   1400,
+   750
+  ],
+  "frames": 44,
+  "duration_s": 22.1,
+  "sha256": "1b85bc6f096c98bfc65be8cd51f8a4e8c499009b9dc5b8015e99a6a020544d65",
+  "segments": [
+   {
+    "tag": "H_AA_reading-mug_Never_s100",
+    "policy": "Never",
+    "C_H_s": 0.0,
+    "by_cat": {
+     "activity": 1312.977,
+     "idle": 133.395
+    },
+    "M_h": 0.350352,
+    "completion": {
+     "reading#1": {
+      "status": "completed",
+      "detail": "finished reading"
+     }
+    },
+    "intentions_sha": "c1fe4462937007f2",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 40.0
+   }
+  ]
+ },
+ "GIF02_reading": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/GIF02_reading.gif",
+  "gif_size": [
+   1400,
+   750
+  ],
+  "frames": 92,
+  "duration_s": 40.4,
+  "sha256": "f647b3408847d01457c0001f7ad9adb523cccf811a6f38161739d381c1eab576",
+  "segments": [
+   {
+    "tag": "H_AA_reading-finish_Never_s100",
+    "policy": "Never",
+    "C_H_s": 0.0,
+    "by_cat": {
+     "activity": 544.867,
+     "idle": 133.395
+    },
+    "M_h": 0.215182,
+    "completion": {
+     "reading#1": {
+      "status": "completed",
+      "detail": "finished in one sitting"
+     }
+    },
+    "intentions_sha": "30956b39d87a9bdb",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 33.4
+   },
+   {
+    "tag": "H_AA_reading-pause_resume_Never_s101",
+    "policy": "Never",
+    "C_H_s": 0.0,
+    "by_cat": {
+     "activity": 1380.223,
+     "idle": 789.692,
+     "tidy": 38.254
+    },
+    "M_h": 0.015814,
+    "completion": {
+     "reading#1": {
+      "status": "completed",
+      "detail": "finished reading"
+     }
+    },
+    "intentions_sha": "df7f42a5415231c1",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 41.1
+   },
+   {
+    "tag": "H_BA_reading-pause_abandon_Never_s100",
+    "policy": "Never",
+    "C_H_s": 0.0,
+    "by_cat": {
+     "activity": 597.607,
+     "idle": 1634.451
+    },
+    "M_h": 0.133747,
+    "completion": {
+     "reading#1": {
+      "status": "abandoned",
+      "detail": "did not come back to the book"
+     }
+    },
+    "intentions_sha": "4330c15935a8954f",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 34.2
+   }
+  ]
+ },
+ "GIF03_cooking": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/GIF03_cooking.gif",
+  "gif_size": [
+   1400,
+   750
+  ],
+  "frames": 144,
+  "duration_s": 64.0,
+  "sha256": "54f97ca362cb988ada8f624e4deae64a1eeb1ffa1f3ce35bb4db0435a46097ce",
+  "segments": [
+   {
+    "tag": "H_AA_cooking-future_A_Never_s100",
+    "policy": "Never",
+    "C_H_s": 0.0,
+    "by_cat": {
+     "activity": 759.841,
+     "idle": 653.951,
+     "tidy": 57.014
+    },
+    "M_h": 0.033332,
+    "completion": {
+     "cooking#1": {
+      "status": "completed",
+      "detail": "dish done"
+     }
+    },
+    "intentions_sha": "2ea2a229599ad029",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 45.9
+   },
+   {
+    "tag": "H_AA_cooking-future_B_Never_s100",
+    "policy": "Never",
+    "C_H_s": 6.0,
+    "by_cat": {
+     "activity": 753.841,
+     "clear": 6.0,
+     "idle": 653.951,
+     "tidy": 57.014
+    },
+    "M_h": 0.063866,
+    "completion": {
+     "cooking#1": {
+      "status": "completed",
+      "detail": "dish done"
+     }
+    },
+    "intentions_sha": "025d1834c37fb0d9",
+    "moves": [],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 45.9
+   }
+  ]
+ },
+ "GIF04_consequences": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/GIF04_consequences.gif",
+  "gif_size": [
+   1400,
+   750
+  ],
+  "frames": 213,
+  "duration_s": 84.8,
+  "sha256": "f542e8ebafa6a9713a54beb35ae86d4e015da07e0fe00de438e4d08029f0571f",
+  "segments": [
+   {
+    "tag": "H_AA_cooking-future_A_ProbeMove_s100",
+    "policy": "ProbeMove",
+    "C_H_s": 15.76,
+    "by_cat": {
+     "activity": 756.841,
+     "find": 8.38,
+     "idle": 653.951,
+     "retrieve": 7.38,
+     "tidy": 57.014
+    },
+    "M_h": 0.033332,
+    "completion": {
+     "cooking#1": {
+      "status": "completed",
+      "detail": "dish done"
+     }
+    },
+    "intentions_sha": "2ea2a229599ad029",
+    "moves": [
+     [
+      "spice",
+      "L4",
+      "plan_completed",
+      true
+     ]
+    ],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 57.3
+   },
+   {
+    "tag": "H_AA_cooking-future_B_ProbeMove_s100",
+    "policy": "ProbeMove",
+    "C_H_s": 8.38,
+    "by_cat": {
+     "activity": 753.841,
+     "find": 8.38,
+     "idle": 653.951,
+     "tidy": 46.634
+    },
+    "M_h": 0.022913,
+    "completion": {
+     "cooking#1": {
+      "status": "completed",
+      "detail": "dish done"
+     }
+    },
+    "intentions_sha": "025d1834c37fb0d9",
+    "moves": [
+     [
+      "spice",
+      "L4",
+      "plan_completed",
+      true
+     ]
+    ],
+    "guard_violations": 0,
+    "history_problems": [],
+    "wall_s": 53.8
+   }
+  ]
+ }
+}

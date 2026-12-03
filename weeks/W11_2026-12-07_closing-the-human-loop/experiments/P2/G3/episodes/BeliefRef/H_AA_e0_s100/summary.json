@@ -1,0 +1,117 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "BeliefRef",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(coverage-gated truth; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "11b8e25b4c3d150d",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 133.395,
+    "params": {
+     "variant": "pause_resume",
+     "read1_s": 506.613,
+     "read2_s": 699.349,
+     "pause_s": 385.144
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 175.714
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "11b8e25b4c3d150d"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 15.76,
+  "by_category_s": {
+   "activity": 1270.71,
+   "find": 8.38,
+   "idle": 518.539,
+   "retrieve": 7.38
+  },
+  "counts": {
+   "activity": 12,
+   "find": 2,
+   "idle": 2,
+   "retrieve": 2
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 15.76,
+  "overlap_s": 0.0,
+  "distance_m": 56.508
+ },
+ "burden": {
+  "M_h": 0.015872,
+  "integral_D_s": 76.184,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 304.737,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "completed",
+   "detail": "finished reading"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 304.737,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 1,
+  "moves_attempted": 2,
+  "moves_placed": 2
+ },
+ "moves": [
+  {
+   "target": "book",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 960.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  },
+  {
+   "target": "book",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 2100.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}

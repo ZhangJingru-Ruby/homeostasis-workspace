@@ -1,0 +1,31 @@
+{
+ "case": "H0:S-Pause-visible:p2:c4",
+ "policy": "Immediate",
+ "mode": "sg_full+recon",
+ "reproduction_check": {
+  "moves_equal": true,
+  "history_equal": true,
+  "a4_equal": true
+ },
+ "moves": [
+  10
+ ],
+ "refused": [
+  3,
+  4,
+  5,
+  9
+ ],
+ "tier": "T2-embodied, decision=sg_full+recon, planning=reconstructed(perceived cube poses + declared priors)",
+ "gif": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gif06/GIF06_sensor_grounded_loop.gif",
+  "gif_size": [
+   700,
+   375
+  ],
+  "frames": 50,
+  "duration_s": 23.7,
+  "mp4": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gif06/GIF06_sensor_grounded_loop.mp4"
+ },
+ "frozen_reference": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/RECON/demo/run"
+}

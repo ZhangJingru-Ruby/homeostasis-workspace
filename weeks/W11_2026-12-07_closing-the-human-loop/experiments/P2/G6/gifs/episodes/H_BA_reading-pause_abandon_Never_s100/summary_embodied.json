@@ -1,0 +1,123 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BA",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "Never",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-embodied(KinDER Shelf3D+ o5; planning privileged)",
+ "observer_tier": "T2 visibility_filtered (robot RGB-D views at 2 fixed poses; seg-pixel gating; sim identity = privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "4330c15935a8954f",
+ "intentions": {
+  "household": "H_BA",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 314.325,
+    "params": {
+     "variant": "pause_abandon",
+     "read1_s": 559.353,
+     "read2_s": 501.919,
+     "pause_s": 1320.126
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 757.012
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "4330c15935a8954f"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 597.607,
+   "idle": 1634.451
+  },
+  "counts": {
+   "activity": 7,
+   "idle": 2
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 0.0,
+  "overlap_s": 0,
+  "distance_m": 28.254
+ },
+ "burden": {
+  "M_h": 0.133747,
+  "integral_D_s": 641.985,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 2567.941,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "abandoned",
+   "detail": "did not come back to the book"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 2567.941,
+  "SR_at_T": {
+   "book": 0,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 33.511,
+ "guard": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 9
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "observer_diag": {
+  "n": 81,
+  "unreached": 0,
+  "obs_wall_s_mean": 0.362
+ },
+ "move_eval": [],
+ "cube_map": {
+  "book": "cube0",
+  "mug": "cube1",
+  "spice": "cube2",
+  "bowl": "cube3"
+ },
+ "episode_wall_s": 34.2,
+ "gif": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/episodes/H_BA_reading-pause_abandon_Never_s100/H_BA_reading-pause_abandon_Never_s100.gif",
+  "gif_size": [
+   700,
+   375
+  ],
+  "frames": 20,
+  "duration_s": 7.1,
+  "mp4": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/episodes/H_BA_reading-pause_abandon_Never_s100/H_BA_reading-pause_abandon_Never_s100.mp4"
+ }
+}

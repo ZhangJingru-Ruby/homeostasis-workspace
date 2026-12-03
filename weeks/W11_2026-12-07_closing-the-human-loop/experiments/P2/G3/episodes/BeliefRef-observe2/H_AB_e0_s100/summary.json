@@ -1,0 +1,92 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AB",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "BeliefRef-observe2",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(coverage-gated truth; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "6fff33aa714e3841",
+ "intentions": {
+  "household": "H_AB",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 259.038,
+    "params": {
+     "variant": "finish",
+     "read1_s": 829.298,
+     "read2_s": 787.094,
+     "pause_s": 479.425
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 354.763
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "6fff33aa714e3841"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 867.552,
+   "idle": 613.801,
+   "tidy": 38.254
+  },
+  "counts": {
+   "activity": 7,
+   "idle": 2,
+   "tidy": 6
+  },
+  "tidy_s_not_in_eq1": 38.254,
+  "C_H_plus_tidy_s_diagnostic": 38.254,
+  "overlap_s": 0,
+  "distance_m": 56.508
+ },
+ "burden": {
+  "M_h": 0.019857,
+  "integral_D_s": 95.315,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 381.258,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "completed",
+   "detail": "finished in one sitting"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 381.258,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 0.002
+}

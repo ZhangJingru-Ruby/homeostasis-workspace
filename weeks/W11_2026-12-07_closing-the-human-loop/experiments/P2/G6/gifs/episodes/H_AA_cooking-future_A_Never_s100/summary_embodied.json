@@ -1,0 +1,125 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 0,
+ "seed": 100,
+ "policy": "Never",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-embodied(KinDER Shelf3D+ o5; planning privileged)",
+ "observer_tier": "T2 visibility_filtered (robot RGB-D views at 2 fixed poses; seg-pixel gating; sim identity = privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "2ea2a229599ad029",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 133.395,
+    "params": {
+     "variant": "future_A",
+     "cook1_s": 358.786,
+     "away_s": 236.441,
+     "cook2_s": 313.307
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 284.115
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "2ea2a229599ad029"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 759.841,
+   "idle": 653.951,
+   "tidy": 57.014
+  },
+  "counts": {
+   "activity": 19,
+   "idle": 3,
+   "tidy": 11
+  },
+  "tidy_s_not_in_eq1": 57.014,
+  "C_H_plus_tidy_s_diagnostic": 57.014,
+  "overlap_s": 0,
+  "distance_m": 84.762
+ },
+ "burden": {
+  "M_h": 0.033332,
+  "integral_D_s": 159.995,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 329.37,
+   "bowl": 310.609
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 639.979,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 45.145,
+ "guard": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 35
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "observer_diag": {
+  "n": 81,
+  "unreached": 0,
+  "obs_wall_s_mean": 0.367
+ },
+ "move_eval": [],
+ "cube_map": {
+  "book": "cube0",
+  "mug": "cube1",
+  "spice": "cube2",
+  "bowl": "cube3"
+ },
+ "episode_wall_s": 45.9,
+ "gif": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/episodes/H_AA_cooking-future_A_Never_s100/H_AA_cooking-future_A_Never_s100.gif",
+  "gif_size": [
+   700,
+   375
+  ],
+  "frames": 71,
+  "duration_s": 28.0,
+  "mp4": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G6/gifs/episodes/H_AA_cooking-future_A_Never_s100/H_AA_cooking-future_A_Never_s100.mp4"
+ }
+}

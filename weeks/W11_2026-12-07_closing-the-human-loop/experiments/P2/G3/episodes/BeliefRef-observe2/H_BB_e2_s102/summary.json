@@ -1,0 +1,113 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BB",
+ "episode_id": 2,
+ "seed": 102,
+ "policy": "BeliefRef-observe2",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(coverage-gated truth; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "baff3f6e4464c438",
+ "intentions": {
+  "household": "H_BB",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 328.101,
+    "params": {
+     "variant": "mug",
+     "read1_s": 566.969,
+     "read2_s": 487.456,
+     "pause_s": 985.338
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 333.876
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "baff3f6e4464c438"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 1161.439,
+   "idle": 328.101
+  },
+  "counts": {
+   "activity": 21,
+   "idle": 1
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 0.0,
+  "overlap_s": 0,
+  "distance_m": 37.014
+ },
+ "burden": {
+  "M_h": 0.15523,
+  "integral_D_s": 745.103,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 1460.206,
+   "mug": 1520.206,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "completed",
+   "detail": "finished reading"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 2980.412,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 2,
+  "moves_placed": 2
+ },
+ "moves": [
+  {
+   "target": "book",
+   "dest": "L3",
+   "source": "WORKTOP",
+   "t": 2940.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "P(return | 1440s) = 0.00 < 0.25 (n=5); WHERE L3 from 1 obs"
+  },
+  {
+   "target": "mug",
+   "dest": "L4",
+   "source": "WORKTOP",
+   "t": 3000.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "P(return | 1500s) = 0.00 < 0.25 (n=5); default WHERE L4"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}

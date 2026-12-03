@@ -1,0 +1,119 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 0,
+ "seed": 101,
+ "policy": "ProbeMove",
+ "policy_tier": "probe(experimenter-chosen object; public trigger)",
+ "awareness": "unaware",
+ "world_tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+ "observer_tier": "T2-prpl PRIVILEGED observation (sim truth, full coverage; no calibrated observation poses)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "cc80cc7185692b84",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 316.536,
+    "params": {
+     "variant": "future_A",
+     "cook1_s": 266.242,
+     "away_s": 259.691,
+     "cook2_s": 427.841
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 132.817
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "cc80cc7185692b84"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 9.93,
+  "by_category_s": {
+   "activity": 754.346,
+   "find": 5.465,
+   "idle": 709.044,
+   "retrieve": 4.465,
+   "tidy": 34.667
+  },
+  "counts": {
+   "activity": 18,
+   "find": 2,
+   "idle": 3,
+   "retrieve": 2,
+   "tidy": 11
+  },
+  "tidy_s_not_in_eq1": 34.667,
+  "C_H_plus_tidy_s_diagnostic": 44.597,
+  "overlap_s": 0.0,
+  "distance_m": 40.86
+ },
+ "burden": {
+  "M_h": 0.032877,
+  "integral_D_s": 157.809,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "spice": 164.274,
+   "bowl": 151.344
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 315.618,
+  "SR_at_T": {
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 1,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "STAGING",
+   "t": 720.0,
+   "tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+   "cube": "cube0",
+   "placed": true,
+   "robot_time_s": 23.4,
+   "planning_time_s": 3.09,
+   "completion": "plan_completed",
+   "plan_length": 234,
+   "env_steps": 234,
+   "final_placement": "COUNTER_RIGHT",
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "nontarget_displacement_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "full_move_strict": true,
+   "exec_time_s": 0.35,
+   "policy_why": "probe: resident absent 2 epochs"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 3.447
+}

@@ -1,0 +1,106 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AA",
+ "episode_id": 0,
+ "seed": 101,
+ "policy": "Never",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+ "observer_tier": "T2-prpl PRIVILEGED observation (sim truth, full coverage; no calibrated observation poses)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "bccd5add0881e666",
+ "intentions": {
+  "household": "H_AA",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 316.536,
+    "params": {
+     "variant": "future_B",
+     "cook1_s": 266.242,
+     "away_s": 259.691,
+     "cook2_s": 427.841
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 132.817
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "bccd5add0881e666"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 6.0,
+  "by_category_s": {
+   "activity": 751.346,
+   "clear": 6.0,
+   "idle": 709.044,
+   "tidy": 34.667
+  },
+  "counts": {
+   "activity": 17,
+   "clear": 2,
+   "idle": 3,
+   "tidy": 11
+  },
+  "tidy_s_not_in_eq1": 34.667,
+  "C_H_plus_tidy_s_diagnostic": 40.667,
+  "overlap_s": 0.0,
+  "distance_m": 37.93
+ },
+ "burden": {
+  "M_h": 0.107466,
+  "integral_D_s": 515.838,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "spice": 880.332,
+   "bowl": 151.344
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 1031.676,
+  "SR_at_T": {
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 0.006,
+ "guard": {
+  "writes_by_caller": {
+   "scenario_setup": 1,
+   "resident_executor": 16
+  },
+  "violations": 0,
+  "robot_side_writes": 0,
+  "all_writes_robot_unchanged": true,
+  "all_writes_others_unchanged": true
+ },
+ "move_eval": [],
+ "cube_map": {
+  "spice": "cube0",
+  "bowl": "cube1"
+ },
+ "episode_wall_s": 1.4
+}

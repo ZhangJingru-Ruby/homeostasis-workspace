@@ -1,0 +1,88 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_AB",
+ "episode_id": 0,
+ "seed": 101,
+ "policy": "Never",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T2-prpl(KinDER PrplLab3D-o2; planning privileged; floor->counter only)",
+ "observer_tier": "T2-prpl PRIVILEGED observation (sim truth, full coverage; no calibrated observation poses)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "400c1b4f16e0bd0d",
+ "intentions": {
+  "household": "H_AB",
+  "activities": [
+   {
+    "id": "cooking#1",
+    "program": "cooking",
+    "onset_s": 150.131,
+    "params": {
+     "variant": "future_A",
+     "cook1_s": 364.495,
+     "away_s": 203.539,
+     "cook2_s": 243.673
+    },
+    "cleanup": {
+     "do": true,
+     "delay_s": 247.84
+    }
+   }
+  ],
+  "forced": true,
+  "sha": "400c1b4f16e0bd0d"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 671.431,
+   "idle": 601.51,
+   "tidy": 34.667
+  },
+  "counts": {
+   "activity": 19,
+   "idle": 3,
+   "tidy": 11
+  },
+  "tidy_s_not_in_eq1": 34.667,
+  "C_H_plus_tidy_s_diagnostic": 34.667,
+  "overlap_s": 0,
+  "distance_m": 37.93
+ },
+ "burden": {
+  "M_h": 0.05684,
+  "integral_D_s": 272.832,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "spice": 279.297,
+   "bowl": 266.367
+  }
+ },
+ "completion": {
+  "cooking#1": {
+   "status": "completed",
+   "detail": "dish done"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 545.664,
+  "SR_at_T": {
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 0,
+  "moves_placed": 0
+ },
+ "moves": [],
+ "history_problems": [],
+ "wall_s": 0.006
+}

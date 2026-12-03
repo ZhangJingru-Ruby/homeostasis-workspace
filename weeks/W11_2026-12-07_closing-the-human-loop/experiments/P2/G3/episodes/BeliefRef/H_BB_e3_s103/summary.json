@@ -1,0 +1,102 @@
+{
+ "protocol": "p2-v1",
+ "household_id": "H_BB",
+ "episode_id": 3,
+ "seed": 103,
+ "policy": "BeliefRef",
+ "policy_tier": "public",
+ "awareness": "unaware",
+ "world_tier": "T1-symbolic",
+ "observer_tier": "T1-symbolic(coverage-gated truth; identity privileged)",
+ "T_s": 4800.0,
+ "epoch_s": 60.0,
+ "intentions_sha": "345601142c783b73",
+ "intentions": {
+  "household": "H_BB",
+  "activities": [
+   {
+    "id": "reading#1",
+    "program": "reading",
+    "onset_s": 275.444,
+    "params": {
+     "variant": "pause_abandon",
+     "read1_s": 706.91,
+     "read2_s": 552.521,
+     "pause_s": 1002.118
+    },
+    "cleanup": {
+     "do": false,
+     "delay_s": 343.268
+    }
+   }
+  ],
+  "forced": false,
+  "sha": "345601142c783b73"
+ },
+ "time_model": {
+  "v_walk_mps": 1.0,
+  "t_inspect_s": 4.0,
+  "t_take_s": 3.0,
+  "t_put_s": 3.0,
+  "source": "declared simulated assumptions (p2-v1); no published calibration used"
+ },
+ "effort": {
+  "C_H_s": 0.0,
+  "by_category_s": {
+   "activity": 745.164,
+   "idle": 1277.562
+  },
+  "counts": {
+   "activity": 7,
+   "idle": 2
+  },
+  "tidy_s_not_in_eq1": 0.0,
+  "C_H_plus_tidy_s_diagnostic": 0.0,
+  "overlap_s": 0,
+  "distance_m": 28.254
+ },
+ "burden": {
+  "M_h": 0.0,
+  "integral_D_s": 0.0,
+  "T_s": 4800.0,
+  "off_theta_released_s": {
+   "book": 0.0,
+   "mug": 0.0,
+   "spice": 0.0,
+   "bowl": 0.0
+  }
+ },
+ "completion": {
+  "reading#1": {
+   "status": "abandoned",
+   "detail": "did not come back to the book"
+  }
+ },
+ "a4_analogue": {
+  "mess_s": 0.0,
+  "SR_at_T": {
+   "book": 1,
+   "mug": 1,
+   "spice": 1,
+   "bowl": 1
+  },
+  "search_inspections": 0,
+  "moves_attempted": 1,
+  "moves_placed": 1
+ },
+ "moves": [
+  {
+   "target": "book",
+   "dest": "L3",
+   "source": "WORKTOP",
+   "t": 1320.0,
+   "tier": "T1-symbolic",
+   "robot_time_s": 60.0,
+   "completion": "abstract_success",
+   "placed": true,
+   "policy_why": "no WHEN evidence (n=0): default wait 5 epochs; WHERE L3 from 1 obs"
+  }
+ ],
+ "history_problems": [],
+ "wall_s": 0.002
+}

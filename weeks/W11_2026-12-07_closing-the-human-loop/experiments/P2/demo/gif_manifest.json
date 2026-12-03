@@ -1,0 +1,65 @@
+{
+ "GIF01_human_mechanism": {
+  "lite": "demo/GIF01_human_mechanism.gif",
+  "lite_frames": 36,
+  "lite_MB": 2.64,
+  "duration_s": 22.1,
+  "full_source": "G6/gifs/GIF01_human_mechanism.gif",
+  "full_MB": 13.5,
+  "full_sha256": "1b85bc6f096c98bfc65be8cd51f8a4e8c499009b9dc5b8015e99a6a020544d65"
+ },
+ "GIF02_reading": {
+  "lite": "demo/GIF02_reading.gif",
+  "lite_frames": 74,
+  "lite_MB": 5.38,
+  "duration_s": 40.4,
+  "full_source": "G6/gifs/GIF02_reading.gif",
+  "full_MB": 28.0,
+  "full_sha256": "f647b3408847d01457c0001f7ad9adb523cccf811a6f38161739d381c1eab576"
+ },
+ "GIF03_cooking": {
+  "lite": "demo/GIF03_cooking.gif",
+  "lite_frames": 116,
+  "lite_MB": 8.6,
+  "duration_s": 64.0,
+  "full_source": "G6/gifs/GIF03_cooking.gif",
+  "full_MB": 45.5,
+  "full_sha256": "54f97ca362cb988ada8f624e4deae64a1eeb1ffa1f3ce35bb4db0435a46097ce"
+ },
+ "GIF04_consequences": {
+  "lite": "demo/GIF04_consequences.gif",
+  "lite_frames": 155,
+  "lite_MB": 11.34,
+  "duration_s": 84.8,
+  "full_source": "G6/gifs/GIF04_consequences.gif",
+  "full_MB": 67.9,
+  "full_sha256": "f542e8ebafa6a9713a54beb35ae86d4e015da07e0fe00de438e4d08029f0571f"
+ },
+ "GIF05_prpllab3d": {
+  "lite": "demo/GIF05_prpllab3d.gif",
+  "lite_frames": 208,
+  "lite_MB": 15.02,
+  "duration_s": 111.0,
+  "full_source": "G5_prpl/GIF05_prpllab3d.gif",
+  "full_MB": 85.2,
+  "full_sha256": "38d35a9e521b679d290db3065189d440f6da09ea3d5a75d75806fe08c0acff7b"
+ },
+ "GIF06_sensor_grounded_loop": {
+  "lite": "demo/GIF06_sensor_grounded_loop.gif",
+  "lite_frames": 36,
+  "lite_MB": 2.03,
+  "duration_s": 23.7,
+  "full_source": "G6/gif06/GIF06_sensor_grounded_loop.gif",
+  "full_MB": 4.2,
+  "full_sha256": "94bfb9d05bb32d2cb5f972ec136490376a3fe116a19dfa225785f5bd79ab9e12"
+ },
+ "GIF00_G1_standard": {
+  "lite": "demo/GIF00_G1_standard.gif",
+  "lite_frames": 56,
+  "lite_MB": 2.62,
+  "duration_s": 25.5,
+  "full_source": "G1B/GIF00_G1_S-Pause-away_Immediate_s0.gif",
+  "full_MB": 24.8,
+  "full_sha256": "0050c6421c9a6a75f21d929be1f672a340b040109615a4e2f75e1c8163839e0c"
+ }
+}
