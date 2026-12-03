@@ -1,0 +1,73 @@
+{
+ "intentions_sha": "58ff729d4f19e37f",
+ "rows": [
+  {
+   "tag": "shelf3d_H_BB_seq-reading_then_cooking_Never_s107",
+   "C_H_s": 29.52,
+   "M_h": 0.301214,
+   "intentions_sha": "58ff729d4f19e37f",
+   "moves": [],
+   "completion": {
+    "reading#1": {
+     "status": "completed",
+     "detail": "finished reading"
+    },
+    "cooking_seq#2": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "n_states": 1693,
+   "wall_s": 34.6,
+   "by_cat": {
+    "activity": 2021.031,
+    "clear": 29.52,
+    "idle": 2212.705
+   }
+  },
+  {
+   "tag": "shelf3d_H_BB_seq-reading_then_cooking_OracleRelease-capable_s107",
+   "C_H_s": 0.0,
+   "M_h": 0.037755,
+   "intentions_sha": "58ff729d4f19e37f",
+   "moves": [
+    [
+     "cube0",
+     "L3",
+     "plan_completed",
+     false
+    ],
+    [
+     "cube1",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube2",
+     "L3",
+     "plan_completed",
+     false
+    ]
+   ],
+   "completion": {
+    "reading#1": {
+     "status": "completed",
+     "detail": "finished reading"
+    },
+    "cooking_seq#2": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "n_states": 2647,
+   "wall_s": 40.9,
+   "by_cat": {
+    "activity": 2021.031,
+    "idle": 2212.705
+   },
+   "dE_H_s": 29.52,
+   "dM_h": 0.263459
+  }
+ ]
+}

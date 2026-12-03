@@ -1,0 +1,11 @@
+{
+ "runs": 5,
+ "epochs": 405,
+ "det": 642,
+ "wrong": 0,
+ "sg_none_vf_seen": 168,
+ "sg_seen_vf_none": 0,
+ "amb": 156,
+ "unobs_withheld": 12,
+ "human_wrong": 0
+}

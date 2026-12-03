@@ -1,0 +1,1587 @@
+[
+ {
+  "case": "H_AA:cooking:future_B:WaitK:100",
+  "vf": {
+   "C_H_s": 28.38,
+   "M_h": 0.064234,
+   "moves": [
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "025d1834c37fb0d9"
+  },
+  "sg": {
+   "C_H_s": 14.38,
+   "M_h": 0.063381,
+   "moves": [
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "025d1834c37fb0d9"
+  },
+  "sg_move_classes": [
+   [
+    "spice",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    1440.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      1.0,
+      0.0
+     ],
+     "yaw_err_deg": -0.1
+    }
+   ]
+  ],
+  "observation_agreement_vs_vf_shadow": {
+   "epochs": 81,
+   "human_agree": 81,
+   "objects_agree": 60,
+   "epochs_with_ambiguity": 21,
+   "disagreements": [
+    {
+     "t": 180.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 240.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 300.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 360.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 420.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 480.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 540.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 600.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 660.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 720.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 780.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 840.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 900.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 960.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1020.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1080.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1140.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1200.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1260.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1320.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1380.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "case": "H_AA:cooking:future_B:ProbeMove:100",
+  "vf": {
+   "C_H_s": 8.38,
+   "M_h": 0.022913,
+   "moves": [
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "025d1834c37fb0d9"
+  },
+  "sg": {
+   "C_H_s": 14.38,
+   "M_h": 0.063381,
+   "moves": [
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "025d1834c37fb0d9"
+  },
+  "sg_move_classes": [
+   [
+    "spice",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    1440.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      1.0,
+      0.0
+     ],
+     "yaw_err_deg": -0.1
+    }
+   ]
+  ],
+  "observation_agreement_vs_vf_shadow": {
+   "epochs": 81,
+   "human_agree": 81,
+   "objects_agree": 60,
+   "epochs_with_ambiguity": 21,
+   "disagreements": [
+    {
+     "t": 180.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 240.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 300.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 360.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 420.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 480.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 540.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 600.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 660.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 720.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 780.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 840.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 900.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 960.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1020.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1080.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1140.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1200.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1260.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1320.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1380.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "case": "H_AA:cooking:future_A:WaitK:100",
+  "vf": {
+   "C_H_s": 22.38,
+   "M_h": 0.033701,
+   "moves": [
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "2ea2a229599ad029"
+  },
+  "sg": {
+   "C_H_s": 8.38,
+   "M_h": 0.032848,
+   "moves": [
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "2ea2a229599ad029"
+  },
+  "sg_move_classes": [
+   [
+    "spice",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    1440.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      0.6,
+      0.0
+     ],
+     "yaw_err_deg": -0.0
+    }
+   ]
+  ],
+  "observation_agreement_vs_vf_shadow": {
+   "epochs": 81,
+   "human_agree": 81,
+   "objects_agree": 60,
+   "epochs_with_ambiguity": 16,
+   "disagreements": [
+    {
+     "t": 180.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 240.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 300.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 360.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 420.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 480.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 540.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 600.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 660.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 720.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 780.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 840.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ],
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 900.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ],
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 960.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ],
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 1020.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ],
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 1080.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ],
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 1140.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1200.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1260.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1320.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1380.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "case": "H_AA:cooking:future_B:WaitK:101",
+  "vf": {
+   "C_H_s": 29.76,
+   "M_h": 0.056363,
+   "moves": [
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "bccd5add0881e666"
+  },
+  "sg": {
+   "C_H_s": 6.0,
+   "M_h": 0.055282,
+   "moves": [],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "bccd5add0881e666"
+  },
+  "sg_move_classes": [],
+  "observation_agreement_vs_vf_shadow": {
+   "epochs": 81,
+   "human_agree": 81,
+   "objects_agree": 61,
+   "epochs_with_ambiguity": 20,
+   "disagreements": [
+    {
+     "t": 360.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 420.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 480.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 540.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 600.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 660.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 720.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 780.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 840.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 900.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 960.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1020.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1080.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1140.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1200.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1260.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1320.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1380.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1440.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    },
+    {
+     "t": 1500.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WORKTOP"
+      ],
+      "bowl": [
+       null,
+       "WORKTOP"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "case": "H_BB:cooking:future_B:WaitK:100",
+  "vf": {
+   "C_H_s": 29.76,
+   "M_h": 0.197049,
+   "moves": [
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "b1484195a33a5d28"
+  },
+  "sg": {
+   "C_H_s": 29.76,
+   "M_h": 0.197049,
+   "moves": [
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube2",
+     "L4",
+     "plan_completed",
+     true
+    ],
+    [
+     "cube3",
+     "L4",
+     "plan_completed",
+     true
+    ]
+   ],
+   "completion": {
+    "cooking#1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "intentions_sha": "b1484195a33a5d28"
+  },
+  "sg_move_classes": [
+   [
+    "bowl",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    840.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      1.0,
+      0.0
+     ],
+     "yaw_err_deg": -0.1
+    }
+   ],
+   [
+    "spice",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    900.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      0.6,
+      0.0
+     ],
+     "yaw_err_deg": -0.0
+    }
+   ],
+   [
+    "bowl",
+    "plan_completed",
+    "executed",
+    [
+     "cube0",
+     "cube1"
+    ],
+    null,
+    "selective_strict",
+    2760.0,
+    {
+     "xyz_err_mm": [
+      -0.1,
+      0.6,
+      0.0
+     ],
+     "yaw_err_deg": -0.0
+    }
+   ]
+  ],
+  "observation_agreement_vs_vf_shadow": {
+   "epochs": 81,
+   "human_agree": 81,
+   "objects_agree": 79,
+   "epochs_with_ambiguity": 0,
+   "disagreements": [
+    {
+     "t": 120.0,
+     "human": null,
+     "objects_diff": {
+      "spice": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    },
+    {
+     "t": 2040.0,
+     "human": null,
+     "objects_diff": {
+      "bowl": [
+       null,
+       "WITH_RESIDENT"
+      ]
+     }
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,1423 @@
+[
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_Never_s100",
+  "C_H_s": 0.0,
+  "M_h": 0.063618,
+  "intentions_sha": "2ea2a229599ad029",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 35,
+  "wall_s": 2.2,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 730.597,
+   "idle": 653.951,
+   "tidy": 29.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_WaitK_s100",
+  "C_H_s": 4.0,
+  "M_h": 0.061725,
+  "intentions_sha": "2ea2a229599ad029",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 353,
+  "wall_s": 8.9,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 730.597,
+   "find": 4.0,
+   "idle": 653.951,
+   "tidy": 23.252
+  },
+  "dE_H_s": -4.0,
+  "dM_h": 0.001893
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s100",
+  "C_H_s": 7.0,
+  "M_h": 0.063618,
+  "intentions_sha": "2ea2a229599ad029",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 331,
+  "wall_s": 8.4,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 727.597,
+   "find": 4.0,
+   "idle": 653.951,
+   "retrieve": 3.0,
+   "tidy": 29.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_Never_s101",
+  "C_H_s": 0.0,
+  "M_h": 0.032098,
+  "intentions_sha": "cc80cc7185692b84",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 35,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 752.587,
+   "idle": 709.044,
+   "tidy": 29.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_WaitK_s101",
+  "C_H_s": 0.0,
+  "M_h": 0.032098,
+  "intentions_sha": "cc80cc7185692b84",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 35,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 752.587,
+   "idle": 709.044,
+   "tidy": 29.252
+  },
+  "dE_H_s": 0.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s101",
+  "C_H_s": 7.0,
+  "M_h": 0.032098,
+  "intentions_sha": "cc80cc7185692b84",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 282,
+  "wall_s": 8.3,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 749.587,
+   "find": 4.0,
+   "idle": 709.044,
+   "retrieve": 3.0,
+   "tidy": 29.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_Never_s102",
+  "C_H_s": 0.0,
+  "M_h": 0.033343,
+  "intentions_sha": "6393003ea5726c4d",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 35,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 782.664,
+   "idle": 509.605,
+   "tidy": 29.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_WaitK_s102",
+  "C_H_s": 7.0,
+  "M_h": 0.033343,
+  "intentions_sha": "6393003ea5726c4d",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 325,
+  "wall_s": 21.7,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 779.664,
+   "find": 4.0,
+   "idle": 509.605,
+   "retrieve": 3.0,
+   "tidy": 29.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s102",
+  "C_H_s": 7.0,
+  "M_h": 0.033343,
+  "intentions_sha": "6393003ea5726c4d",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 289,
+  "wall_s": 12.5,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 779.664,
+   "find": 4.0,
+   "idle": 509.605,
+   "retrieve": 3.0,
+   "tidy": 29.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_Never_s100",
+  "C_H_s": 6.0,
+  "M_h": 0.057611,
+  "intentions_sha": "025d1834c37fb0d9",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.6,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 724.597,
+   "idle": 653.951,
+   "recover": 6.0,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_WaitK_s100",
+  "C_H_s": 10.0,
+  "M_h": 0.055926,
+  "intentions_sha": "025d1834c37fb0d9",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 326,
+  "wall_s": 9.5,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 724.597,
+   "find": 4.0,
+   "idle": 653.951,
+   "recover": 6.0,
+   "tidy": 13.252
+  },
+  "dE_H_s": -4.0,
+  "dM_h": 0.001685
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s100",
+  "C_H_s": 4.0,
+  "M_h": 0.039954,
+  "intentions_sha": "025d1834c37fb0d9",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 327,
+  "wall_s": 8.3,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 724.597,
+   "find": 4.0,
+   "idle": 653.951,
+   "tidy": 23.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.017657
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_Never_s101",
+  "C_H_s": 6.0,
+  "M_h": 0.044272,
+  "intentions_sha": "bccd5add0881e666",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.6,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 746.587,
+   "idle": 709.044,
+   "recover": 6.0,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_WaitK_s101",
+  "C_H_s": 6.0,
+  "M_h": 0.044272,
+  "intentions_sha": "bccd5add0881e666",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 746.587,
+   "idle": 709.044,
+   "recover": 6.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": 0.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s101",
+  "C_H_s": 4.0,
+  "M_h": 0.027257,
+  "intentions_sha": "bccd5add0881e666",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 278,
+  "wall_s": 8.3,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 746.587,
+   "find": 4.0,
+   "idle": 709.044,
+   "tidy": 23.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.017015
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_Never_s102",
+  "C_H_s": 6.0,
+  "M_h": 0.046827,
+  "intentions_sha": "38724d2d28e63524",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.6,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 776.664,
+   "idle": 509.605,
+   "recover": 6.0,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_WaitK_s102",
+  "C_H_s": 13.0,
+  "M_h": 0.046827,
+  "intentions_sha": "38724d2d28e63524",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 322,
+  "wall_s": 21.8,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 773.664,
+   "find": 4.0,
+   "idle": 509.605,
+   "recover": 6.0,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s102",
+  "C_H_s": 4.0,
+  "M_h": 0.025427,
+  "intentions_sha": "38724d2d28e63524",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 285,
+  "wall_s": 12.2,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 776.664,
+   "find": 4.0,
+   "idle": 509.605,
+   "tidy": 23.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.0214
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_Never_s100",
+  "C_H_s": 0.0,
+  "M_h": 0.039145,
+  "intentions_sha": "a6bae87a42e7a200",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 992.429,
+   "idle": 961.445,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_WaitK_s100",
+  "C_H_s": 7.0,
+  "M_h": 0.039145,
+  "intentions_sha": "a6bae87a42e7a200",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "planning_failed",
+    null
+   ],
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 665,
+  "wall_s": 92.5,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "planning_failed",
+    "full_move_strict": null,
+    "grasped_sequence": null,
+    "reverted_steps": null,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 989.429,
+   "find": 4.0,
+   "idle": 961.445,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_ProbeMove_s100",
+  "C_H_s": 7.0,
+  "M_h": 0.039145,
+  "intentions_sha": "a6bae87a42e7a200",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 328,
+  "wall_s": 8.0,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 989.429,
+   "find": 4.0,
+   "idle": 961.445,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_Never_s101",
+  "C_H_s": 0.0,
+  "M_h": 0.02751,
+  "intentions_sha": "400c1b4f16e0bd0d",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.6,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 666.672,
+   "idle": 601.51,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_WaitK_s101",
+  "C_H_s": 0.0,
+  "M_h": 0.02751,
+  "intentions_sha": "400c1b4f16e0bd0d",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 334,
+  "wall_s": 18.7,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 666.672,
+   "idle": 601.51,
+   "tidy": 19.252
+  },
+  "dE_H_s": 0.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_ProbeMove_s101",
+  "C_H_s": 7.0,
+  "M_h": 0.02751,
+  "intentions_sha": "400c1b4f16e0bd0d",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 279,
+  "wall_s": 8.1,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 663.672,
+   "find": 4.0,
+   "idle": 601.51,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_Never_s102",
+  "C_H_s": 0.0,
+  "M_h": 0.032728,
+  "intentions_sha": "e4882d943e3713a8",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 32,
+  "wall_s": 1.6,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 778.948,
+   "idle": 1018.35,
+   "tidy": 19.252
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_WaitK_s102",
+  "C_H_s": 7.0,
+  "M_h": 0.032728,
+  "intentions_sha": "e4882d943e3713a8",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 888,
+  "wall_s": 57.5,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 775.948,
+   "find": 4.0,
+   "idle": 1018.35,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_A_ProbeMove_s102",
+  "C_H_s": 7.0,
+  "M_h": 0.032728,
+  "intentions_sha": "e4882d943e3713a8",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 286,
+  "wall_s": 12.5,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 775.948,
+   "find": 4.0,
+   "idle": 1018.35,
+   "retrieve": 3.0,
+   "tidy": 19.252
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_Never_s100",
+  "C_H_s": 6.0,
+  "M_h": 0.037408,
+  "intentions_sha": "3a67225c0deaeff6",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 25,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 986.429,
+   "idle": 961.445,
+   "recover": 6.0
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_WaitK_s100",
+  "C_H_s": 13.0,
+  "M_h": 0.037408,
+  "intentions_sha": "3a67225c0deaeff6",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "planning_failed",
+    null
+   ],
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 635,
+  "wall_s": 95.0,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "planning_failed",
+    "full_move_strict": null,
+    "grasped_sequence": null,
+    "reverted_steps": null,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 983.429,
+   "find": 4.0,
+   "idle": 961.445,
+   "recover": 6.0,
+   "retrieve": 3.0
+  },
+  "dE_H_s": -7.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_ProbeMove_s100",
+  "C_H_s": 4.0,
+  "M_h": 0.01011,
+  "intentions_sha": "3a67225c0deaeff6",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 324,
+  "wall_s": 8.3,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 986.429,
+   "find": 4.0,
+   "idle": 961.445,
+   "tidy": 13.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.027298
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_Never_s101",
+  "C_H_s": 6.0,
+  "M_h": 0.022895,
+  "intentions_sha": "7d01064d32e06b2e",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 25,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 660.672,
+   "idle": 601.51,
+   "recover": 6.0
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_WaitK_s101",
+  "C_H_s": 6.0,
+  "M_h": 0.022895,
+  "intentions_sha": "7d01064d32e06b2e",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 329,
+  "wall_s": 11.3,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 660.672,
+   "idle": 601.51,
+   "recover": 6.0
+  },
+  "dE_H_s": 0.0,
+  "dM_h": 0.0
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_ProbeMove_s101",
+  "C_H_s": 4.0,
+  "M_h": 0.012578,
+  "intentions_sha": "7d01064d32e06b2e",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 275,
+  "wall_s": 8.6,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 660.672,
+   "find": 4.0,
+   "idle": 601.51,
+   "tidy": 13.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.010317
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_Never_s102",
+  "C_H_s": 6.0,
+  "M_h": 0.042179,
+  "intentions_sha": "2713540eba3569e1",
+  "moves": [],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 25,
+  "wall_s": 1.7,
+  "move_eval": [],
+  "by_cat": {
+   "activity": 772.948,
+   "idle": 1018.35,
+   "recover": 6.0
+  }
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_WaitK_s102",
+  "C_H_s": 7.0,
+  "M_h": 0.035235,
+  "intentions_sha": "2713540eba3569e1",
+  "moves": [
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ],
+   [
+    "bowl",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 869,
+  "wall_s": 45.9,
+  "move_eval": [
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   },
+   {
+    "target": "bowl",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube1"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 769.948,
+   "find": 4.0,
+   "idle": 1018.35,
+   "retrieve": 3.0
+  },
+  "dE_H_s": -1.0,
+  "dM_h": 0.006944
+ },
+ {
+  "tag": "prpl_counter_H_AB_cooking-future_B_ProbeMove_s102",
+  "C_H_s": 4.0,
+  "M_h": 0.010235,
+  "intentions_sha": "2713540eba3569e1",
+  "moves": [
+   [
+    "spice",
+    "COUNTER_RIGHT",
+    "plan_completed",
+    true
+   ]
+  ],
+  "completion": {
+   "cooking#1": {
+    "status": "completed",
+    "detail": "dish done"
+   }
+  },
+  "n_states": 282,
+  "wall_s": 12.2,
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "reverted_steps": 0,
+    "max_nontarget_disp_mm": null,
+    "hand_empty": null
+   }
+  ],
+  "by_cat": {
+   "activity": 772.948,
+   "find": 4.0,
+   "idle": 1018.35,
+   "tidy": 13.252
+  },
+  "dE_H_s": 2.0,
+  "dM_h": 0.031944
+ }
+]
