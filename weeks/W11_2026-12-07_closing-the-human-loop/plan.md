@@ -1,21 +1,21 @@
 - [x] G0.1 Recover state, verify refs (workspace 1ce2b5f, app f0974f1, tags), create branch w11-learner-ready
 - [x] G0.2 Archive Phase I checklist (docs/plan_phase1_archive.md); write Phase II plan + architecture contract + decision record
 - [x] G0.3 Write Phase II execution spec + sprint checkpoint; commit + push
-- [ ] G1-A PrplLab3D capability audit (T1–T4 × 3 dev seeds) + capability table + slice decision
-- [ ] G1-B W03-layout renderer + standard GIF from a reproduced frozen G1 rollout
-- [ ] G2.1 HouseholdProfile + ActivityProgram + SceneBinding v2 (regions, slots, routes, clear regions)
-- [ ] G2.2 ResidentController + HumanExecutor primitives + TimeModel action records
-- [ ] G2.3 Reading program (finish / pause / leave-for-mug / resume / search / put-back)
-- [ ] G2.4 Interrupted Cooking program (spice + bowl; futures A/B; footprint clear region)
-- [ ] G2.5 Multi-object commitments + attribution tests; private-boundary tests
-- [ ] G4.1 EffortBurdenMeter (C_H, ΔE_H, D_h, M_h) + hand-computed tests
-- [ ] G4.2 Matched Never / Immediate / WaitK examples (symbolic) + sensitivity
-- [ ] G3.1 Four households (timing × placement) + EpisodeSeries + isolation/repro tests
-- [ ] G3.2 Typed public events + reference accumulator + decision update trace
-- [ ] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
-- [ ] G5.2 PrplLab3D slice or labelled fallback
+- [x] G1-A PrplLab3D capability audit (T1–T4 × 3 dev seeds) + capability table + slice decision
+- [x] G1-B W03-layout renderer + standard GIF from a reproduced frozen G1 rollout
+- [x] G2.1 HouseholdProfile + ActivityProgram + SceneBinding v2 (regions, slots, routes, clear regions)
+- [x] G2.2 ResidentController + HumanExecutor primitives + TimeModel action records
+- [x] G2.3 Reading program (finish / pause / leave-for-mug / resume / search / put-back)
+- [x] G2.4 Interrupted Cooking program (spice + bowl; futures A/B; footprint clear region)
+- [x] G2.5 Multi-object commitments + attribution tests; private-boundary tests
+- [x] G4.1 EffortBurdenMeter (C_H, ΔE_H, D_h, M_h) + hand-computed tests
+- [x] G4.2 Matched Never / Immediate / WaitK examples (symbolic) + sensitivity
+- [x] G3.1 Four households (timing × placement) + EpisodeSeries + isolation/repro tests
+- [x] G3.2 Typed public events + reference accumulator + decision update trace
+- [x] G5.1 Shelf3D+ embodied closed loop with the new engine (Reading + Cooking)
+- [x] G5.2 PrplLab3D slice or labelled fallback
 - [ ] G6.1 Full test + regression run (G1/E0 compat), leakage + reserved-seed checks
-- [ ] G6.2 GIFs 01–06 with visual QA
-- [ ] G6.3 Figures 1–8
+- [x] G6.2 GIFs 01–06 with visual QA
+- [x] G6.3 Figures 1–8
 - [ ] G7 Evidence dossier + slide-ready deck content
 - [ ] Final report + STATE/DECISIONS/README + push
