@@ -1,0 +1,20 @@
+{
+ "run": "S-Pause-away_Immediate_s0",
+ "reproduction_check": {
+  "intention_sha": true,
+  "metrics_equal": true,
+  "moves_equal": true,
+  "history_equal": true
+ },
+ "frames": 92,
+ "gif": {
+  "gif": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G1B/GIF00_G1_S-Pause-away_Immediate_s0.gif",
+  "frames": 92,
+  "duration_s": 25.5,
+  "mp4": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G1B/GIF00_G1_S-Pause-away_Immediate_s0.mp4"
+ },
+ "code": "experiments/w11/g1/household (== w11-g1-frozen) + hh2.render",
+ "config": "g1_v1",
+ "tier": "T2-embodied, decision=visibility_filtered, planning=privileged",
+ "wall_clock_s": 30.54
+}

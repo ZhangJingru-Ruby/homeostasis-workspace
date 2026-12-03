@@ -28,3 +28,7 @@ weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_dev/
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_heldout/
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_robust/
 weeks/W11_2026-12-07_closing-the-human-loop/experiments/E1/runs_heldout_onset/
+
+# W11 Phase II heavy/reproducible run outputs (manifests + receipts are tracked)
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/**/reproduced_rollout/
+weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/**/frames/
