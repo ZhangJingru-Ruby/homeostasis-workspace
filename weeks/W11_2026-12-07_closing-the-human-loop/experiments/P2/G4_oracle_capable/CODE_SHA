@@ -1,0 +1,2 @@
+7f9372e run_meter.py --reaction {search,trust} --policies Never Immediate WaitK OracleRelease OracleRelease-capable (coverage default calibrated; seeds 100-119)
+7f9372e analyze_reaction.py --policies (same 5) -> decomposition.json

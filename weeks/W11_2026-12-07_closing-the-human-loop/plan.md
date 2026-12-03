@@ -22,6 +22,7 @@
 - [x] Ruby: §6a tidy NOT in C_H; §6b calibrated coverage = default T1 (2026-12-03)
 - [x] Implement §6b default (binding-level, app `31d14f2`; G3_v2/G4_v2 byte-identical; pytest 277/277)
 - [x] Reaction-variant sensitivity (search vs trust) → `experiments/P2/G4_reaction_trust/` (app `942001c`)
-- [ ] Ruby: capability-aware oracle? reaction model as household dimension? (decision note, update section)
-- [ ] Regenerate fig6 / figM / deck slides 9, 10, 13 (G3_v2 + reaction result) — one pass after the remaining decisions
+- [x] Capability-aware oracle (Ruby go) → `experiments/P2/G4_oracle_capable/` (app `7f9372e`)
+- [x] Deck: slide 9 = reaction message + figR (Ruby go); fig6 from G3_v2; slides 10/13 + backups updated; storyboard
+- [ ] Ruby: reaction model as household dimension? §6c WHEN censoring, §6d PrplLab3D skill, Phase I review; freeze deck (Mentor Lens)
 - [ ] Ruby: §6c WHEN censoring, §6d PrplLab3D skill, Phase I claims review; freeze deck (Mentor Lens)

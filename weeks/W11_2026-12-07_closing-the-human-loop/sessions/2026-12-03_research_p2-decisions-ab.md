@@ -84,3 +84,23 @@ Completion is never worse than Never (0/240) and there are 0 leaks. TimeModel se
 - (i) A capability-aware privileged reference: an oracle that moves only objects that have an acceptable robot destination.
 - (ii) Make the reaction model a household dimension, or a source of uncertainty, in the learner-study design.
 - (iii) Change the slide 9 message to "the sign of a correct intervention under eq. 1 depends on how the resident reacts to a missing object; the reaction decides whether robot WHERE errors cost effort or burden".
+
+## Update 2026-12-03 (later): capability-aware oracle (Ruby go) + slide 9 message (Ruby go)
+**Implementation [verified]:** `OracleRelease-capable` (app `7f9372e`). It is the same privileged release timing as `OracleRelease`, but it moves a released object only when one of the robot's destinations is acceptable for it; otherwise it leaves the object. `OracleRelease` itself is unchanged.
+- `run_meter.py` and `analyze_reaction.py` take `--policies`. The default set is unchanged, and G4_v2 still reproduces byte-identically.
+- The rows for the original 4 policies equal G4_v2 (search) and G4_reaction_trust (trust).
+- One new test: placements are always acceptable and the bowl is never moved, whereas `OracleRelease` does move the bowl.
+
+**Result** (`experiments/P2/G4_oracle_capable/{search,trust}` + `decomposition.json`; T1, calibrated coverage, 80 matched scenarios):
+
+| policy | ΔE_H s: search / trust | ΔM_h: search / trust | sign pattern (ΔE / ΔM) |
+|---|---|---|---|
+| OracleRelease | −7.4 / +3.3 | +0.088 / +0.038 | search 9 +/+, 52 −/+, 19 0/+ · trust 12 +/+, 13 +/−, 43 0/+, 12 0/− |
+| OracleRelease-capable | **−2.5 / +3.3** | **+0.089 / +0.089** | search 18 +/+, 43 −/+, 19 0/+ · trust 25 +/+, 55 0/+ |
+
+- [verified] Once infeasible moves are removed, the burden benefit no longer depends on the reaction model (+0.089 under both). Under trust, the capable oracle never increases effort and reduces burden in all 80 scenarios.
+- [verified] Under search, its whole remaining effort cost is verification search: find 5.8 s per episode, with 0 retrieve and 0 recover. In other words, the only eq.-1 cost of a correct and feasible intervention is that an unaware resident does not know the robot acted.
+- Future B under search: −3.8 → +5.2 s. The original oracle's bowl moves had been hiding the saved clearing.
+- [hypothesis, untested] The existing `awareness="informed"` mode would remove that search cost. INFORM as a robot action is outside the approved action space (D6 placeholder).
+
+**Deck:** slide 9 now carries the reaction message with figR (`figures/figR_reaction_sensitivity.png`); figM moved to a backup slide. Slides 10 and 13 updated to the approved decisions: fig6 from G3_v2, and slide 13 lists what was decided and what is open. The storyboard and speaker notes are updated.

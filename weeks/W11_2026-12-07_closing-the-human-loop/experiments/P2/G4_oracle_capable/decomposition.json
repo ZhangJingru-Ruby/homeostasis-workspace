@@ -1,0 +1,164 @@
+{
+ "tier": "T1-symbolic",
+ "coverage": "calibrated (binding default)",
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "households": [
+  "H_AA",
+  "H_AB",
+  "H_BA",
+  "H_BB"
+ ],
+ "robot_destinations": [
+  "L4",
+  "L3"
+ ],
+ "mean_off_theta_released_s": {
+  "search": {
+   "Never": {
+    "book": 777.8,
+    "bowl": 532.9,
+    "mug": 304.4,
+    "spice": 662.2
+   },
+   "Immediate": {
+    "book": 334.6,
+    "bowl": 536.5,
+    "mug": 0.0,
+    "spice": 293.4
+   },
+   "WaitK": {
+    "book": 377.5,
+    "bowl": 534.8,
+    "mug": 43.9,
+    "spice": 375.6
+   },
+   "OracleRelease": {
+    "book": 14.9,
+    "bowl": 539.7,
+    "mug": 12.6,
+    "spice": 23.9
+   },
+   "OracleRelease-capable": {
+    "book": 14.9,
+    "bowl": 534.0,
+    "mug": 12.6,
+    "spice": 13.4
+   }
+  },
+  "trust": {
+   "Never": {
+    "book": 777.8,
+    "bowl": 532.9,
+    "mug": 304.4,
+    "spice": 662.2
+   },
+   "Immediate": {
+    "book": 780.4,
+    "bowl": 1486.8,
+    "mug": 0.0,
+    "spice": 562.8
+   },
+   "WaitK": {
+    "book": 701.5,
+    "bowl": 1164.5,
+    "mug": 43.6,
+    "spice": 488.7
+   },
+   "OracleRelease": {
+    "book": 14.9,
+    "bowl": 1498.6,
+    "mug": 12.6,
+    "spice": 23.9
+   },
+   "OracleRelease-capable": {
+    "book": 14.9,
+    "bowl": 534.0,
+    "mug": 12.6,
+    "spice": 13.4
+   }
+  }
+ },
+ "robot_placements": {
+  "search": {
+   "Never": {},
+   "Immediate": {
+    "book:acceptable": 30,
+    "book:unacceptable": 27,
+    "bowl:unacceptable": 78,
+    "mug:acceptable": 22,
+    "spice:acceptable": 24,
+    "spice:unacceptable": 29
+   },
+   "WaitK": {
+    "book:acceptable": 19,
+    "book:unacceptable": 20,
+    "bowl:unacceptable": 65,
+    "mug:acceptable": 8,
+    "spice:acceptable": 19,
+    "spice:unacceptable": 20
+   },
+   "OracleRelease": {
+    "book:acceptable": 41,
+    "bowl:unacceptable": 39,
+    "mug:acceptable": 11,
+    "spice:acceptable": 39
+   },
+   "OracleRelease-capable": {
+    "book:acceptable": 41,
+    "mug:acceptable": 11,
+    "spice:acceptable": 39
+   }
+  },
+  "trust": {
+   "Never": {},
+   "Immediate": {
+    "book:acceptable": 30,
+    "book:unacceptable": 27,
+    "bowl:unacceptable": 78,
+    "mug:acceptable": 22,
+    "spice:acceptable": 24,
+    "spice:unacceptable": 29
+   },
+   "WaitK": {
+    "book:acceptable": 19,
+    "book:unacceptable": 20,
+    "bowl:unacceptable": 65,
+    "mug:acceptable": 8,
+    "spice:acceptable": 19,
+    "spice:unacceptable": 20
+   },
+   "OracleRelease": {
+    "book:acceptable": 41,
+    "bowl:unacceptable": 39,
+    "mug:acceptable": 11,
+    "spice:acceptable": 39
+   },
+   "OracleRelease-capable": {
+    "book:acceptable": 41,
+    "mug:acceptable": 11,
+    "spice:acceptable": 39
+   }
+  }
+ }
+}
