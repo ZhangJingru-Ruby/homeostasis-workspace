@@ -19,4 +19,6 @@
 - [x] G6.3 Figures 1–8
 - [x] G7 Evidence dossier + slide-ready deck content
 - [x] Final report + STATE/DECISIONS/README + push
-- [ ] Ruby: review P2 REPORT §6 decisions + Phase I claims; freeze deck (Mentor Lens)
+- [x] Ruby: §6a tidy NOT in C_H; §6b calibrated coverage = default T1 (2026-12-03)
+- [ ] Implement §6b default (binding-level coverage; awaiting go) + regenerate fig6 / deck slides 9, 10, 13 from G3_v2
+- [ ] Ruby: §6c WHEN censoring, §6d PrplLab3D skill, Phase I claims review; freeze deck (Mentor Lens)
