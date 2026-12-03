@@ -1,0 +1,230 @@
+{
+ "series": "/home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/experiments/P2/G3_v2/episodes/BeliefRef-observe2",
+ "T": 4800.0,
+ "households": {
+  "H_AA": {
+   "ledger_kinds": {
+    "observed_return": 1,
+    "admin_censored_T": 1,
+    "observed_put_back": 3,
+    "robot_censored[confirmed]": 8
+   },
+   "ledger_robot_censored_elapsed_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    60.0,
+    60.0
+   ],
+   "ledger_robot_censored_resident_present": 0,
+   "ledger_intervals_with_presence_without_use": 2,
+   "reference_when": {
+    "book": {
+     "returns": 1,
+     "put_back": 1,
+     "no_return_by_end": 1,
+     "censored_robot": 2
+    },
+    "spice": {
+     "returns": 0,
+     "put_back": 1,
+     "no_return_by_end": 0,
+     "censored_robot": 2
+    },
+    "bowl": {
+     "returns": 0,
+     "put_back": 1,
+     "no_return_by_end": 0,
+     "censored_robot": 4
+    }
+   },
+   "reference_censored_elapsed_s": [
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    120.0,
+    120.0
+   ],
+   "reference_no_return_total": 1,
+   "ledger_admin_plus_unresolved": 1,
+   "ledger_unresolved_unobserved": 0
+  },
+  "H_AB": {
+   "ledger_kinds": {
+    "observed_return": 2,
+    "robot_censored[confirmed]": 12
+   },
+   "ledger_robot_censored_elapsed_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0
+   ],
+   "ledger_robot_censored_resident_present": 0,
+   "ledger_intervals_with_presence_without_use": 0,
+   "reference_when": {
+    "book": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 2,
+     "censored_robot": 4
+    },
+    "bowl": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 0,
+     "censored_robot": 4
+    },
+    "spice": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 0,
+     "censored_robot": 4
+    }
+   },
+   "reference_censored_elapsed_s": [
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    120.0,
+    120.0,
+    120.0,
+    120.0
+   ],
+   "reference_no_return_total": 2,
+   "ledger_admin_plus_unresolved": 0,
+   "ledger_unresolved_unobserved": 0
+  },
+  "H_BA": {
+   "ledger_kinds": {
+    "observed_put_back": 2,
+    "admin_censored_T": 2,
+    "robot_censored[confirmed]": 9
+   },
+   "ledger_robot_censored_elapsed_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    60.0,
+    60.0,
+    60.0
+   ],
+   "ledger_robot_censored_resident_present": 0,
+   "ledger_intervals_with_presence_without_use": 4,
+   "reference_when": {
+    "spice": {
+     "returns": 0,
+     "put_back": 1,
+     "no_return_by_end": 1,
+     "censored_robot": 2
+    },
+    "bowl": {
+     "returns": 0,
+     "put_back": 1,
+     "no_return_by_end": 1,
+     "censored_robot": 4
+    },
+    "book": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 0,
+     "censored_robot": 2
+    },
+    "mug": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 0,
+     "censored_robot": 1
+    }
+   },
+   "reference_censored_elapsed_s": [
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    120.0,
+    120.0,
+    120.0
+   ],
+   "reference_no_return_total": 2,
+   "ledger_admin_plus_unresolved": 2,
+   "ledger_unresolved_unobserved": 0
+  },
+  "H_BB": {
+   "ledger_kinds": {
+    "observed_return": 2,
+    "admin_censored_T": 2,
+    "unresolved_unobserved": 1,
+    "robot_censored[confirmed]": 4,
+    "observed_put_back": 3
+   },
+   "ledger_robot_censored_elapsed_s": [
+    1440.0,
+    1440.0,
+    1500.0,
+    2700.0
+   ],
+   "ledger_robot_censored_resident_present": 0,
+   "ledger_intervals_with_presence_without_use": 4,
+   "reference_when": {
+    "bowl": {
+     "returns": 1,
+     "put_back": 1,
+     "no_return_by_end": 1,
+     "censored_robot": 1
+    },
+    "spice": {
+     "returns": 1,
+     "put_back": 2,
+     "no_return_by_end": 1,
+     "censored_robot": 0
+    },
+    "book": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 1,
+     "censored_robot": 2
+    },
+    "mug": {
+     "returns": 0,
+     "put_back": 0,
+     "no_return_by_end": 0,
+     "censored_robot": 1
+    }
+   },
+   "reference_censored_elapsed_s": [
+    1500.0,
+    1500.0,
+    1500.0,
+    1560.0
+   ],
+   "reference_no_return_total": 3,
+   "ledger_admin_plus_unresolved": 3,
+   "ledger_unresolved_unobserved": 1
+  }
+ }
+}

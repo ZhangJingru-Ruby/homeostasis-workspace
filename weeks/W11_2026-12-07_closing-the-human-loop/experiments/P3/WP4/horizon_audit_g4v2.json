@@ -1,0 +1,49 @@
+{
+ "seeds": [
+  100,
+  119
+ ],
+ "households": [
+  "H_AA",
+  "H_AB",
+  "H_BA",
+  "H_BB"
+ ],
+ "policies": {
+  "Never": {
+   "episodes": 80,
+   "action_in_progress_at_T": 0,
+   "categories": {},
+   "uncharged_effort_s_total": 0.0,
+   "p2v1_outputs_unchanged": true
+  },
+  "Immediate": {
+   "episodes": 80,
+   "action_in_progress_at_T": 0,
+   "categories": {},
+   "uncharged_effort_s_total": 0.0,
+   "p2v1_outputs_unchanged": true
+  },
+  "WaitK": {
+   "episodes": 80,
+   "action_in_progress_at_T": 0,
+   "categories": {},
+   "uncharged_effort_s_total": 0.0,
+   "p2v1_outputs_unchanged": true
+  },
+  "OracleRelease": {
+   "episodes": 80,
+   "action_in_progress_at_T": 0,
+   "categories": {},
+   "uncharged_effort_s_total": 0.0,
+   "p2v1_outputs_unchanged": true
+  },
+  "OracleRelease-capable": {
+   "episodes": 80,
+   "action_in_progress_at_T": 0,
+   "categories": {},
+   "uncharged_effort_s_total": 0.0,
+   "p2v1_outputs_unchanged": true
+  }
+ }
+}
