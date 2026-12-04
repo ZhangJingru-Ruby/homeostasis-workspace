@@ -1,0 +1,2581 @@
+{
+ "rows": [
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1370,
+    "bowl": 1418
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2960,
+    "bowl": 1542
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2662,
+    "bowl": 187
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 0,
+    "spice": 444,
+    "bowl": 369
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 0,
+    "spice": 206,
+    "bowl": 208
+   }
+  },
+  {
+   "scene": "apart|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 16460,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 69168,
+    "spice": 262,
+    "bowl": 1418
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "detected"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 42278,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 11427,
+    "spice": 2960,
+    "bowl": 1542
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 4
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 12323,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 7572,
+    "spice": 2662,
+    "bowl": 187
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 19526,
+    "spice": 444,
+    "bowl": 369
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 6102,
+    "spice": 206,
+    "bowl": 208
+   }
+  },
+  {
+   "scene": "apart|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 13220,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 88530,
+    "spice": 1370,
+    "bowl": 1418
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 5
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 28130,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 19044,
+    "spice": 2960,
+    "bowl": 1542
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 15988,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 14976,
+    "spice": 2662,
+    "bowl": 187
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 26323,
+    "spice": 444,
+    "bowl": 369
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5808,
+    "spice": 206,
+    "bowl": 208
+   }
+  },
+  {
+   "scene": "apart|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 14632,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 89880,
+    "spice": 324,
+    "bowl": 1418
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "detected"
+   },
+   "n_instances": 4
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 12426,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 519,
+    "spice": 2960,
+    "bowl": 1542
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 51218,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 3775,
+    "spice": 2662,
+    "bowl": 187
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 4
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 23974,
+    "spice": 444,
+    "bowl": 369
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5740,
+    "spice": 206,
+    "bowl": 208
+   }
+  },
+  {
+   "scene": "apart|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1370,
+    "bowl": 1418
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2960,
+    "bowl": 1542
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2662,
+    "bowl": 187
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 5611,
+    "spice": 444,
+    "bowl": 369
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 9049,
+    "spice": 206,
+    "bowl": 208
+   }
+  },
+  {
+   "scene": "apart|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1324,
+    "bowl": 1328
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2960,
+    "bowl": 2013
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2114,
+    "bowl": 3372
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 0,
+    "spice": 444,
+    "bowl": 382
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 0,
+    "spice": 197,
+    "bowl": 198
+   }
+  },
+  {
+   "scene": "adjacent|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 16460,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 69168,
+    "spice": 226,
+    "bowl": 1290
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 42278,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 11427,
+    "spice": 2960,
+    "bowl": 2013
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 12323,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 7572,
+    "spice": 2114,
+    "bowl": 3372
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 19526,
+    "spice": 444,
+    "bowl": 382
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 6102,
+    "spice": 197,
+    "bowl": 198
+   }
+  },
+  {
+   "scene": "adjacent|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 13220,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 88530,
+    "spice": 1324,
+    "bowl": 1320
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 28130,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 19044,
+    "spice": 2960,
+    "bowl": 2013
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 15988,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 14976,
+    "spice": 2114,
+    "bowl": 3372
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 26323,
+    "spice": 444,
+    "bowl": 382
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5808,
+    "spice": 197,
+    "bowl": 198
+   }
+  },
+  {
+   "scene": "adjacent|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 14632,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 89880,
+    "spice": 324,
+    "bowl": 302
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 12426,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 519,
+    "spice": 2960,
+    "bowl": 2013
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 1
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 51218,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 3775,
+    "spice": 2114,
+    "bowl": 3372
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 23974,
+    "spice": 444,
+    "bowl": 382
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5740,
+    "spice": 197,
+    "bowl": 198
+   }
+  },
+  {
+   "scene": "adjacent|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1324,
+    "bowl": 1328
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2960,
+    "bowl": 2013
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 2114,
+    "bowl": 3372
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 5611,
+    "spice": 444,
+    "bowl": 382
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 1
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 9049,
+    "spice": 197,
+    "bowl": 198
+   }
+  },
+  {
+   "scene": "adjacent|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1425,
+    "bowl": 1370
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 3874,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1917,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 0,
+    "spice": 471,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 0,
+    "spice": 212,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "both_prep_side|absent",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 16460,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 69168,
+    "spice": 763,
+    "bowl": 262
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 42278,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 11427,
+    "spice": 3874,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 4
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 12323,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 7572,
+    "spice": 1917,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 19526,
+    "spice": 471,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 6102,
+    "spice": 212,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "both_prep_side|front_left",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 13220,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 88530,
+    "spice": 1425,
+    "bowl": 1370
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 5
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 28130,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 19044,
+    "spice": 3874,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 15988,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 14976,
+    "spice": 1917,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 26323,
+    "spice": 471,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5808,
+    "spice": 212,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "both_prep_side|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 14632,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 89880,
+    "spice": 1425,
+    "bowl": 324
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "unobserved"
+   },
+   "n_instances": 4
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 12426,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 519,
+    "spice": 3874,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 51218,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 3775,
+    "spice": 1917,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 23974,
+    "spice": 471,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5740,
+    "spice": 212,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "both_prep_side|front_right",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1425,
+    "bowl": 1370
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 3874,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 0,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 0,
+    "spice": 1917,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "spice": null,
+    "bowl": null
+   },
+   "object_state": {
+    "spice": "unobserved",
+    "bowl": "unobserved"
+   },
+   "n_instances": 0
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 5611,
+    "spice": 471,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 9049,
+    "spice": 212,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "both_prep_side|sink",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "not_detected_covered",
+   "objects": {
+    "spice": "COUNTER_LEFT",
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "spice": "detected",
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_base",
+   "eval_px": {
+    "resident": 13220,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_back",
+   "view": "P_back_wrist",
+   "eval_px": {
+    "resident": 88530,
+    "spice": 2793,
+    "bowl": 951
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_back",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "bowl": null
+   },
+   "object_state": {
+    "bowl": "unobserved"
+   },
+   "n_instances": 3
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_base",
+   "eval_px": {
+    "resident": 28130,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_left",
+   "view": "P_left_wrist",
+   "eval_px": {
+    "resident": 19044,
+    "spice": 6496,
+    "bowl": 2960
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_left",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "unobserved",
+   "objects": {
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_base",
+   "eval_px": {
+    "resident": 15988,
+    "spice": 0,
+    "bowl": 0
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_right",
+   "view": "P_right_wrist",
+   "eval_px": {
+    "resident": 14976,
+    "spice": 4450,
+    "bowl": 2662
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "P_right",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "ext-corner",
+   "eval_px": {
+    "resident": 26323,
+    "spice": 645,
+    "bowl": 444
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "ext:corner",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "ext-ceiling",
+   "eval_px": {
+    "resident": 5808,
+    "spice": 282,
+    "bowl": 206
+   }
+  },
+  {
+   "scene": "held_spice|front_mid",
+   "viewpoint": "ext:ceiling",
+   "view": "OBSERVER(all views of this viewpoint)",
+   "human": "detected",
+   "objects": {
+    "bowl": "COUNTER_LEFT"
+   },
+   "object_state": {
+    "bowl": "detected"
+   },
+   "n_instances": 2
+  }
+ ],
+ "island": {
+  "declared": {
+   "center": [
+    0.9,
+    -0.75,
+    0.415
+   ],
+   "half": [
+    0.45,
+    0.3,
+    0.415
+   ]
+  },
+  "rows": [
+   {
+    "scene": "island|absent",
+    "view": "island_robot_north_base",
+    "eval_px": {
+     "resident": 0,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|absent",
+    "view": "island_robot_north_wrist",
+    "eval_px": {
+     "resident": 0,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|absent",
+    "view": "island_robot_east_base",
+    "eval_px": {
+     "resident": 0,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|absent",
+    "view": "island_robot_east_wrist",
+    "eval_px": {
+     "resident": 0,
+     "spice": 781,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|absent",
+    "view": "ext-island_ceiling",
+    "eval_px": {
+     "resident": 0,
+     "spice": 231,
+     "bowl": 231
+    }
+   },
+   {
+    "scene": "island|resident_south",
+    "view": "island_robot_north_base",
+    "eval_px": {
+     "resident": 0,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|resident_south",
+    "view": "island_robot_north_wrist",
+    "eval_px": {
+     "resident": 56611,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|resident_south",
+    "view": "island_robot_east_base",
+    "eval_px": {
+     "resident": 0,
+     "spice": 0,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|resident_south",
+    "view": "island_robot_east_wrist",
+    "eval_px": {
+     "resident": 29,
+     "spice": 781,
+     "bowl": 0
+    }
+   },
+   {
+    "scene": "island|resident_south",
+    "view": "ext-island_ceiling",
+    "eval_px": {
+     "resident": 7169,
+     "spice": 231,
+     "bowl": 231
+    }
+   }
+  ],
+  "note": "render-only box, not in KinDER collision set; visibility only"
+ }
+}

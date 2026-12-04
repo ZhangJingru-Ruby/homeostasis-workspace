@@ -1,0 +1,314 @@
+[
+ {
+  "control": "P1_source_prep",
+  "expect": "strict",
+  "completion": "plan_completed",
+  "outcome_class": "executed",
+  "placed": true,
+  "full_move_strict": true,
+  "max_nontarget_disp_mm": {
+   "bowl": 0.0
+  },
+  "reverted_steps": 0,
+  "grasped_sequence": [
+   "cube0"
+  ],
+  "_eval_planning_pose_error": {
+   "cube0": {
+    "xyz_err_mm": [
+     1.2,
+     -0.2,
+     -1.0
+    ],
+    "yaw_err_deg": 0.0
+   },
+   "cube1": {
+    "xyz_err_mm": [
+     1.9,
+     -0.1,
+     -1.0
+    ],
+    "yaw_err_deg": 0.2
+   }
+  },
+  "local_look": null,
+  "ledger": {
+   "excluded": [],
+   "last_known_obstacles": [],
+   "refusal": null,
+   "occupancy": "exclude"
+  },
+  "ledger_fields": {
+   "robot.*": "robot proprioception + gripper state (true vector, robot fields only)",
+   "prpl_lab.pose": "declared fixture prior (env config lab_pose)",
+   "cube1.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube1.pose": "perceived now (1892 pts; placement COUNTER_LEFT)",
+   "cube0.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube0.pose": "LOCAL LOOK fit (1368 pts, own masks; placement COUNTER_LEFT)"
+  },
+  "as_expected": true
+ },
+ {
+  "control": "P2_source_park",
+  "expect": "strict",
+  "completion": "plan_completed",
+  "outcome_class": "executed",
+  "placed": true,
+  "full_move_strict": true,
+  "max_nontarget_disp_mm": {
+   "bowl": 0.0
+  },
+  "reverted_steps": 0,
+  "grasped_sequence": [
+   "cube0"
+  ],
+  "_eval_planning_pose_error": {
+   "cube0": {
+    "xyz_err_mm": [
+     1.3,
+     0.2,
+     -1.0
+    ],
+    "yaw_err_deg": 0.0
+   },
+   "cube1": {
+    "xyz_err_mm": [
+     1.8,
+     0.1,
+     -1.0
+    ],
+    "yaw_err_deg": 0.0
+   }
+  },
+  "local_look": null,
+  "ledger": {
+   "excluded": [],
+   "last_known_obstacles": [],
+   "refusal": null,
+   "occupancy": "exclude"
+  },
+  "ledger_fields": {
+   "robot.*": "robot proprioception + gripper state (true vector, robot fields only)",
+   "prpl_lab.pose": "declared fixture prior (env config lab_pose)",
+   "cube1.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube1.pose": "perceived now (1750 pts; placement COUNTER_LEFT)",
+   "cube0.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube0.pose": "LOCAL LOOK fit (1424 pts, own masks; placement COUNTER_LEFT)"
+  },
+  "as_expected": true
+ },
+ {
+  "control": "P3_source_side",
+  "expect": "strict",
+  "completion": "plan_completed",
+  "outcome_class": "executed",
+  "placed": true,
+  "full_move_strict": true,
+  "max_nontarget_disp_mm": {
+   "bowl": 0.0
+  },
+  "reverted_steps": 0,
+  "grasped_sequence": [
+   "cube0"
+  ],
+  "_eval_planning_pose_error": {
+   "cube0": {
+    "xyz_err_mm": [
+     1.2,
+     -1.4,
+     -1.0
+    ],
+    "yaw_err_deg": 0.0
+   },
+   "cube1": {
+    "xyz_err_mm": [
+     1.9,
+     -0.1,
+     -1.0
+    ],
+    "yaw_err_deg": 0.2
+   }
+  },
+  "local_look": null,
+  "ledger": {
+   "excluded": [],
+   "last_known_obstacles": [],
+   "refusal": null,
+   "occupancy": "exclude"
+  },
+  "ledger_fields": {
+   "robot.*": "robot proprioception + gripper state (true vector, robot fields only)",
+   "prpl_lab.pose": "declared fixture prior (env config lab_pose)",
+   "cube1.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube1.pose": "perceived now (1892 pts; placement COUNTER_LEFT)",
+   "cube0.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube0.pose": "LOCAL LOOK fit (1328 pts, own masks; placement COUNTER_LEFT)"
+  },
+  "as_expected": true
+ },
+ {
+  "control": "N1_lookalike_swap_unwatched",
+  "expect": "refusal",
+  "completion": "refused_target_ambiguous",
+  "outcome_class": "reconstruction_refusal",
+  "placed": false,
+  "full_move_strict": null,
+  "max_nontarget_disp_mm": null,
+  "reverted_steps": null,
+  "grasped_sequence": null,
+  "_eval_planning_pose_error": null,
+  "local_look": null,
+  "ledger": {
+   "excluded": null,
+   "last_known_obstacles": null,
+   "refusal": null,
+   "occupancy": null
+  },
+  "ledger_fields": null,
+  "as_expected": true,
+  "state_at_move": {
+   "spice": "ambiguous",
+   "bowl": "ambiguous"
+  }
+ },
+ {
+  "control": "N2_resident_occludes_local_look",
+  "expect": "refusal",
+  "completion": "refused_local_look_target_not_unique",
+  "outcome_class": "perception_refusal",
+  "placed": false,
+  "full_move_strict": null,
+  "max_nontarget_disp_mm": null,
+  "reverted_steps": null,
+  "grasped_sequence": null,
+  "_eval_planning_pose_error": null,
+  "local_look": {
+   "found": false,
+   "n_near": 0,
+   "dists": [],
+   "why": "local_look_target_not_unique",
+   "motion": {
+    "tag": "local_look",
+    "steps": 0,
+    "reached": true,
+    "wall_s": 0.0
+   }
+  },
+  "ledger": {
+   "excluded": null,
+   "last_known_obstacles": null,
+   "refusal": null,
+   "occupancy": null
+  },
+  "ledger_fields": null,
+  "as_expected": true
+ },
+ {
+  "control": "N3_stale_belief_target_gone",
+  "expect": "refusal",
+  "completion": "refused_local_look_target_not_unique",
+  "outcome_class": "perception_refusal",
+  "placed": false,
+  "full_move_strict": null,
+  "max_nontarget_disp_mm": null,
+  "reverted_steps": null,
+  "grasped_sequence": null,
+  "_eval_planning_pose_error": null,
+  "local_look": {
+   "found": false,
+   "n_near": 0,
+   "dists": [],
+   "why": "local_look_target_not_unique",
+   "motion": {
+    "tag": "local_look",
+    "steps": 0,
+    "reached": true,
+    "wall_s": 0.0
+   }
+  },
+  "ledger": {
+   "excluded": null,
+   "last_known_obstacles": null,
+   "refusal": null,
+   "occupancy": null
+  },
+  "ledger_fields": null,
+  "as_expected": true
+ },
+ {
+  "control": "N4_unknown_occupancy_exclude",
+  "expect": "report",
+  "completion": "plan_completed",
+  "outcome_class": "executed",
+  "placed": true,
+  "full_move_strict": true,
+  "max_nontarget_disp_mm": {
+   "bowl": 0.0
+  },
+  "reverted_steps": 0,
+  "grasped_sequence": [
+   "cube0"
+  ],
+  "_eval_planning_pose_error": {
+   "cube0": {
+    "xyz_err_mm": [
+     1.2,
+     -0.2,
+     -1.0
+    ],
+    "yaw_err_deg": 0.0
+   }
+  },
+  "local_look": null,
+  "ledger": {
+   "excluded": [
+    "cube1"
+   ],
+   "last_known_obstacles": [],
+   "refusal": null,
+   "occupancy": "exclude"
+  },
+  "ledger_fields": {
+   "robot.*": "robot proprioception + gripper state (true vector, robot fields only)",
+   "prpl_lab.pose": "declared fixture prior (env config lab_pose)",
+   "cube1.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube1.pose": "NOT PERCEIVED (unobserved) -> excluded from the planning world (unknown-as-absent; declared risk)",
+   "cube0.model": "declared object model (config block_half_extents, cuboid, not grasped)",
+   "cube0.pose": "LOCAL LOOK fit (1368 pts, own masks; placement COUNTER_LEFT)"
+  },
+  "as_expected": false,
+  "bowl_state_at_move": "unobserved"
+ },
+ {
+  "control": "N4_unknown_occupancy_conservative",
+  "expect": "refusal",
+  "completion": "refused_unknown_occupancy_at_destination(bowl unobserved; last known at COUNTER_RIGHT)",
+  "outcome_class": "reconstruction_refusal",
+  "placed": false,
+  "full_move_strict": null,
+  "max_nontarget_disp_mm": null,
+  "reverted_steps": null,
+  "grasped_sequence": null,
+  "_eval_planning_pose_error": null,
+  "local_look": null,
+  "ledger": {
+   "excluded": [],
+   "last_known_obstacles": [],
+   "refusal": "unknown_occupancy_at_destination(bowl unobserved; last known at COUNTER_RIGHT)",
+   "occupancy": "conservative"
+  },
+  "ledger_fields": {
+   "robot.*": "robot proprioception + gripper state (true vector, robot fields only)",
+   "prpl_lab.pose": "declared fixture prior (env config lab_pose)",
+   "cube1.model": "declared object model (config block_half_extents, cuboid, not grasped)"
+  },
+  "as_expected": true,
+  "bowl_state_at_move": "unobserved"
+ },
+ {
+  "control": "T1_truth_perturbation",
+  "expect": "identical planning vector",
+  "as_expected": true,
+  "n_fields": 50
+ }
+]

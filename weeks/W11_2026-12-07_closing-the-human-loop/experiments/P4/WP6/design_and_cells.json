@@ -1,0 +1,9 @@
+{
+ "design": "W11 Phase IV WP6: controlled metric-validation matrix (SYMBOLIC tier T1; kitchen binding prpl_kitchen_p4).\n\nQuestion: do W07 Effort (eq. 1-2) and Burden (eq. 3-5) separate meaningful intervention consequences (WHEN, WHERE,\nawareness, search behaviour)? NOT a policy comparison: every non-Never arm is an evaluator-specified probe (probes.py).\nDesign (declared before running, 2026-12-04):\n  households K_AA, K_AB, K_BA, K_BB (timing A/B x placement A \"stores away\" / B \"keeps handy\"), program Interrupted\n  Cooking, target = spice; dev seeds 140-179 (40 per cell; reused dev namespace, not holdout).\n  arms: Never; premature x {habitual, acceptable_nonhabitual, non_acceptable}; timely x {same}; delayed x habitual.\n  resident factors: awareness {unaware, witnessed, informed} x search {memory_first, context_v1} x cleanup reaction\n  {search, trust}. Matched: same intentions sha per (household, seed); endogenous resident actions differ.\nAttribution: frozen p2-v1 C_H (unchanged) AND candidate diagnostic attr_v2 = C_H + failed expected-location access\n(walk + inspection charged as find), computed from access-chain annotations; reported side by side, never merged.\n  python experiments/w11/p4/wp6_metrics.py --out <dir>\n",
+ "n_rows": 15360,
+ "seeds": [
+  140,
+  179
+ ],
+ "wall_s": 34.3
+}

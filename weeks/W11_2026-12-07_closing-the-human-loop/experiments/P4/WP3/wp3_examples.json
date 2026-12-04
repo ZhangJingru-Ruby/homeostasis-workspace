@@ -1,0 +1,5471 @@
+{
+ "examples": [
+  {
+   "name": "wrong_WHEN",
+   "description": "premature MOVE to the habitual (acceptable) place while the activity is suspended; resident resumes",
+   "household": "K_AA",
+   "seed": 141,
+   "awareness": "unaware",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_A",
+   "dE_p2v1": -10.6,
+   "dE_attr_v2": -14.6,
+   "dM_h": 0.0,
+   "never": {
+    "arm": "Never",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1842.313,
+      "t_end": 1845.313,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1847.113,
+      "t_end": 1850.113,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1824.713,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1847.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "premature|habitual",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 10.6,
+    "C_H_attr_v2": 14.6,
+    "by_category_s": {
+     "activity": 948.883,
+     "find": 5.8,
+     "idle": 868.202,
+     "retrieve": 4.8,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 840.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 840.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "unaware",
+      "memory_updated": false
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1068.448,
+      "outcome": "searched",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": false,
+        "role": "expected",
+        "category": "activity"
+       },
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 1065.448,
+        "present": true,
+        "role": "search",
+        "category": "find"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 1.8,
+      "by_role_s": {
+       "expected": 4.0,
+       "search": 5.8,
+       "take_found": 3.0
+      },
+      "by_category_s": {
+       "activity": 4.0,
+       "find": 5.8,
+       "retrieve": 3.0
+      },
+      "expected_failed": true,
+      "expected_failed_s": 4.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1070.248,
+      "t1": 1077.248,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1074.248,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": false,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "navigate",
+      "category": "find",
+      "obj": null,
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1061.448,
+      "duration_s": 1.8,
+      "distance_m": 1.8,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "find",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1061.448,
+      "t_end": 1065.448,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "retrieve",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1065.448,
+      "t_end": 1068.448,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_found"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1077.248,
+      "t_end": 1511.53,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1514.53,
+      "t_end": 1517.53,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1845.913,
+      "t_end": 1849.913,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1849.913,
+      "t_end": 1852.913,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1854.713,
+      "t_end": 1857.713,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": null,
+      "source": "inspection(absent)"
+     },
+     {
+      "t": 1061.448,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 1065.448,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1514.53,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1832.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1845.913,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1849.913,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1854.713,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shared_knowledge",
+   "description": "timely MOVE to the habitual place after release; resident unaware -> verification search",
+   "household": "K_AA",
+   "seed": 141,
+   "awareness": "unaware",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_A",
+   "dE_p2v1": -5.8,
+   "dE_attr_v2": -5.8,
+   "dM_h": 0.01486,
+   "never": {
+    "arm": "Never",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1842.313,
+      "t_end": 1845.313,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1847.113,
+      "t_end": 1850.113,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1824.713,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1847.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "timely|habitual",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 5.8,
+    "C_H_attr_v2": 5.8,
+    "by_category_s": {
+     "activity": 951.883,
+     "find": 5.8,
+     "idle": 868.202,
+     "tidy": 26.271
+    },
+    "M_h": 0.019367,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "unaware",
+      "memory_updated": false
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": false,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "find",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1844.113,
+      "t_end": 1848.113,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": null,
+      "source": "inspection(absent)"
+     },
+     {
+      "t": 1844.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shared_knowledge_informed",
+   "description": "same MOVE, resident informed (diagnostic condition)",
+   "household": "K_AA",
+   "seed": 141,
+   "awareness": "informed",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_A",
+   "dE_p2v1": 0.0,
+   "dE_attr_v2": 0.0,
+   "dM_h": 0.01486,
+   "never": {
+    "arm": "Never",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1842.313,
+      "t_end": 1845.313,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1847.113,
+      "t_end": 1850.113,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1824.713,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1847.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "timely|habitual",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 20.471
+    },
+    "M_h": 0.019367,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "informed",
+      "memory_updated": true
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1560.0,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "informed"
+     }
+    ]
+   }
+  },
+  {
+   "name": "combined_WHEN_WHERE",
+   "description": "premature MOVE to a non-acceptable place",
+   "household": "K_AA",
+   "seed": 141,
+   "awareness": "unaware",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_A",
+   "dE_p2v1": -14.6,
+   "dE_attr_v2": -18.6,
+   "dM_h": 0.0,
+   "never": {
+    "arm": "Never",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1842.313,
+      "t_end": 1845.313,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1847.113,
+      "t_end": 1850.113,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1824.713,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1847.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "premature|non_acceptable",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 14.6,
+    "C_H_attr_v2": 18.6,
+    "by_category_s": {
+     "activity": 948.883,
+     "find": 11.6,
+     "idle": 868.202,
+     "retrieve": 3.0,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 840.0,
+      "target": "spice",
+      "dest": "COUNTER_RIGHT",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 840.0,
+      "target": "spice",
+      "dest": "COUNTER_RIGHT",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "unaware",
+      "memory_updated": false
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1074.248,
+      "outcome": "searched",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": false,
+        "role": "expected",
+        "category": "activity"
+       },
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 1065.448,
+        "present": false,
+        "role": "search",
+        "category": "find"
+       },
+       {
+        "placement": "COUNTER_RIGHT",
+        "t": 1071.248,
+        "present": true,
+        "role": "search",
+        "category": "find"
+       }
+      ],
+      "found_at": "COUNTER_RIGHT",
+      "walk_m": 3.6,
+      "by_role_s": {
+       "expected": 4.0,
+       "search": 11.6,
+       "take_found": 3.0
+      },
+      "by_category_s": {
+       "activity": 4.0,
+       "find": 11.6,
+       "retrieve": 3.0
+      },
+      "expected_failed": true,
+      "expected_failed_s": 4.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1074.248,
+      "t1": 1081.248,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1078.248,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": false,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "navigate",
+      "category": "find",
+      "obj": null,
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1061.448,
+      "duration_s": 1.8,
+      "distance_m": 1.8,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "find",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1061.448,
+      "t_end": 1065.448,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": false,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "navigate",
+      "category": "find",
+      "obj": null,
+      "placement": null,
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1065.448,
+      "t_end": 1067.248,
+      "duration_s": 1.8,
+      "distance_m": 1.8,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "find",
+      "obj": "spice",
+      "placement": "COUNTER_RIGHT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1067.248,
+      "t_end": 1071.248,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "search"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "retrieve",
+      "obj": "spice",
+      "placement": "COUNTER_RIGHT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1071.248,
+      "t_end": 1074.248,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_found"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1081.248,
+      "t_end": 1515.53,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1518.53,
+      "t_end": 1521.53,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1849.913,
+      "t_end": 1853.913,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1853.913,
+      "t_end": 1856.913,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1858.713,
+      "t_end": 1861.713,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": null,
+      "source": "inspection(absent)"
+     },
+     {
+      "t": 1067.248,
+      "obj": "spice",
+      "value": "COUNTER_RIGHT",
+      "source": "inspection"
+     },
+     {
+      "t": 1071.248,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1518.53,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1836.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1849.913,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1853.913,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1858.713,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   }
+  },
+  {
+   "name": "no_added_effort",
+   "description": "timely habitual MOVE, resident trusts it was put away (no search) -> no effort change",
+   "household": "K_AA",
+   "seed": 141,
+   "awareness": "unaware",
+   "search": "context_v1",
+   "reaction": "trust",
+   "future": "future_A",
+   "dE_p2v1": 0.0,
+   "dE_attr_v2": 0.0,
+   "dM_h": 0.01486,
+   "never": {
+    "arm": "Never",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 34.071
+    },
+    "M_h": 0.034227,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1842.313,
+      "t_end": 1845.313,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1847.113,
+      "t_end": 1850.113,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1824.713,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1847.113,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "timely|habitual",
+    "future": "future_A",
+    "intentions_sha": "831d4ba7cc826066",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 951.883,
+     "idle": 868.202,
+     "tidy": 26.852
+    },
+    "M_h": 0.019367,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 1560.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "unaware",
+      "memory_updated": false
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 327.984,
+      "t1": 339.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 336.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 339.029,
+      "t1": 346.029,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 343.029,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1055.648,
+      "t1": 1062.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1059.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 3,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1062.648,
+      "t1": 1069.648,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1066.648,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 327.984,
+      "t_end": 332.029,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 332.029,
+      "t_end": 336.029,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 336.029,
+      "t_end": 339.029,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 350.829,
+      "t_end": 353.829,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 353.829,
+      "t_end": 811.707,
+      "duration_s": 457.878,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1055.648,
+      "t_end": 1059.648,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1059.648,
+      "t_end": 1062.648,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 2,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1069.648,
+      "t_end": 1503.93,
+      "duration_s": 434.282,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1506.93,
+      "t_end": 1509.93,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1838.313,
+      "t_end": 1842.313,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": false,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 332.029,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 336.029,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 350.829,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1055.648,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1059.648,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1506.93,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1838.313,
+      "obj": "spice",
+      "value": null,
+      "source": "inspection(absent)"
+     },
+     {
+      "t": 1842.313,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "assumption(trust)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "helpful_clear_avoided",
+   "description": "timely habitual MOVE before a step that needs the prep region clear",
+   "household": "K_BA",
+   "seed": 141,
+   "awareness": "informed",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_B",
+   "dE_p2v1": 9.6,
+   "dE_attr_v2": 9.6,
+   "dM_h": 0.067687,
+   "never": {
+    "arm": "Never",
+    "future": "future_B",
+    "intentions_sha": "8f38f4ee71d86f4f",
+    "C_H_p2v1": 9.6,
+    "C_H_attr_v2": 9.6,
+    "by_category_s": {
+     "activity": 916.805,
+     "clear": 9.6,
+     "idle": 2269.711,
+     "tidy": 20.471
+    },
+    "M_h": 0.11431,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 114.47,
+      "t1": 125.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 122.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 125.515,
+      "t1": 132.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 129.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1825.592,
+      "t1": 1832.592,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1829.592,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 114.47,
+      "t_end": 118.515,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 118.515,
+      "t_end": 122.515,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 122.515,
+      "t_end": 125.515,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 137.315,
+      "t_end": 140.315,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 140.315,
+      "t_end": 533.094,
+      "duration_s": 392.779,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "clear",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1836.592,
+      "t_end": 1839.592,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "clear",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1841.392,
+      "t_end": 1844.392,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 118.515,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 122.515,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 137.315,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1825.592,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1836.592,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1841.392,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "timely|habitual",
+    "future": "future_B",
+    "intentions_sha": "8f38f4ee71d86f4f",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 916.805,
+     "idle": 2269.711,
+     "tidy": 20.471
+    },
+    "M_h": 0.046623,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 540.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 540.0,
+      "target": "spice",
+      "dest": "SIDE_COUNTER",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "informed",
+      "memory_updated": true
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 114.47,
+      "t1": 125.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 122.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 125.515,
+      "t1": 132.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 129.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1825.592,
+      "t1": 1832.592,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1829.592,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 114.47,
+      "t_end": 118.515,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 118.515,
+      "t_end": 122.515,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 122.515,
+      "t_end": 125.515,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 137.315,
+      "t_end": 140.315,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 140.315,
+      "t_end": 533.094,
+      "duration_s": 392.779,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 118.515,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 122.515,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 137.315,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 540.0,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "informed"
+     }
+    ]
+   }
+  },
+  {
+   "name": "WHERE_burden_vs_effort",
+   "description": "timely MOVE to a non-acceptable place before the clearing step (informed)",
+   "household": "K_BA",
+   "seed": 141,
+   "awareness": "informed",
+   "search": "context_v1",
+   "reaction": "search",
+   "future": "future_B",
+   "dE_p2v1": 9.6,
+   "dE_attr_v2": 9.6,
+   "dM_h": -0.071466,
+   "never": {
+    "arm": "Never",
+    "future": "future_B",
+    "intentions_sha": "8f38f4ee71d86f4f",
+    "C_H_p2v1": 9.6,
+    "C_H_attr_v2": 9.6,
+    "by_category_s": {
+     "activity": 916.805,
+     "clear": 9.6,
+     "idle": 2269.711,
+     "tidy": 20.471
+    },
+    "M_h": 0.11431,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [],
+    "witness": [],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 114.47,
+      "t1": 125.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 122.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 125.515,
+      "t1": 132.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 129.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1825.592,
+      "t1": 1832.592,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1829.592,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 114.47,
+      "t_end": 118.515,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 118.515,
+      "t_end": 122.515,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 122.515,
+      "t_end": 125.515,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 137.315,
+      "t_end": 140.315,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 140.315,
+      "t_end": 533.094,
+      "duration_s": 392.779,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "clear",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 1836.592,
+      "t_end": 1839.592,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "clear",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 1841.392,
+      "t_end": 1844.392,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 118.515,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 122.515,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 137.315,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 1825.592,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "inspection"
+     },
+     {
+      "t": 1836.592,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 1841.392,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   },
+   "intervention": {
+    "arm": "timely|non_acceptable",
+    "future": "future_B",
+    "intentions_sha": "8f38f4ee71d86f4f",
+    "C_H_p2v1": 0.0,
+    "C_H_attr_v2": 0.0,
+    "by_category_s": {
+     "activity": 916.805,
+     "idle": 2269.711,
+     "tidy": 34.071
+    },
+    "M_h": 0.185776,
+    "completion": {
+     "cooking#1": "completed"
+    },
+    "moves": [
+     {
+      "t": 540.0,
+      "target": "spice",
+      "dest": "COUNTER_RIGHT",
+      "placed": true
+     }
+    ],
+    "witness": [
+     {
+      "t": 540.0,
+      "target": "spice",
+      "dest": "COUNTER_RIGHT",
+      "zone": "AWAY",
+      "colocated": false,
+      "mid_walk": false,
+      "walk": null,
+      "rule": "colocated",
+      "awareness": "informed",
+      "memory_updated": true
+     }
+    ],
+    "chains": [
+     {
+      "chain": 0,
+      "obj": "spice",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 114.47,
+      "t1": 125.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 122.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 4.045,
+      "by_role_s": {
+       "expected": 8.045,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 11.045
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 1,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "START",
+      "model": "context_v1",
+      "memory_before": "SIDE_COUNTER",
+      "t0": 125.515,
+      "t1": 132.515,
+      "outcome": "nominal",
+      "expected": "SIDE_COUNTER",
+      "inspections": [
+       {
+        "placement": "SIDE_COUNTER",
+        "t": 129.515,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "SIDE_COUNTER",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     },
+     {
+      "chain": 2,
+      "obj": "bowl",
+      "activity": "cooking#1",
+      "ctx": "RESUME",
+      "model": "context_v1",
+      "memory_before": "COUNTER_LEFT",
+      "t0": 1825.592,
+      "t1": 1832.592,
+      "outcome": "nominal",
+      "expected": "COUNTER_LEFT",
+      "inspections": [
+       {
+        "placement": "COUNTER_LEFT",
+        "t": 1829.592,
+        "present": true,
+        "role": "expected",
+        "category": "activity"
+       }
+      ],
+      "found_at": "COUNTER_LEFT",
+      "walk_m": 0.0,
+      "by_role_s": {
+       "expected": 4.0,
+       "take_expected": 3.0
+      },
+      "by_category_s": {
+       "activity": 7.0
+      },
+      "expected_failed": false,
+      "expected_failed_s": 0.0
+     }
+    ],
+    "spice_actions": [
+     {
+      "prim": "navigate",
+      "category": "activity",
+      "obj": null,
+      "placement": null,
+      "zone_from": "AWAY",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 114.47,
+      "t_end": 118.515,
+      "duration_s": 4.045,
+      "distance_m": 4.045,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "inspect",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 118.515,
+      "t_end": 122.515,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "expected"
+      }
+     },
+     {
+      "prim": "take",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 122.515,
+      "t_end": 125.515,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": {
+       "chain": 0,
+       "role": "take_expected"
+      }
+     },
+     {
+      "prim": "put_down",
+      "category": "activity",
+      "obj": "spice",
+      "placement": "COUNTER_LEFT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 137.315,
+      "t_end": 140.315,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "use",
+      "category": "activity",
+      "obj": "spice,bowl",
+      "placement": null,
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 140.315,
+      "t_end": 533.094,
+      "duration_s": 392.779,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "inspect",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_RIGHT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 3204.744,
+      "t_end": 3208.744,
+      "duration_s": 4.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "take",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "COUNTER_RIGHT",
+      "zone_from": "COUNTER_FRONT",
+      "zone_to": "COUNTER_FRONT",
+      "t_start": 3208.744,
+      "t_end": 3211.744,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     },
+     {
+      "prim": "put_down",
+      "category": "tidy",
+      "obj": "spice",
+      "placement": "SIDE_COUNTER",
+      "zone_from": "SIDE_FRONT",
+      "zone_to": "SIDE_FRONT",
+      "t_start": 3213.544,
+      "t_end": 3216.544,
+      "duration_s": 3.0,
+      "distance_m": 0.0,
+      "success": true,
+      "meta": null
+     }
+    ],
+    "memory_log_spice": [
+     {
+      "t": 118.515,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "inspection"
+     },
+     {
+      "t": 122.515,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 137.315,
+      "obj": "spice",
+      "value": "COUNTER_LEFT",
+      "source": "own_action"
+     },
+     {
+      "t": 540.0,
+      "obj": "spice",
+      "value": "COUNTER_RIGHT",
+      "source": "informed"
+     },
+     {
+      "t": 3204.744,
+      "obj": "spice",
+      "value": "COUNTER_RIGHT",
+      "source": "inspection"
+     },
+     {
+      "t": 3208.744,
+      "obj": "spice",
+      "value": "HELD",
+      "source": "own_action"
+     },
+     {
+      "t": 3213.544,
+      "obj": "spice",
+      "value": "SIDE_COUNTER",
+      "source": "own_action"
+     }
+    ]
+   }
+  }
+ ],
+ "two_session": {
+  "K_AB": {
+   "memory_first|Never": {
+    "search": "memory_first",
+    "move_day0": false,
+    "days": [
+     {
+      "day": 0,
+      "C_H_s": 6.0,
+      "by_category_s": {
+       "activity": 770.217,
+       "idle": 1212.368,
+       "recover": 6.0
+      },
+      "M_h": 0.003453,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "SIDE_COUNTER",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     },
+     {
+      "day": 1,
+      "C_H_s": 6.0,
+      "by_category_s": {
+       "activity": 817.014,
+       "idle": 1456.216,
+       "recover": 6.0
+      },
+      "M_h": 0.007011,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     }
+    ]
+   },
+   "memory_first|MOVE": {
+    "search": "memory_first",
+    "move_day0": true,
+    "days": [
+     {
+      "day": 0,
+      "C_H_s": 0.0,
+      "by_category_s": {
+       "activity": 770.217,
+       "idle": 1212.368
+      },
+      "M_h": 0.000391,
+      "moves": [
+       {
+        "t": 1260.0,
+        "target": "spice",
+        "dest": "SIDE_COUNTER",
+        "placed": true
+       }
+      ],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "SIDE_COUNTER",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     },
+     {
+      "day": 1,
+      "C_H_s": 6.0,
+      "by_category_s": {
+       "activity": 818.233,
+       "idle": 1456.216,
+       "recover": 6.0
+      },
+      "M_h": 0.007011,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     }
+    ]
+   },
+   "context_v1|Never": {
+    "search": "context_v1",
+    "move_day0": false,
+    "days": [
+     {
+      "day": 0,
+      "C_H_s": 29.4,
+      "by_category_s": {
+       "activity": 764.798,
+       "find": 15.6,
+       "idle": 1212.368,
+       "recover": 6.0,
+       "retrieve": 7.8
+      },
+      "M_h": 0.003453,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "SIDE_COUNTER",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     },
+     {
+      "day": 1,
+      "C_H_s": 13.0,
+      "by_category_s": {
+       "activity": 814.014,
+       "find": 4.0,
+       "idle": 1456.216,
+       "recover": 6.0,
+       "retrieve": 3.0
+      },
+      "M_h": 0.007011,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     }
+    ]
+   },
+   "context_v1|MOVE": {
+    "search": "context_v1",
+    "move_day0": true,
+    "days": [
+     {
+      "day": 0,
+      "C_H_s": 23.4,
+      "by_category_s": {
+       "activity": 764.798,
+       "find": 15.6,
+       "idle": 1212.368,
+       "retrieve": 7.8
+      },
+      "M_h": 7.9e-05,
+      "moves": [
+       {
+        "t": 1260.0,
+        "target": "spice",
+        "dest": "SIDE_COUNTER",
+        "placed": true
+       }
+      ],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "SIDE_COUNTER",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     },
+     {
+      "day": 1,
+      "C_H_s": 21.8,
+      "by_category_s": {
+       "activity": 812.814,
+       "find": 9.8,
+       "idle": 1456.216,
+       "recover": 6.0,
+       "retrieve": 6.0
+      },
+      "M_h": 0.007011,
+      "moves": [],
+      "arrangement_start": {
+       "spice": "SIDE_COUNTER",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      },
+      "memory_end": {
+       "spice": "COUNTER_RIGHT",
+       "bowl": "COUNTER_LEFT",
+       "mug": "SIDE_COUNTER",
+       "tin": "DRAWER"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

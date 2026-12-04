@@ -1,0 +1,59 @@
+{
+ "app_code_sha": "d8566d1",
+ "full_files": {
+  "WP6": [
+   {
+    "path": "experiments/w11/p4/runs/wp6/rows.jsonl",
+    "sha256": "75dee8f5904cfd3055cc405996e8597deac3e13ae1baa47951f4c0c099db0606",
+    "bytes": 15676874
+   },
+   {
+    "path": "experiments/w11/p4/runs/wp6/summary.json",
+    "sha256": "b1e9c4473e825b0c22a01358810ded751e5edf7275bd320ba1e2c3285105acbb",
+    "bytes": 430883
+   }
+  ],
+  "WP6_v1_delayed_from_release": [
+   {
+    "path": "experiments/w11/p4/runs/wp6_v1_delayed_from_release/summary.json",
+    "sha256": "d0d924d7b68ab9fd8e79854663c130ee0edfbf5db8171da7fee4d890bd862023",
+    "bytes": 431059
+   }
+  ],
+  "WP4": [
+   {
+    "path": "experiments/w11/p4/runs/wp45/wp4_feedback.json",
+    "sha256": "8df9d52de7743d97b5436326a916dfdb7b7bf9b90271d333b60fa1ce428bad26",
+    "bytes": 414855
+   }
+  ],
+  "WP5": [
+   {
+    "path": "experiments/w11/p4/runs/wp45/wp5_deployment.json",
+    "sha256": "c297d4e13e6af8f3c73b5a29e9887dbcd620b53911c86d90816217334622ba93",
+    "bytes": 4453994
+   }
+  ],
+  "WP2_priv": [
+   {
+    "path": "experiments/w11/p4/runs/wp2/priv/rows.json",
+    "sha256": "ef000241e143b9feb88c39b337556a43c5cc54fd14c1c6ae1d8dbcebd9a5d316",
+    "bytes": 16500
+   }
+  ],
+  "WP2_sens_distinct": [
+   {
+    "path": "experiments/w11/p4/runs/wp2/sens_distinct/rows.json",
+    "sha256": "51f8a730326ff0573f0b71413429e741158d643cb56a214cfe931a89bf7cbdc1",
+    "bytes": 23420
+   }
+  ],
+  "WP2_sens_lookalike": [
+   {
+    "path": "experiments/w11/p4/runs/wp2/sens_lookalike/rows.json",
+    "sha256": "efa9ee1269b112f76609d4f5b2f5517bc1363fa14e1c8922fc982cc12b3edb30",
+    "bytes": 8925
+   }
+  ]
+ }
+}

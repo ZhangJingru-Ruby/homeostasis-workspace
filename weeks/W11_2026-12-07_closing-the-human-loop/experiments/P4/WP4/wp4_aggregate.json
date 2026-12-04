@@ -1,0 +1,316 @@
+{
+ "aggregate": {
+  "budget1|Immediate|unaware": {
+   "episodes": 80,
+   "opportunities": 157,
+   "sent": 55,
+   "delivered": 55,
+   "episodes_with_feedback": 55,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 28,
+   "opp:put_instead": 34,
+   "sent:put_instead": 7,
+   "opp:thanks": 15,
+   "sent:thanks": 2
+  },
+  "budget1|Immediate|witnessed": {
+   "episodes": 80,
+   "opportunities": 248,
+   "sent": 67,
+   "delivered": 67,
+   "episodes_with_feedback": 67,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:leave_here": 67,
+   "opp:leave_here": 198,
+   "opp:put_instead": 17,
+   "opp:not_there": 18,
+   "opp:thanks": 15
+  },
+  "budget1|WaitK|unaware": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 53,
+   "delivered": 53,
+   "episodes_with_feedback": 53,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "sent:put_instead": 6,
+   "opp:thanks": 12,
+   "sent:thanks": 1
+  },
+  "budget1|WaitK|witnessed": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 53,
+   "delivered": 53,
+   "episodes_with_feedback": 53,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "sent:put_instead": 6,
+   "opp:thanks": 12,
+   "sent:thanks": 1
+  },
+  "none|Immediate|unaware": {
+   "episodes": 80,
+   "opportunities": 157,
+   "sent": 0,
+   "delivered": 0,
+   "episodes_with_feedback": 0,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "opp:still_using": 80,
+   "opp:not_there": 28,
+   "opp:put_instead": 34,
+   "opp:thanks": 15
+  },
+  "none|Immediate|witnessed": {
+   "episodes": 80,
+   "opportunities": 248,
+   "sent": 0,
+   "delivered": 0,
+   "episodes_with_feedback": 0,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "opp:leave_here": 198,
+   "opp:put_instead": 17,
+   "opp:not_there": 18,
+   "opp:thanks": 15
+  },
+  "none|WaitK|unaware": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 0,
+   "delivered": 0,
+   "episodes_with_feedback": 0,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "opp:thanks": 12
+  },
+  "none|WaitK|witnessed": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 0,
+   "delivered": 0,
+   "episodes_with_feedback": 0,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "opp:thanks": 12
+  },
+  "occasional|Immediate|unaware": {
+   "episodes": 80,
+   "opportunities": 157,
+   "sent": 74,
+   "delivered": 74,
+   "episodes_with_feedback": 55,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 28,
+   "opp:put_instead": 34,
+   "sent:put_instead": 15,
+   "sent:not_there": 8,
+   "sent:thanks": 5,
+   "opp:thanks": 15
+  },
+  "occasional|Immediate|witnessed": {
+   "episodes": 80,
+   "opportunities": 248,
+   "sent": 111,
+   "delivered": 111,
+   "episodes_with_feedback": 67,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:leave_here": 99,
+   "opp:leave_here": 198,
+   "opp:put_instead": 17,
+   "opp:not_there": 18,
+   "sent:put_instead": 5,
+   "sent:not_there": 5,
+   "opp:thanks": 15,
+   "sent:thanks": 2
+  },
+  "occasional|WaitK|unaware": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 70,
+   "delivered": 70,
+   "episodes_with_feedback": 53,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "sent:not_there": 7,
+   "sent:put_instead": 13,
+   "sent:thanks": 4,
+   "opp:thanks": 12
+  },
+  "occasional|WaitK|witnessed": {
+   "episodes": 80,
+   "opportunities": 147,
+   "sent": 70,
+   "delivered": 70,
+   "episodes_with_feedback": 53,
+   "outcome_changed": 0,
+   "history_problems": 0,
+   "sent:still_using": 46,
+   "opp:still_using": 80,
+   "opp:not_there": 26,
+   "opp:put_instead": 29,
+   "sent:not_there": 7,
+   "sent:put_instead": 13,
+   "sent:thanks": 4,
+   "opp:thanks": 12
+  }
+ },
+ "example_trace": {
+  "hid": "K_AA",
+  "seed": 140,
+  "robot": "Immediate",
+  "awareness": "unaware",
+  "mode": "occasional",
+  "opportunity_log": [
+   {
+    "t": 1043.728,
+    "kind": "still_using",
+    "obj": "bowl",
+    "placement": null,
+    "why": "resume access failed at COUNTER_LEFT",
+    "episode": 0,
+    "eligible": true,
+    "u": 0.1115,
+    "sent": true
+   },
+   {
+    "t": 1641.889,
+    "kind": "not_there",
+    "obj": "bowl",
+    "placement": "COUNTER_RIGHT",
+    "why": "cleanup: found at COUNTER_RIGHT",
+    "episode": 0,
+    "eligible": true,
+    "u": 0.7605,
+    "sent": false
+   },
+   {
+    "t": 1655.489,
+    "kind": "not_there",
+    "obj": "spice",
+    "placement": "COUNTER_RIGHT",
+    "why": "cleanup: found at COUNTER_RIGHT",
+    "episode": 0,
+    "eligible": true,
+    "u": 0.428,
+    "sent": false
+   }
+  ],
+  "delivered": [
+   {
+    "t_said": 1043.728,
+    "t_deliver": 1043.728,
+    "obj": "bowl",
+    "says": "still_using",
+    "placement": null,
+    "about_move_t": null,
+    "source": "resident_initiated",
+    "basis": "explicit",
+    "protocol": "fb-v1",
+    "t_delivered": 1080.0
+   }
+  ],
+  "public_events_around": [
+   {
+    "t": 1080.0,
+    "type": "resident_feedback",
+    "obj": "bowl",
+    "says": "still_using",
+    "placement": null,
+    "about_move_t": null,
+    "t_said": 1043.728,
+    "source": "resident_initiated",
+    "basis": "explicit",
+    "delivery": "delivered",
+    "protocol": "fb-v1"
+   },
+   {
+    "t": 1080.0,
+    "type": "resident_arrived",
+    "zone": "COUNTER_FRONT",
+    "basis": "observed"
+   },
+   {
+    "t": 1080.0,
+    "type": "relocated",
+    "obj": "bowl",
+    "from": "COUNTER_RIGHT",
+    "to": "COUNTER_LEFT",
+    "actor": "not_robot",
+    "basis": "inferred",
+    "assumption": "single-resident household"
+   },
+   {
+    "t": 1080.0,
+    "type": "robot_move",
+    "obj": "bowl",
+    "from": "COUNTER_LEFT",
+    "to": "COUNTER_RIGHT",
+    "actor": "robot_self",
+    "basis": "robot_self",
+    "completion": "abstract_success"
+   },
+   {
+    "t": 1140.0,
+    "type": "relocated",
+    "obj": "bowl",
+    "from": "COUNTER_LEFT",
+    "to": "COUNTER_RIGHT",
+    "actor": "robot_self",
+    "basis": "robot_self"
+   }
+  ],
+  "evidence_records": [
+   {
+    "t": 1080.0,
+    "obj": "bowl",
+    "says": "still_using",
+    "placement": null,
+    "linked_move": {
+     "t": 360.0,
+     "to": "COUNTER_RIGHT",
+     "from": "COUNTER_LEFT"
+    },
+    "update": "when_hold[bowl] += 1 (object still in use at the linked MOVE)",
+    "scope": "single message; not a permanent preference"
+   }
+  ],
+  "evidence_summary": {
+   "n": 1,
+   "where_pos": {},
+   "where_neg": {},
+   "when_hold": {
+    "bowl": 1
+   },
+   "thanks": {}
+  }
+ }
+}
