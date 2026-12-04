@@ -107,3 +107,16 @@ App `homeostasis w11-p3` (from `w11-learner-ready @ d4f7574`); frozen code paths
 | HD video (record-then-render, EGL in a separate process) | **solid** | WP2 |
 | Sequential-activity scenario (`cooking_seq`) | **candidate** extension (not approved benchmark) | WP5 |
 Unsupported: counter→floor, cabinets/drawers, held-object inference in T3-sg, PrplLab3D sensor tier, real robot.
+
+## W11 Phase IV status (2026-12-04, autonomous sprint under Ruby's GO D1–D8; receipts `weeks/W11_*/experiments/P4/WP*/REPORT.md`; EVIDENCE_READY, not reviewed)
+App `homeostasis w11-p4-observation-interaction` (from `w11-p3 @ 0c0f478`, tag `w11-p3-2026-12-03`); frozen code paths (`src`, g0/g1/e0/a4–a6/e1–e4/recon/p3) unchanged; hh2 changes additive with p2-v1 defaults byte-identical (G4_v2, G3_v2).
+| Component | Status | Scope of the receipt |
+|---|---|---|
+| `hh2/perception_core.py` (env-independent: A5 + A4, S0-seeded identity, continuity v2 = A4 tick rule ≤ 90 s + seed rule + appearance/competitor consistency; one call = one capture instant) | **solid** at WP1/WP2 scope | replay matrix + live loop; v1 superseded (wrong identities in replay) |
+| `hh2/prpl_sensor.py` (PrplLab3D encoding/FK, external corner + P_back rig, local look NN-margin, NaN-built planning vector + ledger, occupancy exclude / conservative, `PrplSensorCounterWorld`) | **solid** with distinguishable objects; fails closed with lookalikes | WP2 7/7 strict, controls, truth perturbation |
+| Resident options (`search_model` memory_first default / context_v1; memory provenance; `witness_rule`; access-chain `meta`; carried memory/zone) + `tea` program + generic `draw_intentions` branch | **solid** (default byte-identical) | WP3 |
+| `hh2/feedback.py` fb-v1 (resident-side generator, typed `resident_feedback` events, `FeedbackEvidence`) | **candidate protocol** | WP4 |
+| `hh2/deployment.py` dep-v1 (7+7 days, persistent world/memory/belief, observation-phase MOVE guard, end-of-day tail) + `run_episode` options (`setup_world`, `resident_kw`, `feedback`, `move_guard`, `stream_seed`, `prev_obs`) | **solid** at T1; short embodied check | WP5 |
+| Kitchen binding `prpl_kitchen_p4` + households v1.1; SIDE_COUNTER region over the unchanged upstream Place | **candidate**; SIDE_COUNTER placed 7/7, strict 5/7 | WP1/WP6 |
+| Observation configs O0–O4 + timestamp-aware acquisition REPLAY (`p4/obs_study.py`) | **solid as a replay study** (not concurrent simulation) | WP1 |
+| Evaluator probes (`p4/probes.py`, tier diagnostic_probe) | diagnostic only | WP6 |
