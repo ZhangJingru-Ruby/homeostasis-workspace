@@ -1,0 +1,65 @@
+{
+ "doc": "W11 Phase IV WP1.A bounded audit (<= 30 min, NO new skill): can EXISTING skills reach the second countertop right of\nthe sink (SIDE_COUNTER, Countertop1 x in [1.64, 2.25], top 0.83 m) as a second embodied WHERE destination?\n\nMechanism under test = the P3 application-side region models + CounterPick pick, with ONE added symbolic region\n(OnSideCounter: x > counter centre + 1.0) whose place controller is the UNCHANGED upstream Place with x offsets in\n[1.40, 1.80] from the counter centre (the upstream Place already parameterises the target relative to the lab fixture).\nPrivileged planning (true vector), strict contract on truth, PrplCounterWorld scoring. Dev seeds 100-102.\n  python experiments/w11/p4/side_counter_audit.py --out <dir>\n",
+ "rows": [
+  {
+   "seed": 100,
+   "source": "prep",
+   "completion": "plan_completed",
+   "placed": true,
+   "final_placement": "SIDE_COUNTER",
+   "full_move_strict": true,
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "plan_length": 297,
+   "planning_time_s": 5.91,
+   "exception": null,
+   "wall_s": 8.5
+  },
+  {
+   "seed": 101,
+   "source": "prep",
+   "completion": "plan_completed",
+   "placed": true,
+   "final_placement": "SIDE_COUNTER",
+   "full_move_strict": true,
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "plan_length": 310,
+   "planning_time_s": 8.55,
+   "exception": null,
+   "wall_s": 10.6
+  },
+  {
+   "seed": 102,
+   "source": "prep",
+   "completion": "plan_completed",
+   "placed": true,
+   "final_placement": "SIDE_COUNTER",
+   "full_move_strict": true,
+   "grasped_sequence": [
+    "cube0"
+   ],
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true,
+   "plan_length": 302,
+   "planning_time_s": 12.21,
+   "exception": null,
+   "wall_s": 14.3
+  }
+ ]
+}

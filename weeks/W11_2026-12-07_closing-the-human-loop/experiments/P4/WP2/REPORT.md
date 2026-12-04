@@ -31,7 +31,7 @@ Identity continuity (shared core; the frozen A4 code is untouched, rules live in
 | v2 | A4 tick rule ≤ 90 s, no extension except never-confirmed S0 seeds; post-hoc appearance + competitor consistency | distinct: 0 wrong, more correct (O3 30 → 96, O1 30 → 182 on the failing trace); lookalike 5 s stream still 230 wrong |
 | v2.1 | + rest rule (a match that moved > 5 cm is re-identified) | no effect on the 230 (hypothesis wrong) — attempt 1 for this cause |
 | **v2.2** | + **off-support instances (in a hand / in the air) never consume a household identity** (instrumented cause: lookalikes swapped IN THE RESIDENT'S HAND between 5 s captures) | failing trace: lookalike 230 wrong → 0 (fails closed: ambiguous); distinct 5 s stream 1,132 → 1,915/1,915 correct, events 12 → 13/13 — attempt 2, succeeded |
-The live WP2 loop gave identical rows under v1 and v2 (15/15: same MOVE epochs, strict outcomes, C_H, M_h, 0 wrong / 1,138); the v2.2 rerun is reported in §D. All reported WP1/WP2 numbers use v2.2; v1/v2 outputs are archived (`SOURCES.json`).
+The live WP2 loop gives identical outcomes under v1, v2 and **v2.2** (15/15 rows: same MOVE epochs, strict outcomes, C_H, M_h; distinct 0 wrong / 1,138 reports; lookalike 0 attempts, 0 wrong / 60). Controls re-run under v2.2: identical verdicts. V6/V9 were rendered from the v1 run — same physical execution. All reported WP1/WP2 numbers use v2.2; v1/v2 outputs are archived (`SOURCES.json`).
 
 ## Limits
 Two cube proxies; one counter transition (COUNTER_LEFT → COUNTER_RIGHT); resident proxy non-colliding; empty-scene calibration privileged; held objects not inferred; within-epoch (< 90 s) lookalike swaps are undetectable by snapshots (declared risk).

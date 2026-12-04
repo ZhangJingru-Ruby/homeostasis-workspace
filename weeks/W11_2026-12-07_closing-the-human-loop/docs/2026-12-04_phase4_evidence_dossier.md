@@ -8,7 +8,20 @@ W09 showed perception → manipulation; Yixuan asked to close the human loop fir
 What human behaviour, observation configuration and interaction mechanism does a robot need to learn useful WHEN and WHERE decisions from limited, physically obtainable information? Detecting a resident is not observing what they did with an object.
 
 ## 3. Finding 1 — observation is the bottleneck, and it has a physical cost (WP1)
-<!-- WP1_TABLE -->
+Replay of 4 recorded cooking traces on actual PrplLab3D renders, six declared configurations, measured at three levels (`experiments/P4/WP1/REPORT.md`, figP4_1–3, V1–V3):
+| | person detected | objects identified | events recognised (of 48) | robot travel / observing per 80 min | robot < 1 m from resident |
+|---|---|---|---|---|---|
+| robot parked behind the resident (O0) | 0/55 | 82 % | 32 | 0 m / 41 s | 13.5 min |
+| robot visits two viewpoints every minute (O1) | 50 % | 59 % | 23 | 114 m / 7.3 min | 13.5 min |
+| robot looks again only when its own evidence is unclear (O2) | 0 % | 76 % | 32 | 19 m / 2.4 min | 13.5 min |
+| one wall camera, every 60 s (O3) | 100 % | 82 % | 40 | 0 | 0 |
+| the same camera every 5 s | 100 % | **100 %** | **48** | 0 | 0 |
+(distinguishable objects; with identical-looking objects every configuration reports "ambiguous" after the resident handles them — 0 wrong reports, but almost no identity.)
+- **Seeing a person is not seeing what they did.** The robot's own view 1 m behind the resident never detects them; external views always do, yet with identical objects still cannot say which object was used.
+- **A 20 s use-and-return between two 60 s snapshots is invisible** (identical snapshots); the 5 s stream sees it.
+- **Looking costs.** Moving to look (O1) drives 114 m per 80 min and recognises fewer events than one fixed camera; any onboard park pose keeps the robot within 1 m of the resident for 13.5 min.
+- **Identity is the binding constraint.** Two hand-swap failures of our tracker were found and fixed this sprint (the robot once moved the wrong object; the strict check caught it); identical objects now fail closed.
+- Proposed setting: wall-run kitchen + one declared elevated RGB-D at ≥ 0.2 Hz + wrist local look before a MOVE + distinguishable objects (counterarguments in the receipt: privacy/installation, replay not concurrent, use/held objects still unrecognised).
 
 ## 4. Finding 2 — the sensor-derived loop works on the actual countertop when objects can be re-identified (WP2)
 - External RGB-D + the robot's own local look + a planning vector built from NaN with a per-field ledger → BilevelPlanningAgent + CounterPick: **7/7 strict MOVEs**, same decision epoch and **identical human outcomes** to the privileged reference (future A −7.0 s, future B +2.0 s). 0 wrong placements in 1,138 reports; resident detected at every counter epoch; planning-pose error ≤ 1.9 mm / 0.2°.

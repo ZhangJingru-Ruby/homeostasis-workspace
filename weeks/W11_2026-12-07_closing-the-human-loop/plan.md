@@ -1,28 +1,28 @@
-- [ ] G0 Verify refs (workspace a362634, app w11-p3 HEAD 0c0f478), branch w11-p4-observation-interaction, recovery tag w11-p3-2026-12-03
-- [ ] G0 Archive Phase III checklist → docs/plan_phase3_archive.md; plan + spec + D1–D8 decision record + checkpoint; commit + push
-- [ ] WP1.A PrplLab3D kitchen geometry audit + region table + kitchen binding (+ bounded SIDE_COUNTER destination audit)
-- [ ] WP1.B Observation configurations O0–O4 declared; actual renders per config
-- [ ] WP1.C Occlusion conditions (absent/present × standing positions, occluded, adjacent, merged, unwatched move) + island visibility
-- [ ] WP1.D Person / object / event observability separated (geometric · informative · recognised)
-- [ ] WP1.E Timestamp-aware acquisition replay + cost table + missed-event and use-and-return examples + atomic-scheduler audit
-- [ ] WP1.F Recommendation + receipt + side-by-side HD media (V1, V2, V3)
-- [ ] WP3.1 Context-conditioned acquisition (START/RESUME/CLEANUP) with legacy memory_first default
-- [ ] WP3.2 Memory provenance + witnessing audit + access-chain traces
-- [ ] WP3.3 Matched WHEN / WHERE / shared-knowledge / combined / no-effort examples
-- [ ] WP3.4 Effort-attribution audit (frozen p2-v1 vs candidate attr_v2)
-- [ ] WP3.5 Profile separation audit + new kitchen activity + extensibility note; receipt + V4/V5
-- [ ] WP4.1 Feedback protocol fb-v1 (recovered semantics + replaced GOOD_JOB trigger)
-- [ ] WP4.2 Generation → delivery → PublicHistory → FeedbackEvidence trace; none / occasional / budget comparison
-- [ ] WP4.3 Leakage, sparsity, no-feedback-as-consent tests; receipt + V7
-- [ ] WP5.1 Deployment protocol (7+7, persistent world/resident/robot state, observation-phase WAIT guard)
-- [ ] WP5.2 Continuity + cross-session consequence + isolation tests; symbolic 7+7 for 4 households
-- [ ] WP5.3 Short embodied multi-session continuity check (target); receipt + V8
-- [ ] WP2.1 Shared perception core + PRPL rigs (onboard / external) on actual RGB-D
-- [ ] WP2.2 Reconstructed planning state + provenance ledger + truth perturbation + conservative unknown occupancy
-- [ ] WP2.3 Sensor-derived CounterPick loop + matched privileged + negative controls; receipt + V6
-- [ ] WP6.1 Probe design + symbolic matched matrix (WHEN / WHERE / awareness / search)
-- [ ] WP6.2 Embodied matched pairs (verified transitions) + Effort/Burden figures; receipt + V9
-- [ ] P4.9 Full tests, legacy regression (G3_v2/G4_v2), frozen-tag integrity, reserved-seed check
-- [ ] P4.10 Media manifest + advisor-facing dossier + pipeline explainer
-- [ ] P4.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
+- [x] G0 Verify refs (workspace a362634, app w11-p3 HEAD 0c0f478), branch w11-p4-observation-interaction, recovery tag w11-p3-2026-12-03
+- [x] G0 Archive Phase III checklist → docs/plan_phase3_archive.md; plan + spec + D1–D8 decision record + checkpoint; commit + push
+- [x] WP1.A PrplLab3D kitchen geometry audit + region table + kitchen binding (+ bounded SIDE_COUNTER destination audit)
+- [x] WP1.B Observation configurations O0–O4 declared; actual renders per config
+- [x] WP1.C Occlusion conditions (absent/present × standing positions, occluded, adjacent, merged, unwatched move) + island visibility (concept only)
+- [x] WP1.D Person / object / event observability separated (geometric · informative · recognised)
+- [x] WP1.E Timestamp-aware acquisition replay + cost table + missed-event and use-and-return examples + atomic-scheduler audit
+- [x] WP1.F Recommendation + receipt + side-by-side HD media (V1, V2, V3)
+- [x] WP3.1 Context-conditioned acquisition (START/RESUME/CLEANUP) with legacy memory_first default
+- [x] WP3.2 Memory provenance + witnessing audit + access-chain traces
+- [x] WP3.3 Matched WHEN / WHERE / shared-knowledge / combined / no-effort examples
+- [x] WP3.4 Effort-attribution audit (frozen p2-v1 vs candidate attr_v2)
+- [x] WP3.5 Profile separation audit + new kitchen activity + extensibility note; receipt + V4/V5
+- [x] WP4.1 Feedback protocol fb-v1 (recovered semantics + replaced GOOD_JOB trigger)
+- [x] WP4.2 Generation → delivery → PublicHistory → FeedbackEvidence trace; none / occasional / budget comparison
+- [x] WP4.3 Leakage, sparsity, no-feedback-as-consent tests; receipt + V7
+- [x] WP5.1 Deployment protocol (7+7, persistent world/resident/robot state, observation-phase WAIT guard)
+- [x] WP5.2 Continuity + cross-session consequence + isolation tests; symbolic 7+7 for 4 households
+- [x] WP5.3 Short embodied multi-session continuity check (target); receipt + V8
+- [x] WP2.1 Shared perception core + PRPL rigs (onboard / external) on actual RGB-D
+- [x] WP2.2 Reconstructed planning state + provenance ledger + truth perturbation + conservative unknown occupancy
+- [x] WP2.3 Sensor-derived CounterPick loop + matched privileged + negative controls; receipt + V6
+- [x] WP6.1 Probe design + symbolic matched matrix (WHEN / WHERE / awareness / search)
+- [x] WP6.2 Embodied matched pairs (verified transitions) + Effort/Burden figures; receipt + V9
+- [x] P4.9 Full tests, legacy regression (G3_v2/G4_v2), frozen-tag integrity, reserved-seed check
+- [x] P4.10 Media manifest + advisor-facing dossier + pipeline explainer
+- [x] P4.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
 - [ ] Ruby: review Phase IV evidence; deck freeze (Mentor Lens)

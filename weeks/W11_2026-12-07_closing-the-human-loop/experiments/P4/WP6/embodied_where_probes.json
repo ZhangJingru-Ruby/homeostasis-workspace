@@ -1,0 +1,509 @@
+[
+ {
+  "household": "K_AA",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "Never",
+  "status": null,
+  "C_H_s": 0.0,
+  "M_h": 0.068455,
+  "symbolic_C_H": 0.0,
+  "symbolic_M_h": 0.068455,
+  "moves": [],
+  "move_eval": [],
+  "by_cat": {
+   "activity": 951.883,
+   "idle": 868.202,
+   "tidy": 34.071
+  },
+  "intentions_sha": "831d4ba7cc826066",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|habitual",
+  "status": null,
+  "C_H_s": 5.8,
+  "M_h": 0.038735,
+  "symbolic_C_H": 5.8,
+  "symbolic_M_h": 0.038735,
+  "moves": [
+   [
+    "SIDE_COUNTER",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "SIDE_COUNTER",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 293,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 951.883,
+   "find": 5.8,
+   "idle": 868.202,
+   "tidy": 26.271
+  },
+  "intentions_sha": "831d4ba7cc826066",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|non_acceptable",
+  "status": null,
+  "C_H_s": 19.4,
+  "M_h": 0.069663,
+  "symbolic_C_H": 19.4,
+  "symbolic_M_h": 0.069663,
+  "moves": [
+   [
+    "COUNTER_RIGHT",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 294,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 951.883,
+   "find": 11.6,
+   "idle": 868.202,
+   "recover": 7.8,
+   "tidy": 26.271
+  },
+  "intentions_sha": "831d4ba7cc826066",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|acceptable_nonhabitual",
+  "status": "not applicable",
+  "C_H_s": null,
+  "M_h": null,
+  "symbolic_C_H": null,
+  "symbolic_M_h": null,
+  "moves": null,
+  "move_eval": null,
+  "by_cat": null,
+  "intentions_sha": null,
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "Never",
+  "status": null,
+  "C_H_s": 9.6,
+  "M_h": 0.050969,
+  "symbolic_C_H": 9.6,
+  "symbolic_M_h": 0.050969,
+  "moves": [],
+  "move_eval": [],
+  "by_cat": {
+   "activity": 873.907,
+   "clear": 9.6,
+   "idle": 736.154,
+   "tidy": 20.471
+  },
+  "intentions_sha": "641862279b8beaf8",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|habitual",
+  "status": null,
+  "C_H_s": 5.8,
+  "M_h": 0.023976,
+  "symbolic_C_H": 5.8,
+  "symbolic_M_h": 0.023976,
+  "moves": [
+   [
+    "SIDE_COUNTER",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "SIDE_COUNTER",
+    "completion": "plan_completed",
+    "full_move_strict": false,
+    "plan_length": 294,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 1,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 873.907,
+   "find": 5.8,
+   "idle": 736.154,
+   "tidy": 26.271
+  },
+  "intentions_sha": "641862279b8beaf8",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|non_acceptable",
+  "status": null,
+  "C_H_s": 19.4,
+  "M_h": 0.114277,
+  "symbolic_C_H": 19.4,
+  "symbolic_M_h": 0.114277,
+  "moves": [
+   [
+    "COUNTER_RIGHT",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 283,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 873.907,
+   "find": 11.6,
+   "idle": 736.154,
+   "recover": 7.8,
+   "tidy": 26.271
+  },
+  "intentions_sha": "641862279b8beaf8",
+  "error": null
+ },
+ {
+  "household": "K_AA",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|acceptable_nonhabitual",
+  "status": "not applicable",
+  "C_H_s": null,
+  "M_h": null,
+  "symbolic_C_H": null,
+  "symbolic_M_h": null,
+  "moves": null,
+  "move_eval": null,
+  "by_cat": null,
+  "intentions_sha": null,
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "Never",
+  "status": null,
+  "C_H_s": 0.0,
+  "M_h": 0.038567,
+  "symbolic_C_H": 0.0,
+  "symbolic_M_h": 0.038567,
+  "moves": [],
+  "move_eval": [],
+  "by_cat": {
+   "activity": 939.039,
+   "idle": 868.795,
+   "tidy": 19.252
+  },
+  "intentions_sha": "4f9eb96fd592c0bd",
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|habitual",
+  "status": null,
+  "C_H_s": 4.0,
+  "M_h": 0.00529,
+  "symbolic_C_H": 4.0,
+  "symbolic_M_h": 0.00529,
+  "moves": [
+   [
+    "COUNTER_RIGHT",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 294,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 939.039,
+   "find": 4.0,
+   "idle": 868.795,
+   "tidy": 13.252
+  },
+  "intentions_sha": "4f9eb96fd592c0bd",
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|non_acceptable",
+  "status": "not applicable",
+  "C_H_s": null,
+  "M_h": null,
+  "symbolic_C_H": null,
+  "symbolic_M_h": null,
+  "moves": null,
+  "move_eval": null,
+  "by_cat": null,
+  "intentions_sha": null,
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_A",
+  "seed": 141,
+  "arm": "timely|acceptable_nonhabitual",
+  "status": null,
+  "C_H_s": 9.8,
+  "M_h": 0.00529,
+  "symbolic_C_H": 9.8,
+  "symbolic_M_h": 0.00529,
+  "moves": [
+   [
+    "SIDE_COUNTER",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "SIDE_COUNTER",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 293,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 939.039,
+   "find": 9.8,
+   "idle": 868.795,
+   "tidy": 12.671
+  },
+  "intentions_sha": "4f9eb96fd592c0bd",
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "Never",
+  "status": null,
+  "C_H_s": 6.0,
+  "M_h": 0.048873,
+  "symbolic_C_H": 6.0,
+  "symbolic_M_h": 0.048873,
+  "moves": [],
+  "move_eval": [],
+  "by_cat": {
+   "activity": 740.589,
+   "idle": 1013.232,
+   "recover": 6.0
+  },
+  "intentions_sha": "c9646cd0639e5912",
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|habitual",
+  "status": null,
+  "C_H_s": 4.0,
+  "M_h": 0.005139,
+  "symbolic_C_H": 4.0,
+  "symbolic_M_h": 0.005139,
+  "moves": [
+   [
+    "COUNTER_RIGHT",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "COUNTER_RIGHT",
+    "completion": "plan_completed",
+    "full_move_strict": true,
+    "plan_length": 283,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 0,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 740.589,
+   "find": 4.0,
+   "idle": 1013.232,
+   "tidy": 13.252
+  },
+  "intentions_sha": "c9646cd0639e5912",
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|non_acceptable",
+  "status": "not applicable",
+  "C_H_s": null,
+  "M_h": null,
+  "symbolic_C_H": null,
+  "symbolic_M_h": null,
+  "moves": null,
+  "move_eval": null,
+  "by_cat": null,
+  "intentions_sha": null,
+  "error": null
+ },
+ {
+  "household": "K_AB",
+  "future": "future_B",
+  "seed": 140,
+  "arm": "timely|acceptable_nonhabitual",
+  "status": null,
+  "C_H_s": 9.8,
+  "M_h": 0.005139,
+  "symbolic_C_H": 9.8,
+  "symbolic_M_h": 0.005139,
+  "moves": [
+   [
+    "SIDE_COUNTER",
+    true
+   ]
+  ],
+  "move_eval": [
+   {
+    "target": "spice",
+    "dest": "SIDE_COUNTER",
+    "completion": "plan_completed",
+    "full_move_strict": false,
+    "plan_length": 294,
+    "hand_empty": true,
+    "max_nontarget_disp_mm": {
+     "bowl": 0.0
+    },
+    "reverted_steps": 1,
+    "grasped_sequence": [
+     "cube0"
+    ],
+    "nontarget_displacement_mm": {
+     "bowl": 0.0
+    }
+   }
+  ],
+  "by_cat": {
+   "activity": 740.589,
+   "find": 9.8,
+   "idle": 1013.232,
+   "tidy": 12.671
+  },
+  "intentions_sha": "c9646cd0639e5912",
+  "error": null
+ }
+]

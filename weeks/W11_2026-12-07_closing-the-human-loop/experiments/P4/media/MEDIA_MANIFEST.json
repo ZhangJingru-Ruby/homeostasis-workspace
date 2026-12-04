@@ -1,0 +1,355 @@
+{
+ "code_sha": "0dca140",
+ "assets": [
+  {
+   "asset": "V1_observation_comparison.mp4",
+   "path": "experiments/P4/media/V1_observation_comparison.mp4",
+   "sha256": "8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+   "bytes": 1431006,
+   "code_sha": "0dca140",
+   "source": "obs_study timeline trace H_AA_s100_future_A (hh2 T1 run, Never) replayed in PrplLab3D; media_p4.py",
+   "seed": 100,
+   "tier": "REPLAY T3-prpl-sg sensor images (TinyRenderer, as calibrated) + EGL evaluator overview",
+   "claim": "the same instant seen by onboard P_back/P_left wrist, external corner and ceiling cameras; per-frame detector outcomes (person / object instances) differ by viewpoint",
+   "limits": "replay (not concurrent); per-frame detectors without tracking; distinct object colours declared; proxy visual-only",
+   "playback": "10 moments \u00d7 3 s holds",
+   "encoding": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, native 1920x1080; holds by frame repetition (no interpolation)",
+   "machine_qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 900,
+     "duration_s": 30.0,
+     "size_MB": 1.43
+    },
+    "frames": {
+     "decoded_frames": 900,
+     "distinct_frames": 10,
+     "static_fraction": 0.989,
+     "longest_hold_s": 3.0,
+     "seconds_with_motion": 0,
+     "median_distinct_fps_in_motion": 0.0,
+     "min_distinct_fps_in_motion": 0
+    },
+    "sha256": "8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2"
+   },
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V2_observation_motion_missed_events.mp4",
+   "path": "experiments/P4/media/V2_observation_motion_missed_events.mp4",
+   "sha256": "929e75ba3704036ea195993f65dd180255c1437eac4cda287f5ea4b59b0daf0d",
+   "bytes": 1292143,
+   "code_sha": "0dca140",
+   "source": "O1 routine legs P_back\u2192P_left\u2192P_right\u2192P_left with declared kinematics; declared use-and-return micro-trace",
+   "seed": 100,
+   "tier": "REPLAY (robot teleported along the declared path, 15 samples per household second)",
+   "claim": "observation needs robot motion (13 s between O1 views); a 20 s use-and-return between 60 s captures leaves identical snapshots; a 5 s external stream sees it",
+   "limits": "replay with declared kinematics, not executed motion; interference proxies only",
+   "playback": "motion at 1x household time; micro panel 9 s hold",
+   "encoding": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, native 1920x1080; holds by frame repetition (no interpolation)",
+   "machine_qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 722,
+     "duration_s": 24.066667,
+     "size_MB": 1.29
+    },
+    "frames": {
+     "decoded_frames": 722,
+     "distinct_frames": 206,
+     "static_fraction": 0.715,
+     "longest_hold_s": 9.0,
+     "seconds_with_motion": 15,
+     "median_distinct_fps_in_motion": 15.0,
+     "min_distinct_fps_in_motion": 9
+    },
+    "sha256": "929e75ba3704036ea195993f65dd180255c1437eac4cda287f5ea4b59b0daf0d"
+   },
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V3_kitchen_scope.png",
+   "path": "experiments/P4/media/V3_kitchen_scope.png",
+   "sha256": "90d11f489de1479ce8100262e694d1b2fa45027faf27418726991d4df27d2b34",
+   "bytes": 800384,
+   "code_sha": "0dca140",
+   "source": "PrplLab3D geometry + binding prpl_kitchen_p4 projected into an EGL view",
+   "seed": null,
+   "tier": "geometry (declared regions)",
+   "claim": "tested regions vs concepts; robot poses; declared external mounts; island candidate (render-only)",
+   "limits": "island is a visibility concept, not manipulated",
+   "playback": "still",
+   "encoding": "PNG 1920x1080",
+   "machine_qa": "rendered + inspected by the agent",
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V4_human_search_chains.png",
+   "path": "experiments/P4/media/V4_human_search_chains.png",
+   "sha256": "0caa4cb92a9706590d3e09dddd08c344930d1b0aaf68b6c147e125e11811da49",
+   "bytes": 189619,
+   "code_sha": "0dca140",
+   "source": "wp3_examples (K_AA s141), re-run T1",
+   "seed": 141,
+   "tier": "T1 symbolic",
+   "claim": "complete action chains after a MOVE: wrong WHEN vs shared knowledge; frozen p2-v1 vs attr_v2",
+   "limits": "resident memory evaluator-only; declared TimeModel",
+   "playback": "still",
+   "encoding": "PNG 1920x1080",
+   "machine_qa": "rendered + inspected by the agent",
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V5_human_mechanism_card.png",
+   "path": "experiments/P4/media/V5_human_mechanism_card.png",
+   "sha256": "96b6e18fb64a93049cfc6f38d1ad328d3e47b2ce5f802ec7a7e74bfa8fc5a6da",
+   "bytes": 209136,
+   "code_sha": "0dca140",
+   "source": "households_kitchen_p4.toml, hh2/activity.tea, Resident.expected_order (read at render time)",
+   "seed": null,
+   "tier": "source code",
+   "claim": "profile / program / search-context mechanism as implemented",
+   "limits": "authored, not learned",
+   "playback": "still",
+   "encoding": "PNG 1920x1080",
+   "machine_qa": "rendered + inspected by the agent",
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V6_pipeline_card.png",
+   "path": "experiments/P4/media/V6_pipeline_card.png",
+   "sha256": "40b547d8a37793dc064ed55a71b595ce4a279067f52c35249053e7bf42098fb2",
+   "bytes": 366971,
+   "code_sha": "0dca140",
+   "source": "wp2_controls P1 scene (spice prep, bowl park; distinct; seed 103), actual MOVE",
+   "seed": 103,
+   "tier": "T3-prpl-sg",
+   "claim": "RGB-D \u2192 instances \u2192 local look \u2192 NaN-built vector ledger \u2192 BilevelPlanningAgent + CounterPick \u2192 strict MOVE",
+   "limits": "privileged: background calibration, S0 identity, declared geometry; strict scoring on truth",
+   "playback": "still",
+   "encoding": "PNG 1920x1080",
+   "machine_qa": "rendered + inspected by the agent",
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V6_sensor_prpl_clip.mp4",
+   "path": "experiments/P4/media/V6_sensor_prpl_clip.mp4",
+   "sha256": "08732aaaf6da23913823c15d09ee3c97fbf4826de632c10c17cfef7c69bc56bd",
+   "bytes": 2074220,
+   "code_sha": "0dca140",
+   "source": "pipeline card + runs/wp2/sens_distinct_cont_v1/sensor/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100/trace.pkl (14\u201344 s); rendered from the identity-continuity v1 run; the final v2.2 run reproduces the same MOVE epoch, strict outcome, C_H and M_h (15/15 rows identical)",
+   "seed": 100,
+   "tier": "T3-prpl-sg sensor-derived (distinct appearance)",
+   "claim": "sensor-derived MOVE executed strictly in the hh2 cooking loop; resident consequence",
+   "limits": "see V6 card; P3 renderer idle compression",
+   "playback": "card 6 s + 30 s presentation segment",
+   "encoding": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, native 1920x1080; holds by frame repetition (no interpolation)",
+   "machine_qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 1080,
+     "duration_s": 36.0,
+     "size_MB": 2.07
+    },
+    "frames": {
+     "decoded_frames": 1080,
+     "distinct_frames": 371,
+     "static_fraction": 0.656,
+     "longest_hold_s": 6.0,
+     "seconds_with_motion": 13,
+     "median_distinct_fps_in_motion": 30.0,
+     "min_distinct_fps_in_motion": 7
+    },
+    "sha256": "08732aaaf6da23913823c15d09ee3c97fbf4826de632c10c17cfef7c69bc56bd"
+   },
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V6_sensor_prpl_full.mp4",
+   "path": "experiments/P4/media/V6_sensor_prpl_full.mp4",
+   "sha256": "8f3c97038235e574827f16158093138f49fa48fbe15729d2a7c8c54d70b808f6",
+   "bytes": 3511896,
+   "code_sha": "0dca140",
+   "source": "pipeline card + full presentation render of the same (continuity v1) trace; outcome identical under v2.2",
+   "seed": 100,
+   "tier": "T3-prpl-sg",
+   "claim": "complete episode",
+   "limits": "as above",
+   "playback": "card 8 s + full presentation (idle household time compressed, labelled)",
+   "encoding": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, native 1920x1080; holds by frame repetition (no interpolation)",
+   "machine_qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 2000,
+     "duration_s": 66.666667,
+     "size_MB": 3.51
+    },
+    "frames": {
+     "decoded_frames": 2000,
+     "distinct_frames": 559,
+     "static_fraction": 0.72,
+     "longest_hold_s": 8.0,
+     "seconds_with_motion": 21,
+     "median_distinct_fps_in_motion": 27.0,
+     "min_distinct_fps_in_motion": 7
+    },
+    "sha256": "8f3c97038235e574827f16158093138f49fa48fbe15729d2a7c8c54d70b808f6"
+   },
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V7_sparse_feedback_trace.png",
+   "path": "experiments/P4/media/V7_sparse_feedback_trace.png",
+   "sha256": "2a87e34a0d25f3af4a73d96c30030f9fd662d07ff6bf186f9820f871fa415837",
+   "bytes": 121287,
+   "code_sha": "0dca140",
+   "source": "wp4 example trace (K_AA s140, Immediate, unaware, occasional)",
+   "seed": 140,
+   "tier": "T1 symbolic",
+   "claim": "resident experience \u2192 explicit message \u2192 public event \u2192 evidence record; implicit events kept apart",
+   "limits": "candidate protocol fb-v1; declared probabilities",
+   "playback": "still",
+   "encoding": "PNG 1920x1080",
+   "machine_qa": "rendered + inspected by the agent",
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "V9_matched_pairs_grid.mp4",
+   "path": "experiments/P4/media/V9_matched_pairs_grid.mp4",
+   "sha256": "ccaaf341351babe38ec9df28c587bac6816765d6ce0eb81846d7b185b2a6bad2",
+   "bytes": 5040721,
+   "code_sha": "0dca140",
+   "source": "runs/wp2/priv Never + runs/wp2/sens_distinct_cont_v1 ProbeMove traces, H_AA s100 futures A/B (outcomes identical under continuity v2.2)",
+   "seed": 100,
+   "tier": "Never: privileged run (no MOVE); MOVE: T3-prpl-sg",
+   "claim": "same physical MOVE, opposite effort consequence (future A \u22127.0 s, B +2.0 s)",
+   "limits": "quadrants not time-synchronised (independent idle compression, stated in the card)",
+   "playback": "2\u00d72 at 960\u00d7540 each + 6 s outcome card",
+   "encoding": "libx264 preset slow CRF 18, yuv420p, constant 30 fps, native 1920x1080; holds by frame repetition (no interpolation)",
+   "machine_qa": {
+    "probe": {
+     "codec": "h264",
+     "width": 1920,
+     "height": 1080,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "avg_frame_rate": "30/1",
+     "nb_frames": 2040,
+     "duration_s": 68.0,
+     "size_MB": 5.04
+    },
+    "frames": {
+     "decoded_frames": 2040,
+     "distinct_frames": 923,
+     "static_fraction": 0.548,
+     "longest_hold_s": 6.0,
+     "seconds_with_motion": 38,
+     "median_distinct_fps_in_motion": 27.0,
+     "min_distinct_fps_in_motion": 5
+    },
+    "sha256": "ccaaf341351babe38ec9df28c587bac6816765d6ce0eb81846d7b185b2a6bad2"
+   },
+   "human_visual_qa": "NOT DONE (Ruby has not reviewed)"
+  },
+  {
+   "asset": "figP4_1_static_observability.png",
+   "path": "experiments/P4/figures/figP4_1_static_observability.png",
+   "sha256": "9063c746c05c89437d43019a076eb228b6389024f2b611d7c82f19ab9a94b760",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_2_observability_ladder_lookalike.png",
+   "path": "experiments/P4/figures/figP4_2_observability_ladder_lookalike.png",
+   "sha256": "f885762b2e9757851f4c6fe37da1262a6bee0d99fd19148aa5dc6a96a4554bd5",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_2_observability_ladder_distinct.png",
+   "path": "experiments/P4/figures/figP4_2_observability_ladder_distinct.png",
+   "sha256": "60ea303a9be3bc7cc8a0958d58826d106d84b980854589b9c014f031e9298c82",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_3_observation_cost_lookalike.png",
+   "path": "experiments/P4/figures/figP4_3_observation_cost_lookalike.png",
+   "sha256": "40cb5b0ff4b5435e1dbd0d3fb2166a3f751ebf5081545c310150990c3db29ed6",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_3_observation_cost_distinct.png",
+   "path": "experiments/P4/figures/figP4_3_observation_cost_distinct.png",
+   "sha256": "009dfe704d497a2929bdc7d9b7110fd2e18491ee40a23954e1c2ecb39bdedb0e",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_4_search_hypothesis_two_session.png",
+   "path": "experiments/P4/figures/figP4_4_search_hypothesis_two_session.png",
+   "sha256": "1003643796acd8031c4d5636b2ef36556f0fea33ee7da9410d86b2c361197407",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_5_effort_burden_probes.png",
+   "path": "experiments/P4/figures/figP4_5_effort_burden_probes.png",
+   "sha256": "411cce39808ce4e6e22598d1bdf1275a2e32737d8df110d405e3c132035d5e64",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_6_deployment_days.png",
+   "path": "experiments/P4/figures/figP4_6_deployment_days.png",
+   "sha256": "c66d4dba5a436bc1d6b0ca2fb5964b557c0b1d36ec05b60abfa87c492fe5230f",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  },
+  {
+   "asset": "figP4_7_feedback_funnel.png",
+   "path": "experiments/P4/figures/figP4_7_feedback_funnel.png",
+   "sha256": "b362274266adb831975a4e113bc13eb87099b922494588cdfe47b55d7c4e5018",
+   "code_sha": "0dca140",
+   "tier": "figure from run outputs (figures_p4.py)",
+   "human_visual_qa": "NOT DONE"
+  }
+ ],
+ "local_only_complete_videos": [
+  "V06_sensor_prpl_loop_presentation_full.mp4",
+  "V9_A_move.mp4",
+  "V9_A_never.mp4",
+  "V9_B_move.mp4",
+  "V9_B_never.mp4"
+ ],
+ "local_dir": "experiments/w11/p4/runs/media"
+}

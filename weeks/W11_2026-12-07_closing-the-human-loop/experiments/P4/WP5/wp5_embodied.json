@@ -1,0 +1,214 @@
+{
+ "protocol": {
+  "version": "dep-v1",
+  "observation_days": 0,
+  "execution_days": 3,
+  "session_s": 7200.0,
+  "epoch_s": 60.0,
+  "schedule": [
+   {
+    "program": "cooking",
+    "run_as": "cooking_seq",
+    "window_s": [
+     300.0,
+     900.0
+    ]
+   }
+  ],
+  "reset": "S0 once before day 0; no reset between sessions"
+ },
+ "tier": "T2-prpl-counter(KinDER PrplLab3D-o2; planning privileged; counter->counter via CounterPick)",
+ "seed": 104,
+ "household": "H_AA",
+ "wall_s": 21.2,
+ "days": [
+  {
+   "day": 0,
+   "phase": "execution",
+   "intentions_sha": "9a58dca2bce0a132",
+   "completion": {
+    "cooking_seq#d0.1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "C_H_s": 4.0,
+   "M_h": 0.020037,
+   "moves_attempted": 1,
+   "moves_placed": 1,
+   "arrangement_start": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "arrangement_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "memory_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "tail_after_T": {
+    "n_actions": 0,
+    "s": 0,
+    "categories": []
+   },
+   "end_of_day_putdown_guard": [],
+   "truth_pose_start": {
+    "spice": [
+     1.1803,
+     -0.6002,
+     0.025
+    ],
+    "bowl": [
+     -0.6739,
+     -1.0124,
+     0.025
+    ]
+   }
+  },
+  {
+   "day": 1,
+   "phase": "execution",
+   "intentions_sha": "b316fdf0224eb10e",
+   "completion": {
+    "cooking_seq#d1.1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "C_H_s": 7.0,
+   "M_h": 0.050682,
+   "moves_attempted": 1,
+   "moves_placed": 1,
+   "arrangement_start": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "arrangement_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "memory_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "tail_after_T": {
+    "n_actions": 0,
+    "s": 0,
+    "categories": []
+   },
+   "end_of_day_putdown_guard": [],
+   "truth_pose_start": {
+    "spice": [
+     0.4439,
+     1.5301,
+     0.8593
+    ],
+    "bowl": [
+     0.55,
+     1.6,
+     0.8536
+    ]
+   }
+  },
+  {
+   "day": 2,
+   "phase": "execution",
+   "intentions_sha": "4e77ee6db72facc2",
+   "completion": {
+    "cooking_seq#d2.1": {
+     "status": "completed",
+     "detail": "dish done"
+    }
+   },
+   "C_H_s": 7.0,
+   "M_h": 0.046041,
+   "moves_attempted": 1,
+   "moves_placed": 1,
+   "arrangement_start": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "arrangement_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "memory_end": {
+    "spice": "COUNTER_RIGHT",
+    "bowl": "COUNTER_RIGHT"
+   },
+   "tail_after_T": {
+    "n_actions": 0,
+    "s": 0,
+    "categories": []
+   },
+   "end_of_day_putdown_guard": [],
+   "truth_pose_start": {
+    "spice": [
+     0.41,
+     1.6,
+     0.8536
+    ],
+    "bowl": [
+     0.55,
+     1.6,
+     0.8536
+    ]
+   }
+  }
+ ],
+ "moves_full": [
+  {
+   "t": 1320.0,
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "COUNTER_LEFT",
+   "completion": "plan_completed",
+   "full_move_strict": true,
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true
+  },
+  {
+   "t": 1020.0,
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "COUNTER_LEFT",
+   "completion": "plan_completed",
+   "full_move_strict": true,
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true
+  },
+  {
+   "t": 1200.0,
+   "target": "spice",
+   "dest": "COUNTER_RIGHT",
+   "source": "COUNTER_LEFT",
+   "completion": "plan_completed",
+   "full_move_strict": true,
+   "max_nontarget_disp_mm": {
+    "bowl": 0.0
+   },
+   "reverted_steps": 0,
+   "hand_empty": true
+  }
+ ],
+ "checks": {
+  "arrangement_continuity": true,
+  "start_pose_deviation_from_S0_mm": [
+   2612.4,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "all_executed_moves_strict": true,
+  "n_moves_executed": 3,
+  "memory_carried": true
+ }
+}

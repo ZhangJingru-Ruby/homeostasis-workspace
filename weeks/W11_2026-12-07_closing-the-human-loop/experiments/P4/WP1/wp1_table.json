@@ -1,0 +1,1326 @@
+{
+ "lookalike": {
+  "O0": {
+   "person_detected": "0/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "30/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 592,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 8
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 162.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 40.5,
+    "processing_wall_s": 23.79,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 810.5,
+    "declared_observation_s": 40.5
+   }
+  },
+  "O1": {
+   "person_detected": "54/108",
+   "person_visible": "108/108",
+   "person_false_pos": 0,
+   "obj_identified": "16/1243",
+   "obj_wrong": 0,
+   "obj_ambiguous": 717,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 6
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 113.69,
+    "rot_rad": 129.6,
+    "arm_rad": 0.0,
+    "captures": 162.0,
+    "views": 324.0,
+    "viewpoint_changes": 81.0,
+    "obs_motion_s": 356.98,
+    "capture_s": 81.0,
+    "processing_wall_s": 61.97,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 54.5,
+    "near_resident_any_s": 810.75,
+    "declared_observation_s": 437.98
+   }
+  },
+  "O2": {
+   "person_detected": "19/74",
+   "person_visible": "74/74",
+   "person_false_pos": 0,
+   "obj_identified": "30/770",
+   "obj_wrong": 0,
+   "obj_ambiguous": 632,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 12
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 34.06,
+    "rot_rad": 35.17,
+    "arm_rad": 8.0,
+    "captures": 101.0,
+    "views": 202.0,
+    "viewpoint_changes": 40.0,
+    "obs_motion_s": 183.29,
+    "capture_s": 50.5,
+    "processing_wall_s": 31.09,
+    "extra_views_o2": 20.0,
+    "near_resident_during_obs_motion_s": 49.0,
+    "near_resident_any_s": 810.75,
+    "declared_observation_s": 233.79
+   }
+  },
+  "O3": {
+   "person_detected": "55/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "30/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 592,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 16
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 81.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 0.0,
+    "processing_wall_s": 18.09,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 0.0,
+    "declared_observation_s": 0.0
+   }
+  },
+  "O3-5s": {
+   "person_detected": "644/644",
+   "person_visible": "644/644",
+   "person_false_pos": 0,
+   "obj_identified": "323/7363",
+   "obj_wrong": 0,
+   "obj_ambiguous": 7040,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 23,
+    "informative": 48,
+    "recognised": 18
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 5,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 8,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 2,
+     "informative": 10,
+     "recognised": 10,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 3,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 3,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 2,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 961.0,
+    "views": 961.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 0.0,
+    "processing_wall_s": 214.82,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 0.0,
+    "declared_observation_s": 0.0
+   }
+  },
+  "O4": {
+   "person_detected": "55/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "30/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 592,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 16
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 243.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 40.5,
+    "processing_wall_s": 41.6,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 810.5,
+    "declared_observation_s": 40.5
+   }
+  }
+ },
+ "distinct": {
+  "O0": {
+   "person_detected": "0/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "510/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 110,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 32
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 12,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 2,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 162.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 40.5,
+    "processing_wall_s": 23.75,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 810.5,
+    "declared_observation_s": 40.5
+   }
+  },
+  "O1": {
+   "person_detected": "54/108",
+   "person_visible": "108/108",
+   "person_false_pos": 0,
+   "obj_identified": "733/1243",
+   "obj_wrong": 0,
+   "obj_ambiguous": 0,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 23
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 2,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 1,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 2,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 113.69,
+    "rot_rad": 129.6,
+    "arm_rad": 0.0,
+    "captures": 162.0,
+    "views": 324.0,
+    "viewpoint_changes": 81.0,
+    "obs_motion_s": 356.98,
+    "capture_s": 81.0,
+    "processing_wall_s": 61.89,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 54.5,
+    "near_resident_any_s": 810.75,
+    "declared_observation_s": 437.98
+   }
+  },
+  "O2": {
+   "person_detected": "0/61",
+   "person_visible": "61/61",
+   "person_false_pos": 0,
+   "obj_identified": "535/702",
+   "obj_wrong": 0,
+   "obj_ambiguous": 135,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 32
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 12,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 2,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 18.8,
+    "rot_rad": 15.5,
+    "arm_rad": 4.3,
+    "captures": 91.75,
+    "views": 183.5,
+    "viewpoint_changes": 21.5,
+    "obs_motion_s": 96.11,
+    "capture_s": 45.88,
+    "processing_wall_s": 28.02,
+    "extra_views_o2": 10.75,
+    "near_resident_during_obs_motion_s": 13.5,
+    "near_resident_any_s": 810.25,
+    "declared_observation_s": 141.98
+   }
+  },
+  "O3": {
+   "person_detected": "55/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "510/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 110,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 40
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 12,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 2,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 81.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 0.0,
+    "processing_wall_s": 18.15,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 0.0,
+    "declared_observation_s": 0.0
+   }
+  },
+  "O3-5s": {
+   "person_detected": "644/644",
+   "person_visible": "644/644",
+   "person_false_pos": 0,
+   "obj_identified": "7363/7363",
+   "obj_wrong": 0,
+   "obj_ambiguous": 0,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 23,
+    "informative": 48,
+    "recognised": 48
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 5,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 8,
+     "informative": 14,
+     "recognised": 14,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 2,
+     "informative": 10,
+     "recognised": 10,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 3,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 3,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 2,
+     "informative": 4,
+     "recognised": 4,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 1,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 961.0,
+    "views": 961.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 0.0,
+    "processing_wall_s": 214.46,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 0.0,
+    "declared_observation_s": 0.0
+   }
+  },
+  "O4": {
+   "person_detected": "55/55",
+   "person_visible": "55/55",
+   "person_false_pos": 0,
+   "obj_identified": "510/622",
+   "obj_wrong": 0,
+   "obj_ambiguous": 110,
+   "events_nonuse": {
+    "n": 48,
+    "geometric": 0,
+    "informative": 42,
+    "recognised": 40
+   },
+   "events_by_type": {
+    "retrieve": {
+     "n": 8,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "park": {
+     "n": 14,
+     "geometric": 0,
+     "informative": 12,
+     "recognised": 12,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 14,
+     "geometric": 14,
+     "informative": 14,
+     "recognised": 0,
+     "unsupported": 14
+    },
+    "leave": {
+     "n": 10,
+     "geometric": 0,
+     "informative": 8,
+     "recognised": 8,
+     "unsupported": 0
+    },
+    "resume": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 4,
+     "unsupported": 0
+    },
+    "put-back": {
+     "n": 6,
+     "geometric": 0,
+     "informative": 6,
+     "recognised": 6,
+     "unsupported": 0
+    },
+    "relocate": {
+     "n": 4,
+     "geometric": 0,
+     "informative": 4,
+     "recognised": 2,
+     "unsupported": 0
+    }
+   },
+   "micro_use_and_return": {
+    "pick-up(ws)": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "use": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 1
+    },
+    "park": {
+     "n": 1,
+     "geometric": 0,
+     "informative": 0,
+     "recognised": 0,
+     "unsupported": 0
+    },
+    "leave": {
+     "n": 1,
+     "geometric": 1,
+     "informative": 1,
+     "recognised": 0,
+     "unsupported": 0
+    }
+   },
+   "cost_mean_per_80min": {
+    "base_m": 0.0,
+    "rot_rad": 0.0,
+    "arm_rad": 0.0,
+    "captures": 81.0,
+    "views": 243.0,
+    "viewpoint_changes": 0.0,
+    "obs_motion_s": 0.0,
+    "capture_s": 40.5,
+    "processing_wall_s": 41.39,
+    "extra_views_o2": 0.0,
+    "near_resident_during_obs_motion_s": 0.0,
+    "near_resident_any_s": 810.5,
+    "declared_observation_s": 40.5
+   }
+  }
+ }
+}

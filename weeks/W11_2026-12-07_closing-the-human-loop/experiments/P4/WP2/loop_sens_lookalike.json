@@ -42,7 +42,7 @@
    }
   },
   "error": null,
-  "wall_total_s": 45.6
+  "wall_total_s": 46.0
  },
  {
   "tag": "prpl_counter_H_AA_cooking-future_A_ProbeMove_s100",
@@ -87,7 +87,7 @@
    }
   },
   "error": null,
-  "wall_total_s": 44.5
+  "wall_total_s": 44.4
  },
  {
   "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s101",
@@ -177,7 +177,7 @@
    }
   },
   "error": null,
-  "wall_total_s": 44.5
+  "wall_total_s": 44.4
  },
  {
   "tag": "prpl_counter_H_AB_cooking-future_B_ProbeMove_s100",
@@ -222,7 +222,7 @@
    }
   },
   "error": null,
-  "wall_total_s": 45.2
+  "wall_total_s": 44.7
  },
  {
   "tag": "prpl_counter_H_AB_cooking-future_A_ProbeMove_s100",
@@ -267,7 +267,7 @@
    }
   },
   "error": null,
-  "wall_total_s": 44.9
+  "wall_total_s": 44.5
  },
  {
   "tag": "prpl_counter_H_AA_cooking-future_B_ProbeMove_s102",
@@ -312,6 +312,6 @@
    }
   },
   "error": null,
-  "wall_total_s": 45.1
+  "wall_total_s": 44.3
  }
 ]

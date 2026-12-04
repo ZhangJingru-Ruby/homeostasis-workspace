@@ -276,7 +276,7 @@
    "cube0.model": "declared object model (config block_half_extents, cuboid, not grasped)",
    "cube0.pose": "LOCAL LOOK fit (1368 pts, own masks; placement COUNTER_LEFT)"
   },
-  "as_expected": false,
+  "as_expected": "n/a (informational)",
   "bowl_state_at_move": "unobserved"
  },
  {

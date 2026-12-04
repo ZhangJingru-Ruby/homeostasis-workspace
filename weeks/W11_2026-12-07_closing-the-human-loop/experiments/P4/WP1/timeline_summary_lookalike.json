@@ -1,0 +1,2508 @@
+[
+ {
+  "trace": "micro_use_and_return",
+  "kind": "declared micro-trace (replay)",
+  "n_events": 4,
+  "configs": {
+   "O0": {
+    "person": {
+     "captures_resident_at_counter": 0,
+     "geometric": 0,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 4
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     },
+     "bowl": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 6,
+     "views": 12,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 3.0,
+     "processing_wall_s": 1.777,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 62.0,
+     "declared_observation_s": 3.0
+    },
+    "n_public_events": 2
+   },
+   "O1": {
+    "person": {
+     "captures_resident_at_counter": 0,
+     "geometric": 0,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 8
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 12,
+      "geometric": 12,
+      "detected_correct": 1,
+      "detected_wrong": 0,
+      "ambiguous": 5
+     },
+     "bowl": {
+      "resting_captures": 12,
+      "geometric": 12,
+      "detected_correct": 1,
+      "detected_wrong": 0,
+      "ambiguous": 5
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 8.421,
+     "rot_rad": 9.6,
+     "arm_rad": 0.0,
+     "captures": 12,
+     "views": 24,
+     "viewpoint_changes": 6,
+     "obs_motion_s": 26.443,
+     "capture_s": 6.0,
+     "processing_wall_s": 4.695,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 4.0,
+     "near_resident_any_s": 60.0,
+     "declared_observation_s": 32.44
+    },
+    "n_public_events": 4
+   },
+   "O2": {
+    "person": {
+     "captures_resident_at_counter": 0,
+     "geometric": 0,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 4
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     },
+     "bowl": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 6,
+     "views": 12,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 3.0,
+     "processing_wall_s": 1.79,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 62.0,
+     "declared_observation_s": 3.0
+    },
+    "n_public_events": 2
+   },
+   "O3": {
+    "person": {
+     "captures_resident_at_counter": 0,
+     "geometric": 0,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 4
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     },
+     "bowl": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 6,
+     "views": 6,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 1.371,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 2
+   },
+   "O3-5s": {
+    "person": {
+     "captures_resident_at_counter": 9,
+     "geometric": 9,
+     "detected": 9,
+     "false_detected_when_away": 0,
+     "captures_away": 40
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 57,
+      "geometric": 57,
+      "detected_correct": 57,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     },
+     "bowl": {
+      "resting_captures": 61,
+      "geometric": 61,
+      "detected_correct": 61,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 1,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 1,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 61,
+     "views": 61,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 13.908,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 6
+   },
+   "O4": {
+    "person": {
+     "captures_resident_at_counter": 0,
+     "geometric": 0,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 4
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     },
+     "bowl": {
+      "resting_captures": 6,
+      "geometric": 6,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 0
+     }
+    },
+    "events_by_type": {
+     "pick-up(ws)": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 1
+     },
+     "park": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "leave": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 6,
+     "views": 18,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 3.0,
+     "processing_wall_s": 3.171,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 62.0,
+     "declared_observation_s": 3.0
+    },
+    "n_public_events": 2
+   }
+  },
+  "appearance": "lookalike"
+ },
+ {
+  "trace": "H_AA_s100_future_A",
+  "kind": "hh2 T1 run (Never), replayed",
+  "n_events": 19,
+  "configs": {
+   "O0": {
+    "person": {
+     "captures_resident_at_counter": 12,
+     "geometric": 12,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 69
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 162,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 24.37,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 741.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 4
+   },
+   "O1": {
+    "person": {
+     "captures_resident_at_counter": 24,
+     "geometric": 24,
+     "detected": 12,
+     "false_detected_when_away": 0,
+     "captures_away": 137
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 150,
+      "geometric": 150,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 73
+     },
+     "bowl": {
+      "resting_captures": 150,
+      "geometric": 150,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 73
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 113.689,
+     "rot_rad": 129.6,
+     "arm_rad": 0.0,
+     "captures": 162,
+     "views": 324,
+     "viewpoint_changes": 81,
+     "obs_motion_s": 356.978,
+     "capture_s": 81.0,
+     "processing_wall_s": 62.773,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 48.0,
+     "near_resident_any_s": 740.0,
+     "declared_observation_s": 437.98
+    },
+    "n_public_events": 20
+   },
+   "O2": {
+    "person": {
+     "captures_resident_at_counter": 19,
+     "geometric": 19,
+     "detected": 7,
+     "false_detected_when_away": 0,
+     "captures_away": 81
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 89,
+      "geometric": 89,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 76
+     },
+     "bowl": {
+      "resting_captures": 89,
+      "geometric": 89,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 76
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 34.059,
+     "rot_rad": 35.168,
+     "arm_rad": 8.0,
+     "captures": 101,
+     "views": 202,
+     "viewpoint_changes": 40,
+     "obs_motion_s": 183.286,
+     "capture_s": 50.5,
+     "processing_wall_s": 31.619,
+     "extra_views_o2": 20,
+     "near_resident_during_obs_motion_s": 73.0,
+     "near_resident_any_s": 741.0,
+     "declared_observation_s": 233.79
+    },
+    "n_public_events": 18
+   },
+   "O3": {
+    "person": {
+     "captures_resident_at_counter": 12,
+     "geometric": 12,
+     "detected": 12,
+     "false_detected_when_away": 0,
+     "captures_away": 69
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 81,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 18.337,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O3-5s": {
+    "person": {
+     "captures_resident_at_counter": 147,
+     "geometric": 147,
+     "detected": 147,
+     "false_detected_when_away": 0,
+     "captures_away": 808
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 893,
+      "geometric": 893,
+      "detected_correct": 30,
+      "detected_wrong": 0,
+      "ambiguous": 863
+     },
+     "bowl": {
+      "resting_captures": 897,
+      "geometric": 897,
+      "detected_correct": 31,
+      "detected_wrong": 0,
+      "ambiguous": 866
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 2,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 3,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 3,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 2,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 961,
+     "views": 961,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 217.213,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 10
+   },
+   "O4": {
+    "person": {
+     "captures_resident_at_counter": 12,
+     "geometric": 12,
+     "detected": 12,
+     "false_detected_when_away": 0,
+     "captures_away": 69
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 75,
+      "geometric": 75,
+      "detected_correct": 3,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 243,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 42.045,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 741.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 8
+   }
+  },
+  "appearance": "lookalike"
+ },
+ {
+  "trace": "H_AA_s101_future_B",
+  "kind": "hh2 T1 run (Never), replayed",
+  "n_events": 16,
+  "configs": {
+   "O0": {
+    "person": {
+     "captures_resident_at_counter": 13,
+     "geometric": 13,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 68
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 162,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 23.599,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 751.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 4
+   },
+   "O1": {
+    "person": {
+     "captures_resident_at_counter": 25,
+     "geometric": 25,
+     "detected": 12,
+     "false_detected_when_away": 0,
+     "captures_away": 136
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 162,
+      "geometric": 162,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 89
+     },
+     "bowl": {
+      "resting_captures": 162,
+      "geometric": 162,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 89
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 113.689,
+     "rot_rad": 129.6,
+     "arm_rad": 0.0,
+     "captures": 162,
+     "views": 324,
+     "viewpoint_changes": 81,
+     "obs_motion_s": 356.978,
+     "capture_s": 81.0,
+     "processing_wall_s": 61.735,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 52.0,
+     "near_resident_any_s": 755.0,
+     "declared_observation_s": 437.98
+    },
+    "n_public_events": 18
+   },
+   "O2": {
+    "person": {
+     "captures_resident_at_counter": 20,
+     "geometric": 20,
+     "detected": 7,
+     "false_detected_when_away": 0,
+     "captures_away": 80
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 101,
+      "geometric": 101,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 91
+     },
+     "bowl": {
+      "resting_captures": 101,
+      "geometric": 101,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 91
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 34.059,
+     "rot_rad": 35.168,
+     "arm_rad": 8.0,
+     "captures": 101,
+     "views": 202,
+     "viewpoint_changes": 40,
+     "obs_motion_s": 183.286,
+     "capture_s": 50.5,
+     "processing_wall_s": 31.038,
+     "extra_views_o2": 20,
+     "near_resident_during_obs_motion_s": 76.0,
+     "near_resident_any_s": 752.0,
+     "declared_observation_s": 233.79
+    },
+    "n_public_events": 18
+   },
+   "O3": {
+    "person": {
+     "captures_resident_at_counter": 13,
+     "geometric": 13,
+     "detected": 13,
+     "false_detected_when_away": 0,
+     "captures_away": 68
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 81,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 18.069,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O3-5s": {
+    "person": {
+     "captures_resident_at_counter": 148,
+     "geometric": 148,
+     "detected": 148,
+     "false_detected_when_away": 0,
+     "captures_away": 807
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 957,
+      "geometric": 957,
+      "detected_correct": 66,
+      "detected_wrong": 0,
+      "ambiguous": 891
+     },
+     "bowl": {
+      "resting_captures": 958,
+      "geometric": 958,
+      "detected_correct": 68,
+      "detected_wrong": 0,
+      "ambiguous": 890
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 2,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 3,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 1,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 961,
+     "views": 961,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 213.896,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 10
+   },
+   "O4": {
+    "person": {
+     "captures_resident_at_counter": 13,
+     "geometric": 13,
+     "detected": 13,
+     "false_detected_when_away": 0,
+     "captures_away": 68
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 6,
+      "detected_wrong": 0,
+      "ambiguous": 75
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "put-back": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 243,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 41.658,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 751.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 8
+   }
+  },
+  "appearance": "lookalike"
+ },
+ {
+  "trace": "H_BB_s100_future_A",
+  "kind": "hh2 T1 run (Never), replayed",
+  "n_events": 14,
+  "configs": {
+   "O0": {
+    "person": {
+     "captures_resident_at_counter": 16,
+     "geometric": 16,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 65
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 162,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 23.664,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 923.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 4
+   },
+   "O1": {
+    "person": {
+     "captures_resident_at_counter": 32,
+     "geometric": 32,
+     "detected": 16,
+     "false_detected_when_away": 0,
+     "captures_away": 130
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 147,
+      "geometric": 147,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 71
+     },
+     "bowl": {
+      "resting_captures": 148,
+      "geometric": 148,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 113.689,
+     "rot_rad": 129.6,
+     "arm_rad": 0.0,
+     "captures": 162,
+     "views": 324,
+     "viewpoint_changes": 81,
+     "obs_motion_s": 356.978,
+     "capture_s": 81.0,
+     "processing_wall_s": 61.782,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 64.0,
+     "near_resident_any_s": 922.0,
+     "declared_observation_s": 437.98
+    },
+    "n_public_events": 22
+   },
+   "O2": {
+    "person": {
+     "captures_resident_at_counter": 19,
+     "geometric": 19,
+     "detected": 3,
+     "false_detected_when_away": 0,
+     "captures_away": 82
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 94,
+      "geometric": 94,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 94,
+      "geometric": 94,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 34.059,
+     "rot_rad": 35.168,
+     "arm_rad": 8.0,
+     "captures": 101,
+     "views": 202,
+     "viewpoint_changes": 40,
+     "obs_motion_s": 183.286,
+     "capture_s": 50.5,
+     "processing_wall_s": 30.939,
+     "extra_views_o2": 20,
+     "near_resident_during_obs_motion_s": 27.0,
+     "near_resident_any_s": 923.0,
+     "declared_observation_s": 233.79
+    },
+    "n_public_events": 10
+   },
+   "O3": {
+    "person": {
+     "captures_resident_at_counter": 16,
+     "geometric": 16,
+     "detected": 16,
+     "false_detected_when_away": 0,
+     "captures_away": 65
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 81,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 17.973,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O3-5s": {
+    "person": {
+     "captures_resident_at_counter": 184,
+     "geometric": 184,
+     "detected": 184,
+     "false_detected_when_away": 0,
+     "captures_away": 773
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 867,
+      "geometric": 867,
+      "detected_correct": 19,
+      "detected_wrong": 0,
+      "ambiguous": 848
+     },
+     "bowl": {
+      "resting_captures": 873,
+      "geometric": 873,
+      "detected_correct": 21,
+      "detected_wrong": 0,
+      "ambiguous": 852
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 2,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 961,
+     "views": 961,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 214.387,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O4": {
+    "person": {
+     "captures_resident_at_counter": 16,
+     "geometric": 16,
+     "detected": 16,
+     "false_detected_when_away": 0,
+     "captures_away": 65
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     },
+     "bowl": {
+      "resting_captures": 74,
+      "geometric": 74,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 72
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 4,
+      "geometric": 0,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 4,
+      "geometric": 4,
+      "informative": 4,
+      "recognised": 0,
+      "unsupported": 4
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 243,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 41.561,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 923.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 8
+   }
+  },
+  "appearance": "lookalike"
+ },
+ {
+  "trace": "H_BB_s101_future_B",
+  "kind": "hh2 T1 run (Never), replayed",
+  "n_events": 13,
+  "configs": {
+   "O0": {
+    "person": {
+     "captures_resident_at_counter": 14,
+     "geometric": 14,
+     "detected": 0,
+     "false_detected_when_away": 0,
+     "captures_away": 67
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 162,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 23.522,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 827.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 4
+   },
+   "O1": {
+    "person": {
+     "captures_resident_at_counter": 27,
+     "geometric": 27,
+     "detected": 14,
+     "false_detected_when_away": 0,
+     "captures_away": 134
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 162,
+      "geometric": 162,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 125
+     },
+     "bowl": {
+      "resting_captures": 162,
+      "geometric": 162,
+      "detected_correct": 2,
+      "detected_wrong": 0,
+      "ambiguous": 125
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 113.689,
+     "rot_rad": 129.6,
+     "arm_rad": 0.0,
+     "captures": 162,
+     "views": 324,
+     "viewpoint_changes": 81,
+     "obs_motion_s": 356.978,
+     "capture_s": 81.0,
+     "processing_wall_s": 61.581,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 54.0,
+     "near_resident_any_s": 826.0,
+     "declared_observation_s": 437.98
+    },
+    "n_public_events": 20
+   },
+   "O2": {
+    "person": {
+     "captures_resident_at_counter": 16,
+     "geometric": 16,
+     "detected": 2,
+     "false_detected_when_away": 0,
+     "captures_away": 85
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 101,
+      "geometric": 101,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     },
+     "bowl": {
+      "resting_captures": 101,
+      "geometric": 101,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 1,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 34.059,
+     "rot_rad": 35.168,
+     "arm_rad": 8.0,
+     "captures": 101,
+     "views": 202,
+     "viewpoint_changes": 40,
+     "obs_motion_s": 183.286,
+     "capture_s": 50.5,
+     "processing_wall_s": 30.757,
+     "extra_views_o2": 20,
+     "near_resident_during_obs_motion_s": 20.0,
+     "near_resident_any_s": 827.0,
+     "declared_observation_s": 233.79
+    },
+    "n_public_events": 8
+   },
+   "O3": {
+    "person": {
+     "captures_resident_at_counter": 14,
+     "geometric": 14,
+     "detected": 14,
+     "false_detected_when_away": 0,
+     "captures_away": 67
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 81,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 17.99,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O3-5s": {
+    "person": {
+     "captures_resident_at_counter": 165,
+     "geometric": 165,
+     "detected": 165,
+     "false_detected_when_away": 0,
+     "captures_away": 792
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 958,
+      "geometric": 958,
+      "detected_correct": 43,
+      "detected_wrong": 0,
+      "ambiguous": 915
+     },
+     "bowl": {
+      "resting_captures": 960,
+      "geometric": 960,
+      "detected_correct": 45,
+      "detected_wrong": 0,
+      "ambiguous": 915
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 1,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 1,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 1,
+      "informative": 1,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 961,
+     "views": 961,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 0.0,
+     "processing_wall_s": 213.77,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 0.0,
+     "declared_observation_s": 0.0
+    },
+    "n_public_events": 8
+   },
+   "O4": {
+    "person": {
+     "captures_resident_at_counter": 14,
+     "geometric": 14,
+     "detected": 14,
+     "false_detected_when_away": 0,
+     "captures_away": 67
+    },
+    "objects": {
+     "spice": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     },
+     "bowl": {
+      "resting_captures": 81,
+      "geometric": 81,
+      "detected_correct": 4,
+      "detected_wrong": 0,
+      "ambiguous": 77
+     }
+    },
+    "events_by_type": {
+     "retrieve": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "park": {
+      "n": 3,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "use": {
+      "n": 3,
+      "geometric": 3,
+      "informative": 3,
+      "recognised": 0,
+      "unsupported": 3
+     },
+     "leave": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 2,
+      "unsupported": 0
+     },
+     "relocate": {
+      "n": 2,
+      "geometric": 0,
+      "informative": 2,
+      "recognised": 0,
+      "unsupported": 0
+     },
+     "resume": {
+      "n": 1,
+      "geometric": 0,
+      "informative": 0,
+      "recognised": 0,
+      "unsupported": 0
+     }
+    },
+    "cost": {
+     "base_m": 0.0,
+     "rot_rad": 0.0,
+     "arm_rad": 0.0,
+     "captures": 81,
+     "views": 243,
+     "viewpoint_changes": 0,
+     "obs_motion_s": 0.0,
+     "capture_s": 40.5,
+     "processing_wall_s": 41.14,
+     "extra_views_o2": 0,
+     "near_resident_during_obs_motion_s": 0.0,
+     "near_resident_any_s": 827.0,
+     "declared_observation_s": 40.5
+    },
+    "n_public_events": 8
+   }
+  },
+  "appearance": "lookalike"
+ }
+]
