@@ -1,31 +1,28 @@
-- [x] P3.0 Verify refs (workspace 9afa60f, app d4f7574, tag w11-p2-2026-12-03 = 3adbec2, w11-sg-loop 66d2157, f0974f1); create branch w11-p3 (worktree code/homeostasis_p3_worktree)
-- [x] P3.0 Archive Phase II checklist → docs/plan_phase2_archive.md (stale duplicate §6c/§6d lines resolved: §6c decided 12-03 → F1; §6d decided 12-03 by Phase III GO → WP1)
-- [x] P3.0 Phase III spec + checkpoint + DECISIONS line; commit + push
-- [x] WP1.1 Root-cause decomposition of counter-sourced failures (10 stages; planning vs execution vs symbolic)
-- [x] WP1.2 Application-side CounterPick skill (front approach, collision-checked arm, lift + retreat)
-- [x] WP1.3 Stages A–C: grasp · grasp+lift+retreat · counter→counter strict (≥ 3 seeds)
-- [x] WP1.4 Stages D–E: selective with 2nd object · both directions, multiple sources · negative controls
-- [x] WP1.5 Capability matrix + receipt (or documented boundary + floor-staging fallback)
-- [x] WP1.6 PrplLab3D countertop activity workspace via SceneBinding/WorldPort + Interrupted Cooking loop (only if C–E established)
-- [x] WP2.1 Rendering-bottleneck diagnosis recorded
-- [x] WP2.2 HD renderer v2 (native ≥ 1920×1080, 30 fps constant, H.264 yuv420p CRF 18) + presentation / inspection modes
-- [x] WP2.3 Dense capture (every env step of robot MOVEs; route-interpolated resident walks; explicit idle compression)
-- [x] WP2.4 Regenerate suite (human mechanism, Reading, Cooking, consequences, PrplLab3D, sensor loop incl. GIF06 fix, new P3)
-- [x] WP2.5 GIF previews (1280×720, 15 fps, palettegen) + frame-level QA + keyframes + media manifest
-- [x] WP4.1 Verify parked→pending interval-start loss with hand-built public-event sequences
-- [x] WP4.2 Temporal event contract + interval ledger (identity, start, observations, resolution / censor kind) as a versioned accumulator; reference accumulator kept
-- [x] WP4.3 Post-MOVE observation: verify; contract fix or versioned mode (frozen protocol unchanged)
-- [x] WP4.4 Horizon accounting audit (meter + resident records) + tested convention, original protocol kept
-- [x] WP4.5 Hand-computable tests (11 cases) + F1 clarification proposal if needed
-- [x] WP3.1 Interface audit: Phase I perception outputs → hh2 observation / planning inputs
-- [x] WP3.2 Sensor-derived observer mode for hh2 (detected / not-detected-covered / unobserved / ambiguous / stale) with privileged-field list
-- [x] WP3.3 RECON provenance ledger + truth-perturbation test; reconstructed planning input from allowed observations + declared priors
-- [x] WP3.4 Multi-object structural tests (distinct, identical, occluded, adjacent, moved unwatched, moved from grasp location)
-- [x] WP3.5 Pre-execution glance + separated outcome categories
-- [x] WP3.6 hh2 closed loop with sensor-derived observations (+ matched privileged case) + video
-- [x] WP5.1 Scenario mechanisms via ActivityProgram/requirements (≥ 1 physically interpretable, effort-positive candidate)
-- [x] WP5.2 Bounded diagnostic matrix (Never / WaitK / privileged reference / probe) + paired visualization, or negative finding
-- [x] P3.9 Full tests, legacy regression, frozen-tag integrity, frozen-run reproduction, provenance, reserved-seed check
-- [x] P3.10 Evidence package (capability matrix, videos, diagrams, contract, headroom, architecture, failure atlas) + media inventory
-- [x] P3.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
-- [ ] Ruby: review Phase III evidence; Phase I claims review; deck freeze (Mentor Lens)
+- [ ] G0 Verify refs (workspace a362634, app w11-p3 HEAD 0c0f478), branch w11-p4-observation-interaction, recovery tag w11-p3-2026-12-03
+- [ ] G0 Archive Phase III checklist → docs/plan_phase3_archive.md; plan + spec + D1–D8 decision record + checkpoint; commit + push
+- [ ] WP1.A PrplLab3D kitchen geometry audit + region table + kitchen binding (+ bounded SIDE_COUNTER destination audit)
+- [ ] WP1.B Observation configurations O0–O4 declared; actual renders per config
+- [ ] WP1.C Occlusion conditions (absent/present × standing positions, occluded, adjacent, merged, unwatched move) + island visibility
+- [ ] WP1.D Person / object / event observability separated (geometric · informative · recognised)
+- [ ] WP1.E Timestamp-aware acquisition replay + cost table + missed-event and use-and-return examples + atomic-scheduler audit
+- [ ] WP1.F Recommendation + receipt + side-by-side HD media (V1, V2, V3)
+- [ ] WP3.1 Context-conditioned acquisition (START/RESUME/CLEANUP) with legacy memory_first default
+- [ ] WP3.2 Memory provenance + witnessing audit + access-chain traces
+- [ ] WP3.3 Matched WHEN / WHERE / shared-knowledge / combined / no-effort examples
+- [ ] WP3.4 Effort-attribution audit (frozen p2-v1 vs candidate attr_v2)
+- [ ] WP3.5 Profile separation audit + new kitchen activity + extensibility note; receipt + V4/V5
+- [ ] WP4.1 Feedback protocol fb-v1 (recovered semantics + replaced GOOD_JOB trigger)
+- [ ] WP4.2 Generation → delivery → PublicHistory → FeedbackEvidence trace; none / occasional / budget comparison
+- [ ] WP4.3 Leakage, sparsity, no-feedback-as-consent tests; receipt + V7
+- [ ] WP5.1 Deployment protocol (7+7, persistent world/resident/robot state, observation-phase WAIT guard)
+- [ ] WP5.2 Continuity + cross-session consequence + isolation tests; symbolic 7+7 for 4 households
+- [ ] WP5.3 Short embodied multi-session continuity check (target); receipt + V8
+- [ ] WP2.1 Shared perception core + PRPL rigs (onboard / external) on actual RGB-D
+- [ ] WP2.2 Reconstructed planning state + provenance ledger + truth perturbation + conservative unknown occupancy
+- [ ] WP2.3 Sensor-derived CounterPick loop + matched privileged + negative controls; receipt + V6
+- [ ] WP6.1 Probe design + symbolic matched matrix (WHEN / WHERE / awareness / search)
+- [ ] WP6.2 Embodied matched pairs (verified transitions) + Effort/Burden figures; receipt + V9
+- [ ] P4.9 Full tests, legacy regression (G3_v2/G4_v2), frozen-tag integrity, reserved-seed check
+- [ ] P4.10 Media manifest + advisor-facing dossier + pipeline explainer
+- [ ] P4.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
+- [ ] Ruby: review Phase IV evidence; deck freeze (Mentor Lens)

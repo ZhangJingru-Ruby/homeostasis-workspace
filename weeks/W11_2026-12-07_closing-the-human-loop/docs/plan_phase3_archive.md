@@ -1,0 +1,31 @@
+- [x] P3.0 Verify refs (workspace 9afa60f, app d4f7574, tag w11-p2-2026-12-03 = 3adbec2, w11-sg-loop 66d2157, f0974f1); create branch w11-p3 (worktree code/homeostasis_p3_worktree)
+- [x] P3.0 Archive Phase II checklist → docs/plan_phase2_archive.md (stale duplicate §6c/§6d lines resolved: §6c decided 12-03 → F1; §6d decided 12-03 by Phase III GO → WP1)
+- [x] P3.0 Phase III spec + checkpoint + DECISIONS line; commit + push
+- [x] WP1.1 Root-cause decomposition of counter-sourced failures (10 stages; planning vs execution vs symbolic)
+- [x] WP1.2 Application-side CounterPick skill (front approach, collision-checked arm, lift + retreat)
+- [x] WP1.3 Stages A–C: grasp · grasp+lift+retreat · counter→counter strict (≥ 3 seeds)
+- [x] WP1.4 Stages D–E: selective with 2nd object · both directions, multiple sources · negative controls
+- [x] WP1.5 Capability matrix + receipt (or documented boundary + floor-staging fallback)
+- [x] WP1.6 PrplLab3D countertop activity workspace via SceneBinding/WorldPort + Interrupted Cooking loop (only if C–E established)
+- [x] WP2.1 Rendering-bottleneck diagnosis recorded
+- [x] WP2.2 HD renderer v2 (native ≥ 1920×1080, 30 fps constant, H.264 yuv420p CRF 18) + presentation / inspection modes
+- [x] WP2.3 Dense capture (every env step of robot MOVEs; route-interpolated resident walks; explicit idle compression)
+- [x] WP2.4 Regenerate suite (human mechanism, Reading, Cooking, consequences, PrplLab3D, sensor loop incl. GIF06 fix, new P3)
+- [x] WP2.5 GIF previews (1280×720, 15 fps, palettegen) + frame-level QA + keyframes + media manifest
+- [x] WP4.1 Verify parked→pending interval-start loss with hand-built public-event sequences
+- [x] WP4.2 Temporal event contract + interval ledger (identity, start, observations, resolution / censor kind) as a versioned accumulator; reference accumulator kept
+- [x] WP4.3 Post-MOVE observation: verify; contract fix or versioned mode (frozen protocol unchanged)
+- [x] WP4.4 Horizon accounting audit (meter + resident records) + tested convention, original protocol kept
+- [x] WP4.5 Hand-computable tests (11 cases) + F1 clarification proposal if needed
+- [x] WP3.1 Interface audit: Phase I perception outputs → hh2 observation / planning inputs
+- [x] WP3.2 Sensor-derived observer mode for hh2 (detected / not-detected-covered / unobserved / ambiguous / stale) with privileged-field list
+- [x] WP3.3 RECON provenance ledger + truth-perturbation test; reconstructed planning input from allowed observations + declared priors
+- [x] WP3.4 Multi-object structural tests (distinct, identical, occluded, adjacent, moved unwatched, moved from grasp location)
+- [x] WP3.5 Pre-execution glance + separated outcome categories
+- [x] WP3.6 hh2 closed loop with sensor-derived observations (+ matched privileged case) + video
+- [x] WP5.1 Scenario mechanisms via ActivityProgram/requirements (≥ 1 physically interpretable, effort-positive candidate)
+- [x] WP5.2 Bounded diagnostic matrix (Never / WaitK / privileged reference / probe) + paired visualization, or negative finding
+- [x] P3.9 Full tests, legacy regression, frozen-tag integrity, frozen-run reproduction, provenance, reserved-seed check
+- [x] P3.10 Evidence package (capability matrix, videos, diagrams, contract, headroom, architecture, failure atlas) + media inventory
+- [x] P3.11 Final report + STATE / TIMELINE / DECISIONS / README; commit + push both repos
+- [ ] Ruby: review Phase III evidence; Phase I claims review; deck freeze (Mentor Lens)
