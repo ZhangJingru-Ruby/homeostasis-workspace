@@ -1,0 +1,21 @@
+## A. Bounded physical setting on the actual PrplLab3D geometry [verified: PyBullet AABB probe 2026-12-04]
+Wall-run kitchen: base cabinet + countertop (Cabinet1.003) x∈[−0.19, 0.72], y∈[1.39, 2.02], top 0.828 m, three drawers; upper cabinets z ≥ 1.25 m above it; tall pantry x∈[−1.0, −0.16]; sink unit x∈[0.72, 1.64]; second countertop (Countertop1 / .001) x∈[1.64, 2.91], top 0.83 m; corner drawer unit + stove x≈1.9–3.3, y≈−0.3–1.4. Robot home (0.3, 0.0, π/2). Cameras: base 640×360, 52°, 0.335 m high pitched 45° down (never sees the 0.83 m countertop); wrist 640×360, 42° (looks at the robot's own base in the home arm configuration → a declared "observe" arm configuration from a small FK grid: elbow −1.3 rad lifts the wrist camera to 1.26 m, 5/5 counter slots in view from P_back).
+| region (binding `prpl_kitchen_p4`) | geometric | planner-supported | strictly verified | semantic |
+|---|---|---|---|---|
+| COUNTER_LEFT prep region (resident workspace) | yes | yes (OnCounterLeft; CounterPick source) | yes (P3 30/30; P4 sensor 7/7 + 3/3 controls) | workspace |
+| COUNTER_RIGHT resting region | yes | yes | yes (same) | temporary accessible resting |
+| SIDE_COUNTER (second countertop right of the sink) | yes | yes with one added symbolic region over the unchanged upstream Place (P4 audit) | placed 7/7, **strict 5/7** (2 MOVEs with one reverted step) | nearby open storage (W07 "rack") |
+| DRAWER / upper cabinets | yes (articulated links) | no (no open/close skill) | no | closed storage (resident-only in T1) |
+| FLOOR | yes | yes (upstream floor pick) | floor→counter (G1-A); counter→floor refused | not storage |
+Resident standing positions (declared): COUNTER_FRONT (0.15, 1.02), SIDE_FRONT (1.95, 1.00), AWAY. Robot observation poses (declared): P_back (0.30, 0.20, π/2), P_left (−0.45, 0.65, 0.85), P_right (0.95, 0.75, 2.45). External mounts (declared infrastructure): corner (−0.12, 1.05, 1.95) and ceiling (0.30, 0.90, 2.45).
+
+## C. Static geometry / occlusion study (`static.json`; figP4_1; images in the run dir)
+16 declared scenes (objects apart / touching / both on the prep counter / one held × resident absent / front-left / front-mid / front-right / at the sink) × 5 viewpoints, implemented observer (A5 + A4) per viewpoint, 0 wrong object placements anywhere.
+- **Person:** external corner and ceiling: 9/9 present cases detected, 6/6 absent/elsewhere cases "not detected (zone visible)". Onboard P_back / P_left: the frozen A5 detector (calibrated on Shelf3D+ views at 2–3 m) reports **unknown** for a resident 0.8–1.2 m away despite 28k–90k proxy pixels in view; P_right detects only front-mid.
+- **Occlusion by the resident:** from P_back the prep slot is hidden when the resident stands front-left or front-right (spice 262–324 px vs 1,370 px absent → "unobserved"); which slot is hidden depends on the standing position. External views are unaffected.
+- **Merging:** touching objects merge into one depth cluster from every viewpoint (both "unobserved"); objects 3 cm apart merge from the oblique P_right view only.
+- **Held object:** never reported by the implemented observer (held-object inference unsupported); the held cubes are visible as clusters next to the resident in the ceiling view (evidence available, not recognised).
+- **Island candidate** (render-only box 0.9 × 0.6 m, visibility only): the ceiling camera sees both objects with the resident on the far side; the onboard cameras with the counter-tuned observe configuration see at most one object — a freestanding layout lets the robot face the resident across the island, but the observe pose would need its own declared configuration. Not manipulated; no collision claim.
+
+## E (part). Atomic-scheduler audit [verified, code read]
+`episode.run_episode` calls `observer.observe(t)` once per 60 s epoch and the resident only advances in `resident.advance_to(t)` before it; T3-sg drives to two poses INSIDE `observe` → observation motion takes zero household time, both views are fused as one instant, and a resident who moves meanwhile is never seen moving. Robot MOVEs are likewise atomic. This sprint uses the approved fallback: **timestamp-aware acquisition REPLAY** (each capture rendered at its own timestamp; costs from declared kinematics) — not a concurrent simulation.

@@ -16,8 +16,11 @@ Observation days: the robot's policy runs, every MOVE is blocked by a guard and 
 ## Bugs found by the deployment and fixed (all before the reported run)
 (1) failed put-downs on a full worktop left objects HELD across sessions → `cooking_seq` (P3 make_room) + `make_room` in tea + counted guard; (2) infeasible profile capacity (3 objects habitual on a 2-slot region) → households v1.1; (3) cross-session feedback provenance (see WP4). These are exactly the failure modes independent reset episodes hide.
 
+## Embodied continuity check (target reached, `wp5_embodied.json`)
+One PrplLab3D env (privileged tier, CounterPick) carried through 3 consecutive sessions (0 observation + 3 execution days, cooking_seq, 2 h, ProbeMove spice, dev seed 104): arrangement continuity 3/3; session-start truth poses 140 mm from the S0 slot poses on days 1–2 (physical state NOT reset; the day-0 value 2.6 m is the env's pre-setup floor state); 3/3 MOVEs strict (non-target 0.0 mm, 0 reverts); resident memory and robot belief carried.
+
 ## Limits
-Symbolic only; embodied multi-session continuity check (target) not executed — the PRPL world supports `setup_world=False`, but no run was made in this sprint. Day schedule declared (2 activities/day); no weekday structure; overnight unobserved.
+Embodied check is short (3 sessions, privileged tier, one household); full 7+7 is symbolic. Day schedule declared (2 activities/day); no weekday structure; overnight unobserved.
 
 ## Mentor Lens
 1 General case CONCERN (one schedule) · 2 Provenance PASS · 4 Mechanism PASS (protocol object, guard, carried state explicit) · 6 Causal validity PASS (matched day shas; guard verified) · 7 Relevance PASS (the learner's data unit is now a household deployment, not a reset episode).
