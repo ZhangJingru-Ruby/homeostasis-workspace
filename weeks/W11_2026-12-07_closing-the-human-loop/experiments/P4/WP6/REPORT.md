@@ -29,3 +29,15 @@ Readings [verified, embodied, n = 1 per cell]: K_AB (both destinations acceptabl
 
 ## Mentor Lens
 6 Causal validity PASS (matched, probes declared, all attempts reported, no frequency tuning) · 1 General case CONCERN (one activity family, declared TimeModel seconds) · 7 Relevance PASS (identifies which signals a learner's objective can and cannot see) · 8 PASS ("a MOVE costs effort when someone later looks where it used to be; it costs burden while it sits where they do not want it").
+
+## Benchmark audit (quick triage, `benchmark-audit` skill, 2026-12-04)
+| Risk | Evidence location | Why it matters | Repair / status |
+|---|---|---|---|
+| Construct circularity: the meter's categories and the resident's search behaviour come from the same scripted model | `hh2/resident.py`, `hh2/meter.py` | "effort detects WHEN errors" is partly true by construction; says nothing about real human effort | claims narrowed to "under the scripted resident model, eq. 1 assigns …"; human-data validation = missing evidence |
+| Pooled cells across 4 households; near-deterministic outcomes (sd 0 in many cells) | `receipt_table.json` | n counts episodes, not independent people; variation = exogenous duration draws only | report as mechanism demonstrations with per-cell n, no inferential statistics; per-household cells in `summary.json` |
+| Two-session WHERE × search claim rested on n = 1 | WP3 two-session example | an example is not a pattern | **repaired**: `WP3/two_session_matrix.json`, 80 matched pairs per cell (K_AB, K_BB × seeds 140–179): day-1 ΔE_H = 0.0 s (memory_first, informed; 80/80 neutral) vs −7.5 ± 4.1 s (context_v1; 73 harm / 7 help) |
+| "witnessed" awareness is a timing artefact (80/80 witnessed MOVEs happened mid-walk) | WP3 audit | witnessed cells ≈ unaware cells; not evidence about observed presence | witnessed panels omitted from figP4_5; caveat in WP3 |
+| Post-hoc trigger redefinition (delayed) | `SOURCES.json` (v1 kept) | possible analyst degree of freedom | disclosed; v2 matches the GO wording; v1 output retained |
+| Embodied WHERE cells n = 1 | `embodied_where_probes.json` | cannot support pattern claims | stated as tier-consistency evidence (12/12 identical to T1), not as estimates |
+| Leakage | probes read private state by design | would invalidate a policy claim | none made: probes are evaluator diagnostics, labelled |
+**Claims narrowed:** all WP6 statements are conditional on the scripted resident, declared TimeModel and authored households; no statement about real human effort, no method ranking.
