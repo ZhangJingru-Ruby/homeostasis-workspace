@@ -22,8 +22,16 @@ Sensor tier, distinct: 0 wrong placement reports / 1,138; resident detected at e
 ## E. Controls (`wp2_controls.json`, direct MOVE calls)
 P1–P3 sources prep / park / side (other object adjacent): **3/3 strict**. N1 lookalike swap while unobserved (300 s) → refused as ambiguous — **after a fix**: pre-fix the A4 tick rule treated a track seen at the previous tick as continuous however long ago, and the robot moved the BOWL instead of the spice (non-target displaced 1,502 mm; the strict contract flagged it). N2 resident in front of the target during the local look → refused. N3 stale belief (target gone) → refused. N4 unknown occupancy at the destination: `conservative` → refused; `exclude` → executed strict *by chance* (the sampled place avoided the hidden bowl) — no safety claim. T1 truth perturbation → identical.
 
-## Repairs (bounded)
-(1) local-look association gate 0.15 m wider than object spacing (0.13 m) → NN + margin (1 repair, succeeded). (2) time-based continuity enforcement (N1). Both mechanisms, not per-case patches.
+## Repairs (bounded) and identity-continuity history
+(1) Local-look association gate 0.15 m wider than object spacing (0.13 m) → nearest neighbour + margin (succeeded).
+Identity continuity (shared core; the frozen A4 code is untouched, rules live in the wrapper):
+| version | rule | evidence that triggered the next step |
+|---|---|---|
+| v1 | continuity extended to tracks seen ≤ 90 s ago + N1 restriction (seen at the previous capture but > 90 s ago → not continuous) | N1 fixed (pre-fix: wrong object moved). WP1 replay: wrong identities (distinct 10–20 per config, lookalike 5 s stream 230) |
+| v2 | A4 tick rule ≤ 90 s, no extension except never-confirmed S0 seeds; post-hoc appearance + competitor consistency | distinct: 0 wrong, more correct (O3 30 → 96, O1 30 → 182 on the failing trace); lookalike 5 s stream still 230 wrong |
+| v2.1 | + rest rule (a match that moved > 5 cm is re-identified) | no effect on the 230 (hypothesis wrong) — attempt 1 for this cause |
+| **v2.2** | + **off-support instances (in a hand / in the air) never consume a household identity** (instrumented cause: lookalikes swapped IN THE RESIDENT'S HAND between 5 s captures) | failing trace: lookalike 230 wrong → 0 (fails closed: ambiguous); distinct 5 s stream 1,132 → 1,915/1,915 correct, events 12 → 13/13 — attempt 2, succeeded |
+The live WP2 loop gave identical rows under v1 and v2 (15/15: same MOVE epochs, strict outcomes, C_H, M_h, 0 wrong / 1,138); the v2.2 rerun is reported in §D. All reported WP1/WP2 numbers use v2.2; v1/v2 outputs are archived (`SOURCES.json`).
 
 ## Limits
 Two cube proxies; one counter transition (COUNTER_LEFT → COUNTER_RIGHT); resident proxy non-colliding; empty-scene calibration privileged; held objects not inferred; within-epoch (< 90 s) lookalike swaps are undetectable by snapshots (declared risk).
