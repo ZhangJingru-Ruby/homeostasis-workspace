@@ -103,7 +103,7 @@ Reject these in the storyboard and in the sample slides:
 - the same two-column "box left, box right" layout repeated slide after slide
 - flowcharts where every concept is an equally prominent rectangle
 - labels that repeat the speaker notes; footers with source paths
-- small text (under 14 pt) used to fit more
+- small text used to fit more: never under 12 pt (Ruby's floor); labels are normally 14–16 pt
 - decoration that does not explain the research
 
 A short statement needs no frame. Leave it on the background with empty space around it (W09 9, 13).

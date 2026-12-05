@@ -15,7 +15,7 @@
 **Conversion keeps resolution and cadence.**
 1. Use verified original media when it exists.
 2. When a video must become a GIF, keep the source resolution and frame cadence where practical. For a long clip, trim first to the scientifically relevant segment.
-3. If the result is still too large, consider embedding the MP4 (it needs a Mac playback check). Only after that reduce the frame rate, and say so in the notes.
+3. If a GIF at the source rate and resolution is impractical, **embed the original MP4** (`draw.Deck.add_video`, Ruby 2026-12-05). It is embedded unchanged, click-to-play, one video per slide, with a poster frame that shows the subject. Its playback needs the Mac check. Reduce the frame rate only if Ruby asks for it, and then say so in the notes.
 4. Never drop 30 fps simulation to 10 fps by default: rejected W11 v1 did exactly this for two clips.
 
 **Record and inspect every conversion.** Write a `PROVENANCE.json` beside the media with:
@@ -27,6 +27,8 @@
 
 Then inspect the converted frames (contact sheet or full-size frames). Static renders never show playback quality, so say so.
 
+**First frame and trims.** PDF exports and posters show only the first frame, so it must show the subject. To get there, trim to a contiguous run of source instants and keep source order. Do not splice around a gap. Record the dropped instants in `PROVENANCE.json` (`trim`). For example, the W11 V1 GIF was trimmed to moments 1–6 of 0–9, where the resident is at the counter.
+
 **Slideshow sources.** Some sources are slideshows (V1 in W11: 10 stills held 3 s each). Verify that by frame differencing and convert them at the source hold time, not at a video frame rate.
 
 **Cropping.** Prefer non-destructive `srcRect` crops, which stay editable in PowerPoint, over cutting the media. The inspector warns on every crop so a reviewer confirms nothing relevant is lost.
@@ -37,7 +39,7 @@ Then inspect the converted frames (contact sheet or full-size frames). Static re
 - per-panel numbers or labels
 - arrows and the red outline
 
-It does not allow tables, charts or other pictures. The inspector warns above 25 annotation words, or when GIFs cover under 35 % of the canvas. W09 8 (2×3 GIF grid + one caption) and W09 7 (figure + two annotations) are the source patterns.
+It does not allow tables, embedded chart objects or other pictures. Native drawn shapes (an axis, ticks, a timeline) count as annotation: a build state may shrink the GIF and add such a drawing (W09 6→7; approved example `slide13.xml`). The inspector warns above 40 annotation words (Ruby approved Gate C samples carrying up to 40), or when GIFs cover under 35 % of the canvas. W09 8 (2×3 GIF grid + one caption) and W09 7 (figure + two annotations) are the source patterns.
 
 **Task-specific restrictions.** A deck request may forbid reusing previously generated PNG figures (W11 did). Follow it for that deck. It is not a permanent rule unless Ruby approves it as one.
 
@@ -120,7 +122,8 @@ python3 -I $RS/scripts/audit_deck.py --calibrate <approved decks…> --out refer
 2. **Dominant focal point.** Within 2 seconds, can you tell what to look at? Is the red outline on the thing that matters?
 3. **Visual effectiveness.** Does the visual show the relationship (where, when, what changes, who knows what), or is it text arranged in shapes?
 4. **Spatial and temporal truth.** Are the order of regions, the time scale and the paths consistent with the configs and receipts?
-5. **Hierarchy and readability.** Title, then dominant visual, then labels. Labels sit next to what they name. Nothing is under 12 pt.
+5. **Hierarchy and readability.** Title, then dominant visual, then labels. Labels sit next to what they name. Nothing is under 12 pt: the inspector enforces this for native text, but text inside images (GIF labels, thumbnails) needs your eye.
+10. **First frame.** In the PDF or poster, does each GIF or video show its subject?
 6. **Whitespace.** Is there empty space, and does each element earn its area?
 7. **Comparison consistency.** Do aligned conditions share one composition, with the varied element in the same place?
 8. **Narrative transitions.** Does this slide follow from the previous one, and do its Morph pairs change only what should change?

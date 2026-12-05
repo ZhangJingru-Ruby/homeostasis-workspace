@@ -9,7 +9,9 @@ Four native, editable slides from real W11 content, each a different visual chal
     .claude/skills/pptx/.venv/bin/python weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/build_samples.py
 
 Numbers come from experiments/P4/WP1-WP3 receipts (cited per slide in the notes). The only medium is a
-full-resolution GIF converted from experiments/P4/media/V1_observation_comparison.mp4 (media/PROVENANCE.json).
+full-resolution GIF converted from experiments/P4/media/V1_observation_comparison.mp4 (media/PROVENANCE.json),
+trimmed to source moments 1-6, where the resident is at the counter (Ruby, 2026-12-05). Qualifiers live in the
+notes (LIMITS); there is no footer qualifier line (Ruby, 2026-12-05).
 """
 import json
 import sys
@@ -26,9 +28,9 @@ from draw import text, shape, line, person, robot, cube, camera, highlight, cros
 STEM = "2026-12-05_v03-gateC-samples"
 PINK, BLUE = d.SESSION["pink"], d.SESSION["blue"]
 SPICE, BOWL, HABIT = "E07B39", "3F6E93", d.DARK["pink"]
-GIF = HERE / "media/V1_four_cameras_1080p_3s.gif"
+GIF = HERE / "media/V1_four_cameras_1080p_3s_m01-m06.gif"
 # V1 frame 1920x1080: bottom-strip camera views (pixel bounds measured on the frame; label bars included)
-VIEW_Y = (812, 1063)
+VIEW_Y = (812, 1061)  # 1061: label descenders end at 1060, the frame footer text starts at 1061
 VIEWS = {"onboard_back": (8, 478), "external_corner": (964, 1434)}
 
 
@@ -77,9 +79,6 @@ def slide_search():
     parts.append(line("row2 path 2", habit_x + 0.3, 5.2, spice_x - 0.05, 5.2, d.RED, 2.25, dash="dash"))
     parts.append(big_number("row1 result", 9.7, 2.1, 3.5, "0.0", "s", PINK, caption="80/80 pairs"))
     parts.append(big_number("row2 result", 9.7, 4.35, 3.5, "−7.5", "s", d.RED, caption="73/80 pairs slower"))
-    parts.append(text("Qualifier", 1.55, 6.85, 11.0, 0.3,
-                      "scripted resident · search model = hypothesis · simulated seconds",
-                      14, d.MUTED))
     return parts
 
 
@@ -118,8 +117,6 @@ def slide_planning():
                             caption="MOVEs, human outcome = true state"))
     parts.append(text("lookalike", 9.75, 4.45, 3.3, 0.9,
                       [[("0/7", 28, d.INK, True)], [("identical-looking cubes: refuses", 14, d.MUTED, False)]]))
-    parts.append(text("Qualifier", 1.9, 6.85, 11.0, 0.3,
-                      "two cube proxies · one transition · 3 dev seeds", 14, d.MUTED))
     return parts
 
 
@@ -134,8 +131,6 @@ def slide_cameras(rid):
                    caption="robot camera, parked behind the resident"),
         big_number("!!wall result", 6.85, 4.75, w, "55/55", "seen", BLUE, caption="one wall camera, every capture"),
         highlight("!!focus", 0.42, 4.72, 2.85, 1.15),
-        text("Qualifier", 0.65, 6.85, 12.0, 0.3, "replay of cooking traces · same instant · "
-             "counts = captures with the resident present", 14, d.MUTED),
     ]
 
 
@@ -169,8 +164,6 @@ def slide_snapshots(rid):
     parts.append(highlight("!!focus", X(120) - 0.72, ay - 2.27, X(180) - X(120) + 1.44, 1.07))
     parts.append(big_number("events", 1.3, 5.25, 8.6, "40 → 48", "/48", BLUE,
                             caption="events recognised · same wall camera, 60 s → 5 s"))
-    parts.append(text("Qualifier", 1.3, 6.95, 8.8, 0.3,
-                      "replay · 'use' itself never recognised", 14, d.MUTED))
     return parts
 
 

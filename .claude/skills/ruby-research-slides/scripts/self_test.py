@@ -213,7 +213,7 @@ def main():
         deck = build(tmp / "gif-annotated.pptx", edits, extra)
         expect_none(errors_of(deck, ann_manifest, "Slide 2")[0], "V01 declared media_annotation allows a caption")
         expect(errors_of(deck, gif_manifest, "Slide 2")[0], "extra content objects", "V01 undeclared caption still rejected")
-        edits, extra = with_gif(SECTION, extra=note % (b"word " * 40))
+        edits, extra = with_gif(SECTION, extra=note % (b"word " * 45))
         expect(errors_of(build(tmp / "gif-wordy.pptx", edits, extra), ann_manifest)[1], "annotation words",
                "V02 long annotation beside a GIF is warned")
         edits, extra = with_gif(SECTION, extra=TABLE)
@@ -242,6 +242,55 @@ def main():
         expect_none(errors, "V07 sample scope does not demand science/limitations slides", "Deck:")
         expect(warnings, "sample scope", "V07 sample scope still reports the missing deck rules")
 
+        # embedded video (Ruby 2026-12-05: MP4 when a GIF would drop frames); structure as draw.Deck.add_video
+        poster = b"\x89PNG\r\n\x1a\n" + struct.pack(">I", 13) + b"IHDR" + struct.pack(">II", 160, 90) + b"\x08\x02\0\0\0"
+        def video(cx=9753600, cy=5486400, timing=True):
+            pic_ = (b'<p:pic><p:nvPicPr><p:cNvPr id="77" name="clip.mp4"><a:hlinkClick r:id="" action="ppaction://media"/>'
+                    b'</p:cNvPr><p:cNvPicPr/><p:nvPr><a:videoFile r:link="rIdV"/></p:nvPr></p:nvPicPr><p:blipFill>'
+                    b'<a:blip r:embed="rIdP"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr><a:xfrm>'
+                    b'<a:off x="1219200" y="1219200"/><a:ext cx="%d" cy="%d"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/>'
+                    b'</a:prstGeom></p:spPr></p:pic>' % (cx, cy))
+            tm = (b'<p:timing><p:tnLst><p:par><p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot">'
+                  b'<p:childTnLst><p:video><p:cMediaNode vol="80000"><p:cTn id="2" fill="hold" display="0"><p:stCondLst>'
+                  b'<p:cond delay="indefinite"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="77"/></p:tgtEl>'
+                  b'</p:cMediaNode></p:video></p:childTnLst></p:cTn></p:par></p:tnLst></p:timing>') if timing else b""
+            rels = f"ppt/slides/_rels/{SECTION.rsplit('/', 1)[1]}.rels"
+            return ([(SECTION, b"</p:spTree>", pic_ + b"</p:spTree>"), (SECTION, b"</p:sld>", tm + b"</p:sld>"),
+                     (rels, b"</Relationships>", b'<Relationship Id="rIdV" Type="http://schemas.openxmlformats.org/'
+                      b'officeDocument/2006/relationships/video" Target="../media/clip.mp4"/><Relationship Id="rIdP" '
+                      b'Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" '
+                      b'Target="../media/clip.png"/></Relationships>')],
+                    {"ppt/media/clip.mp4": b"\0\0\0\x18ftypmp42", "ppt/media/clip.png": poster})
+        vid_rows = [row(1, "cover"), row(2, "gif", "A", PINK, **evidence_fields()), row(3, "limitations", "A", PINK)]
+        vid_manifest = manifest(tmp, vid_rows, "video")
+        edits, extra = video()
+        deck = build(tmp / "video.pptx", edits, extra)
+        errors, warnings = errors_of(deck, vid_manifest, "Slide 2")
+        expect_none(errors, "V08 embedded video with poster and timing passes as animated evidence (role gif)")
+        expect_none(warnings, "V08 video timing node found", "timing")
+        expect(errors_of(deck, manifest(tmp, valid_rows(), "video-norole"), "Slide 2")[0], "requires role=gif",
+               "V09 embedded video without role=gif rejected")
+        edits, extra = video(cy=5000000, timing=False)
+        errors, warnings = errors_of(build(tmp / "video-bad.pptx", edits, extra), vid_manifest)
+        expect(errors, "aspect ratio distorted", "V10 video aspect checked against the poster frame")
+        expect(warnings, "no p:video timing", "V10 video without a timing node warned")
+
+        examples = ROOT / "assets/ruby-examples.pptx"
+        report = check(examples)
+        marked = [e for e in report["errors"] if "template example" in e]
+        assert len(marked) == 4 and len(report["errors"]) == 4 and not report["warnings"], report["errors"]
+        print("  ok  X01 examples asset: the 4 approved slides are marked, nothing else is flagged")
+        import draw  # noqa: E402
+        work = tmp / "adopt"
+        with zipfile.ZipFile(examples) as z:
+            z.extractall(work)
+        deck = draw.Deck.__new__(draw.Deck)
+        deck.work = work
+        deck.adopt_example("slide10.xml")
+        assert b'<p:cSld name="EXAMPLE' not in (work / "ppt/slides/slide10.xml").read_bytes()
+        assert b'<p:cSld name="EXAMPLE' in (work / "ppt/slides/slide11.xml").read_bytes()
+        print("  ok  X02 adopt_example clears the marker of one slide only")
+
         print("Presentation audit (audit_deck.py)")
         panel = (b'<p:sp><p:nvSpPr><p:cNvPr id="96" name="Panel"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm>'
                  b'<a:off x="%d" y="1500000"/><a:ext cx="3000000" cy="3000000"/></a:xfrm><a:prstGeom prst="rect">'
@@ -269,6 +318,15 @@ def main():
         narr = summary["narrative"]
         assert narr["out_of_order"] and narr["beats"]["b"]["key"], narr
         print("  ok  A05 beats out of the approved order are reported")
+        errs, _ = errors_of(deck, prefix="Slide 3")
+        expect(errs, "under 12 pt", "F01 visible native text under 12 pt is an error (Ruby 2026-12-05)")
+        twelve = (panel % (300000, b"label set at exactly twelve points")).replace(b'sz="1100"', b'sz="1200"')
+        errs, _ = errors_of(build(tmp / "twelve.pptx", [(FINDING, b"</p:spTree>", twelve + b"</p:spTree>")]))
+        expect_none(errs, "F02 text at exactly 12 pt passes", "under 12 pt")
+        tiny_off = (panel % (300000, b"parked staging text")).replace(b'sz="1100"', b'sz="800"').replace(
+            b'y="1500000"', b'y="7400000"')
+        errs, _ = errors_of(build(tmp / "offcanvas.pptx", [(FINDING, b"</p:spTree>", tiny_off + b"</p:spTree>")]))
+        expect_none(errs, "F03 off-canvas Morph staging text is exempt from the floor", "under 12 pt")
     print("Inspector regression tests passed")
 
 

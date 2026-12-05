@@ -1,3 +1,19 @@
+# v0.3.1 follow-up (2026-12-05, after Ruby's Gate C verdict)
+
+| Check | Result |
+|---|---|
+| `self_test.py` | Passed: 60 checks (adds V08–V10 video, X01–X02 example markers, F01–F03 12 pt floor; V02 fixture raised to 45 words for the 40-word threshold) |
+| Template `--strict` | Passed: 0 errors, 0 warnings; template byte-identical (`a66c3b38…`), rebuild from W09 byte-identical, leak scan 0 |
+| Examples asset | `build_examples.py` rebuild byte-identical (`d983f20d…`); `validate.py` passed; inspector reports only the 4 `EXAMPLE` markers |
+| 12 pt floor on real decks | 0 slides in all 7 approved decks and draft v2; 40 slides in draft v1 |
+| Video embed | Test deck: `validate.py` passed, inspector clean, LibreOffice renders the poster, embedded MP4 byte-identical to the source. **PowerPoint playback not run** |
+| Samples after the verdict | Inspector 0 errors; `validate.py` passed; renders inspected (resident visible in the first frame); audit median 32.5 words per slide |
+| E2E smoke | Passed |
+| Independent Evaluation C | Done (`real-decks/evalC-independent-2026-12-05.md`): 18 messages, 23 main slides, 4 builds, omitted list, beats in order; expansion and document length noted; 7 of 10 ambiguities fixed |
+| Microsoft PowerPoint (Mac) | **Not run**: Morph, GIF and video playback, sketched outline, Consolas |
+
+---
+
 # v0.3 validation record
 
 Date: 2026-12-05 (prpl-ws-0). Template unchanged from v0.2: SHA-256 `a66c3b38…c7605`; v0.2 is recoverable at git tag `ruby-research-slides-v0.2` (= a8e06076).

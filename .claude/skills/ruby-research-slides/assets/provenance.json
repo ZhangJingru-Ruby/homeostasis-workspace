@@ -21,5 +21,36 @@
   "leak_scan": {
     "probe_strings": 68,
     "leaks": 0
+  },
+  "examples": {
+    "builder": "build_examples.py 0.3",
+    "approved": "Ruby, 2026-12-05 (Gate C review of v0.3 samples)",
+    "base_template_sha256": "a66c3b38a611e55fd58a3f970ba6657b1ce0d1574ac38af0c4f6c439d3a7c605",
+    "samples_filename": "2026-12-05_v03-gateC-samples.pptx",
+    "samples_sha256": "07a5b90461b81865f7c113498aa45ca6bd4ac861fd037fd3b504be695dd4f424",
+    "examples_sha256": "d983f20d33df9433e9f6b8684d074acde9420c2e37068e3f1e00008ab1717491",
+    "slides": [
+      {
+        "part": "ppt/slides/slide10.xml",
+        "label": "spatial-comparison",
+        "source_part": "ppt/slides/slide3.xml"
+      },
+      {
+        "part": "ppt/slides/slide11.xml",
+        "label": "flow-on-layout",
+        "source_part": "ppt/slides/slide10.xml"
+      },
+      {
+        "part": "ppt/slides/slide12.xml",
+        "label": "gif-crops-numbers",
+        "source_part": "ppt/slides/slide11.xml"
+      },
+      {
+        "part": "ppt/slides/slide13.xml",
+        "label": "timeline-morph",
+        "source_part": "ppt/slides/slide12.xml"
+      }
+    ],
+    "marker": "p:cSld/@name starts with \"EXAMPLE \""
   }
 }

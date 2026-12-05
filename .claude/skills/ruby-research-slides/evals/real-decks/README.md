@@ -43,7 +43,42 @@ Run: `audit_deck.py "…draft v1.pptx" --manifest "…draft v1-manifest.json" --
 - About 20 main slides, including 4 build states.
 - Each storyboard row names a visual mechanism.
 
-Limitation: the author of v0.3 ran it. An independent agent run needs Ruby's approval.
+Limitation: the author of v0.3 ran it.
+
+**Independent run (2026-12-05, approved by Ruby): `evalC-independent-2026-12-05.md`.** A fresh agent of the same model got only SKILL.md, references, scripts and assets (no `evals/`), the 46 KB brief and Ruby's agreed narrative. It was told not to open the drafts, the samples or this report, and it ran Gates A and B back to back.
+
+| | self-run | independent |
+|---|---|---|
+| essential messages | 15 | 18 (one-line justification per extra message over W09's 14) |
+| main slides / builds / backup | ~20 / 4 / 4 | 23 / 4 / 8 |
+| omitted list | yes | yes, 21 items |
+| Ruby's beats in order | yes (12) | yes (13; the robot-pipeline bullet kept separate) |
+| observation finding first appears | 0.65 | 0.61 |
+| bounded setting | 0.80 | 0.83 (flagged against the placement rule) |
+| estimated visible words, main deck | not estimated | ~455 (W09 293; above its own 400 target) |
+| text panels / box grids planned | 0 | 0 |
+| visual mechanism on every row | yes | yes; 4 recurring native drawings (map, information strip, kitchen, time axis) |
+| Gate A + B document | ~8 KB | 47 KB |
+
+Reading [interpretation]:
+- **What transferred:** selection with an explicit omitted list; builds instead of explanation slides; a visual mechanism on every row; no panel vocabulary. It also checked numbers against receipts and found 3 source discrepancies (`cooking()` pseudocode vs code, COUNTER_RIGHT labelling, single-seed dossier examples).
+- **What did not:** the plan still grows past W09 (+4 messages, about 1.5× W09's words), so "justify the excess" works as a licence rather than a brake. The Gate A document is far beyond "about one page". Many rows carry caption qualifiers, which the v0.3.1 rule (no footer qualifier line) now addresses.
+- **Contamination:** the v0.3 copy of `archetypes.md` named the Gate C sample families (kitchen strips, two-world strip, time axis), and `speaker-notes.md` maps v1 content to layers. Convergence on the same drawings is therefore not independent evidence.
+
+**Skill ambiguities it found** (its §"Where the skill was unclear"):
+- Fixed in v0.3.1 by existing precedence or Ruby's recorded rules:
+  - the one-page deliverable vs the full bin table (→ `<stem>-selection.md`)
+  - placement vs the agreed narrative (the narrative wins and is flagged)
+  - a native axis beside a GIF (counts as annotation)
+  - the budget formula and Ruby's 2026-12-04 density rule
+  - message vs build when a drawing is reused
+  - beat = one narrative bullet
+  - a 14 pt anti-pattern contradicting the 12 pt floor
+  - "open choices" missing from SKILL's Gate A list
+- Open for Ruby:
+  - which brief sentences are binding instructions vs content
+  - whether storyboard rows should carry role, colour and red-outline target
+  - continuity under a PNG-reuse ban
 
 ## D. Representative visual samples (Gate C)
 
@@ -60,3 +95,13 @@ Gates:
 - template-text grep: 0 matches.
 - All PNGs rendered and inspected; 3 rounds of fixes for overlaps and wraps.
 - Audit: 0 panels, 0 labelled boxes, evidence share 1.0. Median 38.5 words per slide, above the W09 p95. Part of this is labels that W09 kept inside images; part is real density. Ruby to judge.
+
+**Ruby's verdict (2026-12-05).** Approved: the kitchen strip motif, native schematics and the stops after Gates A–C. Density: do not trim. The qualifier line is dropped, and the GIF trimmed to the instants with the resident.
+
+Rebuilt and re-checked:
+- The V1 GIF is now moments 1–6: 6 frames × 3 s at 1920×1080, each frame matching its source still with 0 pixels differing by more than 40.
+- The crop's bottom edge moved from 1063 to 1061 px to exclude the frame's footer text.
+- Inspector: 0 errors. `validate.py` passed.
+- Renders inspected: the resident is visible in the first frame on slides 3–4.
+- Audit: median 32.5 words per slide, 0 panels and boxes, evidence share 1.0.
+- The 4 slides are now `assets/ruby-examples.pptx` slides 10–13.

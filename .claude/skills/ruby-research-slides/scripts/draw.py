@@ -220,30 +220,73 @@ class Deck:
         xml = re.sub(r'(<a:srgbClr val=")[0-9A-F]{6}(")', rf"\g<1>{color}\2", xml, count=1)
         p.write_text(xml)
 
+    def adopt_example(self, part):
+        """Clear the EXAMPLE marker of a slide duplicated from assets/ruby-examples.pptx, after its content is replaced."""
+        p = self.slide(part)
+        p.write_text(re.sub(r'<p:cSld name="EXAMPLE [^"]*">', "<p:cSld>", p.read_text(), count=1))
+
     def add_shapes(self, part, xml_parts):
         p = self.slide(part)
         p.write_text(p.read_text().replace("</p:spTree>", "".join(xml_parts) + "</p:spTree>", 1))
 
-    def add_media(self, part, src, name):
+    def add_media(self, part, src, name, rel_type=None):
         """Copy original media bytes into ppt/media and return the slide relationship id."""
         media = self.work / "ppt/media"
         media.mkdir(exist_ok=True)
-        shutil.copyfile(src, media / name)
+        if not (media / name).exists():
+            shutil.copyfile(src, media / name)
+        elif (media / name).read_bytes() != Path(src).read_bytes():
+            raise ValueError(f"ppt/media/{name} already holds different bytes; use a distinct name")
         rels = self.work / f"ppt/slides/_rels/{part}.rels"
         text_ = rels.read_text()
         n = 1 + max([int(i) for i in re.findall(r'Id="rId(\d+)"', text_)] or [0])
         rid = f"rId{n}"
-        text_ = text_.replace("</Relationships>", f'<Relationship Id="{rid}" Type="{REL}/image" '
+        text_ = text_.replace("</Relationships>", f'<Relationship Id="{rid}" Type="{rel_type or REL + "/image"}" '
                               f'Target="../media/{name}"/></Relationships>')
         rels.write_text(text_)
         ct = self.work / "[Content_Types].xml"
         ext = posixpath.splitext(name)[1][1:].lower()
         c = ct.read_text()
         if f'Extension="{ext}"' not in c:
-            mime = {"gif": "image/gif", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg"}[ext]
+            mime = {"gif": "image/gif", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg",
+                    "mp4": "video/mp4", "m4v": "video/mp4", "mov": "video/quicktime"}[ext]
             c = c.replace("<Default ", f'<Default Extension="{ext}" ContentType="{mime}"/><Default ', 1)
             ct.write_text(c)
         return rid
+
+    def add_video(self, part, src, poster, name, x, y, w, h, poster_name=None):
+        """Embed an original MP4 unchanged, with a poster frame (PNG), as a click-to-play picture.
+
+        Structure follows python-pptx 1.0.2 `add_movie` (p:pic + a:videoFile r:link + p14:media r:embed, two
+        relationships to one media part, a p:video timing node). Ruby 2026-12-05: use video when a GIF would have to
+        drop frames or resolution. PowerPoint playback is NOT verified on prpl-ws-0; set Start = Automatically in
+        PowerPoint (Playback tab) if needed and test on the Mac. Returns the shape id."""
+        slide = self.slide(part)
+        xml_ = slide.read_text()
+        if "<p:timing" in xml_:
+            raise ValueError(f"{part} already has p:timing; add the video in PowerPoint instead of overwriting it")
+        media_rid = self.add_media(part, src, name, "http://schemas.microsoft.com/office/2007/relationships/media")
+        video_rid = self.add_media(part, src, name, REL + "/video")
+        poster_rid = self.add_media(part, poster, poster_name or posixpath.splitext(name)[0] + "_poster.png")
+        sid = next(_ids)
+        pic_xml = (f'<p:pic><p:nvPicPr><p:cNvPr id="{sid}" name="{esc(name)}"><a:hlinkClick r:id="" '
+                   'action="ppaction://media"/></p:cNvPr><p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr>'
+                   f'<p:nvPr><a:videoFile r:link="{video_rid}"/><p:extLst><p:ext uri="{{DAA4B4D4-6D71-4841-9C94-'
+                   '3DE7FCFB9230}"><p14:media xmlns:p14="http://schemas.microsoft.com/office/powerpoint/2010/main" '
+                   f'r:embed="{media_rid}"/></p:ext></p:extLst></p:nvPr></p:nvPicPr><p:blipFill><a:blip '
+                   f'r:embed="{poster_rid}"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr>'
+                   f'{_xfrm(x, y, w, h)}<a:prstGeom prst="rect"><a:avLst/></a:prstGeom></p:spPr></p:pic>')
+        self.add_shapes(part, [pic_xml])
+        timing = ('<p:timing><p:tnLst><p:par><p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot">'
+                  '<p:childTnLst><p:video><p:cMediaNode vol="80000"><p:cTn id="2" fill="hold" display="0">'
+                  f'<p:stCondLst><p:cond delay="indefinite"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="{sid}"/>'
+                  '</p:tgtEl></p:cMediaNode></p:video></p:childTnLst></p:cTn></p:par></p:tnLst></p:timing>')
+        xml_ = slide.read_text()
+        tail = xml_.index("</p:cSld>")
+        cut = max(xml_.rfind(tag) + len(tag) for tag in ("</p:cSld>", "</p:clrMapOvr>", "</mc:AlternateContent>",
+                                                          "</p:transition>") if xml_.rfind(tag) >= tail)
+        slide.write_text(xml_[:cut] + timing + xml_[cut:])
+        return sid
 
     def add_notes(self, part, notes_text):
         """Attach speaker notes (plain text; blank line = new paragraph) as a notesSlide part."""

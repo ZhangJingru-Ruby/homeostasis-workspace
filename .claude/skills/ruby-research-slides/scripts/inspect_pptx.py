@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
-VERSION = "0.3"
+VERSION = "0.3.1"
 NS = {
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
     "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
@@ -40,7 +40,9 @@ ROLES = {"cover", "recap", "section", "finding", "mechanism", "evidence", "gif",
 EVIDENCE_ROLES = {"finding", "mechanism", "evidence", "comparison", "gif"}
 VISUALS = {"spatial", "physical", "temporal", "comparison", "flow", "quantitative", "code", "build", "demo", "number",
            "statement", "map"}
-ANNOTATION_WORDS = 25    # media_annotation: words beside the GIF before a warning (W09 s7/s8 carry 6-24)
+ANNOTATION_WORDS = 40    # media_annotation: words beside the GIF before a warning (W09 s7/s8 carry 6-24;
+                         # Ruby approved Gate C samples carrying up to 40, 2026-12-05)
+MIN_TEXT_PT = 12.0       # Ruby 2026-12-05: no visible native text under 12 pt (no approved deck goes below it)
 CLAIM_STATUS = {"verified", "interpretation", "hypothesis", "missing evidence"}
 INFO_SOURCES = {"real observation", "estimated belief", "declared prior", "simulator truth"}
 LENS_KEYS = ("2", "3", "7", "8")
@@ -251,6 +253,26 @@ def gif_pictures(root, rels):
     return out
 
 
+
+def video_pictures(root, rels):
+    """Embedded video: a p:pic whose nvPr carries a:videoFile; its blip is the poster frame (v0.3, Ruby 2026-12-05)."""
+    out = []
+    for pic in root.iter(q("p:pic")):
+        if pic.find("p:nvPicPr/p:nvPr/a:videoFile", NS) is None:
+            continue
+        blip = pic.find("p:blipFill/a:blip", NS)
+        out.append((pic, rels.get(blip.get("{%s}embed" % NS["r"])) if blip is not None else None))
+    return out
+
+
+def media_size(data):
+    """(width, height) from a GIF or PNG header; None for other formats."""
+    if data[:6] in (b"GIF87a", b"GIF89a") and len(data) >= 10:
+        return struct.unpack("<HH", data[6:10])
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        return struct.unpack(">II", data[16:24])
+    return None
+
 def check_background(elem, theme, label, errors, required=False):
     bg = elem.find("p:cSld/p:bg", NS)
     if bg is None:
@@ -277,7 +299,7 @@ def check_gif_hero(z, number, root, objects, gifs, errors, warnings, annotation=
         words = sum(len(text_of(obj).split()) for obj in objects if id(obj) not in gif_ids and obj is not title)
         if words > ANNOTATION_WORDS:
             warnings.append(f"Slide {number}: {words} annotation words beside the GIF (> {ANNOTATION_WORDS}); "
-                            "move explanation to the notes or the next slide")
+                            "move detail to the notes")
         total = 0
         for pic, target in top_gifs:
             ext = pic.find("p:spPr/a:xfrm/a:ext", NS)
@@ -308,17 +330,17 @@ def check_gif_geometry(z, number, pic, target, errors, warnings, area_check=True
     cx, cy = int(ext.get("cx", "0")), int(ext.get("cy", "0"))
     if area_check and cx * cy / SLIDE_AREA < GIF_MIN_AREA:
         warnings.append(f"Slide {number}: GIF covers {cx * cy / SLIDE_AREA:.0%} of the canvas; it should own the content area")
-    data = z.read(target)
-    if len(data) < 10 or cy == 0:
+    size = media_size(z.read(target)) if target and target in z.namelist() else None
+    if size is None or cy == 0:
         return
-    width, height = struct.unpack("<HH", data[6:10])
+    width, height = size
     crop = pic.find("p:blipFill/a:srcRect", NS)
     l, t, r, b = (int(crop.get(k, "0")) if crop is not None else 0 for k in "ltrb")
     if any((l, t, r, b)):
         warnings.append(f"Slide {number}: GIF is cropped (srcRect); confirm no scientifically relevant region is lost")
     visible_w, visible_h = width * (1 - (l + r) / 100000), height * (1 - (t + b) / 100000)
     if visible_w > 0 and visible_h > 0 and abs((cx / cy) / (visible_w / visible_h) - 1) > ASPECT_TOLERANCE:
-        errors.append(f"Slide {number}: GIF aspect ratio distorted (shown {cx / cy:.3f}, source {visible_w / visible_h:.3f})")
+        errors.append(f"Slide {number}: GIF/video aspect ratio distorted (shown {cx / cy:.3f}, source {visible_w / visible_h:.3f})")
 
 
 def string_field(row, key, number, errors, required=False):
@@ -465,6 +487,24 @@ def check_deck_completeness(manifest, rows, errors, warnings):
             warnings.append(f"Deck: Mentor Lens {key} CONCERN: {entry.get('note', '')}".rstrip(": "))
 
 
+
+def check_text_floor(path, errors, warnings):
+    """Visible native text under MIN_TEXT_PT is an error. Sizes and visibility come from audit_deck (the same
+    inheritance chain; hidden and off-canvas staging text excluded). Text inside images is judged at visual review."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try:
+        import audit_deck
+        slides, _ = audit_deck.analyse(path)
+    except Exception as exc:  # a deck the audit cannot parse: report, do not pass silently
+        warnings.append(f"Deck: {MIN_TEXT_PT:g} pt text floor not checked ({type(exc).__name__}: {exc})")
+        return
+    for s in slides:
+        small = [v for v in s["sizes"] if v < MIN_TEXT_PT]
+        if small:
+            errors.append(f"Slide {s['number']}: {len(small)} visible words under {MIN_TEXT_PT:g} pt "
+                          f"(smallest {min(small):g} pt); Ruby's floor is {MIN_TEXT_PT:g} pt")
+
+
 def check(path, manifest_path=None):
     errors, warnings = [], []
     with zipfile.ZipFile(path) as z:
@@ -555,9 +595,22 @@ def check(path, manifest_path=None):
             for target in gif_targets:
                 if target in names and not z.read(target).startswith((b"GIF87a", b"GIF89a")):
                     errors.append(f"Slide {number}: invalid GIF bytes in {target}")
+            csld = root.find("p:cSld", NS)
+            if csld is not None and csld.get("name", "").startswith("EXAMPLE "):
+                errors.append(f"Slide {number}: still marked as a template example ({csld.get('name')!r}); replace "
+                              "every text, number and medium, then clear the marker (draw.Deck.adopt_example)")
             objects = top_objects(root)
             kinds = [object_kind(o) for o in objects]
             gifs = gif_pictures(root, rels)
+            videos = video_pictures(root, rels)
+            timed = {t.get("spid") for v in root.iter(q("p:video")) for t in v.iter(q("p:spTgt"))}
+            for pic, poster in videos:
+                spid = pic.find("p:nvPicPr/p:cNvPr", NS).get("id")
+                if poster is None:
+                    errors.append(f"Slide {number}: embedded video has no poster frame")
+                if spid not in timed:
+                    warnings.append(f"Slide {number}: embedded video has no p:video timing node; PowerPoint may show "
+                                    "it without play controls")
 
             names_here = shape_names(root)
             shared = sorted(names_here & previous_names)
@@ -567,10 +620,10 @@ def check(path, manifest_path=None):
             if row:
                 role = row.get("role")
                 if role == "gif":
-                    check_gif_hero(z, number, root, objects, gifs, errors, warnings, row.get("annotation"),
+                    check_gif_hero(z, number, root, objects, gifs + videos, errors, warnings, row.get("annotation"),
                                    title_shape(root, row.get("title_shape")))
-                elif gifs or gif_targets:
-                    errors.append(f"Slide {number}: embedded GIF requires role=gif")
+                elif gifs or gif_targets or videos:
+                    errors.append(f"Slide {number}: embedded GIF or video requires role=gif (animated evidence)")
                 if role == "morph" and not shared:
                     warnings.append(f"Slide {number}: no object names shared with the previous slide; Morph will not move objects")
                 if row.get("claim") in ("hypothesis", "missing evidence") and not UNPROVEN_LABEL.search(text):
@@ -602,6 +655,8 @@ def check(path, manifest_path=None):
                 warnings.append(f"docProps/app.xml declares {int(declared.group(1))} slides; deck has {len(slide_parts)} "
                                 "(stale metadata; PowerPoint rewrites it on save)")
 
+    if not any(e.startswith(("Corrupt ZIP", "Invalid XML", "Missing slide", "No slides")) for e in errors):
+        check_text_floor(path, errors, warnings)
     return {"inspector_version": VERSION, "file": str(path), "slides": slide_data, "errors": errors,
             "warnings": warnings, "playback_verified": False, "not_checked": NOT_CHECKED}
 

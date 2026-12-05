@@ -24,3 +24,45 @@
 - 4 Patch vs mechanism PASS: selection and gates address the mechanism, not v1's counts.
 - 7 / 8: NA.
 **Open / next (Ruby):** report §6 decisions 1–8 (gates; sample visual language and density 38.5 words per slide; 12 pt floor; MP4 vs GIF; template examples; OCR; independent Eval C; then the W11 rebuild from Gate A).
+
+## Follow-up (same day): Ruby's Gate C verdict → v0.3.1
+**Ruby decided:**
+- Gates A/B/C stops: approved.
+- Kitchen strip + native schematics: approved.
+- Sample density: do not trim.
+- Footer qualifier line: drop.
+- V1 GIF: trim to the instants with the resident.
+- 12 pt floor: stated rule.
+- MP4: allowed when a GIF would drop frames.
+- Approved samples: add to the template as examples.
+- OCR: no.
+- Independent Eval C: run.
+- W11 rebuild: not yet.
+
+**Produced [verified]:**
+- V1 GIF moments 1–6 (6 × 3 s, 1920×1080, provenance with `trim` and `superseded`); qualifier lines removed; samples rebuilt and re-rendered (resident visible in the first frame); W09 comparison sheet regenerated; audit median 32.5 words per slide.
+- Inspector 0.3.1:
+  - 12 pt floor (0 slides in all 7 approved decks and v2, 40 in v1)
+  - embedded video as animated evidence
+  - `EXAMPLE` marker check
+  - annotation warning at 40 words, pointing to the notes
+- `draw.py`: `add_video` and `adopt_example`.
+- `assets/ruby-examples.pptx` + `scripts/build_examples.py` (deterministic; base template unchanged).
+- Video test deck `slides/v03_samples/2026-12-05_v03-video-embed-test.pptx` (MP4 byte-identical to the source).
+- SKILL.md, references, README v0.3.1, test plan and the report's §7.
+
+**Evidence:**
+- self_test 60/60 checks
+- template `--strict` 0/0
+- e2e smoke passed
+- template rebuild byte-identical (`a66c3b38…`)
+- examples rebuild byte-identical
+- samples: inspector 0 errors, `validate.py` passed, all 4 PNGs inspected
+
+**Independent Eval C** [verified file; reading = interpretation]:
+- Result: 18 messages, 23 main slides + 4 builds + 8 backup, omitted list, beats in order, no panel vocabulary.
+- Problems: it still expands past W09 (~455 words), its gate document is 47 KB, and it is partly contaminated by `archetypes.md`.
+- Skill fixes: 7 doc ambiguities fixed.
+- Open for Ruby: binding brief sentences vs content; storyboard columns for role, colour and outline; continuity under PNG bans.
+
+**Not run:** Mac playback (Morph, GIF, video), Consolas, sketched outline.

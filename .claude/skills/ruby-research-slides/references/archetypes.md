@@ -49,4 +49,13 @@ Observed in W09, with geometry, in [design language](design-language.md#layout-f
 - map + highlight
 - stacked plot build
 
-The Gate C samples add aligned kitchen strips (spatial comparison), the two-world strip (information flow on the physical layout) and the time axis with snapshots (temporal). Use a family because the content needs it, never as a default grid.
+Ruby approved four native families at Gate C (2026-12-05). They are slides 10–13 of `assets/ruby-examples.pptx`:
+
+| Example part | Family | Role / visual | Reuse when |
+|---|---|---|---|
+| `slide10.xml` | aligned kitchen strips: two rows share one counter and differ in one behaviour; a big number per row | `finding` / `spatial` + `comparison` | a behaviour or policy changes the outcome in the same physical layout |
+| `slide11.xml` | two-world strip: the true layout above, the agent's input below, with a red ✗ on the path that must not exist | `mechanism` / `flow` | showing what an agent can and cannot know |
+| `slide12.xml` | two aligned srcRect crops of one GIF, a big number under each, red outline on the surprise | `gif` / `demo` + `comparison` | two viewpoints or conditions of the same instant |
+| `slide13.xml` | time axis to scale with snapshots, the event span and a sampling stream; Morph continuity via a GIF thumbnail | `gif` (thumbnail) / `temporal` | what happens between observations |
+
+Use a family because the content needs it, never as a default grid. The recurring kitchen strip is approved as a deck-wide motif when the deck is about one kitchen.

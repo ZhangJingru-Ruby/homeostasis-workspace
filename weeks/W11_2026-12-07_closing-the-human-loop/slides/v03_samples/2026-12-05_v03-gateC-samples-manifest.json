@@ -72,7 +72,7 @@
    "media_annotation": "aligned two-camera comparison; the per-camera counts are the finding and belong under the evidence (W09 s5/s8 pattern)",
    "evidence": [
     "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json",
-    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s.gif sha256:eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s_m01-m06.gif sha256:a5bbf163dcbbdb7f72f1537f88d9655a5a052014f29c03cf7290712eac81c8e5",
     "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4 sha256:8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2"
    ]
   },
@@ -93,7 +93,7 @@
    "evidence": [
     "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md",
     "code/homeostasis_p4_worktree/experiments/w11/p4/obs_study.py#micro_use_and_return",
-    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s.gif sha256:eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17"
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s_m01-m06.gif sha256:a5bbf163dcbbdb7f72f1537f88d9655a5a052014f29c03cf7290712eac81c8e5"
    ]
   }
  ],

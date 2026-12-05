@@ -46,4 +46,4 @@ Show code on the slide only when its structure explains the mechanism faster tha
 | "+2.0 s = avoided recover 6.0 s − added find 4.0 s" | visible paragraph | notes (EXPERIMENT); the slide shows +2.0 s |
 | identity tracker versions v1 → v2.2 | its own main slide | backup or notes; visible only if a version changed a claim |
 | per-slide source paths | grey footer on every slide | notes (SOURCES) |
-| "scripted resident" | notes only on some slides | visible qualifier wherever a behaviour claim could read as human data |
+| "scripted resident" | notes only on some slides | said aloud (SAY) and in LIMITS; on the slide only inside a label where a behaviour claim would otherwise read as human data. No footer qualifier line (Ruby, 2026-12-05) |

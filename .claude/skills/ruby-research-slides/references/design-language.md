@@ -78,6 +78,17 @@ Progress decks (W01–W03, W09) are evidence-led and sparse. Formulation decks (
 
 The W09 README lists about nine workstreams: P0–P3, E1/E1c release-gap model, S1 reproduction, E2, E3, S2 cuTAMP feasibility, final sprint, viz pack, costs. The deck shows six numbered sections. It drops the release-gap formula, the falsified H6, per-seed tables and all but one cost figure ($5.67), and every slide carries one headline number. The advisors saw the story of the week, not its log.
 
+## Ruby's verdict on the v0.3 native samples (2026-12-05)
+
+Ruby reviewed the four Gate C samples against W09 and approved them as her visual language:
+- **Recurring kitchen strip: yes.** The same schematic counter returns across slides as one world.
+- **Native schematics for mechanisms: yes.** W09 used imported figures, but native, editable schematics are right for mechanisms.
+- **Density: do not trim further.** The samples carried 32–38 words per slide against W09's 18.5. Native schematics carry their labels as slide text, whereas W09 kept them inside images. The audit will flag such slides above the W09 p95; for this slide type that flag is expected, not a defect.
+- **Footer qualifier line: drop it.** Caveats go into the notes (LIMITS) and are said aloud. A qualification that prevents a misreading goes into a label or the title.
+- **GIF first frame:** trim to the instants that show the subject.
+
+These verdicts cover native schematic slides. They do not raise the density reference for evidence or statement slides.
+
 ## Layout families observed in W09 (positions in inches on the 13.33 × 7.5 canvas)
 
 | Family | Source | Geometry |

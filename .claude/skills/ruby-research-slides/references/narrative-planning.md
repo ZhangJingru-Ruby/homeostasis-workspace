@@ -26,11 +26,11 @@ When Ruby provides an agreed narrative, it is authoritative. Use her beats, orde
 | Decision-led | decision needed → options → evidence for each → recommendation | when the meeting must choose (W05 11) |
 | Surprise-led | expected result → what happened → mechanism → consequence | a negative or unexpected result |
 
-The beats of an agreed narrative become the manifest's `narrative.beats`. Each beat gets one sentence and an attention budget, and the key findings are flagged.
+The beats of an agreed narrative become the manifest's `narrative.beats`. A beat is one bullet of the agreed narrative; acts are sections (numbered titles). Each beat gets one sentence and an attention budget, and the key findings are flagged.
 
 ## 3. Sort the material into five bins
 
-A detailed content brief is a knowledge source, not a checklist. Put every item into exactly one bin and write the table into `<stem>-narrative.md`:
+A detailed content brief is a knowledge source, not a checklist. Put every item into exactly one bin. Write the full table into `<stem>-selection.md` (an appendix Ruby may skim), and put only its summary in `<stem>-narrative.md` (section 6):
 
 | Bin | Goes to | Test |
 |---|---|---|
@@ -44,10 +44,10 @@ The omitted list is mandatory. It shows that leaving material out was a decision
 
 ## 4. Budget the presentation
 
-1. **Message budget.** Count the substantive messages, meaning distinct things the audience should learn. W09 carried 14 messages on 20 slides; W07 13 on 14; W03 18 on 22. Derive the budget from the meeting time: about 1–2 minutes per message, and Ruby decides the time.
-2. **Slide count follows from messages.** Slides = messages + Morph build states + cover + rare dividers + backup. Build states are cheap: they reveal one mechanism in steps. Repeated explanations, extra dividers and topics outside the narrative are not cheap.
+1. **Message budget.** Count the substantive messages, meaning distinct things the audience should learn. W09 carried 14 messages on 20 slides; W07 13 on 14; W03 18 on 22. Derive the budget from the meeting time: about 1–2 minutes per message, and Ruby decides the time. Ruby's stated rule for progress decks (2026-12-04) is W09 density: about 20–25 slides and at most about 35 visible words per slide. Native schematic slides may carry 30–40 words of labels (2026-12-05).
+2. **Slide count follows from messages.** Main slides = messages + Morph build states + cover + rare dividers; backup is counted separately. A slide that reuses an earlier drawing to say something new is a message slide, and Morph continuity is welcome there. A build state adds a step to the same message; a build that adds a second result is a message. Build states are cheap: they reveal one mechanism in steps. Repeated explanations, extra dividers and topics outside the narrative are not cheap.
 3. **Section balance.** Give each beat an attention share that matches its rank. Supporting mechanisms ("what we built") must not take more space than the findings they support. In rejected W11 v1, the "built" beats took 20 of 46 main slides, and the key observation finding first appeared at 70 % of the deck.
-4. **Placement.** Key findings appear within the first half to two thirds of the main deck, and the decisions requested come before the end of the speaking time.
+4. **Placement.** Key findings appear within the first half to two thirds of the main deck, and the decisions requested come before the end of the speaking time. If Ruby's agreed narrative places a key finding later, the narrative wins (precedence 1): follow it and flag the placement at Gate A.
 5. **Justify excess.** If the plan exceeds the reference range (W09: 20 slides, about 14 messages, about 300 native words), state why in one line per extra message. More slides are never an achievement in themselves.
 
 There is no fixed slide limit. A 25-slide deck of sparse visual states can be right, and a 15-slide deck of paragraphs is wrong.
@@ -72,7 +72,7 @@ When a proposed slide carries too much, resolve it in this order and record whic
 - the three things the audience should leave with
 - questions for the advisors
 - budget: messages, expected slides, speaking minutes; a justification if outside the reference range
-- selection table: essential / evidence / notes / backup / omitted, with the omitted list
+- selection summary: the essential messages and the omitted list (the full bin table is in `<stem>-selection.md`)
 - open choices for Ruby
 
 The narrative block in the manifest (`narrative.beats`, `main_slide_budget`) mirrors this file. `audit_deck.py` checks slides against it later.

@@ -41,7 +41,7 @@ Capacity is (box width − 0.2 in insets) ÷ (0.55 em Consolas advance × 36 pt)
 |---|---|---|
 | Focal pointer | `C00000`, 6 pt, no fill, roundRect with PowerPoint's sketched (`lineSketchScribble`) line | W09 2, 4, 19–20 freeform "Rounded Rectangle" (`draw.highlight`) |
 | Big-number finding | 72 pt number + 32 pt word, session colour (theme accent with lumMod/lumOff in the source) | W09 3, 11, 17, 18 (`draw.big_number`) |
-| Body text | 18 pt inherited (W09 median), 20–24 pt (W07); captions and labels 14–16 pt; no native text under 12 pt in any approved deck | audit of W01–W09 |
+| Body text | 18 pt inherited (W09 median), 20–24 pt (W07); captions and labels 14–16 pt; no native text under 12 pt in any approved deck; **a stated rule since Ruby 2026-12-05, enforced by the inspector** | audit of W01–W09; Ruby |
 | Text placement | transparent text on the background, no panels | 0 text panels in all approved decks |
 | Titles | centred, top 0.2–0.6 in; numbered sections ("4.2 …") repeated across a section | W09 |
 

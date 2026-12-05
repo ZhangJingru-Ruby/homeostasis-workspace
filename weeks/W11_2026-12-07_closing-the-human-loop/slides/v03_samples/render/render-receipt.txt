@@ -1,5 +1,5 @@
 deck: /home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/2026-12-05_v03-gateC-samples.pptx
-deck_sha256: fc70cd5cc24d56283bde3ba8c2e848190d8e248e33e355cd4a17e76cc7f1c990
+deck_sha256: 07a5b90461b81865f7c113498aa45ca6bd4ac861fd037fd3b504be695dd4f424
 renderer: LibreOffice 24.2.7.2 420(Build:2)
 host: prpl-ws-0  dpi: 150  slides: 4
 embedded_fonts: DejaVuSansMono DejaVuSansMono-Bold 

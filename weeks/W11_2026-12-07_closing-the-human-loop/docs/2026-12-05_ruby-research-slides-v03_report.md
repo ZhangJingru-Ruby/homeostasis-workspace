@@ -84,3 +84,19 @@ Gates A–E, stopping after A, B and C. Omit-before-split. Message budget derive
 6. **Calibration.** Install tesseract OCR (needs sudo) so text inside images counts? Recommendation: optional; W09 is enough for now.
 7. Run Evaluation C independently with a fresh agent that gets only the skill and the brief (subagent policy: your call)?
 8. After the above: rebuild W11 with v0.3, starting from Gate A (Evaluation C is a draft for it).
+
+## 7. Ruby's verdict and follow-up (2026-12-05, v0.3.1)
+
+| §6 item | Ruby | Done [verified unless tagged] |
+|---|---|---|
+| 1 gates | approved | unchanged |
+| 2 visual language | strip yes, native schematics yes, do not trim, drop the qualifier line | qualifier lines removed (content already in notes LIMITS; "counts = captures with the resident present" added to EXPERIMENT); verdict recorded in `references/design-language.md` |
+| 2 GIF first frame | trim | V1 GIF = moments 1–6 (6 × 3 s, 1920×1080, 0 px > 40 vs source stills); crop bottom 1063 → 1061 px to drop footer text; slides 3–4 re-rendered, resident visible in the first frame |
+| 3 12 pt floor | yes | inspector error on visible native text < 12 pt (audit's size inheritance; off-canvas exempt): 0 slides in all 7 approved decks and v2, 40 slides in v1 |
+| 4 MP4 | yes | `draw.Deck.add_video` (python-pptx `add_movie` structure, original bytes, poster, click-to-play); inspector: video = animated evidence, poster aspect, timing node; test deck `slides/v03_samples/2026-12-05_v03-video-embed-test.pptx` validates and renders its poster. **Playback not run** |
+| 5 template examples | yes | `assets/ruby-examples.pptx` = template + the 4 approved slides, deterministic `build_examples.py`, `EXAMPLE` marker rejected by the inspector; base template byte-identical (`a66c3b38…`) |
+| 6 OCR | no | not installed |
+| 7 independent Eval C | yes | fresh agent: 18 messages / 23 main slides / 4 builds / 8 backup, omitted list (21), beats in order, no panels. But it grows past W09 (+4 messages, ~455 words), and its gate document is 47 KB instead of one page; contaminated by sample-family names in `archetypes.md`. 7 of 10 ambiguities it found are fixed; 3 are open for Ruby. See `evals/real-decks/README.md` §C |
+| 8 W11 rebuild | not yet | not started |
+
+Regression: self_test 60/60 checks; template `--strict` 0/0; e2e smoke passed; template rebuild from W09 byte-identical; examples rebuild byte-identical; samples inspector 0 errors, `validate.py` passed. Microsoft PowerPoint (Mac): Morph, GIF and video playback, sketched outline, Consolas: **not run**.
