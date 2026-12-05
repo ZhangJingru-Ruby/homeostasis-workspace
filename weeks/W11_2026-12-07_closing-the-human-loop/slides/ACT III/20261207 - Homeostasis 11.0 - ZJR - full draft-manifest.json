@@ -1,0 +1,709 @@
+{
+ "deck": "20261207 - Homeostasis 11.0 - ZJR - full draft.pptx",
+ "status": "PROVISIONAL full draft (ACT I approved; ACT II and ACT III not yet reviewed by Ruby; not frozen). Slide 1 = template cover; slides 2-21 = the ACT I-II draft byte-identical; slides 22-29 = ACT III.",
+ "app_commit": "homeostasis w11-p4-observation-interaction @ 0dca140",
+ "narrative": {
+  "main_slide_budget": 28,
+  "beats": [
+   {
+    "id": "roadmap",
+    "slide_budget": 1
+   },
+   {
+    "id": "loop-demo",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "architecture",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "households",
+    "slide_budget": 1
+   },
+   {
+    "id": "activities",
+    "slide_budget": 2
+   },
+   {
+    "id": "resident-reaction",
+    "slide_budget": 1
+   },
+   {
+    "id": "observation",
+    "slide_budget": 1
+   },
+   {
+    "id": "action",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "same-move",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "helpful-metrics",
+    "slide_budget": 1
+   },
+   {
+    "id": "probe-design",
+    "slide_budget": 1
+   },
+   {
+    "id": "when-where-awareness",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "observation-problem",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "observation-cost",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "between-observations",
+    "slide_budget": 2
+   },
+   {
+    "id": "focused-setting",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "evidence-channels",
+    "slide_budget": 1
+   },
+   {
+    "id": "sparse-feedback",
+    "slide_budget": 1
+   },
+   {
+    "id": "across-days",
+    "slide_budget": 1
+   },
+   {
+    "id": "intervention-evidence",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "learning-problem",
+    "slide_budget": 2,
+    "key": true
+   }
+  ]
+ },
+ "slides": [
+  {
+   "number": 1,
+   "id": "cover",
+   "role": "cover",
+   "message": "Homeostasis at Home, W11: closing the human loop",
+   "focal_points": 1
+  },
+  {
+   "number": 2,
+   "id": "1-1",
+   "role": "recap",
+   "visual": "map",
+   "beat": "roadmap",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "At W09 we agreed to close the human loop before more perception engineering",
+   "focal_points": 1,
+   "evidence": [
+    "weeks/W09_2026-11-23_perception-integration/meetings/20261126_meeting.txt L155-L194 (ASR, paraphrased)",
+    "weeks/W09_2026-11-23_perception-integration/slides/20261123 - Homeostasis 9.0- ZJR.pptx slides 2, 19-20"
+   ]
+  },
+  {
+   "number": 3,
+   "id": "1-2",
+   "role": "gif",
+   "visual": "demo",
+   "beat": "loop-demo",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "One sensor-derived PRPLLab3D run shows human activity, a robot MOVE and the resident's response to the changed world",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "media_annotation": "one caption + the qualification line Ruby's brief requires (scripted resident, diagnostic policy, simulated execution)",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/media/V6_sensor_prpl_full_11.6-66.7s_1080p_src-cadence.gif sha256:8d04f15bec8273230e1e7802e738040cfa5bae33c47ee075a7f0cd43110a8257",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V6_sensor_prpl_full.mp4 sha256:8f3c97038235e574827f16158093138f49fa48fbe15729d2a7c8c54d70b808f6",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md section D; loop_sens_distinct.json row prpl_counter_H_AA_cooking-future_B_ProbeMove_s100",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/media/PROVENANCE.json"
+   ]
+  },
+  {
+   "number": 4,
+   "id": "1-3",
+   "role": "mechanism",
+   "visual": "flow",
+   "beat": "architecture",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "Resident and robot act in one shared world, and private household state reaches only the resident and the evaluator",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior",
+    "simulator truth"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/episode.py#run_episode",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/history.py#PublicHistory (OBS_KEYS, FORBIDDEN_TOKENS)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/resident.py#Resident.on_robot_move"
+   ]
+  },
+  {
+   "number": 5,
+   "id": "1-4",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "households",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "Two authored households in the same kitchen accept different placement sets, and acceptable is not the same as habitual",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/configs/households_kitchen_p4.toml (v1.1) [placement.A], [placement.B]",
+    "homeostasis@0dca140 experiments/w11/p2/configs/prpl_kitchen_p4.toml (region geometry)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/profile.py#HouseholdProfile.theta"
+   ]
+  },
+  {
+   "number": 6,
+   "id": "1-5A",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "activities",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "The same Interrupted Cooking activity branches at Resume into futures with different object requirements",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/activity.py#cooking, REQUIREMENTS",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/profile.py#draw_intentions"
+   ]
+  },
+  {
+   "number": 7,
+   "id": "1-5B",
+   "role": "morph",
+   "build_of": 6,
+   "visual": "code",
+   "beat": "activities",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "A short authored program produces the branch, while the outcome of each primitive depends on the actual world",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/activity.py#cooking (simplified on the slide; mapping in notes)"
+   ]
+  },
+  {
+   "number": 8,
+   "id": "1-6",
+   "role": "mechanism",
+   "visual": "spatial",
+   "beat": "resident-reaction",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "Where the resident looks first depends on starting or resuming, so a moved object can cost a failed look and a search",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/resident.py#expected_order, acquire, look, take",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP3/REPORT.md sections A-B, E"
+   ]
+  },
+  {
+   "number": 9,
+   "id": "1-7",
+   "role": "gif",
+   "visual": "flow",
+   "beat": "observation",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "RGB-D becomes instances, identities and typed public events, and detection is not identity",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "media_annotation": "a cropped genuine camera view (srcRect, external corner panel) is the evidence end of a native sensor-to-history transformation; point clusters labelled illustrative; history = actual typed events of the 1-2 run",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/media/V1_observation_comparison_m00-m09_1080p_3s.gif sha256:eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4 sha256:8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+    "homeostasis@0dca140 experiments/w11/p4/runs/wp2/sens_distinct/sensor/prpl_counter_H_AA_cooking-future_B_ProbeMove_s100/public_events.json (gitignored run output)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/perception_core.py, history.py#PublicHistory._derive"
+   ]
+  },
+  {
+   "number": 10,
+   "id": "1-8A",
+   "role": "mechanism",
+   "visual": "physical",
+   "beat": "action",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "A symbolic MOVE becomes an onboard local look, a reconstructed planning world and an executed CounterPick plan",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "estimated belief",
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/prpl_sensor.py#local_look, build_prpl_planning_obs",
+    "homeostasis@0dca140 experiments/w11/p3/counter_skill.py",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md sections B, C"
+   ]
+  },
+  {
+   "number": 11,
+   "id": "1-8B",
+   "role": "morph",
+   "build_of": 10,
+   "visual": "number",
+   "beat": "action",
+   "session": "ACT I",
+   "session_color": "F49BA1",
+   "message": "All 7 attempted MOVEs with distinguishable objects were strict, and no MOVE was attempted when lookalike identities stayed unresolved",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/loop_sens_distinct.json (7 attempted / 7 strict; C_H, M_h = loop_priv.json in 7/7)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/loop_sens_lookalike.json (0 attempts in 7 cases)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md section D"
+   ]
+  },
+  {
+   "number": 12,
+   "id": "2-1",
+   "role": "gif",
+   "visual": "comparison",
+   "beat": "same-move",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "The same strict MOVE of the spice costs the resident 7.0 s when it is needed again but saves 2.0 s when the preparation space is needed",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V9_matched_pairs_grid.mp4 sha256:ccaaf341351babe38ec9df28c587bac6816765d6ce0eb81846d7b185b2a6bad2 (embedded unchanged, click-to-play)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT II/media/V9_matched_pairs_grid_poster_t22.0s.png sha256:b26de5cfe7fa9e1fa14bf370325da511171f0dcb5f1546385fd92429c8b97331 (poster = source frame t 22.0 s)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md section D; WP2/loop_priv.json + loop_sens_distinct.json rows prpl_counter_H_AA_cooking-future_{A,B}_{Never,ProbeMove}_s100 (C_H 0.0/7.0 and 6.0/4.0)",
+    "homeostasis@0dca140 experiments/w11/p4/runs/wp2/*/prpl_counter_H_AA_cooking-future_*_s100/resident_actions.jsonl (A: find 4.0 + retrieve 3.0; B: avoided recover 6.0, added find 4.0)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/policy.py#ProbeMove"
+   ],
+   "media_annotation": "Never/MOVE column labels, the two future requirements, one tiny native strip of the same MOVE, two paired big numbers + metric label, and 'Independently time-compressed' for the four non-synchronised quadrants (brief 2-1)"
+  },
+  {
+   "number": 13,
+   "id": "2-2",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "helpful-metrics",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "Human Effort counts the work a resident must do after an intervention, while Preference Burden integrates how long an unwanted arrangement lasts",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "CONTEXT/sources/2026-11-09_notion_from-tidying-to-helping.md eq. 1-5 (W07 design of record)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/meter.py (EFFORT_CATS, C_H, piecewise D_h integral); hh2/resident.py#Resident.g"
+   ]
+  },
+  {
+   "number": 14,
+   "id": "2-3",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "probe-design",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "Matched Never-vs-one-MOVE probes place a declared WHEN (premature, timely, delayed) and WHERE class to test whether the metrics separate consequences",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p4/probes.py (Probe.act triggers, DELAY_S 1200, where_classes)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP6/REPORT.md (design, delayed v1->v2 change); WP6/design_and_cells.json (15,360 rows)",
+    "homeostasis@0dca140 experiments/w11/p2/configs/households_kitchen_p4.toml (K_AA..K_BB, placement A/B)"
+   ]
+  },
+  {
+   "number": 15,
+   "id": "2-4A",
+   "role": "finding",
+   "visual": "quantitative",
+   "beat": "when-where-awareness",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "Too early costs effort, a non-acceptable place costs burden, timely-habitual improves both, and an unaware resident turns a correct MOVE into extra work",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP6/receipt_table.json cells_context_v1 (reaction search): premature|habitual A unaware n86 -8.93/+0.0001; timely|habitual B informed n74 +7.65/+0.0577; timely|non_acceptable B informed n34 +9.60/-0.0723; timely|habitual A unaware n86 -3.65/+0.0504",
+    "homeostasis@0dca140 experiments/w11/p4/runs/wp6/rows.jsonl (recomputed, Never-paired; tidy +10.4 s in the non-acceptable informed cell)"
+   ]
+  },
+  {
+   "number": 16,
+   "id": "2-4B",
+   "role": "morph",
+   "visual": "comparison",
+   "beat": "when-where-awareness",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "The same timely, habitual MOVE costs an unaware resident 3.65 s of search but an informed one nothing, with identical burden reduction",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP6/receipt_table.json timely|habitual future_A unaware/informed, reaction search: n86, dE -3.65 / 0.0, dM +0.0504 both",
+    "homeostasis@0dca140 experiments/w11/p4/runs/wp6/rows.jsonl (same 86 (household, seed) pairs, intentions, MOVE time and destination across awareness)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/resident.py#put_back, #on_robot_move"
+   ],
+   "build_of": 15
+  },
+  {
+   "number": 17,
+   "id": "2-5",
+   "role": "evidence",
+   "visual": "comparison",
+   "beat": "observation-problem",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "At one real instant the onboard view misses the person and the hidden bowl while the external view detects the person, yet neither shows the interaction",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4 sha256:8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2 frame 225 (moment m02)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT II/media/V1_observation_comparison_m02_f225.png sha256:d231b59f8e3f9122c5736e5c37bf406fa7be497a27b44e5828b65eb4d03a07e5 (decoded frame, PSNR inf vs source; three srcRect crops)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md sections A, C; weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json distinct.O0 person_detected 0/55"
+   ]
+  },
+  {
+   "number": 18,
+   "id": "2-6A",
+   "role": "comparison",
+   "visual": "quantitative",
+   "beat": "observation-cost",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "Moving the robot to look recovered no more matched events than a fixed view at up to 114 m of estimated travel, while a fixed external camera recovered the most",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json distinct.{O0,O1,O2,O3}.events_nonuse.recognised 32/23/32/40 of 48; cost_mean_per_80min.base_m 0/113.69/18.8/0",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md sections B, D/E (replay, declared kinematics)",
+    "homeostasis@0dca140 experiments/w11/p4/obs_configs.py (POSES, EXTERNAL, KIN), obs_study.py#levels"
+   ]
+  },
+  {
+   "number": 19,
+   "id": "2-6B",
+   "role": "morph",
+   "visual": "number",
+   "beat": "observation-cost",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "With the same external camera, sampling every 5 s instead of every 60 s raises matched non-use events from 40 to 48 of 48",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json distinct.O3 recognised 40/48; distinct.O3-5s recognised 48/48 (views 81 vs 961)"
+   ],
+   "build_of": 18
+  },
+  {
+   "number": 20,
+   "id": "2-7A",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "between-observations",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "Two 60 s captures can show identical object placements while leaving open whether the spice was used in between",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior",
+    "simulator truth"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p4/obs_study.py#micro_use_and_return (declared micro-trace)"
+   ]
+  },
+  {
+   "number": 21,
+   "id": "2-7B",
+   "role": "morph",
+   "visual": "temporal",
+   "beat": "between-observations",
+   "session": "ACT II",
+   "session_color": "A8C4DA",
+   "message": "The declared take-use-put-down between 133 s and 159 s is invisible to 60 s sampling, while 5 s captures fall inside the held interval",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior",
+    "simulator truth",
+    "real observation"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p4/obs_study.py#micro_use_and_return (records 133-136, 136-156, 156-159)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json distinct.O3-5s.micro_use_and_return (pick-up and put-back recognised, use unsupported) vs distinct.O3",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V2_observation_motion_missed_events.mp4 (reference, not embedded)"
+   ],
+   "build_of": 20
+  },
+  {
+   "number": 22,
+   "id": "3-1",
+   "role": "mechanism",
+   "visual": "spatial",
+   "beat": "focused-setting",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Zooming from the household to the kitchen with nearby storage keeps the WHEN and WHERE problem while a proposed external camera and local look bound the sensing",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior",
+    "real observation"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md sections A, C, recommendation",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md",
+    "CONTEXT/DECISIONS.md 2026-12-04 D1 (kitchen workspace + nearby storage approved; sensing proposed)",
+    "homeostasis@0dca140 experiments/w11/p2/configs/prpl_kitchen_p4.toml; experiments/w11/p4/obs_configs.py"
+   ],
+   "claim_status": "hypothesis"
+  },
+  {
+   "number": 23,
+   "id": "3-2",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "evidence-channels",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Natural behavior, reactions to a MOVE and the resident's own statements are complementary but incomplete evidence about household-specific WHEN and WHERE",
+   "focal_points": 1,
+   "info_source": [
+    "real observation",
+    "estimated belief"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/history.py (relocated events, actor attribution)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/belief.py#HouseholdBelief.update (where counts)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/feedback.py; weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP4/REPORT.md"
+   ],
+   "claim_status": "interpretation"
+  },
+  {
+   "number": 24,
+   "id": "3-3",
+   "role": "evidence",
+   "visual": "temporal",
+   "beat": "sparse-feedback",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "In the K_AA seed 140 trace a failed resume access after a robot MOVE yields one structured still-using message, while silence updates nothing",
+   "focal_points": 1,
+   "info_source": [
+    "simulator truth",
+    "estimated belief"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP4/REPORT.md (example trace 360 s / 1043.7 s / 1080 s; 960 episodes, 0/960 outcome changes)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V7_sparse_feedback_trace.png (inspected, redrawn natively)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/feedback.py (on_access, _offer, FeedbackEvidence.ingest)"
+   ],
+   "claim_status": "verified"
+  },
+  {
+   "number": 25,
+   "id": "3-4",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "across-days",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Seven WAIT-only observation days and seven WAIT/MOVE days run in one persistent household, so today's decisions shape tomorrow",
+   "focal_points": 1,
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP5/REPORT.md (96 deployments, 1,344 sessions, 96/96 continuity, 0 executed observation-phase MOVEs)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP5/wp5_embodied.json (H_AA seed 104, 3 x 2 h sessions, privileged planning, 3/3)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/deployment.py, belief.py, intervals.py"
+   ],
+   "claim_status": "verified"
+  },
+  {
+   "number": 26,
+   "id": "3-5A",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "intervention-evidence",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "When the robot waits, it can observe the natural time until the resident next interacts with a parked object",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md (approved F1, tau_i)"
+   ],
+   "claim_status": "interpretation"
+  },
+  {
+   "number": 27,
+   "id": "3-5B",
+   "role": "morph",
+   "visual": "temporal",
+   "beat": "intervention-evidence",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "A MOVE before that interaction leaves only the lower bound tau > m, and only under sufficient observation coverage",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior",
+    "estimated belief"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_F1-clarification-proposal_censoring-evidence.md (C1-C4 PROPOSED)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P3/WP4/REPORT.md (ledger audit L1); homeostasis@0dca140 experiments/w11/p2/hh2/intervals.py"
+   ],
+   "claim_status": "interpretation",
+   "build_of": 26
+  },
+  {
+   "number": 28,
+   "id": "3-6A",
+   "role": "science",
+   "visual": "flow",
+   "beat": "learning-problem",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Observations, interactions and feedback from a bounded kitchen should feed an as-yet-open household-specific learner that decides WHEN and WHERE",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_learner-ready_decision_brief.md section 0 (Tom's W07 objective)",
+    "CONTEXT/sources/2026-11-09_notion_from-tidying-to-helping.md",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-04_phase4_evidence_dossier.md section 8"
+   ],
+   "claim_status": "hypothesis"
+  },
+  {
+   "number": 29,
+   "id": "3-6B",
+   "role": "next",
+   "visual": "map",
+   "beat": "learning-problem",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Three decisions for the advisors: the physical scope, the minimum useful human evidence, and how to use intervention-dependent evidence",
+   "focal_points": 3,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-04_phase4_evidence_dossier.md section 8 (questions for Tom and Yixuan)"
+   ],
+   "build_of": 28
+  }
+ ],
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "ACT I-II verdicts unchanged; Every ACT III slide declares info_source; proposals are labelled on the slide ('proposed', 'candidate park pose', 'method: open question'); illustrative examples (3-2, 3-5) are marked as such in the notes; 3-3 names its symbolic trace."
+  },
+  "3": {
+   "verdict": "PASS",
+   "note": "ACT I 1-8 unchanged. ACT II makes no new planning-world claim; the observation study is labelled RGB-D replay and its travel is estimated from declared kinematics (2-6A label + notes)."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "ACT II carries the science thread and ACT III states it (3-6A)."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "One-sentence mechanisms per slide (messages); evidence-based next steps and three advisor decisions on 3-6B; limitations in LIMITS and as labels (privileged planning, proposed, coverage condition, silence ≠ consent)."
+  }
+ }
+}

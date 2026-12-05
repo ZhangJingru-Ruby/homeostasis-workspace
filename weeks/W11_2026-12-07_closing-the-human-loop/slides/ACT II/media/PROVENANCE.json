@@ -1,0 +1,85 @@
+{
+ "generated_by": "act2_build/make_provenance.py",
+ "media": [
+  {
+   "slide": "2-1 (deck slide 11) Same MOVE, Different Consequences",
+   "embedded": "ORIGINAL MP4, bytes unchanged (draw.Deck.add_video: p:pic + videoFile link + p14:media embed, click-to-play)",
+   "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V9_matched_pairs_grid.mp4",
+   "source_sha256": "ccaaf341351babe38ec9df28c587bac6816765d6ce0eb81846d7b185b2a6bad2",
+   "source_ffprobe": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "68.000000",
+    "nb_frames": "2040"
+   },
+   "why_not_gif": "source is 1920x1080 at 30 fps for 68 s (2,040 frames, 923 distinct; MEDIA_MANIFEST machine QA). A GIF at source resolution and cadence would be roughly twice the ACT I V6 GIF (1,058 frames, 26.8 MB) and beyond LibreOffice's GIF import budget; lowering frames or resolution is not allowed without Ruby (skill rule 6), so the original MP4 is embedded (Ruby 2026-12-05).",
+   "segment": "full recording 0-68 s incl. the 6 s outcome card (no trim: the card states the independent idle compression and the paired outcomes)",
+   "temporal_compression_in_source": "each quadrant compresses its own idle household time ('+N min household time compressed'), resident walks at 1.2x and robot execution at 3x; quadrants are NOT synchronised (MEDIA_MANIFEST limits). Kept as rendered.",
+   "poster": {
+    "file": "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT II/media/V9_matched_pairs_grid_poster_t22.0s.png",
+    "sha256": "b26de5cfe7fa9e1fa14bf370325da511171f0dcb5f1546385fd92429c8b97331",
+    "source_instant_s": 22.0,
+    "command": "ffmpeg -ss 22.0 -i V9_matched_pairs_grid.mp4 -frames:v 1 <poster>.png (make_media.sh)",
+    "psnr_db_vs_decoded_source_frame": "inf",
+    "shows": "Never quadrants: resident takes the spice (12.8 min); MOVE quadrants: robot carries the spice (10.0 min)"
+   },
+   "playback": "NOT verified in Microsoft PowerPoint (prpl-ws-0 has no PowerPoint); set Start = Automatically in the Playback tab if Ruby prefers autoplay"
+  },
+  {
+   "slide": "2-5 (deck slide 16) Seeing the Human Is Not Enough",
+   "embedded": "one lossless PNG of a single decoded source frame, shown as three non-destructive srcRect crops",
+   "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4",
+   "source_sha256": "8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+   "source_ffprobe": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_frames": "900"
+   },
+   "frame": {
+    "index": 225,
+    "source_t_s": 7.5,
+    "moment": "m02 of 10 (slideshow source: 10 replay moments held 3.0 s each, frames 180-269 = m02); household t = 2.4 min, resident 'take spice'"
+   },
+   "command": "ffmpeg -i V1_observation_comparison.mp4 -vf \"select='eq(n\\,225)'\" -frames:v 1 <out>.png (make_media.sh)",
+   "output": "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT II/media/V1_observation_comparison_m02_f225.png",
+   "output_sha256": "d231b59f8e3f9122c5736e5c37bf406fa7be497a27b44e5828b65eb4d03a07e5",
+   "psnr_db_vs_decoded_source_frame": "inf",
+   "crops_px_1920x1080": {
+    "evaluator overview (simulator truth)": [
+     0,
+     90,
+     1280,
+     810
+    ],
+    "onboard P_back wrist + detector label bar": [
+     8,
+     818,
+     478,
+     1059
+    ],
+    "external corner + detector label bar": [
+     964,
+     818,
+     1434,
+     1059
+    ]
+   },
+   "note": "the pre-encode keyframe experiments/P4/media/keyframes/V1_observation_comparison_m02.png shows the same instant (PSNR 38.4 dB vs this decoded frame = encoding loss only); the MP4-decoded frame is used so provenance points at the hashed evidence file"
+  },
+  {
+   "slide": "2-7B (deck slide 20) reference only, not embedded",
+   "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V2_observation_motion_missed_events.mp4",
+   "source_sha256": "929e75ba3704036ea195993f65dd180255c1437eac4cda287f5ea4b59b0daf0d",
+   "use": "inspected (micro panel keyframe): 120 s / 180 s spice on its prep slot, 5 s stream sees the spice leave the counter; the slide's timeline is native and drawn from obs_study.py#micro_use_and_return"
+  }
+ ]
+}

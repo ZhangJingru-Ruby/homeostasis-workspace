@@ -1,0 +1,12 @@
+deck: /tmp/tmp.wHl0zUtvWp/p/20261207 - Homeostasis 11.0 - ZJR - ACT I-II draft.pptx
+deck_sha256: 7aa3ee75085198afcdfc9da621806f8d3c32d58a540da3e8a60c3eb547323b52
+renderer: LibreOffice 24.2.7.2 420(Build:2)
+host: prpl-ws-0  dpi: 150  slides: 20
+embedded_fonts: DejaVuSansMono DejaVuSansMono-Bold DejaVuSansMono-Oblique 
+body_typography: APPROXIMATE - Consolas substituted by DejaVu Sans Mono (0.602 em vs ~0.550 em advance, ~9.5% wider): horizontal fit is conservative; line breaks and line heights differ. Exact typography needs PowerPoint.
+not_shown: Morph interpolation, GIF animation (a PDF shows one static frame)
+deliverable_deck: weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT II/20261207 - Homeostasis 11.0 - ZJR - ACT I-II draft.pptx
+deliverable_sha256: b59e6a3ff8055677967f1af646a5e44ce1d1f4daf425eeefd91c7059fd38d0f2
+preview_substitution: slide 2 (1-2) V6 GIF -> its own first frame as a 1-frame GIF (LibreOffice GIF import limit).
+video: slide 11 (2-1) V9 MP4 renders as its poster frame (source t = 22.0 s). Static renders never show video,
+  GIF animation or Morph motion.

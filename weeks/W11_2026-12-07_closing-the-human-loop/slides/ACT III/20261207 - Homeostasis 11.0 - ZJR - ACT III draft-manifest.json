@@ -1,0 +1,220 @@
+{
+ "deck": "20261207 - Homeostasis 11.0 - ZJR - ACT III draft.pptx",
+ "status": "ACT III draft for Ruby's review (not frozen). Storyboard = 'ACT III Slides Instruction.md' (Ruby, 2026-12-05).",
+ "app_commit": "homeostasis w11-p4-observation-interaction @ 0dca140",
+ "narrative": {
+  "main_slide_budget": 8,
+  "beats": [
+   {
+    "id": "focused-setting",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "evidence-channels",
+    "slide_budget": 1
+   },
+   {
+    "id": "sparse-feedback",
+    "slide_budget": 1
+   },
+   {
+    "id": "across-days",
+    "slide_budget": 1
+   },
+   {
+    "id": "intervention-evidence",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "learning-problem",
+    "slide_budget": 2,
+    "key": true
+   }
+  ]
+ },
+ "slides": [
+  {
+   "number": 1,
+   "id": "3-1",
+   "role": "mechanism",
+   "visual": "spatial",
+   "beat": "focused-setting",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Zooming from the household to the kitchen with nearby storage keeps the WHEN and WHERE problem while a proposed external camera and local look bound the sensing",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior",
+    "real observation"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md sections A, C, recommendation",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md",
+    "CONTEXT/DECISIONS.md 2026-12-04 D1 (kitchen workspace + nearby storage approved; sensing proposed)",
+    "homeostasis@0dca140 experiments/w11/p2/configs/prpl_kitchen_p4.toml; experiments/w11/p4/obs_configs.py"
+   ],
+   "claim_status": "hypothesis"
+  },
+  {
+   "number": 2,
+   "id": "3-2",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "evidence-channels",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Natural behavior, reactions to a MOVE and the resident's own statements are complementary but incomplete evidence about household-specific WHEN and WHERE",
+   "focal_points": 1,
+   "info_source": [
+    "real observation",
+    "estimated belief"
+   ],
+   "evidence": [
+    "homeostasis@0dca140 experiments/w11/p2/hh2/history.py (relocated events, actor attribution)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/belief.py#HouseholdBelief.update (where counts)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/feedback.py; weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP4/REPORT.md"
+   ],
+   "claim_status": "interpretation"
+  },
+  {
+   "number": 3,
+   "id": "3-3",
+   "role": "evidence",
+   "visual": "temporal",
+   "beat": "sparse-feedback",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "In the K_AA seed 140 trace a failed resume access after a robot MOVE yields one structured still-using message, while silence updates nothing",
+   "focal_points": 1,
+   "info_source": [
+    "simulator truth",
+    "estimated belief"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP4/REPORT.md (example trace 360 s / 1043.7 s / 1080 s; 960 episodes, 0/960 outcome changes)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V7_sparse_feedback_trace.png (inspected, redrawn natively)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/feedback.py (on_access, _offer, FeedbackEvidence.ingest)"
+   ],
+   "claim_status": "verified"
+  },
+  {
+   "number": 4,
+   "id": "3-4",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "across-days",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Seven WAIT-only observation days and seven WAIT/MOVE days run in one persistent household, so today's decisions shape tomorrow",
+   "focal_points": 1,
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP5/REPORT.md (96 deployments, 1,344 sessions, 96/96 continuity, 0 executed observation-phase MOVEs)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP5/wp5_embodied.json (H_AA seed 104, 3 x 2 h sessions, privileged planning, 3/3)",
+    "homeostasis@0dca140 experiments/w11/p2/hh2/deployment.py, belief.py, intervals.py"
+   ],
+   "claim_status": "verified"
+  },
+  {
+   "number": 5,
+   "id": "3-5A",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "intervention-evidence",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "When the robot waits, it can observe the natural time until the resident next interacts with a parked object",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md (approved F1, tau_i)"
+   ],
+   "claim_status": "interpretation"
+  },
+  {
+   "number": 6,
+   "id": "3-5B",
+   "role": "morph",
+   "visual": "temporal",
+   "beat": "intervention-evidence",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "A MOVE before that interaction leaves only the lower bound tau > m, and only under sufficient observation coverage",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior",
+    "estimated belief"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_F1-clarification-proposal_censoring-evidence.md (C1-C4 PROPOSED)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P3/WP4/REPORT.md (ledger audit L1); homeostasis@0dca140 experiments/w11/p2/hh2/intervals.py"
+   ],
+   "claim_status": "interpretation",
+   "build_of": 5
+  },
+  {
+   "number": 7,
+   "id": "3-6A",
+   "role": "science",
+   "visual": "flow",
+   "beat": "learning-problem",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Observations, interactions and feedback from a bounded kitchen should feed an as-yet-open household-specific learner that decides WHEN and WHERE",
+   "focal_points": 1,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_learner-ready_decision_brief.md section 0 (Tom's W07 objective)",
+    "CONTEXT/sources/2026-11-09_notion_from-tidying-to-helping.md",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-04_phase4_evidence_dossier.md section 8"
+   ],
+   "claim_status": "hypothesis"
+  },
+  {
+   "number": 8,
+   "id": "3-6B",
+   "role": "next",
+   "visual": "map",
+   "beat": "learning-problem",
+   "session": "ACT III",
+   "session_color": "A9D18E",
+   "message": "Three decisions for the advisors: the physical scope, the minimum useful human evidence, and how to use intervention-dependent evidence",
+   "focal_points": 3,
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-04_phase4_evidence_dossier.md section 8 (questions for Tom and Yixuan)"
+   ],
+   "build_of": 7
+  }
+ ],
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "Every ACT III slide declares info_source; proposals are labelled on the slide ('proposed', 'candidate park pose', 'method: open question'); illustrative examples (3-2, 3-5) are marked as such in the notes; 3-3 names its symbolic trace."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "ACT III makes no planning-world claim; the embodied continuity check is labelled 'Privileged planning' (3-4)."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "3-6A states the Homeostasis question the system now lets us ask; 3-5 shows why WHEN learning is action-dependent and incompletely observed."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "One-sentence mechanisms per slide (messages); evidence-based next steps and three advisor decisions on 3-6B; limitations in LIMITS and as labels (privileged planning, proposed, coverage condition, silence ≠ consent)."
+  }
+ }
+}

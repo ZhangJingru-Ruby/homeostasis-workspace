@@ -1,0 +1,7 @@
+deck: /home/robin/Ruby/homeostasis-workspace/weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT III/20261207 - Homeostasis 11.0 - ZJR - ACT III draft.pptx
+deck_sha256: e00d391451625c1e3ae57518a9c9baa771b4f36f214b7659a3f9d09bff6edbb4
+renderer: LibreOffice 24.2.7.2 420(Build:2)
+host: prpl-ws-0  dpi: 150  slides: 8
+embedded_fonts: DejaVuSansMono DejaVuSansMono-Bold DejaVuSansMono-Oblique 
+body_typography: APPROXIMATE - Consolas substituted by DejaVu Sans Mono (0.602 em vs ~0.550 em advance, ~9.5% wider): horizontal fit is conservative; line breaks and line heights differ. Exact typography needs PowerPoint.
+not_shown: Morph interpolation, GIF animation (a PDF shows one static frame)
