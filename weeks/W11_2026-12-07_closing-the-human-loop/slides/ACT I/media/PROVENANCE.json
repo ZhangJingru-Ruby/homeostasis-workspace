@@ -1,0 +1,162 @@
+{
+ "generated_by": "act1_build/make_provenance.py",
+ "media": [
+  {
+   "slide": "1-2 (What We Have Built)",
+   "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V6_sensor_prpl_full.mp4",
+   "source_sha256": "8f3c97038235e574827f16158093138f49fa48fbe15729d2a7c8c54d70b808f6",
+   "source_ffprobe": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "66.666667",
+    "nb_frames": "2000"
+   },
+   "segment": {
+    "start_s": 11.6,
+    "end_s": 66.667,
+    "source_frames": "348-1999 (1652 frames at 30 fps)"
+   },
+   "trim": {
+    "dropped": [
+     "0.0-8.0 s: V6 pipeline card (still; = V6_pipeline_card.png content, excluded per brief)",
+     "8.0-11.6 s: episode start, empty kitchen while the resident walks into view (the first frame must show the subject)"
+    ],
+    "kept": "11.6 s to the last source frame: resident fetches/uses spice + bowl, leaves, robot decides MOVE spice -> COUNTER_RIGHT and executes it, resident returns (future B), later cleanup inspects COUNTER_LEFT -> NOT FOUND -> finds the spice at COUNTER_RIGHT"
+   },
+   "command": "bash weeks/W11_2026-12-07_closing-the-human-loop/slides/act1_build/make_media.sh (see the comment above each ffmpeg call)",
+   "output": "weeks/W11_2026-12-07_closing-the-human-loop/slides/act1_build/media/V6_sensor_prpl_full_11.6-66.7s_1080p_src-cadence.gif",
+   "output_sha256": "8d04f15bec8273230e1e7802e738040cfa5bae33c47ee075a7f0cd43110a8257",
+   "output_bytes": 26820355,
+   "output_resolution": [
+    1920,
+    1080
+   ],
+   "frames": 1058,
+   "loop": 0,
+   "loop_length_s": 55.07,
+   "delay_histogram_ms": {
+    "30": 561,
+    "40": 284,
+    "100": 124,
+    "70": 35,
+    "60": 18,
+    "230": 9,
+    "140": 5,
+    "130": 4,
+    "240": 3,
+    "160": 3,
+    "200": 2,
+    "640": 1,
+    "300": 1,
+    "1470": 1,
+    "430": 1,
+    "360": 1,
+    "500": 1,
+    "400": 1,
+    "730": 1,
+    "560": 1,
+    "670": 1
+   },
+   "effective_mean_fps": 19.21,
+   "playback_speed": "1.0x relative to the source recording (no speed change in conversion)",
+   "temporal_compression_in_source": "present in the source and labelled in its overlay: idle household time skipped ('+N min household time compressed' cards), resident walks at 1.2x and robot execution at 3x presentation speed; the overlay clock shows household minutes. The GIF keeps these exactly as rendered.",
+   "event_order": "unchanged (contiguous source instants in source order; no splice)",
+   "checks": [
+    {
+     "gif_t_s": 0.0,
+     "source_t_s": 11.6,
+     "psnr_db": 40.04
+    },
+    {
+     "gif_t_s": 5.0,
+     "source_t_s": 16.6,
+     "psnr_db": 39.96
+    },
+    {
+     "gif_t_s": 18.4,
+     "source_t_s": 30.0,
+     "psnr_db": 41.59
+    },
+    {
+     "gif_t_s": 30.0,
+     "source_t_s": 41.6,
+     "psnr_db": 40.15
+    },
+    {
+     "gif_t_s": 45.0,
+     "source_t_s": 56.6,
+     "psnr_db": 40.22
+    },
+    {
+     "gif_t_s": 54.5,
+     "source_t_s": 66.1,
+     "psnr_db": 41.9
+    }
+   ],
+   "human_visual_qa": "frames inspected by the agent (contact sheets); playback in Microsoft PowerPoint NOT run"
+  },
+  {
+   "slide": "1-7 (What the Robot Actually Sees), external-corner panel via srcRect crop",
+   "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4",
+   "source_sha256": "8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+   "source_ffprobe": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_frames": "900"
+   },
+   "segment": {
+    "start_s": 0.0,
+    "end_s": 30.0,
+    "source_frames": "0-899; one frame per 3.0 s hold (frame 45 + 90k)"
+   },
+   "trim": {
+    "dropped": [],
+    "kept": "all 10 moments m00-m09 in source order",
+    "slideshow_check": "scene-change detection on the source: changes at 3, 6, ..., 27 s (+ one 8.33 s encoder-noise event, 47 dB, no pixel > 24 levels) -> 10 stills x 3.0 s holds"
+   },
+   "command": "bash weeks/W11_2026-12-07_closing-the-human-loop/slides/act1_build/make_media.sh (see the comment above each ffmpeg call)",
+   "output": "weeks/W11_2026-12-07_closing-the-human-loop/slides/act1_build/media/V1_observation_comparison_m00-m09_1080p_3s.gif",
+   "output_sha256": "eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17",
+   "output_bytes": 1855383,
+   "output_resolution": [
+    1920,
+    1080
+   ],
+   "frames": 10,
+   "loop": 0,
+   "loop_length_s": 30.0,
+   "delay_histogram_ms": {
+    "3000": 10
+   },
+   "effective_mean_fps": 0.33,
+   "playback_speed": "1.0x relative to the source recording (no speed change in conversion)",
+   "temporal_compression_in_source": "source is a slideshow of 10 REPLAY moments (household t = 2.3-79.5 min) held 3 s each; the GIF keeps the 3 s holds. Replay: the resident does not react to the observation (MEDIA_MANIFEST limits).",
+   "event_order": "unchanged (contiguous source instants in source order; no splice)",
+   "checks": [
+    {
+     "gif_t_s": 1.5,
+     "source_t_s": 1.5,
+     "psnr_db": 40.05
+    },
+    {
+     "gif_t_s": 10.5,
+     "source_t_s": 10.5,
+     "psnr_db": 38.33
+    },
+    {
+     "gif_t_s": 28.5,
+     "source_t_s": 28.5,
+     "psnr_db": 40.1
+    }
+   ],
+   "human_visual_qa": "frames inspected by the agent (contact sheets); playback in Microsoft PowerPoint NOT run"
+  }
+ ]
+}

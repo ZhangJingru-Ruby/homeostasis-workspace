@@ -1,0 +1,18 @@
+# ACT I storyboard (as implemented) — 2026-12-05
+
+Gate A and Gate B artefacts are taken from Ruby's brief `ACT I Slides Instruction.md` (§4 narrative, §5 slide designs, §7 sequence, §8 reserved content). No alternative narrative was planned. Gate C samples were skipped because the brief authorises direct implementation (§9). Session: ACT I, pink `#F49BA1`. Expected talk length: about 8–9 min.
+
+| # | id | beat | objective | dominant visual (mechanism) | visible content | evidence | link |
+|---|---|---|---|---|---|---|---|
+| 1 | 1-1 | roadmap | recover the W09 roadmap; why close the human loop | native text-tree map + red sketched highlight on the human branch (`map`) | root, 2 branches, `W09 foundation`, `W11 focus`, **Close the human loop.** | W09 transcript L155–194; W09 deck s2, s19–20 | → "let me show what it looks like now" |
+| 2 | 1-2 | loop-demo | concrete loop before components | V6 GIF hero, 1080p, source cadence (`demo`) | caption + qualification line | V6 full mp4 → GIF (PROVENANCE.json); WP2 §D | → architecture |
+| 3 | 1-3 | architecture | two agents, one world, information boundary | kitchen strip with resident / robot; Private dashed box; robot loop with camera; evaluator below (`flow`) | 11 short labels | episode.py, history.py | `!!private` box morphs into 1-4 (zoom into the human side) |
+| 4 | 1-4 | households | same kitchen, different acceptable sets | two aligned top-down plans + green dashed acceptable outlines + real TOML (`comparison`) | titles, region names, habitual tags, TOML, **Acceptable ≠ habitual** | households_kitchen_p4.toml v1.1 | → activities of a household |
+| 5 | 1-5A | activities | same activity, different future requirements | Acquire→Use→Suspend→Resume vignettes on a time axis; branch into Future A/B (`temporal`) | 4 state labels, 2 futures + requirements, caption | activity.py#cooking | Morph → 1-5B |
+| 6 | 1-5B | activities (build of 5) | authored program, world-dependent outcome | same figure scaled left; 12-line simplified ActivityProgram; red outline on the branch (`code`) | code + label + takeaway | activity.py#cooking | → how the resident reacts |
+| 7 | 1-6 | resident-reaction | START vs RESUME search through a spatial example | two aligned kitchen strips with dashed paths, red ✗ and red return path (`spatial`) | row titles, region names, remembered, Found, Not here, caption | resident.py#expected_order; WP3 | → what the robot sees |
+| 8 | 1-7 | observation | RGB-D → instances → identity → public history | genuine camera crop (V1) → illustrative clusters → identities + lookalike "?" (red outline) → real event timeline (`flow`) | panel labels, events, 2 state vocabularies, **Detection ≠ identity** | V1 mp4 → GIF; V6 run public_events.json | → acting on identities |
+| 9 | 1-8A | action | symbolic MOVE → physical manipulation | execution world (solid, local-look FOV) ↔ reconstructed planning world (grey dashed, planned path) (`physical`) | MOVE(spice, COUNTER_RIGHT), world titles, inputs, skill sequence | prpl_sensor.py, counter_skill.py, WP2 §B–C | Morph → 1-8B |
+| 10 | 1-8B | action (build of 9) | scoped result | worlds shrink; **7/7** strict MOVEs, **0/7** MOVE attempts (`number`) | 2 big numbers + captions + qualification | WP2 loop JSONs | → ACT II question: does a MOVE help? |
+
+Reserved for later acts and not shown (brief §8): Future A/B effort comparison, full metric definitions, 15,360-episode matrix, awareness sensitivity, observation-cost results, external-camera frequency, kitchen-scope recommendation, feedback probabilities, the 7+7 deployment, censoring, future learning algorithms.
