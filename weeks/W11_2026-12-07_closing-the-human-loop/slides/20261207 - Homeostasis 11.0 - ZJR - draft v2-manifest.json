@@ -1,0 +1,396 @@
+{
+ "deck": "20261207 - Homeostasis 11.0 - ZJR - draft v2.pptx",
+ "slides": [
+  {
+   "number": 1,
+   "role": "cover",
+   "message": "Homeostasis-at-home W11: closing the human loop",
+   "focal_points": 1
+  },
+  {
+   "number": 2,
+   "role": "science",
+   "message": "Goal: learn this person's WHEN and WHERE — W09 asked us to close the human loop first",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1"
+  },
+  {
+   "number": 3,
+   "role": "gif",
+   "message": "One simulated episode: the resident cooks, the robot moves the spice, the resident reacts",
+   "focal_points": 1,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "experiments/P4/media/V6_sensor_prpl_full.mp4 sha256:8f3c97038235e574827f16158093138f49fa48fbe15729d2a7c8c54d70b808f6",
+    "slides/draft_v1_build/media/G1_sensor_loop_futureB.gif",
+    "experiments/P4/WP2/REPORT.md"
+   ]
+  },
+  {
+   "number": 4,
+   "role": "finding",
+   "message": "A private scripted resident and a public robot interact only through a shared simulated kitchen",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior",
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/ (episode.py, resident.py, history.py, prpl_sensor.py)",
+    "docs/2026-12-04_pipeline_explainer.md"
+   ]
+  },
+  {
+   "number": 5,
+   "role": "morph",
+   "message": "The robot never reads the resident's preferences, plan or memory",
+   "focal_points": 1,
+   "session": "act1",
+   "session_color": "F49BA1"
+  },
+  {
+   "number": 6,
+   "role": "finding",
+   "message": "Households differ in which places are acceptable for the same object, and which one is habitual",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": "declared prior",
+   "evidence": [
+    "code/homeostasis_p4_worktree/experiments/w11/p2/configs/households_kitchen_p4.toml"
+   ]
+  },
+  {
+   "number": 7,
+   "role": "finding",
+   "message": "The resident's plan is scripted with two hidden futures, but the cost of a MOVE comes from the world",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": "declared prior",
+   "evidence": [
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/activity.py#cooking",
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/resident.py"
+   ]
+  },
+  {
+   "number": 8,
+   "role": "finding",
+   "message": "From camera data the robot executed 7/7 strict MOVEs with the same human outcomes as with true state",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "evidence": [
+    "experiments/P4/WP2/REPORT.md",
+    "experiments/P4/WP2/loop_sens_distinct.json",
+    "experiments/P4/WP2/loop_sens_lookalike.json"
+   ]
+  },
+  {
+   "number": 9,
+   "role": "finding",
+   "message": "The planner's world is rebuilt from observations and declared priors, never copied from the simulator",
+   "focal_points": 2,
+   "session": "act1",
+   "session_color": "F49BA1",
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "evidence": [
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/prpl_sensor.py#build_prpl_planning_obs",
+    "experiments/P4/WP2/wp2_controls.json"
+   ]
+  },
+  {
+   "number": 10,
+   "role": "gif",
+   "message": "PrplLab3D: Never vs the same sensor-derived MOVE under future A and future B",
+   "focal_points": 1,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "experiments/P4/media/V9_matched_pairs_grid.mp4 sha256:ccaaf341351babe38ec9df28c587bac6816765d6ce0eb81846d7b185b2a6bad2",
+    "slides/draft_v1_build/media/G2_same_move_two_futures.gif"
+   ]
+  },
+  {
+   "number": 11,
+   "role": "finding",
+   "message": "The same countertop relocation costs 7 s in future A and saves 2 s in future B",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "experiments/P4/WP2/REPORT.md",
+    "experiments/P4/WP2/loop_priv.json"
+   ]
+  },
+  {
+   "number": 12,
+   "role": "finding",
+   "message": "Human effort and preference burden are two separate outcomes, never merged into a score",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "CONTEXT/sources/2026-11-09_notion_from-tidying-to-helping.md",
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/meter.py"
+   ]
+  },
+  {
+   "number": 13,
+   "role": "finding",
+   "message": "Effort registers WHEN errors and burden registers WHERE errors",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "experiments/P4/WP6/receipt_table.json",
+    "experiments/P4/WP6/REPORT.md"
+   ]
+  },
+  {
+   "number": 14,
+   "role": "comparison",
+   "message": "The same acceptable MOVE costs nothing or 7.5 s depending on the assumed search behaviour",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "experiments/P4/WP3/two_session_matrix.json",
+    "experiments/P4/WP3/REPORT.md §C"
+   ]
+  },
+  {
+   "number": 15,
+   "role": "gif",
+   "message": "The same instant from onboard and external cameras: detections differ by viewpoint",
+   "focal_points": 1,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "simulator truth"
+   ],
+   "evidence": [
+    "experiments/P4/media/V1_observation_comparison.mp4 sha256:8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+    "slides/draft_v1_build/media/G3_four_cameras_one_instant.gif"
+   ]
+  },
+  {
+   "number": 16,
+   "role": "finding",
+   "message": "Detecting the person, identifying the object and recognising the interaction are three different problems",
+   "focal_points": 1,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "real observation",
+   "evidence": [
+    "experiments/P4/WP1/REPORT.md",
+    "experiments/P4/WP1/wp1_table.json"
+   ]
+  },
+  {
+   "number": 17,
+   "role": "finding",
+   "message": "In these configurations moving the robot to look did not add evidence, while faster sampling did",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "real observation",
+   "evidence": [
+    "experiments/P4/WP1/REPORT.md",
+    "experiments/P4/WP1/wp1_table.json"
+   ]
+  },
+  {
+   "number": 18,
+   "role": "finding",
+   "message": "A 20 s use-and-return between two 60 s snapshots leaves identical snapshots",
+   "focal_points": 2,
+   "session": "act2",
+   "session_color": "A8C4DA",
+   "claim_status": "verified",
+   "info_source": "real observation",
+   "evidence": [
+    "experiments/P4/WP1/REPORT.md",
+    "code/homeostasis_p4_worktree/experiments/w11/p4/obs_study.py"
+   ]
+  },
+  {
+   "number": 19,
+   "role": "next",
+   "message": "Proposed first setting: a wall-run kitchen workspace observed by one elevated camera",
+   "focal_points": 2,
+   "session": "act3",
+   "session_color": "A9D18E",
+   "claim_status": "hypothesis",
+   "info_source": "declared prior",
+   "evidence": [
+    "experiments/P4/WP1/REPORT.md (recommendation)",
+    "experiments/P4/WP1/side_counter_audit.json"
+   ]
+  },
+  {
+   "number": 20,
+   "role": "finding",
+   "message": "Three legitimate channels: passive observation, what happens after a MOVE, and sparse feedback",
+   "focal_points": 2,
+   "session": "act3",
+   "session_color": "A9D18E",
+   "claim_status": "interpretation",
+   "info_source": [
+    "real observation",
+    "estimated belief"
+   ],
+   "evidence": [
+    "experiments/P4/WP4/REPORT.md",
+    "code/homeostasis_p4_worktree/experiments/w11/p2/hh2/feedback.py"
+   ]
+  },
+  {
+   "number": 21,
+   "role": "finding",
+   "message": "The data unit is now a persistent 7+7-day household deployment instead of reset episodes",
+   "focal_points": 2,
+   "session": "act3",
+   "session_color": "A9D18E",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "experiments/P4/WP5/REPORT.md",
+    "experiments/P4/WP5/wp5_aggregate.json"
+   ]
+  },
+  {
+   "number": 22,
+   "role": "science",
+   "message": "Once the robot puts something away it cannot learn whether the person would have come back",
+   "focal_points": 2,
+   "session": "act3",
+   "session_color": "A9D18E"
+  },
+  {
+   "number": 23,
+   "role": "science",
+   "message": "Next question: learn household WHEN/WHERE from partial, intervention-dependent evidence and sparse feedback",
+   "focal_points": 1,
+   "session": "act3",
+   "session_color": "A9D18E"
+  },
+  {
+   "number": 24,
+   "role": "next",
+   "message": "Three decisions for Tom and Yixuan, each with a proposed answer",
+   "focal_points": 3,
+   "session": "act3",
+   "session_color": "A9D18E",
+   "claim_status": "hypothesis"
+  },
+  {
+   "number": 25,
+   "role": "finding",
+   "message": "The strict MOVE contract and the remaining privileged inputs of the sensor tier",
+   "focal_points": 2,
+   "session": "backup",
+   "session_color": "F4B183",
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior",
+    "simulator truth"
+   ],
+   "evidence": [
+    "experiments/P4/WP2/REPORT.md",
+    "docs/2026-12-04_pipeline_explainer.md"
+   ]
+  },
+  {
+   "number": 26,
+   "role": "finding",
+   "message": "Full observation-study numbers for questions",
+   "focal_points": 1,
+   "session": "backup",
+   "session_color": "F4B183",
+   "claim_status": "verified",
+   "info_source": "real observation",
+   "evidence": [
+    "experiments/P4/WP1/wp1_table.json"
+   ]
+  },
+  {
+   "number": 27,
+   "role": "finding",
+   "message": "Probe cells behind the effort/burden plot, with sample counts",
+   "focal_points": 1,
+   "session": "backup",
+   "session_color": "F4B183",
+   "claim_status": "verified",
+   "info_source": "simulator truth",
+   "evidence": [
+    "experiments/P4/WP6/receipt_table.json"
+   ]
+  },
+  {
+   "number": 28,
+   "role": "limitations",
+   "message": "What the current evidence does not show",
+   "focal_points": 1,
+   "session": "backup",
+   "session_color": "F4B183"
+  }
+ ],
+ "mentor_lens": {
+  "2": {
+   "verdict": "CONCERN",
+   "note": "On-slide provenance reduced to essential qualifiers ('simulated', 'probe, not learned', 'replay', 'symbolic kitchen', 'Proposed'); tiers, seeds and sources are in every slide's notes. GIF overlays (evaluator overview, 'its own decision', P3 region names) are qualified verbally only."
+  },
+  "3": {
+   "verdict": "PASS",
+   "note": "Slide 9: planning world rebuilt from observations + declared priors; truth shuffle leaves planner input unchanged; open-loop execution stated."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Slides 2, 22, 23 carry the science thread (goal, censoring, next question)."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "One-sentence mechanisms on slides 7, 18, 22; slide 24 gives three proposed, evidence-based decisions."
+  }
+ }
+}

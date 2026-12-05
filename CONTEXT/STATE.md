@@ -1,8 +1,8 @@
-# STATE as of 2026-12-04 (after deck-skill v0.2) — W11 Phases I–IV EVIDENCE_READY; Ruby review + deck freeze pending
+# STATE as of 2026-12-04 (after deck draft v2) — W11 Phases I–IV EVIDENCE_READY; deck draft v2 awaiting Ruby review; nothing REVIEWED
 ## Canonical formulation (W07 + addendum F1, 2026-12-03) — unchanged
 **Q:** when and where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only.
 - Outcomes are a pair, no scalar: **ΔE_H** (W07 eq. 1–2; tidy not counted) and **M_h** (eq. 3–5). F1: robot MOVEs right-censor WHEN evidence. PROPOSED only: F1 clarification C1–C4.
-**Meeting:** Mon 2026-12-07 ~22:30 CST (Tom, Yixuan). Deck not yet updated with Phases III–IV.
+**Meeting:** Mon 2026-12-07 ~22:30 CST (Tom, Yixuan). Deck: `weeks/W11_…/slides/20261207 - Homeostasis 11.0 - ZJR - draft v2.pptx` (28 slides = 24 + 4 backup, 898 visible words, W09 density; v1 rejected by Ruby, kept). Review + render pending.
 ## Where we are ($0; dev seeds 100–199 only; 1000–1099 reserved, unopened)
 - **App:** `homeostasis w11-p4-observation-interaction` @ `0dca140` (from `w11-p3 @ 0c0f478`, tag `w11-p3-2026-12-03`); pytest 325/325; G4_v2/G3_v2 byte-identical.
 - **Phase IV** (`sessions/2026-12-04_phase4-final-report.md`, dossier `docs/2026-12-04_phase4_evidence_dossier.md`, explainer `docs/2026-12-04_pipeline_explainer.md`, receipts `experiments/P4/WP1–WP6`):
@@ -11,11 +11,12 @@
   - WP3 context search (START habitual / RESUME remembered): acceptable non-habitual WHERE costs 0.0 vs −7.5 s next day by hypothesis; "witnessed" = mid-walk artefact (80/80); tea activity added.
   - WP4 fb-v1 sparse feedback (W05 App. A recovered, GOOD_JOB replaced); WP5 dep-v1 7+7 (96 deployments, continuity 96/96, embodied 3-session check); WP6 probes (15,360 T1 + 12 embodied, 2 destinations): effort sees WHEN, burden sees WHERE, blind spots documented.
   - Media V1–V9 (1080p30, machine QA only, no human visual QA).
+- **Deck draft v2** (`sessions/2026-12-04_deck-draft-v1.md`, storyboard beside the pptx): authoring found report discrepancies [verified, not yet corrected]: WP2 future-B +2.0 s = avoided recover 6.0 − added find 4.0 (not "clearing removed"); COUNTER_RIGHT = storage (P3 binding, V6/V9) vs resting region (prpl_kitchen_p4); stale headers in prpl_kitchen_p4.toml (SIDE_COUNTER) and WP5 receipt (embodied run).
 - **Earlier phases:** Phase III `sessions/2026-12-03_phase3-final-report.md`; Phase II `experiments/P2/REPORT.md`; Phase I `sessions/2026-12-02_overnight-final-report.md` (none REVIEWED).
 - **Deck tooling (2026-12-04):** `.claude/skills/ruby-research-slides` v0.2. Template editing on the pinned `pptx` skill. Static gate = inspector `--strict` + `validate.py --original` + placeholder grep, incl. a Mentor Lens deck-freeze gate (science + limitations slides, claim_status/info_source, lens 2/3/7/8 verdicts). Static render on prpl-ws-0 via `render_deck.sh` (LibreOffice; Consolas substituted, width-conservative). Exact typography + Morph/GIF playback on Ruby's Mac: not yet run. Session note `sessions/2026-12-04_ruby-research-slides-v02.md`.
 ## Next steps (in order)
 1. Ruby: review Phase IV (final report §8 decisions a–h) and Phase III/I; choose questions for Tom/Yixuan (dossier §8).
-2. Build/freeze the Monday deck with `ruby-research-slides` from the dossier + `experiments/P4/media` + figures: `weeks/W11_…/slides/20261207 - Homeostasis 11.0 - ZJR.pptx` + manifest. Render on prpl-ws-0 and inspect the PNGs; Ruby checks exact typography and Morph/GIF playback on the Mac; human visual QA of videos.
+2. Monday deck: Ruby reviews draft v2 (storyboard "Claims for Ruby's review": 3.6 proposals, 2.5, 2.8 wording, 2.2 recover framing); render on prpl-ws-0 (`render_deck.sh`) and inspect PNGs; Mac typography + Morph/GIF playback; then freeze. Style rule (Ruby): W09 density, ~25 slides, ≤ ~35 visible words/slide, detail in notes/backup.
 3. After the meeting: learner-study design on dep-v1 (T1) with the sensor tier as embodied check (reaction/search model, exploration, censored-data estimator).
 ## Known confounders / limits
 - Simulated seconds (declared TimeModel); scripted resident; authored households; cube proxies; non-colliding resident proxy (no safety claim); proximity = proxy, not annoyance.
