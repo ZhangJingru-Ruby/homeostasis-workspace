@@ -1,27 +1,54 @@
 ---
 name: ruby-research-slides
-description: Creates or edits Ruby-style weekly research PowerPoint decks with an editable source-derived template, sparse evidence-led slides, section colors, and Morph. Use when preparing Jingru Zhang's Homeostasis-at-home research slides or adapting that presentation style.
+description: Creates or edits Ruby-style weekly research PowerPoint decks (Homeostasis-at-home, weekly PRPL meetings) from an editable source-derived template, with sparse evidence-led slides, session colors, Morph, and a Mentor Lens release gate. Use for any Homeostasis-at-home or weekly meeting deck by Jingru Zhang (Ruby); for these decks it takes precedence over the generic pptx and slide-talk-builder skills and uses pptx only for low-level OOXML mechanics.
 ---
 
-# Ruby Research Slides v0.1
+# Ruby Research Slides v0.2
 
 More slides, fewer distractions. Show the evidence. Let motion guide attention.
 
-## Start
+Precedence: the rules below and `CONTEXT/MENTOR_LENS.md` override the design advice of the generic `pptx` skill and of `slide-talk-builder`. Use `pptx` only for OOXML mechanics (duplicate, clean, validate, extract text).
 
-1. Read [design tokens](references/design-tokens.md) and [slide archetypes](references/archetypes.md). Use `assets/ruby-template.pptx` as the starting point; duplicate its blank section and finding slides before adding content. Keep the cover composition and replace its editable subtitle/date only.
-2. Read the official [Anthropic PPTX skill](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) for general OOXML and rendering mechanics. Its generic layout suggestions do not override the rules below. If its tools are unavailable, use equivalent PPTX methods and report the substitution.
-3. Gather weekly notes, source figures, clips, measurements, and provenance. Draft a storyboard before slide construction: one message, at most three visual focal points, evidence source, archetype, session color, and intended Morph continuity for each slide.
-4. Build with native editable PowerPoint text/shapes/charts where practical. Reuse the original image/GIF as media; never redraw experimental evidence as an invented result. Use the [Morph and media guide](references/morph-media-qa.md) when motion or GIFs appear.
-5. Run the validator, render every slide, inspect the full-resolution render, fix visible problems, then perform the PowerPoint playback checklist. Report each check as passed, failed, or not run. Do not claim playback was verified from OOXML or LibreOffice alone.
+## Paths
+
+| Name | Path |
+|---|---|
+| `RS` | `.claude/skills/ruby-research-slides` |
+| `PPTX` | `.claude/skills/pptx` — Anthropic skill pinned at `c82f95b`; if missing: `bash $RS/scripts/install_pptx_skill.sh` |
+| `PY` | `$PPTX/.venv/bin/python` (python-pptx, lxml, defusedxml, Pillow) |
+| Deck | `weeks/<current week>/slides/YYYYMMDD - Homeostasis <N>.0 - ZJR.pptx` (meeting date; N = week number), with `<stem>-manifest.json` and `<stem>-storyboard.md` beside it |
+
+## Workflow
+
+1. Read [design tokens](references/design-tokens.md), [archetypes](references/archetypes.md), and `CONTEXT/MENTOR_LENS.md` §C–D ("Before presentation freeze"). Gather weekly notes, original figures/GIFs, measurements, and their provenance.
+2. Storyboard before construction: one row per slide with the manifest fields from the [QA guide](references/morph-media-qa.md) (message, session and color, archetype/role, focal points, evidence, `claim_status`, `info_source`, Morph continuity). Include at least one science-thread slide and one limitations or next-step slide. A claim without evidence is a hypothesis or plan, and the slide says so visibly.
+3. Build by **template editing**, never from scratch. Do all structural work (duplicate, reorder, delete) before editing content:
+   ```bash
+   $PY -c "import sys,zipfile; zipfile.ZipFile(sys.argv[1]).extractall('unpacked')" $RS/assets/ruby-template.pptx
+   $PY $PPTX/scripts/add_slide.py unpacked/ slide3.xml --after slide3.xml   # prints the new slide part
+   # reorder/delete: edit <p:sldIdLst> in unpacked/ppt/presentation.xml, then
+   $PY $PPTX/scripts/clean.py unpacked/
+   # edit unpacked/ppt/slides/slideN.xml (exact string edits or defusedxml.minidom; never round-trip through ElementTree)
+   (cd unpacked && rm -f ../deck.pptx && zip -qXrDy ../deck.pptx .)
+   ```
+   Template parts: `slide1.xml` cover (replace subtitle and date only), `slide9.xml` session divider, `slide3.xml` finding canvas with a full-width title. Do not generate slides with pptxgenjs or python-pptx: python-pptx cannot duplicate slides and `text_frame.text = ...` drops run formatting. Consult `$PPTX/SKILL.md` only for its sections "Editing existing decks and templates" and "QA".
+4. Content: native editable text, shapes, and charts where practical. Embed the original image/GIF bytes as `p:pic` with a slide relationship (`Default Extension="gif"` already exists in the template's content types); never redraw experimental evidence or invent results. Give every session title run an explicit `<a:srgbClr>` from the palette. For a Morph pair, duplicate the previous slide and move or resize the same named objects.
+5. Static release gate on the workstation; all three must pass:
+   ```bash
+   python3 -I $RS/scripts/inspect_pptx.py deck.pptx --manifest deck-manifest.json --strict
+   $PY $PPTX/scripts/office/validate.py deck.pptx --original $RS/assets/ruby-template.pptx
+   $PY $PPTX/scripts/slide_text.py deck.pptx | grep -iE "Session title|Finding title|Weekly research topic|YYYY-MM-DD|lorem|TODO|\[insert"   # must print nothing
+   ```
+6. Render and playback happen on Ruby's Mac; this workstation has no LibreOffice and no Consolas. Ask Ruby to open the deck in Microsoft PowerPoint, export every slide as PNG, and run the Slide Show checklist in the [QA guide](references/morph-media-qa.md). If the PNGs come back, inspect each at full resolution, fix, and rerun step 5. Until then, report visual QA and playback as **not run**.
+7. Handoff: the check table from the QA guide (passed / failed / not run), every unresolved inspector warning, the Mentor Lens verdicts for lenses 2, 3, 7, and 8, and — unless Ruby has reported the Slide Show result — the sentence `Morph and GIF playback were not verified in Microsoft PowerPoint.`
 
 ## Non-negotiable rules
 
 1. **Three focal points maximum per slide.** Split any slide that exceeds the budget.
 2. **One core message per slide.** Separate unrelated findings.
-3. **GIF owns the content area.** Put the explanation on a following slide; a short title may remain.
-4. **Morph by default.** Preserve object continuity and use the source's 2-second transition unless a specific slide needs another treatment.
-5. **Consolas for body text.** Change it only for a documented reason.
+3. **GIF owns the content area.** Only a short title may share the slide; put the explanation on the following slide.
+4. **Morph by default.** 2-second byObject Morph, as in the source. Declare any exception as `transition_exception` with a reason.
+5. **Consolas for body text.** Change it only for a reason declared as `font_exception`.
 6. **Times New Roman on the cover.** Reuse the source cover composition.
 7. **Fixed `#EBE8DF` background** throughout the deck.
 8. **A different color for each major session.** Subsections inherit their parent session color.
@@ -30,8 +57,8 @@ More slides, fewer distractions. Show the evidence. Let motion guide attention.
 11. **Real experimental material first.** Never generate or fabricate research evidence, results, citations, or screenshots.
 12. **Editability first.** Keep text and drawn elements native; original GIFs and experimental media may remain embedded media.
 13. **Visual QA is mandatory.** A successfully written PPTX is not sufficient.
-14. **Verify Morph and GIF playback in PowerPoint.** Explicitly mark playback unverified until actually tested there.
+14. **Verify Morph and GIF playback in PowerPoint.** Mark playback unverified until Ruby has tested it there.
 
-## Release gate
+## What the gate shows
 
-Run `python3 scripts/inspect_pptx.py deck.pptx --manifest deck-manifest.json --strict` using the manifest format in [QA guide](references/morph-media-qa.md). Use the official PPTX skill's schema validator when available, with `--original assets/ruby-template.pptx` for template-derived decks. Inspect slide renders at presentation size. Record any unresolved exceptions and the playback status in the handoff. The local utility checks structure and declarations; it cannot judge scientific truth, focal grouping, text legibility, or animation quality.
+`inspect_pptx.py` checks package integrity, canvas, backgrounds, effective fonts per text run, Morph encoding, GIF-hero composition and aspect ratio, rendered title color against the declared session color, claim labels, and the deck-level Mentor Lens declarations. It cannot judge scientific truth, focal grouping, legibility, or animation quality; those stay with the storyboard review, the Mac render, and Ruby's Slide Show check.

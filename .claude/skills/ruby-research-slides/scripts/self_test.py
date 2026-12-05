@@ -1,49 +1,205 @@
 #!/usr/bin/env python3
-"""Smoke-test the inspector against the template and two damaged copies."""
+"""Regression tests for inspect_pptx.py (v0.2), built by mutating the bundled template.
 
-import tempfile
+Stdlib only. Validates the static utility, not PowerPoint rendering or playback.
+"""
+
+import base64
 import json
+import struct
+import sys
+import tempfile
 import zipfile
 from pathlib import Path
 
-from inspect_pptx import check
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from inspect_pptx import check  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "assets/ruby-template.pptx"
+SECTION, FINDING = "ppt/slides/slide9.xml", "ppt/slides/slide3.xml"
+PINK, BLUE = "F49BA1", "A8C4DA"
+ONE_PIXEL = base64.b64decode("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7")
+GIF_16x9 = ONE_PIXEL[:6] + struct.pack("<HH", 160, 90) + ONE_PIXEL[10:]
+TITLE_RUN_END = b"<a:t>Session title</a:t></a:r>"
+TABLE = (b'<p:graphicFrame><p:nvGraphicFramePr><p:cNvPr id="98" name="Table"/><p:cNvGraphicFramePr/><p:nvPr/>'
+         b'</p:nvGraphicFramePr><p:xfrm><a:off x="0" y="0"/><a:ext cx="100" cy="100"/></p:xfrm><a:graphic>'
+         b'<a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/table"><a:tbl/></a:graphicData>'
+         b'</a:graphic></p:graphicFrame>')
+LENS_PASS = {k: {"verdict": "PASS", "note": "test"} for k in ("2", "3", "7", "8")}
 
 
-def mutate(source, target, member, old, new):
-    with zipfile.ZipFile(source) as src, zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as dst:
+def pic(cx=9753600, cy=5486400):
+    return (b'<p:pic><p:nvPicPr><p:cNvPr id="99" name="Evidence GIF"/><p:cNvPicPr/><p:nvPr/></p:nvPicPr>'
+            b'<p:blipFill><a:blip r:embed="rIdG"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr>'
+            b'<a:xfrm><a:off x="1219200" y="1219200"/><a:ext cx="%d" cy="%d"/></a:xfrm><a:prstGeom prst="rect">'
+            b'<a:avLst/></a:prstGeom></p:spPr></p:pic>' % (cx, cy))
+
+
+def with_gif(slide, *, cx=9753600, cy=5486400, extra=b""):
+    rels = f"ppt/slides/_rels/{slide.rsplit('/', 1)[1]}.rels"
+    return ([(slide, b"</p:spTree>", pic(cx, cy) + extra + b"</p:spTree>"),
+             (rels, b"</Relationships>", b'<Relationship Id="rIdG" Type="http://schemas.openxmlformats.org/'
+              b'officeDocument/2006/relationships/image" Target="../media/evidence.gif"/></Relationships>')],
+            {"ppt/media/evidence.gif": GIF_16x9})
+
+
+def build(target, edits=(), extra=None):
+    with zipfile.ZipFile(TEMPLATE) as src, zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as dst:
         for name in src.namelist():
             data = src.read(name)
-            if name == member:
-                if old not in data:
-                    raise AssertionError(f"Mutation target absent in {member}")
-                data = data.replace(old, new, 1)
+            for member, old, new in edits:
+                if name == member:
+                    if old not in data:
+                        raise AssertionError(f"Mutation target absent in {member}: {old[:40]!r}")
+                    data = data.replace(old, new, 1)
             dst.writestr(name, data)
+        for name, data in (extra or {}).items():
+            dst.writestr(name, data)
+    return target
+
+
+def row(number, role, session=None, color=None, **fields):
+    out = {"number": number, "role": role, "message": f"Test slide {number}", "focal_points": 1}
+    if session:
+        out.update(session=session, session_color=color)
+    out.update(fields)
+    return out
+
+
+def evidence_fields(claim="verified"):
+    return {"claim_status": claim, "info_source": ["real observation"], "evidence": ["raw/test-source.gif"]}
+
+
+def valid_rows():
+    return [row(1, "cover"), row(2, "science", "A", PINK), row(3, "limitations", "A", PINK)]
+
+
+def manifest(tmp, rows, name, lens=LENS_PASS):
+    data = {"slides": rows}
+    if lens is not None:
+        data["mentor_lens"] = lens
+    path = tmp / f"{name}.json"
+    path.write_text(json.dumps(data))
+    return path
+
+
+def errors_of(deck, manifest_path=None, prefix=""):
+    report = check(deck, manifest_path)
+    return [e for e in report["errors"] if e.startswith(prefix)], report["warnings"]
+
+
+def expect(items, needle, case):
+    assert any(needle in item for item in items), f"{case}: expected {needle!r} in {items}"
+    print(f"  ok  {case}")
+
+
+def expect_none(items, case, needle=""):
+    hits = [item for item in items if needle in item]
+    assert not hits, f"{case}: unexpected {hits}"
+    print(f"  ok  {case}")
 
 
 def main():
-    baseline = check(TEMPLATE)
-    assert not baseline["errors"], baseline["errors"]
     with tempfile.TemporaryDirectory() as temp:
-        temp = Path(temp)
-        morph = temp / "bad-morph.pptx"
-        mutate(TEMPLATE, morph, "ppt/slides/slide9.xml", b'p14:dur="2000"', b'p14:dur="1000"')
-        assert any("Morph" in e for e in check(morph)["errors"])
-        bg = temp / "bad-bg.pptx"
-        mutate(TEMPLATE, bg, "ppt/slideMasters/slideMaster1.xml", b'val="EBE8DF"', b'val="FFFFFF"')
-        assert any("background" in e for e in check(bg)["errors"])
-        manifest = temp / "bad-manifest.json"
-        manifest.write_text(json.dumps({"slides": [
-            {"number": 1, "role": "cover", "message": "Topic", "focal_points": 1},
-            {"number": 2, "role": "section", "session": "A", "session_color": "F49BA1", "message": "A", "focal_points": 4},
-            {"number": 3, "role": "finding", "session": "B", "session_color": "F49BA1", "message": "B", "focal_points": 1},
-        ]}))
-        issues = check(TEMPLATE, manifest)["errors"]
-        assert any("focal_points" in e for e in issues)
-        assert any("reused by another" in e for e in issues)
-    print("Inspector smoke tests passed: baseline, Morph damage, background damage, manifest rules")
+        tmp = Path(temp)
+        print("Package and tokens")
+        errors, warnings = errors_of(TEMPLATE)
+        expect_none(errors + warnings, "T00 bundled template: no errors or warnings")
+        errors, warnings = errors_of(TEMPLATE, manifest(tmp, valid_rows(), "valid"))
+        expect_none(errors + warnings, "T00 valid 3-slide manifest: no errors or warnings")
+        morph = build(tmp / "morph.pptx", [(SECTION, b'p14:dur="2000"', b'p14:dur="1000"')])
+        expect(errors_of(morph)[0], "Morph", "T06 changed Morph duration")
+        rows = valid_rows()
+        rows[1]["transition_exception"] = "deliberate cut for test"
+        errors, warnings = errors_of(morph, manifest(tmp, rows, "exception"))
+        expect_none(errors, "T06 declared transition exception is not an error", "Morph")
+        expect(warnings, "declared exception", "T06 declared transition exception is reported")
+        bg = build(tmp / "bg.pptx", [("ppt/slideMasters/slideMaster1.xml", b'val="EBE8DF"', b'val="FFFFFF"')])
+        expect(errors_of(bg)[0], "background", "T03 changed master background")
+
+        print("Fonts")
+        plain = TITLE_RUN_END + b'<a:r><a:rPr lang="en-US"/><a:t> body text without explicit font</a:t></a:r>'
+        inherit = build(tmp / "inherit.pptx", [(SECTION, TITLE_RUN_END, plain)])
+        expect_none(errors_of(inherit)[0], "T02 unformatted run inherits Consolas from theme")
+        old_theme = build(tmp / "old-theme.pptx", [(SECTION, TITLE_RUN_END, plain), (
+            "ppt/theme/theme1.xml", b'<a:minorFont><a:latin typeface="Consolas"', '<a:minorFont><a:latin typeface="等线"'.encode())])
+        expect(errors_of(old_theme)[0], "等线", "T02 run inheriting a non-Consolas theme font")
+        arial = TITLE_RUN_END + b'<a:r><a:rPr lang="en-US"><a:latin typeface="Arial"/></a:rPr><a:t> Arial text</a:t></a:r>'
+        arial_deck = build(tmp / "arial.pptx", [(SECTION, TITLE_RUN_END, arial)])
+        expect(errors_of(arial_deck)[0], "Arial", "T02 explicit Arial run")
+        rows = valid_rows()
+        rows[1]["font_exception"] = "code identifier shown in a proportional font for test"
+        errors, warnings = errors_of(arial_deck, manifest(tmp, rows, "font-exception"))
+        expect_none(errors, "T02 declared font exception is not an error", "Arial")
+        expect(warnings, "declared exception", "T02 declared font exception is reported")
+
+        print("GIF hero")
+        gif_rows = [row(1, "cover"), row(2, "gif", "A", PINK, **evidence_fields()), row(3, "limitations", "A", PINK)]
+        gif_manifest = manifest(tmp, gif_rows, "gif")
+        edits, extra = with_gif(SECTION)
+        expect_none(errors_of(build(tmp / "gif.pptx", edits, extra), gif_manifest)[0], "T05 valid GIF hero", "Slide 2")
+        edits, extra = with_gif(SECTION, extra=TABLE)
+        expect(errors_of(build(tmp / "gif-table.pptx", edits, extra), gif_manifest, "Slide 2")[0],
+               "extra content objects", "T05 GIF hero plus invisible table")
+        edits, extra = with_gif(SECTION, cx=5486400, cy=5486400)
+        expect(errors_of(build(tmp / "gif-square.pptx", edits, extra), gif_manifest, "Slide 2")[0],
+               "aspect ratio", "T05 distorted GIF aspect ratio")
+        edits, extra = with_gif(SECTION, cx=2438400, cy=1371600)
+        expect(errors_of(build(tmp / "gif-small.pptx", edits, extra), gif_manifest)[1], "covers", "T05 small GIF warning")
+        rows = [row(1, "cover"), row(2, "finding", "A", PINK, **evidence_fields()), row(3, "limitations", "A", PINK)]
+        edits, extra = with_gif(SECTION)
+        expect(errors_of(build(tmp / "gif-role.pptx", edits, extra), manifest(tmp, rows, "gif-role"), "Slide 2")[0],
+               "requires role=gif", "T05 GIF on a non-GIF slide")
+
+        print("Session colors")
+        rows = [row(1, "cover"), row(2, "science", "A", PINK), row(3, "limitations", "B", BLUE)]
+        expect(errors_of(TEMPLATE, manifest(tmp, rows, "color"), "Slide 3")[0], "differs from session color",
+               "T03 declared session color differs from rendered title")
+        section_orange = build(tmp / "orange.pptx", [(SECTION, b'<a:srgbClr val="F49BA1"/>',
+                               b'<a:schemeClr val="accent2"><a:lumMod val="60000"/><a:lumOff val="40000"/></a:schemeClr>')])
+        rows = [row(1, "cover"), row(2, "science", "O", "F4B183"), row(3, "limitations", "A", PINK)]
+        expect_none(errors_of(section_orange, manifest(tmp, rows, "orange"))[0], "T03 theme-tint orange resolves to F4B183")
+        rows = [row(1, "cover"), row(2, "science", "A", PINK, focal_points=4), row(3, "limitations", "B", PINK)]
+        errors = errors_of(TEMPLATE, manifest(tmp, rows, "budget"))[0]
+        expect(errors, "focal_points", "T04 over-budget focal count")
+        expect(errors, "reused by another", "T03 color reused by another major session")
+        rows = [row(1, "cover"), row(2, "science", "A", PINK, subsection="a1"), row(3, "limitations", "B", BLUE, subsection="a1")]
+        expect(errors_of(TEMPLATE, manifest(tmp, rows, "subsection"))[0], "two sessions", "T03 subsection under two sessions")
+
+        print("Claims and Mentor Lens")
+        rows = [row(1, "cover"), row(2, "science", "A", PINK), row(3, "finding", "A", PINK, **evidence_fields("hypothesis"))]
+        errors = errors_of(TEMPLATE, manifest(tmp, rows, "claims"))[0]
+        expect(errors, "visibly labelled", "T08 unlabelled hypothesis slide")
+        expect(errors, "limitations", "T11 missing limitations/next slide")
+        labelled = build(tmp / "labelled.pptx", [(FINDING, b"<a:t>Finding title</a:t>", b"<a:t>Hypothesis: finding title</a:t>")])
+        expect_none(errors_of(labelled, manifest(tmp, rows, "claims"))[0], "T08 labelled hypothesis slide", "visibly")
+        rows = [row(1, "cover"), row(2, "science", "A", PINK),
+                row(3, "finding", "A", PINK, claim_status="verified", info_source="simulator truth")]
+        expect(errors_of(TEMPLATE, manifest(tmp, rows, "verified"))[0], "without traceable evidence", "T08 verified claim without evidence")
+        rows = [row(1, "cover"), row(2, "finding", "A", PINK, claim_status="interpretation", evidence=["x.csv"]),
+                row(3, "limitations", "A", PINK)]
+        errors = errors_of(TEMPLATE, manifest(tmp, rows, "lens2"))[0]
+        expect(errors, "info_source", "T11 evidence slide without Mentor Lens 2 info source")
+        expect(errors, "no 'science' slide", "T11 missing science-thread slide")
+        lens = dict(LENS_PASS, **{"3": {"verdict": "BLOCKER", "note": "world model from simulator truth"}})
+        expect(errors_of(TEMPLATE, manifest(tmp, valid_rows(), "blocker", lens))[0], "BLOCKER", "T11 Mentor Lens BLOCKER")
+        expect(errors_of(TEMPLATE, manifest(tmp, valid_rows(), "nolens", None))[0], "mentor_lens", "T11 missing Mentor Lens verdicts")
+        rows = valid_rows()
+        rows[2]["role"] = "morph"
+        expect(errors_of(TEMPLATE, manifest(tmp, rows, "morph-role"))[1], "no object names shared", "T06 Morph pair without shared objects")
+
+        print("Malformed manifests")
+        rows = [row(1, "cover"), {"number": 2, "role": "science", "message": 5, "focal_points": 1,
+                                   "session": "A", "session_color": None}, "not an object"]
+        errors = errors_of(TEMPLATE, manifest(tmp, rows, "malformed"))[0]
+        expect(errors, "'message' must be", "M01 non-string message is an error, not a crash")
+        expect(errors, "needs session_color", "M01 null session_color is an error, not a crash")
+        expect(errors, "not an object", "M01 non-object row is an error, not a crash")
+        bad_json = tmp / "bad.json"
+        bad_json.write_text("{")
+        expect(errors_of(TEMPLATE, bad_json)[0], "Manifest unreadable", "M01 invalid JSON is an error, not a crash")
+    print("Inspector regression tests passed")
 
 
 if __name__ == "__main__":

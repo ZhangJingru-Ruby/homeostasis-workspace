@@ -1,11 +1,31 @@
-# Minimal reproducible test plan
+# Minimal reproducible test plan (v0.2)
 
-1. Duplicate `assets/ruby-template.pptx` to a working deck. Replace cover subtitle/date. Make two sessions with distinct accent colors and at least one subsection that inherits its parent color. Create a finding pair with native editable text/shapes and Morph. Add one original, provenance-tracked GIF hero slide, then a separate explanatory slide. Use test labels or clearly marked synthetic demonstration values; do not imply they are experimental findings.
-2. Record the storyboard and manifest described in `references/morph-media-qa.md`. Include the source path/hash for the GIF and any actual data.
-3. Run `python3 scripts/inspect_pptx.py test-deck.pptx --manifest test-manifest.json --strict`. Run the official PPTX skill's `scripts/office/validate.py test-deck.pptx --original assets/ruby-template.pptx` when available.
-4. Render every slide as images or PDF and inspect at full resolution. Check cover composition, fixed background, fonts, session colors, one message, at most three focal points, GIF hero space, editability, overflow, crop, and overlaps. Fix and rerender.
-5. Open the deck in Microsoft PowerPoint Slide Show. Observe the Morph pair and GIF loop. Record the PowerPoint version/platform, result, and any failure. A static render is not a substitute.
+## Workstation (static)
 
-Acceptance cases: T01 cover; T02 fonts; T03 background and unique session colors; T04 focal/message limits; T05 GIF hero; T06 2-second Morph and continuity; T07 editability; T08 evidence provenance; T09 visual QA; T10 actual PowerPoint playback. Mark any unperformed case **not run**, never passed.
+1. `python3 -I scripts/self_test.py` — inspector regression tests built by mutating the template; must print `Inspector regression tests passed`.
+2. `python3 -I scripts/inspect_pptx.py assets/ruby-template.pptx --strict` — must report zero errors and zero warnings.
+3. `bash evals/e2e_smoke.sh <empty dir>` — builds a 6-slide synthetic TEST deck through the documented workflow (unpack → `add_slide.py` ×3 → text and position edits → zip). It then runs `validate.py --original`, the inspector with a manifest under `--strict`, and the placeholder grep. All must pass. The deck is clearly labelled TEST and contains no experimental claims.
+4. Template reproducibility: `python3 -I scripts/build_template.py "<W09 source pptx>" <dir>/ruby-template.pptx` must reproduce `assets/ruby-template.pptx` byte-for-byte (compare against `template_sha256` in `assets/provenance.json`), with the leak scan reporting 0 leaks.
 
-For a quick package smoke test, run the inspector on the bundled template with `--strict`; it must exit zero. Run `python3 scripts/self_test.py`; it must detect a deliberately damaged Morph duration and background. These tests validate the utility, not PowerPoint playback.
+## Ruby's Mac (render and playback)
+
+5. Copy the e2e test deck (or the first real deck) to the Mac and follow "Render and playback on Ruby's Mac" in `references/morph-media-qa.md`. Record PowerPoint/macOS versions, the PNG folder, and pass/fail for the Morph pair (slides 3→4) and for a GIF hero slide.
+
+## Acceptance cases
+
+| Case | What | Where checked |
+|---|---|---|
+| T01 | Cover composition, Times New Roman | inspector (font) + Mac render |
+| T02 | Consolas everywhere else, including inherited text; declared font exceptions | `self_test.py` + Mac render |
+| T03 | Fixed background; unique session colors; rendered title color = declared; subsections | `self_test.py` |
+| T04 | Focal and message limits (declared) | `self_test.py` + human review |
+| T05 | GIF hero: one GIF, at most a title, aspect, size | `self_test.py` + Mac playback |
+| T06 | 2-second byObject Morph, declared exceptions, continuity candidates | `self_test.py` + Mac Slide Show |
+| T07 | Editability (native text/shapes) | human review on the Mac |
+| T08 | Evidence provenance; verified needs evidence; unproven claims visibly labelled | `self_test.py` + storyboard review |
+| T09 | Visual QA of every slide | Mac PNG export |
+| T10 | Actual PowerPoint playback | Mac Slide Show |
+| T11 | Mentor Lens: science slide, limitations/next slide, Lens 2 info source, verdicts, BLOCKER fails | `self_test.py` |
+| T12 | Workflow interoperability with the pinned pptx skill | `e2e_smoke.sh` |
+
+Mark any case not performed as **not run**, never passed. The static tests validate the utilities and the workflow, not PowerPoint rendering or playback.

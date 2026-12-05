@@ -1,4 +1,4 @@
-# STATE as of 2026-12-04 (end of Phase IV sprint) — W11 Phases I–IV EVIDENCE_READY; Ruby review + deck freeze pending
+# STATE as of 2026-12-04 (after deck-skill v0.2) — W11 Phases I–IV EVIDENCE_READY; Ruby review + deck freeze pending
 ## Canonical formulation (W07 + addendum F1, 2026-12-03) — unchanged
 **Q:** when and where should a household robot intervene (WAIT / MOVE one object) to maintain hidden household-specific placements without disrupting unfinished activities? Public history only.
 - Outcomes are a pair, no scalar: **ΔE_H** (W07 eq. 1–2; tidy not counted) and **M_h** (eq. 3–5). F1: robot MOVEs right-censor WHEN evidence. PROPOSED only: F1 clarification C1–C4.
@@ -12,16 +12,19 @@
   - WP4 fb-v1 sparse feedback (W05 App. A recovered, GOOD_JOB replaced); WP5 dep-v1 7+7 (96 deployments, continuity 96/96, embodied 3-session check); WP6 probes (15,360 T1 + 12 embodied, 2 destinations): effort sees WHEN, burden sees WHERE, blind spots documented.
   - Media V1–V9 (1080p30, machine QA only, no human visual QA).
 - **Earlier phases:** Phase III `sessions/2026-12-03_phase3-final-report.md`; Phase II `experiments/P2/REPORT.md`; Phase I `sessions/2026-12-02_overnight-final-report.md` (none REVIEWED).
+- **Deck tooling (2026-12-04):** `.claude/skills/ruby-research-slides` v0.2. Template editing on the pinned `pptx` skill. Static gate = inspector `--strict` + `validate.py --original` + placeholder grep, incl. a Mentor Lens deck-freeze gate (science + limitations slides, claim_status/info_source, lens 2/3/7/8 verdicts). Render + Morph/GIF playback on Ruby's Mac: not yet run. Session note `sessions/2026-12-04_ruby-research-slides-v02.md`.
 ## Next steps (in order)
 1. Ruby: review Phase IV (final report §8 decisions a–h) and Phase III/I; choose questions for Tom/Yixuan (dossier §8).
-2. Build/freeze the Monday deck from the dossier + `experiments/P4/media` + figures under the Mentor Lens; human visual QA of videos.
+2. Build/freeze the Monday deck with `ruby-research-slides` from the dossier + `experiments/P4/media` + figures: `weeks/W11_…/slides/20261207 - Homeostasis 11.0 - ZJR.pptx` + manifest. Ruby renders/plays it on the Mac; human visual QA of videos.
 3. After the meeting: learner-study design on dep-v1 (T1) with the sensor tier as embodied check (reaction/search model, exploration, censored-data estimator).
 ## Known confounders / limits
 - Simulated seconds (declared TimeModel); scripted resident; authored households; cube proxies; non-colliding resident proxy (no safety claim); proximity = proxy, not annoyance.
 - WP1 is a REPLAY (resident does not react to observation motion); 'use' and held objects not recognised; identity requires distinguishable objects; external camera = privacy/installation assumption.
 - PRPL sensor tier: background calibration, S0 identity seed, declared geometry/mounts privileged; SIDE_COUNTER strict 5/7; drawers/cabinets unsupported.
+- Deck skill: session pastels 1.41–1.71:1 contrast on `#EBE8DF` (palette unchanged, Ruby's call); delegated v0.2 choices await Ruby's review.
 ## Code / env (prpl-ws-0)
 - Worktrees: `code/homeostasis_p4_worktree` (w11-p4-observation-interaction), `homeostasis_p3_worktree` (w11-p3), `homeostasis_p2_worktree`, `homeostasis_int_worktree`, `homeostasis_dev_worktree`. Heavy outputs: `code/homeostasis_p4_worktree/experiments/w11/p4/runs/` (gitignored).
 - Frozen tags: `w11-p3-2026-12-03 = 0c0f478`, `w11-p2-2026-12-03 = 3adbec2`, `w11-overnight-2026-12-02 = 4faa6f0`, `w11-e0-frozen = 14dd32f`, `w11-g1-frozen = d6c65dd`. Pinned `kindergarden 3f57bb6`, `kinder-baselines 0c13d8b`. Python `code/homeostasis/.venv/bin/python`.
+- Slides: `.claude/skills/pptx` @ `anthropics/skills c82f95b`, venv `.claude/skills/pptx/.venv` (gitignored; reinstall `ruby-research-slides/scripts/install_pptx_skill.sh`). No LibreOffice/Consolas on prpl-ws-0.
 ## Pointers
-W11 README · Phase IV final report + dossier + explainer · `experiments/P4/*/REPORT.md` · `CONTEXT/MENTOR_LENS.md` · `CONTEXT/ARCHITECTURE.md` (Phase IV section).
+W11 README · Phase IV final report + dossier + explainer · `experiments/P4/*/REPORT.md` · `CONTEXT/MENTOR_LENS.md` · `CONTEXT/ARCHITECTURE.md` (Phase IV section) · `.claude/skills/ruby-research-slides/SKILL.md`.

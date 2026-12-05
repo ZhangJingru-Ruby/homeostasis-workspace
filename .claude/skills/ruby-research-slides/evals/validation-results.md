@@ -1,16 +1,22 @@
-# v0.1 validation record
+# v0.2 validation record
 
-Date: 2026-12-05 (Asia/Shanghai)
+Date: 2026-12-04 (prpl-ws-0, local EST). Template SHA-256 `a66c3b38a611e55fd58a3f970ba6657b1ce0d1574ac38af0c4f6c439d3a7c605`; pptx skill `anthropics/skills@c82f95bc9d46711013adb11f692bcd915f559ce0`.
 
 | Check | Result |
 |---|---|
-| Original PPTX ZIP/XML and relationship inspection | Passed: 20 slide parts, 20 source-style 2-second Morph definitions, 3 embedded GIF files, 16:9 canvas, `#EBE8DF` master background, Times New Roman cover, Consolas body |
-| Source-derived template | Passed: 3 slides in cover/section/finding order; editable source cover; no media or notes slides; no experimental text found in XML scan |
-| Template static inspector | Passed: zero errors or warnings |
-| Inspector damage tests | Passed: detects changed Morph duration, changed master background, over-budget focal count, and reused major-session color |
-| Template opening and static visual QA | Passed: LibreOffice exported all 3 slides to PDF; full-slide renders inspected for composition, legibility, overlap, and cropping |
-| Claude Code installation | Not run; package only |
-| Official Anthropic PPTX schema validator | Not run; its code is not bundled here |
-| Microsoft PowerPoint Morph/GIF playback | Not run; no PowerPoint slide-show test was performed |
+| Source provenance | Passed: W09 source SHA-256 matches `provenance.json`; 20 slides, 20/20 byObject 2 s Morph, 3 GIFs; 19 notes slides, all empty (1–2 characters) |
+| Template rebuild | Passed: `build_template.py` output is byte-identical across two runs and equals the bundled asset; leak scan 68 probe strings, 0 leaks (the v0.1 package leaked the source cover title in `docProps/app.xml`, the cover in `docProps/thumbnail.jpeg`, and the source modified date in `docProps/core.xml`) |
+| Template inspector `--strict` | Passed: 0 errors, 0 warnings |
+| Official validator on template | Passed (`validate.py`, pinned pptx skill) |
+| Inspector regression tests | Passed: 34 cases (`self_test.py`), including the three v0.1 false passes: inherited non-Consolas font, GIF hero with an extra table, title color differing from declared session color |
+| Example manifest in the QA guide | Passed row and deck rules (only the intended Lens 8 CONCERN warning) |
+| E2E workflow smoke test | Passed (`e2e_smoke.sh`): 6-slide TEST deck via `add_slide.py`; `validate.py --original` passed; inspector `--strict` 0 errors, 1 expected warning (hypothesis slide without evidence file); no placeholder text |
+| pptx skill install script | Passed in a throwaway workspace (clone at pinned commit, venv, validator on template); refuses to overwrite an existing install |
+| Claude Code discovery | Passed: harness lists `ruby-research-slides` (v0.2 description) and `pptx` |
+| Visual render of template and test deck | Not run on v0.2: no LibreOffice on prpl-ws-0; render moves to Ruby's Mac |
+| Microsoft PowerPoint Morph/GIF playback | Not run |
+| Session palette vs PowerPoint swatches | Not run: orange `F4B183` and green `A9D18E` are computed, not observed |
 
-LibreOffice substituted for the unavailable Consolas font in the QA render. The PPTX XML explicitly names Consolas. Font appearance, Morph interpolation, and GIF playback require verification in Microsoft PowerPoint on the target system before a research deck is presented.
+Morph and GIF playback were not verified in Microsoft PowerPoint.
+
+v0.1 (2026-12-05 Asia/Shanghai): static checks and a LibreOffice render of the 3-slide template passed in another environment. The v0.2 review found that the v0.1 inspector false-passed three rules and the package retained source metadata; see the rows above.

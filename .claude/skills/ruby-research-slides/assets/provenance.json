@@ -1,4 +1,5 @@
 {
+  "builder_version": "0.2",
   "source_filename": "20261123 - Homeostasis 9.0- ZJR.pptx",
   "source_sha256": "822cdd42f3524aae51306121cc3f7b3b8c4343ba2b9235ff36a59aabcaf3fd73",
   "source_slides": 20,
@@ -7,6 +8,18 @@
     9,
     3
   ],
-  "template_sha256": "3583369cc73e86ab236986516320e12efe6ffdb011c1e2db79af454bcfaf07df",
-  "source_media_bundled": false
+  "template_sha256": "a66c3b38a611e55fd58a3f970ba6657b1ce0d1574ac38af0c4f6c439d3a7c605",
+  "source_media_bundled": false,
+  "template_changes": [
+    "theme1 major/minor Latin font -> Consolas",
+    "finding slide: emptied invisible table removed; title box widened to 12.33 in",
+    "section slide: title color accent2 lumMod60/lumOff40 -> explicit F49BA1 (session placeholder)",
+    "empty leftover title runs removed",
+    "docProps/thumbnail.jpeg removed; docProps/app.xml rewritten for 3 slides",
+    "docProps/core.xml: source modified timestamp removed; revision reset to 1"
+  ],
+  "leak_scan": {
+    "probe_strings": 68,
+    "leaks": 0
+  }
 }
