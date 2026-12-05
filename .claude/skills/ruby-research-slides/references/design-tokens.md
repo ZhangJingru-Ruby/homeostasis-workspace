@@ -39,4 +39,4 @@ Capacity is (box width − 0.2 in insets) ÷ (0.55 em Consolas advance × 36 pt)
 
 The source deck is a reference, not a compliance fixture. Some original slides are denser than the rules now permit, and some place GIFs beside explanatory content. Apply the approved rules to new work even where they tighten the original deck.
 
-Consolas is not installed on the workstation, so actual typography is verified only in Microsoft PowerPoint on Ruby's Mac.
+Consolas is not installed on prpl-ws-0. Its LibreOffice renders use DejaVu Sans Mono (about 9.5% wider) and Liberation Serif (metric-compatible with Times New Roman). Exact typography is verified only in Microsoft PowerPoint on Ruby's Mac.

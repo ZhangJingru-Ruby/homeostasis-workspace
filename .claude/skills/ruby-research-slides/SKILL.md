@@ -16,6 +16,7 @@ Precedence: the rules below and `CONTEXT/MENTOR_LENS.md` override the design adv
 | `RS` | `.claude/skills/ruby-research-slides` |
 | `PPTX` | `.claude/skills/pptx` — Anthropic skill pinned at `c82f95b`; if missing: `bash $RS/scripts/install_pptx_skill.sh` |
 | `PY` | `$PPTX/.venv/bin/python` (python-pptx, lxml, defusedxml, Pillow) |
+| Render | `bash $RS/scripts/render_deck.sh deck.pptx <out_dir>` on a render host: prpl-ws-0 (apt `libreoffice-impress` 24.2.7; on a host without sudo, `bash $RS/scripts/install_render_host.sh`) or Ruby's Mac (PowerPoint) |
 | Deck | `weeks/<current week>/slides/YYYYMMDD - Homeostasis <N>.0 - ZJR.pptx` (meeting date; N = week number), with `<stem>-manifest.json` and `<stem>-storyboard.md` beside it |
 
 ## Workflow
@@ -39,8 +40,14 @@ Precedence: the rules below and `CONTEXT/MENTOR_LENS.md` override the design adv
    $PY $PPTX/scripts/office/validate.py deck.pptx --original $RS/assets/ruby-template.pptx
    $PY $PPTX/scripts/slide_text.py deck.pptx | grep -iE "Session title|Finding title|Weekly research topic|YYYY-MM-DD|lorem|TODO|\[insert"   # must print nothing
    ```
-6. Render and playback happen on Ruby's Mac; this workstation has no LibreOffice and no Consolas. Ask Ruby to open the deck in Microsoft PowerPoint, export every slide as PNG, and run the Slide Show checklist in the [QA guide](references/morph-media-qa.md). If the PNGs come back, inspect each at full resolution, fix, and rerun step 5. Until then, report visual QA and playback as **not run**.
-7. Handoff: the check table from the QA guide (passed / failed / not run), every unresolved inspector warning, the Mentor Lens verdicts for lenses 2, 3, 7, and 8, and — unless Ruby has reported the Slide Show result — the sentence `Morph and GIF playback were not verified in Microsoft PowerPoint.`
+6. Render on prpl-ws-0: `bash $RS/scripts/render_deck.sh deck.pptx weeks/<week>/slides/render/<stem>/`, then open every `slide-N.png` at full resolution with fresh eyes and check overflow first, then overlap, crop, and contrast. Fix, then rerun steps 5–6. The receipt records the font substitution: Consolas becomes DejaVu Sans Mono, about 9.5% wider. Text that fits here fits in PowerPoint, but line breaks and heights are approximate.
+7. Exact typography and Morph/GIF playback happen in Microsoft PowerPoint on Ruby's Mac, using the Slide Show checklist in the [QA guide](references/morph-media-qa.md). Until Ruby reports back, mark them **not run**.
+8. Handoff:
+   - the check table from the QA guide (passed / failed / not run);
+   - the render receipt;
+   - every unresolved inspector warning;
+   - the Mentor Lens verdicts for lenses 2, 3, 7, and 8;
+   - unless Ruby has reported the Slide Show result, the sentence `Morph and GIF playback were not verified in Microsoft PowerPoint.`
 
 ## Non-negotiable rules
 
@@ -61,4 +68,4 @@ Precedence: the rules below and `CONTEXT/MENTOR_LENS.md` override the design adv
 
 ## What the gate shows
 
-`inspect_pptx.py` checks package integrity, canvas, backgrounds, effective fonts per text run, Morph encoding, GIF-hero composition and aspect ratio, rendered title color against the declared session color, claim labels, and the deck-level Mentor Lens declarations. It cannot judge scientific truth, focal grouping, legibility, or animation quality; those stay with the storyboard review, the Mac render, and Ruby's Slide Show check.
+`inspect_pptx.py` checks package integrity, canvas, backgrounds, effective fonts per text run, Morph encoding, GIF-hero composition and aspect ratio, rendered title color against the declared session color, claim labels, and the deck-level Mentor Lens declarations. It cannot judge scientific truth, focal grouping, legibility, or animation quality; those stay with the storyboard review, the rendered PNGs, and Ruby's Slide Show check.

@@ -65,6 +65,18 @@ Deck-level: at least one `science` row and at least one `limitations` or `next` 
 
 Inspector approximations: inherited fonts resolve through shape list styles, master title/body styles, presentation defaults, and the theme, but not through layout-placeholder overrides; colors resolve `srgbClr`, `schemeClr`, and `sysClr` with `lumMod`/`lumOff`, and any other transform is reported as unresolved.
 
+## Render on prpl-ws-0 (LibreOffice)
+
+`bash scripts/render_deck.sh deck.pptx weeks/<week>/slides/render/<deck stem>/` writes the PDF, `slide-N.png` at 150 dpi, and `render-receipt.txt` (deck hash, renderer version, embedded fonts). Inspect every PNG at full size.
+
+Fidelity:
+
+- **Cover:** Times New Roman → Liberation Serif, which matches its metrics.
+- **Body:** Consolas → DejaVu Sans Mono, 0.602 em vs about 0.550 em per character. Text that fits here fits in PowerPoint, but wrap points and line heights differ.
+- **Not shown:** Morph and GIF animation; a PDF shows one static frame.
+
+A failure here is real; a pass leaves exact typography to the Mac.
+
 ## Render and playback on Ruby's Mac
 
 1. Open the deck in Microsoft PowerPoint for Mac; record PowerPoint and macOS versions. A repair prompt is a failure.
@@ -83,7 +95,7 @@ Inspector approximations: inherited fonts resolve through shape list styles, mas
 | Claims and source provenance | storyboard against raw data and media | no |
 | One message and three focal points | slide-by-slide review | no |
 | Mentor Lens 2, 3, 7, 8 | manifest verdicts (presence and no BLOCKER enforced) | partly |
-| Text fit, crop, contrast, overlap | full-resolution PNGs from the Mac | no |
+| Text fit, crop, contrast, overlap | `render_deck.sh` PNGs + receipt on prpl-ws-0 (conservative width); Mac PNGs for exact typography | no |
 | Morph motion and GIF loop | Microsoft PowerPoint Slide Show on the Mac | no |
 
 Report each check as **passed**, **failed**, or **not run**. If playback has not been tested, state: `Morph and GIF playback were not verified in Microsoft PowerPoint.`

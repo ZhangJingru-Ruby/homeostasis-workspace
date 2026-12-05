@@ -10,7 +10,7 @@ Dependencies:
 
 - The inspector, self-test, and template builder use only the Python 3.9+ standard library.
 - The deck workflow uses the official Anthropic `pptx` skill, pinned at `anthropics/skills@c82f95b` (Apache-2.0 at that commit), installed at `.claude/skills/pptx/` with its own venv. On a new machine, run `bash scripts/install_pptx_skill.sh`.
-- Rendering and Morph/GIF playback verification require Microsoft PowerPoint, and run on Ruby's Mac.
+- Static rendering runs on prpl-ws-0 via `scripts/render_deck.sh`, using apt `libreoffice-impress` 24.2.7. A host without sudo can use `scripts/install_render_host.sh` instead (signature-verified official TDF build in user space, tested once with 26.8.3). Exact typography and Morph/GIF playback require Microsoft PowerPoint on Ruby's Mac.
 
 See `evals/minimal-test-plan.md` and `evals/validation-results.md`.
 
