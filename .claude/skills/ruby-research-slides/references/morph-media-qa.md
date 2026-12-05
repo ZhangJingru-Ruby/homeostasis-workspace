@@ -1,101 +1,157 @@
-# Morph, media, and QA
+# Morph, media, manifest and QA
 
 ## Morph
 
-- Create a Morph pair by duplicating the preceding slide (`add_slide.py`). Keep the same native objects and shape names; move, resize, or recolor them instead of rebuilding them. Do not rasterize the whole slide.
-- Morph matches objects by identity across the two slides. To pair objects that were not duplicated, give both the same name starting with `!!` (PowerPoint's Morph naming convention). The inspector reports `shared_names_with_previous` per slide and warns when a `morph` slide shares no names with the previous one.
-- The source encodes `<p159:morph option="byObject"/>` inside `mc:AlternateContent`, with `p14:dur="2000"` and a fade fallback. The template carries this on every slide, and duplicates inherit it. A slide that deliberately differs needs `transition_exception` in the manifest.
-- Static inspection proves only the encoding and continuity candidates. Only a PowerPoint Slide Show shows the interpolation.
+- Create a Morph pair by duplicating the preceding slide (`Deck.duplicate` / `add_slide.py`). Keep the same native objects and shape names, and move, resize or recolour them instead of rebuilding them. Never rasterise a whole slide.
+- Morph matches objects by identity. To pair objects that were not duplicated, give both the same name starting with `!!`. The inspector reports shared names per slide and warns when a `morph` slide shares none with its predecessor.
+- **Build states** reveal one mechanism in steps. Keep the title, add or move one thing per state (W09 13–17), and declare `role: morph`, `build_of: <n>`. Stage incoming objects off-canvas so they slide in (W09 19). The audit excludes off-canvas and hidden objects from visible text.
+- The source encodes `<p159:morph option="byObject"/>` inside `mc:AlternateContent`, with `p14:dur="2000"` and a fade fallback. Every template slide carries it, and duplicates inherit it. A deliberate exception needs `transition_exception`.
+- Static inspection proves only the encoding and the continuity candidates. Only a PowerPoint Slide Show shows the interpolation.
 
-## GIF and media
+## Media
 
-- Embed the original GIF bytes. A still screenshot is not a substitute. Record source path and SHA-256 under `evidence`.
-- Mechanics: add a `p:pic` whose `a:blip r:embed` points to a slide relationship of type `.../relationships/image` targeting `../media/<name>.gif`. The template's `[Content_Types].xml` already has `Default Extension="gif"`.
-- The GIF slide has one brief title and one large GIF; interpretation goes on the next slide. Set `a:ext` to the GIF's own aspect ratio. The inspector rejects more than 2% distortion, rejects any additional object (table, chart, shape, group, second text box), warns when the GIF covers under 35% of the canvas, and warns on `srcRect` cropping.
+**Real evidence.** Embed original GIF or image bytes (`Deck.add_media` + `draw.pic`), with the source path and SHA-256 under `evidence`. Never redraw experimental evidence or present a simulator-truth overlay as perception.
 
-## Manifest (v0.2)
+**Conversion keeps resolution and cadence.**
+1. Use verified original media when it exists.
+2. When a video must become a GIF, keep the source resolution and frame cadence where practical. For a long clip, trim first to the scientifically relevant segment.
+3. If the result is still too large, consider embedding the MP4 (it needs a Mac playback check). Only after that reduce the frame rate, and say so in the notes.
+4. Never drop 30 fps simulation to 10 fps by default: rejected W11 v1 did exactly this for two clips.
 
-Save `<deck stem>-manifest.json` beside each delivered deck. It declares what OOXML cannot show; the inspector checks it against the slides.
+**Record and inspect every conversion.** Write a `PROVENANCE.json` beside the media with:
+- source path, source sha256, ffprobe of the source
+- the segment used
+- the exact command
+- output resolution, frame count, per-frame delay and loop length
+- playback speed, any temporal compression in the source, and event order (unchanged)
+
+Then inspect the converted frames (contact sheet or full-size frames). Static renders never show playback quality, so say so.
+
+**Slideshow sources.** Some sources are slideshows (V1 in W11: 10 stills held 3 s each). Verify that by frame differencing and convert them at the source hold time, not at a video frame rate.
+
+**Cropping.** Prefer non-destructive `srcRect` crops, which stay editable in PowerPoint, over cutting the media. The inspector warns on every crop so a reviewer confirms nothing relevant is lost.
+
+**GIF composition.** By default one GIF owns the content area and shares the slide only with a short title. A declared `media_annotation` (a one-line justification) also allows:
+- an aligned grid of GIFs
+- a caption
+- per-panel numbers or labels
+- arrows and the red outline
+
+It does not allow tables, charts or other pictures. The inspector warns above 25 annotation words, or when GIFs cover under 35 % of the canvas. W09 8 (2×3 GIF grid + one caption) and W09 7 (figure + two annotations) are the source patterns.
+
+**Task-specific restrictions.** A deck request may forbid reusing previously generated PNG figures (W11 did). Follow it for that deck. It is not a permanent rule unless Ruby approves it as one.
+
+## Manifest (v0.3)
+
+Save `<deck stem>-manifest.json` beside the deck. The inspector checks it against the slides, and the audit uses it to compare the slides with the narrative.
 
 ```json
 {
+  "narrative": {"main_slide_budget": 20,
+                "beats": [{"id": "recap", "slide_budget": 1}, {"id": "finding-x", "slide_budget": 2, "key": true}]},
   "slides": [
     {"number": 1, "role": "cover", "message": "Weekly research topic", "focal_points": 1},
-    {"number": 2, "role": "section", "session": "perception", "session_color": "F49BA1",
-     "message": "Perception", "focal_points": 1},
-    {"number": 3, "role": "finding", "session": "perception", "subsection": "detector", "session_color": "F49BA1",
-     "message": "Detector error fell from X to Y on the held-out split", "focal_points": 2,
-     "claim_status": "verified", "info_source": ["real observation"],
-     "evidence": ["weeks/<week>/experiments/<run>/summary.csv"]},
-    {"number": 4, "role": "gif", "session": "perception", "session_color": "F49BA1",
-     "message": "Robot re-identifies the moved mug", "focal_points": 1,
-     "claim_status": "verified", "info_source": ["real observation"],
+    {"number": 2, "role": "recap", "visual": "map", "beat": "recap", "session": "built", "session_color": "F49BA1",
+     "message": "Last week closed the perception loop; this week the human loop", "focal_points": 1},
+    {"number": 3, "role": "gif", "visual": "demo", "beat": "finding-x", "session": "found", "session_color": "A8C4DA",
+     "message": "Robot re-identifies the moved mug", "focal_points": 1, "claim_status": "verified",
+     "info_source": ["real observation"], "media_annotation": "one caption names the replay",
      "evidence": ["weeks/<week>/experiments/<run>/demo.gif sha256:<hash>"]},
-    {"number": 5, "role": "science", "session": "outlook", "session_color": "A8C4DA",
-     "message": "Which resident behaviors make tidying worth interrupting?", "focal_points": 1},
-    {"number": 6, "role": "limitations", "session": "outlook", "session_color": "A8C4DA",
-     "message": "Identity tracking is detected-only under full occlusion", "focal_points": 2}
+    {"number": 4, "role": "morph", "build_of": 3, "visual": "build", "beat": "finding-x", "session": "found",
+     "session_color": "A8C4DA", "message": "Same clip, with the identity result", "focal_points": 2,
+     "claim_status": "verified", "info_source": ["real observation"], "evidence": ["…/summary.csv"]},
+    {"number": 5, "role": "next", "backup": false, "session": "next", "session_color": "A9D18E",
+     "message": "Which resident behaviours make tidying worth interrupting?", "focal_points": 1}
   ],
-  "mentor_lens": {
-    "2": {"verdict": "PASS", "note": "every figure labelled by information source"},
-    "3": {"verdict": "NA", "note": "no planning-world claims this week"},
-    "7": {"verdict": "PASS", "note": "slide 5"},
-    "8": {"verdict": "CONCERN", "note": "slide 6 next step lacks a cost estimate"}
-  }
+  "mentor_lens": {"2": {"verdict": "PASS", "note": "…"}, "3": {"verdict": "NA", "note": "…"},
+                  "7": {"verdict": "PASS", "note": "slide 5"}, "8": {"verdict": "CONCERN", "note": "…"}}
 }
 ```
 
 | Field | Applies to | Rule |
 |---|---|---|
-| `number` | every row | 1-based, equals deck order |
-| `role` | every row | one of the roles in [archetypes](archetypes.md) |
-| `message` | every row | one sentence; a warning flags multi-sentence or > 160 characters (Lens 8) |
-| `focal_points` | every row | integer 0–3, human-assessed |
-| `session`, `session_color` | non-cover rows (warning if absent) | `session` is the *major* session; `RRGGBB`; one color per session, never shared between sessions; the rendered title color must match within ±2 per channel |
-| `subsection` | optional | needs `session`; inherits its color; one parent only |
-| `title_shape` | optional | title shape name, when the heuristic (title placeholder, else topmost text ≥ 28 pt) picks the wrong shape |
-| `claim_status` | finding / evidence / comparison / gif | `verified`, `interpretation`, `hypothesis`, `missing evidence`; `verified` needs `evidence`; the last two need a visible label on the slide |
-| `info_source` | finding / evidence / comparison / gif | Lens 2: `real observation`, `estimated belief`, `declared prior`, `simulator truth` (string or list) |
-| `evidence` | required for gif and verified; warning otherwise | traceable paths/URLs; add a hash for media |
-| `transition_exception` | optional | reason; downgrades a missing or different Morph to a warning |
-| `font_exception` | optional | reason; downgrades non-Consolas (non-Times-New-Roman on the cover) text on that slide to a warning |
-| `mentor_lens` | deck, required | verdicts for lenses 2, 3, 7, 8 (`PASS`, `CONCERN`, `BLOCKER`, `NA`); a BLOCKER fails the gate, a CONCERN becomes a warning for the handoff |
+| `number`, `role`, `message`, `focal_points` | every row | as in v0.2. Roles are listed in [archetypes](archetypes.md). The message is one sentence; a warning flags more than one sentence or > 160 characters. `focal_points` is an integer 0–3, human-declared and cross-checked by the audit |
+| `visual` | optional | one mechanism from the [visual grammar](scientific-visual-grammar.md); unknown values are warned |
+| `beat` | optional | id of a `narrative.beats` entry; unknown ids are warned |
+| `backup` | optional | `true` from the first backup slide on |
+| `build_of` | optional | number of an earlier slide this state builds on |
+| `media_annotation` | `gif` rows | one-line justification for annotation or a grid next to the GIF |
+| `session`, `session_color`, `subsection`, `title_shape` | as in v0.2 | one colour per major session; the rendered title colour must match ±2 per channel |
+| `claim_status`, `info_source`, `evidence` | finding, mechanism, evidence, gif, comparison | `verified` needs evidence; the two unproven statuses need a visible label; `info_source` uses the Lens 2 categories |
+| `transition_exception`, `font_exception` | optional | reason; downgrades the error to a warning |
+| `narrative` | deck, optional | `beats` (unique `id`, optional `slide_budget`, `key`), `main_slide_budget` |
+| `scope` | deck, optional | `"sample"` for Gate C decks: science/limitations requirements become warnings |
+| `mentor_lens` | deck, required | verdicts for lenses 2, 3, 7, 8. A BLOCKER fails the gate; a CONCERN becomes a handoff warning |
 
-Deck-level: at least one `science` row and at least one `limitations` or `next` row.
+## Presentation audit (`audit_deck.py`)
 
-Inspector approximations: inherited fonts resolve through shape list styles, master title/body styles, presentation defaults, and the theme, but not through layout-placeholder overrides; colors resolve `srgbClr`, `schemeClr`, and `sysClr` with `lumMod`/`lumOff`, and any other transform is reported as unresolved.
+Diagnostics only, never a gate:
+
+```bash
+python3 -I $RS/scripts/audit_deck.py deck.pptx --manifest deck-manifest.json --md deck-audit.md [--json deck-audit.json]
+python3 -I $RS/scripts/audit_deck.py old-deck.pptx --manifest old-manifest.json --narrative overlay.json   # check an existing deck against an approved narrative
+python3 -I $RS/scripts/audit_deck.py --calibrate <approved decks…> --out references/reference-profile.json
+```
+
+- **Per slide:**
+  - visible words (notes, hidden and off-canvas text excluded) and words under 12 pt
+  - text blocks and the longest block
+  - prose paragraphs (≥ 20 words, not code/maths/ASCII diagrams)
+  - text panels (filled or outlined shapes with ≥ 6 words) and labelled boxes (< 6 words)
+  - big numbers, media area, GIF size / frames / fps / loop length
+  - composition class, estimated salient objects
+  - repeated layouts, overlapping content
+  - declared vs actual role and focal points
+- **Per deck:**
+  - slides, messages, build states, dividers, backup
+  - visible words per main slide and per message
+  - share of evidence slides, position of the first evidence slide, composition mix
+  - GIF loop seconds, notes words
+  - attention per beat or session
+  - beat order, missing beats, budgets and key-finding positions
+- **Reference flags.**
+  - A slide gets "above reference p95" or "beyond reference max", compared per measure with slides of Ruby's approved decks that have native text.
+  - A deck is flagged when a total exceeds every reference deck.
+  - Text pasted as images in older decks is not counted, so word references rest mostly on W09. Treat flags as prompts for review, never as limits.
+
+## Visual review checklist (every rendered PNG at full size)
+
+1. **Overflow, overlap, crop, contrast.** Fix any defect.
+2. **Dominant focal point.** Within 2 seconds, can you tell what to look at? Is the red outline on the thing that matters?
+3. **Visual effectiveness.** Does the visual show the relationship (where, when, what changes, who knows what), or is it text arranged in shapes?
+4. **Spatial and temporal truth.** Are the order of regions, the time scale and the paths consistent with the configs and receipts?
+5. **Hierarchy and readability.** Title, then dominant visual, then labels. Labels sit next to what they name. Nothing is under 12 pt.
+6. **Whitespace.** Is there empty space, and does each element earn its area?
+7. **Comparison consistency.** Do aligned conditions share one composition, with the varied element in the same place?
+8. **Narrative transitions.** Does this slide follow from the previous one, and do its Morph pairs change only what should change?
+9. **Against W09.** Put a side-by-side sheet of these renders next to W09 renders. Would Ruby recognise the deck as hers?
 
 ## Render on prpl-ws-0 (LibreOffice)
 
-`bash scripts/render_deck.sh deck.pptx weeks/<week>/slides/render/<deck stem>/` writes the PDF, `slide-N.png` at 150 dpi, and `render-receipt.txt` (deck hash, renderer version, embedded fonts). Inspect every PNG at full size.
-
-Fidelity:
-
-- **Cover:** Times New Roman → Liberation Serif, which matches its metrics.
-- **Body:** Consolas → DejaVu Sans Mono, 0.602 em vs about 0.550 em per character. Text that fits here fits in PowerPoint, but wrap points and line heights differ.
-- **Not shown:** Morph and GIF animation; a PDF shows one static frame.
-
-A failure here is real; a pass leaves exact typography to the Mac.
+`bash scripts/render_deck.sh deck.pptx weeks/<week>/slides/render/<deck stem>/ [dpi]` writes the PDF, `slide-N.png` and `render-receipt.txt` (deck hash, renderer, embedded fonts).
+- Times New Roman renders as Liberation Serif (metric-compatible).
+- Consolas renders as DejaVu Sans Mono (0.602 em vs ~0.550 em), so text that fits here fits in PowerPoint, but wraps and line heights are approximate.
+- Not shown: Morph interpolation, GIF animation (a PDF shows the first frame), and PowerPoint's sketched-line style (LibreOffice draws a plain outline).
 
 ## Render and playback on Ruby's Mac
 
-1. Open the deck in Microsoft PowerPoint for Mac; record PowerPoint and macOS versions. A repair prompt is a failure.
-2. Confirm the body text renders in Consolas and the cover in Times New Roman (no substitution).
-3. Export every slide as PNG into `weeks/<week>/slides/render/<deck stem>/`; inspect each at full size for overflow, overlap, crop, and contrast, or hand the folder back for inspection.
-4. Slide Show, each Morph pair: the intended objects move smoothly over about 2 s, unrelated objects do not jump, text stays readable.
-5. Slide Show, each GIF slide: wait through a full loop; check first, middle, and final states, scale, crop, and timing.
-6. Report pass/fail per item with slide numbers.
+1. Open in Microsoft PowerPoint for Mac and record the PowerPoint and macOS versions. A repair prompt is a failure.
+2. Confirm Consolas and Times New Roman (no substitution), and that the sketched red outline is rendered.
+3. Export every slide as PNG into the render folder. Inspect each at full size, or hand them back.
+4. Slide Show, each Morph pair: the intended objects move smoothly over about 2 s, and unrelated objects do not jump.
+5. Slide Show, each GIF: watch a full loop. Check the first, middle and final states, the timing against the source, and the crop.
+6. Report pass or fail per item with slide numbers.
 
 ## Required handoff checks
 
 | Check | Evidence | Automated? |
 |---|---|---|
-| Package, fonts, background, Morph and GIF encoding, session colors | `inspect_pptx.py --strict` and `validate.py --original` | yes |
+| Package, fonts, background, Morph and GIF encoding, session colours, claim labels, Lens declarations | `inspect_pptx.py --strict`, `validate.py --original` | yes |
 | Leftover template text | `slide_text.py` grep | yes |
-| Claims and source provenance | storyboard against raw data and media | no |
-| One message and three focal points | slide-by-slide review | no |
-| Mentor Lens 2, 3, 7, 8 | manifest verdicts (presence and no BLOCKER enforced) | partly |
-| Text fit, crop, contrast, overlap | `render_deck.sh` PNGs + receipt on prpl-ws-0 (conservative width); Mac PNGs for exact typography | no |
-| Morph motion and GIF loop | Microsoft PowerPoint Slide Show on the Mac | no |
+| Visible burden, panels, composition, media cadence, narrative placement vs reference and plan | `audit_deck.py` (diagnostic) | yes, interpreted by a human |
+| Gate A narrative and selection; Gate B storyboard; Gate C samples | Ruby's review | no |
+| Claims and provenance | storyboard / notes against receipts and media | no |
+| Visual review checklist 1–9 | full-resolution PNGs + W09 comparison sheet | no |
+| Exact typography; Morph motion; GIF loop | Ruby's Mac | no |
 
-Report each check as **passed**, **failed**, or **not run**. If playback has not been tested, state: `Morph and GIF playback were not verified in Microsoft PowerPoint.`
+Report each check as **passed**, **failed** or **not run**. Unless Ruby has reported the Slide Show result, state: `Morph and GIF playback were not verified in Microsoft PowerPoint.`

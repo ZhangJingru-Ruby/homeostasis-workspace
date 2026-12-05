@@ -1,0 +1,122 @@
+{
+ "narrative": {
+  "source": "Ruby's agreed W11 narrative (redesign request 2026-12-05 04:36 UTC, section 3); budgets are this eval's assumption from Ruby's 12-15 main-slide scale reference, not skill rules",
+  "main_slide_budget": 15,
+  "beats": [
+   {
+    "id": "recap",
+    "message": "W09 recap and this week's objective",
+    "slide_budget": 1
+   },
+   {
+    "id": "loop",
+    "message": "the actual complete human-robot interaction loop",
+    "slide_budget": 1
+   },
+   {
+    "id": "architecture",
+    "message": "system architecture and information boundary",
+    "slide_budget": 1
+   },
+   {
+    "id": "human-model",
+    "message": "preferences, intentions, conditional behaviour, search (concrete examples)",
+    "slide_budget": 2
+   },
+   {
+    "id": "perception-execution",
+    "message": "perception-to-planning pipeline and PRPLLab3D execution",
+    "slide_budget": 2
+   },
+   {
+    "id": "same-move",
+    "message": "the same MOVE helps or harms depending on the future activity",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "metrics",
+    "message": "effort and burden capture different consequences",
+    "slide_budget": 1
+   },
+   {
+    "id": "observation",
+    "message": "useful human evidence has physical costs and observability limits",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "bounded-setting",
+    "message": "bounded kitchen workspace motivated by the observation findings",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "channels",
+    "message": "passive observation, implicit interaction evidence, sparse feedback",
+    "slide_budget": 1
+   },
+   {
+    "id": "deployment",
+    "message": "persistent 7+7 deployment protocol",
+    "slide_budget": 1
+   },
+   {
+    "id": "question-decisions",
+    "message": "back to WHEN/WHERE learning and concrete decisions",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "slide_beats": {
+  "recap": [
+   2,
+   3
+  ],
+  "loop": [
+   4,
+   5
+  ],
+  "architecture": [
+   6,
+   7
+  ],
+  "human-model": [
+   8,
+   16
+  ],
+  "perception-execution": [
+   17,
+   21
+  ],
+  "same-move": [
+   22,
+   25
+  ],
+  "metrics": [
+   26,
+   31
+  ],
+  "observation": [
+   32,
+   36
+  ],
+  "bounded-setting": [
+   37,
+   39
+  ],
+  "channels": [
+   40,
+   41
+  ],
+  "deployment": [
+   42,
+   42
+  ],
+  "question-decisions": [
+   43,
+   46
+  ]
+ },
+ "mapping_note": "v1 slide ranges from the v1 manifest messages; dividers are attached to the beat they open"
+}

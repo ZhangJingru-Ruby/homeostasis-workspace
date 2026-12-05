@@ -35,8 +35,18 @@ These pastels have low contrast on `#EBE8DF`: 1.71 (pink), 1.48 (blue), 1.50 (or
 
 Capacity is (box width − 0.2 in insets) ÷ (0.55 em Consolas advance × 36 pt). Title boxes auto-grow downward (`spAutoFit`), so keep titles to one line or check the render for collisions with content.
 
+## Tokens recovered in v0.3 (2026-12-05, from rendered slides + OOXML)
+
+| Token | Value | Source observation |
+|---|---|---|
+| Focal pointer | `C00000`, 6 pt, no fill, roundRect with PowerPoint's sketched (`lineSketchScribble`) line | W09 2, 4, 19–20 freeform "Rounded Rectangle" (`draw.highlight`) |
+| Big-number finding | 72 pt number + 32 pt word, session colour (theme accent with lumMod/lumOff in the source) | W09 3, 11, 17, 18 (`draw.big_number`) |
+| Body text | 18 pt inherited (W09 median), 20–24 pt (W07); captions and labels 14–16 pt; no native text under 12 pt in any approved deck | audit of W01–W09 |
+| Text placement | transparent text on the background, no panels | 0 text panels in all approved decks |
+| Titles | centred, top 0.2–0.6 in; numbered sections ("4.2 …") repeated across a section | W09 |
+
 ## Notes
 
-The source deck is a reference, not a compliance fixture. Some original slides are denser than the rules now permit, and some place GIFs beside explanatory content. Apply the approved rules to new work even where they tighten the original deck.
+The source deck is a reference, not a compliance fixture. It is much sparser than the rejected W11 v1 (293 vs 4,178 native words). Some of its slides put GIFs or figures beside short annotations (W09 7, 8), which v0.3 allows when declared (`media_annotation`). Personal elements (stickers, the cat photo) are Ruby's own and are not imitated. See [design language](design-language.md) for the deeper patterns.
 
 Consolas is not installed on prpl-ws-0. Its LibreOffice renders use DejaVu Sans Mono (about 9.5% wider) and Liberation Serif (metric-compatible with Times New Roman). Exact typography is verified only in Microsoft PowerPoint on Ruby's Mac.

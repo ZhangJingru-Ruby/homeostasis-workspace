@@ -1,0 +1,223 @@
+{
+ "audit_version": "0.3",
+ "decks": {
+  "20260907 - Homeostasis 1.0 - ZJR.pptx": {
+   "main_slides": 18,
+   "messages": 17,
+   "build_states": 0,
+   "dividers": 0,
+   "visible_words_main": 64,
+   "words_per_main_slide_median": 0.0,
+   "words_per_message": 3.8,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 0.88,
+   "composition": {
+    "media-led": 9,
+    "figure+text": 3,
+    "text": 2,
+    "animation-led": 2,
+    "statement": 1
+   },
+   "gif_loop_seconds": 11.6,
+   "image_locked_slides": 8
+  },
+  "20260914 - Homeostasis 2.0 - ZJR.pptx": {
+   "main_slides": 17,
+   "messages": 14,
+   "build_states": 2,
+   "dividers": 0,
+   "visible_words_main": 34,
+   "words_per_main_slide_median": 0,
+   "words_per_message": 2.4,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 1.0,
+   "composition": {
+    "media-led": 9,
+    "figure+text": 5,
+    "animation-led": 2
+   },
+   "gif_loop_seconds": 50.0,
+   "image_locked_slides": 10
+  },
+  "20260921 - Homeostasis 3.0 - ZJR.pptx": {
+   "main_slides": 22,
+   "messages": 18,
+   "build_states": 3,
+   "dividers": 0,
+   "visible_words_main": 105,
+   "words_per_main_slide_median": 1.0,
+   "words_per_message": 5.8,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 0.9,
+   "composition": {
+    "figure+text": 7,
+    "text": 5,
+    "animation-led": 4,
+    "media-led": 3,
+    "statement": 2
+   },
+   "gif_loop_seconds": 88.2,
+   "image_locked_slides": 7
+  },
+  "20261019 - Homeostasis 4.0 - ZJR.pptx": {
+   "main_slides": 29,
+   "messages": 27,
+   "build_states": 0,
+   "dividers": 1,
+   "visible_words_main": 44,
+   "words_per_main_slide_median": 0,
+   "words_per_message": 1.6,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 0.96,
+   "composition": {
+    "media-led": 24,
+    "animation-led": 1,
+    "figure+text": 1,
+    "text": 1
+   },
+   "gif_loop_seconds": 23.0,
+   "image_locked_slides": 24
+  },
+  "20261026 - Homeostasis - ZJR.pptx": {
+   "main_slides": 12,
+   "messages": 10,
+   "build_states": 1,
+   "dividers": 0,
+   "visible_words_main": 3,
+   "words_per_main_slide_median": 0.0,
+   "words_per_message": 0.3,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 1.0,
+   "composition": {
+    "media-led": 8,
+    "figure+text": 2,
+    "animation-led": 1
+   },
+   "gif_loop_seconds": 19.7,
+   "image_locked_slides": 9
+  },
+  "20261109 - Homeostasis 7.0- ZJR.pptx": {
+   "main_slides": 14,
+   "messages": 13,
+   "build_states": 0,
+   "dividers": 0,
+   "visible_words_main": 165,
+   "words_per_main_slide_median": 1.5,
+   "words_per_message": 12.7,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 0.92,
+   "composition": {
+    "media-led": 7,
+    "text": 2,
+    "statement": 2,
+    "figure+text": 1,
+    "table/chart": 1
+   },
+   "gif_loop_seconds": 0,
+   "image_locked_slides": 6
+  },
+  "20261123 - Homeostasis 9.0- ZJR.pptx": {
+   "main_slides": 20,
+   "messages": 14,
+   "build_states": 4,
+   "dividers": 1,
+   "visible_words_main": 293,
+   "words_per_main_slide_median": 18.5,
+   "words_per_message": 20.9,
+   "small_text_share": 0.0,
+   "prose_paragraphs": 0,
+   "panels": 0,
+   "labelled_boxes": 0,
+   "evidence_slide_share": 0.94,
+   "composition": {
+    "media-led": 6,
+    "figure+text": 4,
+    "animation-led": 4,
+    "big-number": 2,
+    "table/chart": 1,
+    "text": 1
+   },
+   "gif_loop_seconds": 40.3,
+   "image_locked_slides": 2
+  }
+ },
+ "note": "word-family per-slide metrics pool non-cover main slides with >= 1 native word; text embedded in images is not counted, so image-heavy decks (W01-W07) understate their visible text",
+ "slides_pooled": {
+  "words": 46,
+  "words_small": 46,
+  "text_blocks": 46,
+  "longest_block": 46,
+  "prose_paragraphs": 46,
+  "panels": 46,
+  "boxes": 46,
+  "salient": 125
+ },
+ "per_slide": {
+  "words": {
+   "p50": 14.0,
+   "p90": 27.0,
+   "p95": 37.2,
+   "max": 46
+  },
+  "words_small": {
+   "p50": 0.0,
+   "p90": 0.0,
+   "p95": 0.0,
+   "max": 0
+  },
+  "text_blocks": {
+   "p50": 1.0,
+   "p90": 4.0,
+   "p95": 5.0,
+   "max": 6
+  },
+  "longest_block": {
+   "p50": 9.0,
+   "p90": 20.5,
+   "p95": 28.2,
+   "max": 46
+  },
+  "prose_paragraphs": {
+   "p50": 0.0,
+   "p90": 0.0,
+   "p95": 0.0,
+   "max": 0
+  },
+  "panels": {
+   "p50": 0.0,
+   "p90": 0.0,
+   "p95": 0.0,
+   "max": 0
+  },
+  "boxes": {
+   "p50": 0.0,
+   "p90": 0.0,
+   "p95": 0.0,
+   "max": 0
+  },
+  "salient": {
+   "p50": 2.0,
+   "p90": 3.0,
+   "p95": 4.0,
+   "max": 9
+  }
+ }
+}

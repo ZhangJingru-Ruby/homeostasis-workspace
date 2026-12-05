@@ -1,0 +1,118 @@
+{
+ "scope": "sample",
+ "narrative": {
+  "source": "Ruby's agreed W11 narrative (2026-12-05 redesign request, section 3); samples cover 4 of its beats",
+  "beats": [
+   {
+    "id": "human-model"
+   },
+   {
+    "id": "perception-execution"
+   },
+   {
+    "id": "observation",
+    "key": true
+   }
+  ]
+ },
+ "slides": [
+  {
+   "number": 1,
+   "role": "comparison",
+   "visual": "spatial",
+   "beat": "human-model",
+   "session": "built",
+   "session_color": "F49BA1",
+   "message": "An acceptable place is free only if the person looks there first: 0.0 s when they remember, -7.5 s when they check the habit first",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "simulator truth",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP3/REPORT.md#C",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP3/two_session_matrix.json",
+    "code/homeostasis_p4_worktree/experiments/w11/p2/configs/households_kitchen_p4.toml"
+   ]
+  },
+  {
+   "number": 2,
+   "role": "mechanism",
+   "visual": "flow",
+   "beat": "perception-execution",
+   "session": "built",
+   "session_color": "F49BA1",
+   "message": "The planner acts in a kitchen rebuilt from its own sensing and declared models, and matched true-state outcomes 7/7",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation",
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/REPORT.md",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/loop_sens_distinct.json",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP2/loop_sens_lookalike.json"
+   ]
+  },
+  {
+   "number": 3,
+   "role": "gif",
+   "visual": "comparison",
+   "beat": "observation",
+   "session": "discovered",
+   "session_color": "A8C4DA",
+   "message": "Where the camera sits decides whether the person is seen at all: parked robot 0/55, wall camera 55/55",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation"
+   ],
+   "media_annotation": "aligned two-camera comparison; the per-camera counts are the finding and belong under the evidence (W09 s5/s8 pattern)",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/wp1_table.json",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s.gif sha256:eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17",
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4 sha256:8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2"
+   ]
+  },
+  {
+   "number": 4,
+   "role": "gif",
+   "visual": "temporal",
+   "beat": "observation",
+   "session": "discovered",
+   "session_color": "A8C4DA",
+   "message": "A 20 s use-and-return between two 60 s snapshots leaves no trace, while sampling every 5 s recognises 48/48 events",
+   "focal_points": 2,
+   "claim_status": "verified",
+   "info_source": [
+    "real observation"
+   ],
+   "media_annotation": "the GIF is a Morph-continuity thumbnail naming the camera; the timeline is the content",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/WP1/REPORT.md",
+    "code/homeostasis_p4_worktree/experiments/w11/p4/obs_study.py#micro_use_and_return",
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/v03_samples/media/V1_four_cameras_1080p_3s.gif sha256:eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17"
+   ]
+  }
+ ],
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "info source per slide; replay and simulated time visible"
+  },
+  "3": {
+   "verdict": "PASS",
+   "note": "slide 2 shows the reconstructed planning world and the perturbation control"
+  },
+  "7": {
+   "verdict": "NA",
+   "note": "samples, no science slide"
+  },
+  "8": {
+   "verdict": "NA",
+   "note": "samples"
+  }
+ }
+}

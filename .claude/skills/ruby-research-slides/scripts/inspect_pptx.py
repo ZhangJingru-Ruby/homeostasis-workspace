@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static Ruby-style PPTX inspector (v0.2).
+"""Static Ruby-style PPTX inspector (v0.3).
 
 Checks package structure, the source design tokens, and the rules a manifest declares.
 It cannot judge scientific truth, focal grouping, legibility, or animation quality, and it
@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
-VERSION = "0.2"
+VERSION = "0.3"
 NS = {
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
     "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
@@ -35,8 +35,12 @@ SLIDE_AREA = 12192000 * 6858000
 BACKGROUND = "EBE8DF"
 MORPH_MS = "2000"
 COVER_FONT, BODY_FONT = "Times New Roman", "Consolas"
-ROLES = {"cover", "section", "finding", "evidence", "gif", "comparison", "morph", "science", "limitations", "next"}
-EVIDENCE_ROLES = {"finding", "evidence", "comparison", "gif"}
+ROLES = {"cover", "recap", "section", "finding", "mechanism", "evidence", "gif", "comparison", "morph", "science",
+         "limitations", "next"}
+EVIDENCE_ROLES = {"finding", "mechanism", "evidence", "comparison", "gif"}
+VISUALS = {"spatial", "physical", "temporal", "comparison", "flow", "quantitative", "code", "build", "demo", "number",
+           "statement", "map"}
+ANNOTATION_WORDS = 25    # media_annotation: words beside the GIF before a warning (W09 s7/s8 carry 6-24)
 CLAIM_STATUS = {"verified", "interpretation", "hypothesis", "missing evidence"}
 INFO_SOURCES = {"real observation", "estimated belief", "declared prior", "simulator truth"}
 LENS_KEYS = ("2", "3", "7", "8")
@@ -258,22 +262,51 @@ def check_background(elem, theme, label, errors, required=False):
         errors.append(f"{label}: background is not a solid #{BACKGROUND} fill")
 
 
-def check_gif_hero(z, number, root, objects, gifs, errors, warnings):
+def check_gif_hero(z, number, root, objects, gifs, errors, warnings, annotation=None, title=None):
     top_gifs = [(pic, target) for pic, target in gifs if any(pic is obj for obj in objects)]
+    if annotation:
+        # v0.3: a declared, justified composition: GIF(s) dominant plus minimal annotation (W09 s7, s8)
+        if not top_gifs or len(top_gifs) != len(gifs):
+            errors.append(f"Slide {number}: annotated GIF slide needs its GIFs as top-level pictures (found {len(gifs)})")
+            return
+        gif_ids = {id(pic) for pic, _ in top_gifs}
+        kinds = [object_kind(obj) for obj in objects if id(obj) not in gif_ids]
+        extra = [k for k in kinds if k not in ("text", "shape", "connector", "group")]
+        if extra:
+            errors.append(f"Slide {number}: annotated GIF slide has non-annotation objects {extra}")
+        words = sum(len(text_of(obj).split()) for obj in objects if id(obj) not in gif_ids and obj is not title)
+        if words > ANNOTATION_WORDS:
+            warnings.append(f"Slide {number}: {words} annotation words beside the GIF (> {ANNOTATION_WORDS}); "
+                            "move explanation to the notes or the next slide")
+        total = 0
+        for pic, target in top_gifs:
+            ext = pic.find("p:spPr/a:xfrm/a:ext", NS)
+            if ext is not None:
+                total += int(ext.get("cx", "0")) * int(ext.get("cy", "0")) / SLIDE_AREA
+            check_gif_geometry(z, number, pic, target, errors, warnings, area_check=False)
+        if total < GIF_MIN_AREA:
+            warnings.append(f"Slide {number}: GIFs cover {total:.0%} of the canvas; evidence should dominate")
+        return
     if len(gifs) != 1 or len(top_gifs) != 1:
-        errors.append(f"Slide {number}: GIF hero needs exactly one top-level embedded GIF (found {len(gifs)})")
+        errors.append(f"Slide {number}: GIF hero needs exactly one top-level embedded GIF (found {len(gifs)}); "
+                      "declare media_annotation for a justified grid or annotated composition")
         return
     pic, target = top_gifs[0]
     others = [object_kind(obj) for obj in objects if obj is not pic]
     extra = [k for k in others if k != "text"] + (["text"] * (others.count("text") - 1) if others.count("text") > 1 else [])
     if extra:
-        errors.append(f"Slide {number}: GIF hero has extra content objects {extra}; allowed: one GIF plus one short title")
+        errors.append(f"Slide {number}: GIF hero has extra content objects {extra}; allowed: one GIF plus one short title "
+                      "(or declare media_annotation)")
+    check_gif_geometry(z, number, pic, target, errors, warnings)
+
+
+def check_gif_geometry(z, number, pic, target, errors, warnings, area_check=True):
     ext = pic.find("p:spPr/a:xfrm/a:ext", NS)
     if ext is None:
         warnings.append(f"Slide {number}: GIF geometry not set on the picture; size/aspect not checked")
         return
     cx, cy = int(ext.get("cx", "0")), int(ext.get("cy", "0"))
-    if cx * cy / SLIDE_AREA < GIF_MIN_AREA:
+    if area_check and cx * cy / SLIDE_AREA < GIF_MIN_AREA:
         warnings.append(f"Slide {number}: GIF covers {cx * cy / SLIDE_AREA:.0%} of the canvas; it should own the content area")
     data = z.read(target)
     if len(data) < 10 or cy == 0:
@@ -356,6 +389,18 @@ def check_manifest_rows(rows, errors, warnings):
                 errors.append(f"Slide {n}: session_color given without 'session'")
             if role and role != "cover":
                 warnings.append(f"Slide {n}: no session declared; title color not checked")
+        visual = string_field(row, "visual", n, errors)
+        if visual and visual not in VISUALS:
+            warnings.append(f"Slide {n}: visual '{visual}' is not in the visual grammar {sorted(VISUALS)}")
+        string_field(row, "beat", n, errors)
+        annotation = string_field(row, "media_annotation", n, errors)
+        if annotation and role != "gif":
+            warnings.append(f"Slide {n}: media_annotation only applies to role 'gif'")
+        if "backup" in row and not isinstance(row["backup"], bool):
+            errors.append(f"Slide {n}: 'backup' must be true or false")
+        build_of = row.get("build_of")
+        if build_of is not None and (not isinstance(build_of, int) or isinstance(build_of, bool) or not 0 < build_of < n):
+            errors.append(f"Slide {n}: 'build_of' must be the number of an earlier slide")
         exception = string_field(row, "transition_exception", n, errors)
         font_exception = string_field(row, "font_exception", n, errors)
         title_name = string_field(row, "title_shape", n, errors)
@@ -374,16 +419,37 @@ def check_manifest_rows(rows, errors, warnings):
             elif not evidence:
                 warnings.append(f"Slide {n}: no evidence provenance declared")
         normalized.append({"number": n, "role": role, "session": session, "color": color, "exception": exception,
-                           "font_exception": font_exception, "title_shape": title_name, "claim": claim})
+                           "font_exception": font_exception, "title_shape": title_name, "claim": claim,
+                           "annotation": annotation if role == "gif" else None, "beat": row.get("beat")})
     return normalized
 
 
 def check_deck_manifest(manifest, rows, errors, warnings):
+    if manifest.get("scope") == "sample":
+        # Gate C sample slides are not a deck: completeness rules become reminders, everything else still applies
+        deck_errors = []
+        check_deck_completeness(manifest, rows, deck_errors, warnings)
+        warnings.extend(f"{e} [sample scope: not enforced]" for e in deck_errors)
+        return
+    check_deck_completeness(manifest, rows, errors, warnings)
+
+
+def check_deck_completeness(manifest, rows, errors, warnings):
     roles = [r.get("role") for r in rows]
     if "science" not in roles:
         errors.append("Deck: no 'science' slide (Mentor Lens 7: >= 1 science-thread slide before presentation freeze)")
     if not {"limitations", "next"} & set(roles):
         errors.append("Deck: no 'limitations' or 'next' slide (Mentor Lens 8: limitations and evidence-based next steps)")
+    narrative = manifest.get("narrative")
+    if narrative is not None:
+        beats = narrative.get("beats") if isinstance(narrative, dict) else None
+        ids = [b.get("id") for b in beats if isinstance(b, dict)] if isinstance(beats, list) else None
+        if not ids or not all(isinstance(i, str) and i for i in ids) or len(set(ids)) != len(ids):
+            errors.append("Deck: 'narrative.beats' must be a list of objects with unique string 'id's")
+        else:
+            for r in rows:
+                if r.get("beat") and r["beat"] not in ids:
+                    warnings.append(f"Slide {r['number']}: beat '{r['beat']}' is not in narrative.beats")
     lens = manifest.get("mentor_lens")
     if not isinstance(lens, dict):
         errors.append(f"Deck: missing 'mentor_lens' verdicts for lenses {list(LENS_KEYS)} (CONTEXT/MENTOR_LENS.md section D)")
@@ -501,7 +567,8 @@ def check(path, manifest_path=None):
             if row:
                 role = row.get("role")
                 if role == "gif":
-                    check_gif_hero(z, number, root, objects, gifs, errors, warnings)
+                    check_gif_hero(z, number, root, objects, gifs, errors, warnings, row.get("annotation"),
+                                   title_shape(root, row.get("title_shape")))
                 elif gifs or gif_targets:
                     errors.append(f"Slide {number}: embedded GIF requires role=gif")
                 if role == "morph" and not shared:

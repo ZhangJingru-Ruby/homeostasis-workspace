@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for inspect_pptx.py (v0.2), built by mutating the bundled template.
+"""Regression tests for inspect_pptx.py (v0.3) and audit_deck.py, built by mutating the bundled template.
 
 Stdlib only. Validates the static utility, not PowerPoint rendering or playback.
 """
@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from inspect_pptx import check  # noqa: E402
+import audit_deck  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "assets/ruby-template.pptx"
@@ -199,6 +200,75 @@ def main():
         bad_json = tmp / "bad.json"
         bad_json.write_text("{")
         expect(errors_of(TEMPLATE, bad_json)[0], "Manifest unreadable", "M01 invalid JSON is an error, not a crash")
+        print("v0.3 manifest and media rules")
+        note = (b'<p:sp><p:nvSpPr><p:cNvPr id="97" name="Annotation"/><p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr>'
+                b'<p:spPr><a:xfrm><a:off x="200000" y="6300000"/><a:ext cx="6000000" cy="400000"/></a:xfrm>'
+                b'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom></p:spPr><p:txBody><a:bodyPr/><a:p><a:r>'
+                b'<a:rPr lang="en-US" sz="1800"><a:latin typeface="Consolas"/></a:rPr><a:t>%s</a:t></a:r></a:p>'
+                b'</p:txBody></p:sp>')
+        ann_rows = [row(1, "cover"), row(2, "gif", "A", PINK, media_annotation="caption names the replay", **evidence_fields()),
+                    row(3, "limitations", "A", PINK)]
+        ann_manifest = manifest(tmp, ann_rows, "gif-annotated")
+        edits, extra = with_gif(SECTION, extra=note % b"replay - same instant - four cameras")
+        deck = build(tmp / "gif-annotated.pptx", edits, extra)
+        expect_none(errors_of(deck, ann_manifest, "Slide 2")[0], "V01 declared media_annotation allows a caption")
+        expect(errors_of(deck, gif_manifest, "Slide 2")[0], "extra content objects", "V01 undeclared caption still rejected")
+        edits, extra = with_gif(SECTION, extra=note % (b"word " * 40))
+        expect(errors_of(build(tmp / "gif-wordy.pptx", edits, extra), ann_manifest)[1], "annotation words",
+               "V02 long annotation beside a GIF is warned")
+        edits, extra = with_gif(SECTION, extra=TABLE)
+        expect(errors_of(build(tmp / "gif-ann-table.pptx", edits, extra), ann_manifest, "Slide 2")[0],
+               "non-annotation objects", "V03 media_annotation does not admit a table")
+        rows = [row(1, "cover"), row(2, "mechanism", "A", PINK), row(3, "limitations", "A", PINK)]
+        expect(errors_of(TEMPLATE, manifest(tmp, rows, "mech"))[0], "claim_status", "V04 mechanism slide needs claim_status")
+        rows = [row(1, "cover"), row(2, "recap", "A", PINK, visual="map"), row(3, "science", "A", PINK, build_of=5)]
+        errors, warnings = errors_of(TEMPLATE, manifest(tmp, rows, "recap"))
+        expect_none(errors, "V05 recap role and map visual accepted", "unknown role")
+        expect(errors, "build_of", "V05 build_of must point to an earlier slide")
+        data = {"slides": [row(1, "cover"), row(2, "science", "A", PINK, beat="x"), row(3, "limitations", "A", PINK, beat="y")],
+                "mentor_lens": LENS_PASS, "narrative": {"beats": [{"id": "x"}]}}
+        path = tmp / "narr.json"
+        path.write_text(json.dumps(data))
+        expect(errors_of(TEMPLATE, path)[1], "not in narrative.beats", "V06 slide beat outside the approved narrative")
+        data["narrative"] = {"beats": [{"id": "x"}, {"id": "x"}]}
+        path.write_text(json.dumps(data))
+        expect(errors_of(TEMPLATE, path)[0], "unique string", "V06 duplicate narrative beat ids")
+
+        data = {"slides": [row(1, "cover"), row(2, "finding", "A", PINK, **evidence_fields()), row(3, "finding", "A", PINK,
+                                                                                            **evidence_fields())],
+                "scope": "sample"}
+        path.write_text(json.dumps(data))
+        errors, warnings = errors_of(TEMPLATE, path)
+        expect_none(errors, "V07 sample scope does not demand science/limitations slides", "Deck:")
+        expect(warnings, "sample scope", "V07 sample scope still reports the missing deck rules")
+
+        print("Presentation audit (audit_deck.py)")
+        panel = (b'<p:sp><p:nvSpPr><p:cNvPr id="96" name="Panel"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm>'
+                 b'<a:off x="%d" y="1500000"/><a:ext cx="3000000" cy="3000000"/></a:xfrm><a:prstGeom prst="rect">'
+                 b'<a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val="D6E3EE"/></a:solidFill></p:spPr><p:txBody>'
+                 b'<a:bodyPr/><a:p><a:r><a:rPr lang="en-US" sz="1100"/><a:t>%s</a:t></a:r></a:p></p:txBody></p:sp>')
+        prose = b"The resident looks where the object was left and then searches the counter before giving up and asking the robot again later"
+        offstage = note.replace(b'y="6300000"', b'y="7400000"') % (b"parked staging text " * 5)
+        deck = build(tmp / "audit.pptx", [(FINDING, b"</p:spTree>", panel % (300000, prose) + panel % (4000000, prose)
+                                           + offstage + b"</p:spTree>")])
+        slides, summary = audit_deck.analyse(deck)
+        s3 = slides[2]
+        assert s3["panels"] == 2 and s3["composition"] == "text-panels", s3
+        print("  ok  A01 text-in-box panels detected and classified")
+        assert s3["prose_paragraphs"] == 2 and s3["words_small"] == s3["words"] > 0, s3
+        print("  ok  A02 prose paragraphs and small text measured")
+        assert "staging" not in s3["_text"] and s3["offstage"] >= 1, s3
+        print("  ok  A03 off-canvas Morph staging excluded from visible words")
+        gif = audit_deck.gif_info(GIF_16x9)
+        assert gif["width"] == 160 and gif["frames"] == 1, gif
+        print("  ok  A04 GIF header and frames parsed")
+        overlay = {"narrative": {"beats": [{"id": "a", "slide_budget": 1}, {"id": "b", "key": True}]},
+                   "slide_beats": {"b": [2, 2], "a": [3, 3]}}
+        m = audit_deck.apply_overlay({"slides": valid_rows()}, overlay)
+        slides, summary = audit_deck.analyse(deck, m)
+        narr = summary["narrative"]
+        assert narr["out_of_order"] and narr["beats"]["b"]["key"], narr
+        print("  ok  A05 beats out of the approved order are reported")
     print("Inspector regression tests passed")
 
 

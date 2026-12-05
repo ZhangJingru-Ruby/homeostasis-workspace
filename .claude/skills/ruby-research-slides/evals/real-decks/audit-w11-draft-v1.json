@@ -1,0 +1,3072 @@
+{
+ "audit_version": "0.3",
+ "file": "20261207 - Homeostasis 11.0 - ZJR - draft v1.pptx",
+ "profile": "/home/robin/Ruby/homeostasis-workspace/.claude/skills/ruby-research-slides/references/reference-profile.json",
+ "summary": {
+  "slides": 52,
+  "main_slides": 46,
+  "backup_slides": 6,
+  "dividers": 3,
+  "build_states": 1,
+  "messages": 41,
+  "visible_words_main": 4178,
+  "title_words_main": 243,
+  "visible_words_backup": 567,
+  "words_per_main_slide_median": 100.5,
+  "words_per_message": 101.9,
+  "small_text_share": 0.28,
+  "prose_paragraphs": 30,
+  "panels": 70,
+  "labelled_boxes": 103,
+  "evidence_slide_share": 0.14,
+  "composition": {
+   "text-panels": 15,
+   "box-diagram": 10,
+   "text": 8,
+   "animation-led": 3,
+   "table/chart": 2,
+   "drawn-diagram": 2,
+   "symbolic-text": 1,
+   "big-number": 1
+  },
+  "layout_repeat_slides": 1,
+  "content_overlap_slides": 0,
+  "gif_loop_seconds": 150.7,
+  "gifs": [
+   {
+    "target": "image1.gif",
+    "width": 1600,
+    "height": 900,
+    "frames": 587,
+    "fps_median": 10.0,
+    "loop_s": 58.7,
+    "area": 0.66
+   },
+   {
+    "target": "image2.gif",
+    "width": 1600,
+    "height": 900,
+    "frames": 620,
+    "fps_median": 10.0,
+    "loop_s": 62.0,
+    "area": 0.66
+   },
+   {
+    "target": "image3.gif",
+    "width": 1600,
+    "height": 900,
+    "frames": 10,
+    "fps_median": 0.3,
+    "loop_s": 30.0,
+    "area": 0.66
+   }
+  ],
+  "notes_words": 13417,
+  "first_evidence_position": 0.09,
+  "attention_by_session_or_beat": {
+   "?": {
+    "slides": 1,
+    "messages": 0,
+    "words": 7,
+    "first": 1
+   },
+   "recap": {
+    "slides": 2,
+    "messages": 1,
+    "words": 100,
+    "first": 2
+   },
+   "loop": {
+    "slides": 2,
+    "messages": 2,
+    "words": 107,
+    "first": 4
+   },
+   "architecture": {
+    "slides": 2,
+    "messages": 2,
+    "words": 187,
+    "first": 6
+   },
+   "human-model": {
+    "slides": 9,
+    "messages": 8,
+    "words": 1054,
+    "first": 8
+   },
+   "perception-execution": {
+    "slides": 5,
+    "messages": 5,
+    "words": 598,
+    "first": 17
+   },
+   "same-move": {
+    "slides": 4,
+    "messages": 3,
+    "words": 188,
+    "first": 22
+   },
+   "metrics": {
+    "slides": 6,
+    "messages": 6,
+    "words": 714,
+    "first": 26
+   },
+   "observation": {
+    "slides": 5,
+    "messages": 5,
+    "words": 381,
+    "first": 32
+   },
+   "bounded-setting": {
+    "slides": 3,
+    "messages": 2,
+    "words": 162,
+    "first": 37
+   },
+   "channels": {
+    "slides": 2,
+    "messages": 2,
+    "words": 227,
+    "first": 40
+   },
+   "deployment": {
+    "slides": 1,
+    "messages": 1,
+    "words": 113,
+    "first": 42
+   },
+   "question-decisions": {
+    "slides": 4,
+    "messages": 4,
+    "words": 340,
+    "first": 43
+   }
+  },
+  "narrative": {
+   "missing_beats": [],
+   "untagged_main_slides": [
+    1
+   ],
+   "out_of_order": [],
+   "beats": {
+    "recap": {
+     "slides": 2,
+     "messages": 1,
+     "words": 100,
+     "first_position": 0.04,
+     "over_budget": "2 slides vs budget 1"
+    },
+    "loop": {
+     "slides": 2,
+     "messages": 2,
+     "words": 107,
+     "first_position": 0.09,
+     "over_budget": "2 slides vs budget 1"
+    },
+    "architecture": {
+     "slides": 2,
+     "messages": 2,
+     "words": 187,
+     "first_position": 0.13,
+     "over_budget": "2 slides vs budget 1"
+    },
+    "human-model": {
+     "slides": 9,
+     "messages": 8,
+     "words": 1054,
+     "first_position": 0.17,
+     "over_budget": "9 slides vs budget 2"
+    },
+    "perception-execution": {
+     "slides": 5,
+     "messages": 5,
+     "words": 598,
+     "first_position": 0.37,
+     "over_budget": "5 slides vs budget 2"
+    },
+    "same-move": {
+     "slides": 4,
+     "messages": 3,
+     "words": 188,
+     "first_position": 0.48,
+     "over_budget": "4 slides vs budget 1",
+     "key": true
+    },
+    "metrics": {
+     "slides": 6,
+     "messages": 6,
+     "words": 714,
+     "first_position": 0.57,
+     "over_budget": "6 slides vs budget 1"
+    },
+    "observation": {
+     "slides": 5,
+     "messages": 5,
+     "words": 381,
+     "first_position": 0.7,
+     "over_budget": "5 slides vs budget 2",
+     "key": true
+    },
+    "bounded-setting": {
+     "slides": 3,
+     "messages": 2,
+     "words": 162,
+     "first_position": 0.8,
+     "over_budget": "3 slides vs budget 1",
+     "key": true
+    },
+    "channels": {
+     "slides": 2,
+     "messages": 2,
+     "words": 227,
+     "first_position": 0.87,
+     "over_budget": "2 slides vs budget 1"
+    },
+    "deployment": {
+     "slides": 1,
+     "messages": 1,
+     "words": 113,
+     "first_position": 0.91
+    },
+    "question-decisions": {
+     "slides": 4,
+     "messages": 4,
+     "words": 340,
+     "first_position": 0.93,
+     "over_budget": "4 slides vs budget 1"
+    }
+   },
+   "main_slides_vs_budget": "46 vs 15"
+  }
+ },
+ "deck_vs_reference": [
+  "main_slides 46 > every reference deck (max 29)",
+  "messages 41 > every reference deck (max 27)",
+  "visible_words_main 4178 > every reference deck (max 293)",
+  "words_per_message 101.9 > every reference deck (max 20.9)",
+  "panels 70 > every reference deck (max 0)",
+  "labelled_boxes 103 > every reference deck (max 0)",
+  "prose_paragraphs 30 > every reference deck (max 0)"
+ ],
+ "slide_flags": [
+  {
+   "slide": 3,
+   "level": "beyond reference max",
+   "detail": "words 96 > 46"
+  },
+  {
+   "slide": 3,
+   "level": "beyond reference max",
+   "detail": "words_small 13 > 0"
+  },
+  {
+   "slide": 3,
+   "level": "above reference p95",
+   "detail": "longest_block 43 > 28.2"
+  },
+  {
+   "slide": 3,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 5,
+   "level": "beyond reference max",
+   "detail": "words 107 > 46"
+  },
+  {
+   "slide": 5,
+   "level": "beyond reference max",
+   "detail": "words_small 77 > 0"
+  },
+  {
+   "slide": 5,
+   "level": "beyond reference max",
+   "detail": "text_blocks 24 > 6"
+  },
+  {
+   "slide": 5,
+   "level": "beyond reference max",
+   "detail": "panels 4 > 0"
+  },
+  {
+   "slide": 5,
+   "level": "beyond reference max",
+   "detail": "boxes 3 > 0"
+  },
+  {
+   "slide": 5,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "words 99 > 46"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "words_small 51 > 0"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "text_blocks 17 > 6"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "panels 6 > 0"
+  },
+  {
+   "slide": 6,
+   "level": "beyond reference max",
+   "detail": "boxes 6 > 0"
+  },
+  {
+   "slide": 6,
+   "level": "above reference p95",
+   "detail": "salient 7 > 4.0"
+  },
+  {
+   "slide": 7,
+   "level": "beyond reference max",
+   "detail": "words 88 > 46"
+  },
+  {
+   "slide": 7,
+   "level": "beyond reference max",
+   "detail": "words_small 51 > 0"
+  },
+  {
+   "slide": 7,
+   "level": "beyond reference max",
+   "detail": "text_blocks 18 > 6"
+  },
+  {
+   "slide": 7,
+   "level": "beyond reference max",
+   "detail": "panels 5 > 0"
+  },
+  {
+   "slide": 7,
+   "level": "beyond reference max",
+   "detail": "boxes 7 > 0"
+  },
+  {
+   "slide": 7,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "words 121 > 46"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "words_small 45 > 0"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "text_blocks 12 > 6"
+  },
+  {
+   "slide": 8,
+   "level": "above reference p95",
+   "detail": "longest_block 34 > 28.2"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 8,
+   "level": "beyond reference max",
+   "detail": "boxes 6 > 0"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "words 100 > 46"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "words_small 13 > 0"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "text_blocks 10 > 6"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "panels 4 > 0"
+  },
+  {
+   "slide": 9,
+   "level": "beyond reference max",
+   "detail": "boxes 4 > 0"
+  },
+  {
+   "slide": 9,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 10,
+   "level": "beyond reference max",
+   "detail": "words 88 > 46"
+  },
+  {
+   "slide": 10,
+   "level": "beyond reference max",
+   "detail": "words_small 7 > 0"
+  },
+  {
+   "slide": 10,
+   "level": "beyond reference max",
+   "detail": "text_blocks 9 > 6"
+  },
+  {
+   "slide": 10,
+   "level": "beyond reference max",
+   "detail": "panels 5 > 0"
+  },
+  {
+   "slide": 10,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 11,
+   "level": "beyond reference max",
+   "detail": "words 166 > 46"
+  },
+  {
+   "slide": 11,
+   "level": "beyond reference max",
+   "detail": "words_small 30 > 0"
+  },
+  {
+   "slide": 11,
+   "level": "above reference p95",
+   "detail": "text_blocks 6 > 5.0"
+  },
+  {
+   "slide": 11,
+   "level": "beyond reference max",
+   "detail": "longest_block 103 > 46"
+  },
+  {
+   "slide": 11,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 11,
+   "level": "beyond reference max",
+   "detail": "panels 4 > 0"
+  },
+  {
+   "slide": 11,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "words 125 > 46"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "words_small 25 > 0"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "text_blocks 14 > 6"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 3 > 0"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 12,
+   "level": "beyond reference max",
+   "detail": "boxes 6 > 0"
+  },
+  {
+   "slide": 13,
+   "level": "beyond reference max",
+   "detail": "words 96 > 46"
+  },
+  {
+   "slide": 13,
+   "level": "beyond reference max",
+   "detail": "words_small 38 > 0"
+  },
+  {
+   "slide": 13,
+   "level": "beyond reference max",
+   "detail": "text_blocks 15 > 6"
+  },
+  {
+   "slide": 13,
+   "level": "beyond reference max",
+   "detail": "boxes 8 > 0"
+  },
+  {
+   "slide": 14,
+   "level": "beyond reference max",
+   "detail": "words 87 > 46"
+  },
+  {
+   "slide": 14,
+   "level": "beyond reference max",
+   "detail": "words_small 36 > 0"
+  },
+  {
+   "slide": 14,
+   "level": "beyond reference max",
+   "detail": "text_blocks 14 > 6"
+  },
+  {
+   "slide": 14,
+   "level": "beyond reference max",
+   "detail": "boxes 7 > 0"
+  },
+  {
+   "slide": 15,
+   "level": "beyond reference max",
+   "detail": "words 101 > 46"
+  },
+  {
+   "slide": 15,
+   "level": "beyond reference max",
+   "detail": "words_small 14 > 0"
+  },
+  {
+   "slide": 15,
+   "level": "beyond reference max",
+   "detail": "text_blocks 8 > 6"
+  },
+  {
+   "slide": 15,
+   "level": "above reference p95",
+   "detail": "longest_block 33 > 28.2"
+  },
+  {
+   "slide": 15,
+   "level": "beyond reference max",
+   "detail": "panels 6 > 0"
+  },
+  {
+   "slide": 15,
+   "level": "above reference p95",
+   "detail": "salient 7 > 4.0"
+  },
+  {
+   "slide": 16,
+   "level": "beyond reference max",
+   "detail": "words 170 > 46"
+  },
+  {
+   "slide": 16,
+   "level": "beyond reference max",
+   "detail": "words_small 30 > 0"
+  },
+  {
+   "slide": 16,
+   "level": "beyond reference max",
+   "detail": "longest_block 95 > 46"
+  },
+  {
+   "slide": 16,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 16,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 17,
+   "level": "beyond reference max",
+   "detail": "words 100 > 46"
+  },
+  {
+   "slide": 17,
+   "level": "beyond reference max",
+   "detail": "words_small 32 > 0"
+  },
+  {
+   "slide": 17,
+   "level": "beyond reference max",
+   "detail": "text_blocks 26 > 6"
+  },
+  {
+   "slide": 17,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 17,
+   "level": "beyond reference max",
+   "detail": "boxes 9 > 0"
+  },
+  {
+   "slide": 18,
+   "level": "beyond reference max",
+   "detail": "words 137 > 46"
+  },
+  {
+   "slide": 18,
+   "level": "beyond reference max",
+   "detail": "words_small 52 > 0"
+  },
+  {
+   "slide": 18,
+   "level": "beyond reference max",
+   "detail": "text_blocks 22 > 6"
+  },
+  {
+   "slide": 18,
+   "level": "above reference p95",
+   "detail": "longest_block 31 > 28.2"
+  },
+  {
+   "slide": 18,
+   "level": "beyond reference max",
+   "detail": "boxes 3 > 0"
+  },
+  {
+   "slide": 19,
+   "level": "beyond reference max",
+   "detail": "words 124 > 46"
+  },
+  {
+   "slide": 19,
+   "level": "beyond reference max",
+   "detail": "words_small 75 > 0"
+  },
+  {
+   "slide": 19,
+   "level": "beyond reference max",
+   "detail": "text_blocks 7 > 6"
+  },
+  {
+   "slide": 19,
+   "level": "above reference p95",
+   "detail": "longest_block 46 > 28.2"
+  },
+  {
+   "slide": 19,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "words 119 > 46"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "words_small 53 > 0"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "text_blocks 17 > 6"
+  },
+  {
+   "slide": 20,
+   "level": "above reference p95",
+   "detail": "longest_block 31 > 28.2"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 20,
+   "level": "beyond reference max",
+   "detail": "boxes 10 > 0"
+  },
+  {
+   "slide": 20,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "words 118 > 46"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "words_small 20 > 0"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "text_blocks 11 > 6"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "longest_block 52 > 46"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 21,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 21,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 23,
+   "level": "beyond reference max",
+   "detail": "words 71 > 46"
+  },
+  {
+   "slide": 23,
+   "level": "above reference p95",
+   "detail": "text_blocks 6 > 5.0"
+  },
+  {
+   "slide": 23,
+   "level": "beyond reference max",
+   "detail": "panels 5 > 0"
+  },
+  {
+   "slide": 23,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 25,
+   "level": "beyond reference max",
+   "detail": "words 112 > 46"
+  },
+  {
+   "slide": 25,
+   "level": "beyond reference max",
+   "detail": "words_small 26 > 0"
+  },
+  {
+   "slide": 25,
+   "level": "beyond reference max",
+   "detail": "text_blocks 9 > 6"
+  },
+  {
+   "slide": 25,
+   "level": "above reference p95",
+   "detail": "longest_block 41 > 28.2"
+  },
+  {
+   "slide": 25,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 26,
+   "level": "beyond reference max",
+   "detail": "words 141 > 46"
+  },
+  {
+   "slide": 26,
+   "level": "beyond reference max",
+   "detail": "words_small 10 > 0"
+  },
+  {
+   "slide": 26,
+   "level": "beyond reference max",
+   "detail": "text_blocks 10 > 6"
+  },
+  {
+   "slide": 26,
+   "level": "above reference p95",
+   "detail": "longest_block 31 > 28.2"
+  },
+  {
+   "slide": 26,
+   "level": "beyond reference max",
+   "detail": "panels 2 > 0"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "words 124 > 46"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "words_small 64 > 0"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "text_blocks 18 > 6"
+  },
+  {
+   "slide": 27,
+   "level": "above reference p95",
+   "detail": "longest_block 35 > 28.2"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "panels 2 > 0"
+  },
+  {
+   "slide": 27,
+   "level": "beyond reference max",
+   "detail": "boxes 2 > 0"
+  },
+  {
+   "slide": 28,
+   "level": "beyond reference max",
+   "detail": "words 112 > 46"
+  },
+  {
+   "slide": 28,
+   "level": "beyond reference max",
+   "detail": "words_small 33 > 0"
+  },
+  {
+   "slide": 28,
+   "level": "beyond reference max",
+   "detail": "text_blocks 8 > 6"
+  },
+  {
+   "slide": 28,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 2 > 0"
+  },
+  {
+   "slide": 28,
+   "level": "beyond reference max",
+   "detail": "panels 3 > 0"
+  },
+  {
+   "slide": 28,
+   "level": "above reference p95",
+   "detail": "salient 7 > 4.0"
+  },
+  {
+   "slide": 29,
+   "level": "beyond reference max",
+   "detail": "words 104 > 46"
+  },
+  {
+   "slide": 29,
+   "level": "beyond reference max",
+   "detail": "words_small 75 > 0"
+  },
+  {
+   "slide": 29,
+   "level": "beyond reference max",
+   "detail": "text_blocks 16 > 6"
+  },
+  {
+   "slide": 29,
+   "level": "above reference p95",
+   "detail": "longest_block 29 > 28.2"
+  },
+  {
+   "slide": 29,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 30,
+   "level": "beyond reference max",
+   "detail": "words 104 > 46"
+  },
+  {
+   "slide": 30,
+   "level": "beyond reference max",
+   "detail": "words_small 41 > 0"
+  },
+  {
+   "slide": 30,
+   "level": "beyond reference max",
+   "detail": "text_blocks 14 > 6"
+  },
+  {
+   "slide": 30,
+   "level": "above reference p95",
+   "detail": "longest_block 29 > 28.2"
+  },
+  {
+   "slide": 30,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 31,
+   "level": "beyond reference max",
+   "detail": "words 129 > 46"
+  },
+  {
+   "slide": 31,
+   "level": "beyond reference max",
+   "detail": "words_small 10 > 0"
+  },
+  {
+   "slide": 31,
+   "level": "beyond reference max",
+   "detail": "longest_block 103 > 46"
+  },
+  {
+   "slide": 31,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 32,
+   "level": "beyond reference max",
+   "detail": "words 92 > 46"
+  },
+  {
+   "slide": 32,
+   "level": "beyond reference max",
+   "detail": "words_small 21 > 0"
+  },
+  {
+   "slide": 32,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 32,
+   "level": "beyond reference max",
+   "detail": "panels 3 > 0"
+  },
+  {
+   "slide": 32,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 34,
+   "level": "beyond reference max",
+   "detail": "words 104 > 46"
+  },
+  {
+   "slide": 34,
+   "level": "beyond reference max",
+   "detail": "words_small 35 > 0"
+  },
+  {
+   "slide": 34,
+   "level": "beyond reference max",
+   "detail": "text_blocks 8 > 6"
+  },
+  {
+   "slide": 34,
+   "level": "beyond reference max",
+   "detail": "longest_block 68 > 46"
+  },
+  {
+   "slide": 34,
+   "level": "beyond reference max",
+   "detail": "boxes 2 > 0"
+  },
+  {
+   "slide": 35,
+   "level": "beyond reference max",
+   "detail": "words 102 > 46"
+  },
+  {
+   "slide": 35,
+   "level": "beyond reference max",
+   "detail": "words_small 46 > 0"
+  },
+  {
+   "slide": 35,
+   "level": "beyond reference max",
+   "detail": "text_blocks 23 > 6"
+  },
+  {
+   "slide": 35,
+   "level": "above reference p95",
+   "detail": "longest_block 37 > 28.2"
+  },
+  {
+   "slide": 35,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 36,
+   "level": "beyond reference max",
+   "detail": "words 83 > 46"
+  },
+  {
+   "slide": 36,
+   "level": "beyond reference max",
+   "detail": "words_small 44 > 0"
+  },
+  {
+   "slide": 36,
+   "level": "beyond reference max",
+   "detail": "text_blocks 18 > 6"
+  },
+  {
+   "slide": 36,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 36,
+   "level": "beyond reference max",
+   "detail": "boxes 4 > 0"
+  },
+  {
+   "slide": 38,
+   "level": "beyond reference max",
+   "detail": "words 74 > 46"
+  },
+  {
+   "slide": 38,
+   "level": "beyond reference max",
+   "detail": "words_small 43 > 0"
+  },
+  {
+   "slide": 38,
+   "level": "beyond reference max",
+   "detail": "text_blocks 13 > 6"
+  },
+  {
+   "slide": 38,
+   "level": "above reference p95",
+   "detail": "longest_block 30 > 28.2"
+  },
+  {
+   "slide": 38,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 38,
+   "level": "beyond reference max",
+   "detail": "boxes 8 > 0"
+  },
+  {
+   "slide": 39,
+   "level": "beyond reference max",
+   "detail": "words 83 > 46"
+  },
+  {
+   "slide": 39,
+   "level": "beyond reference max",
+   "detail": "words_small 15 > 0"
+  },
+  {
+   "slide": 39,
+   "level": "above reference p95",
+   "detail": "longest_block 31 > 28.2"
+  },
+  {
+   "slide": 39,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 39,
+   "level": "beyond reference max",
+   "detail": "panels 1 > 0"
+  },
+  {
+   "slide": 40,
+   "level": "beyond reference max",
+   "detail": "words 102 > 46"
+  },
+  {
+   "slide": 40,
+   "level": "beyond reference max",
+   "detail": "text_blocks 8 > 6"
+  },
+  {
+   "slide": 40,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 40,
+   "level": "beyond reference max",
+   "detail": "boxes 3 > 0"
+  },
+  {
+   "slide": 40,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 41,
+   "level": "beyond reference max",
+   "detail": "words 125 > 46"
+  },
+  {
+   "slide": 41,
+   "level": "beyond reference max",
+   "detail": "words_small 42 > 0"
+  },
+  {
+   "slide": 41,
+   "level": "beyond reference max",
+   "detail": "text_blocks 9 > 6"
+  },
+  {
+   "slide": 41,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 41,
+   "level": "beyond reference max",
+   "detail": "panels 5 > 0"
+  },
+  {
+   "slide": 41,
+   "level": "above reference p95",
+   "detail": "salient 7 > 4.0"
+  },
+  {
+   "slide": 42,
+   "level": "beyond reference max",
+   "detail": "words 113 > 46"
+  },
+  {
+   "slide": 42,
+   "level": "beyond reference max",
+   "detail": "words_small 4 > 0"
+  },
+  {
+   "slide": 42,
+   "level": "beyond reference max",
+   "detail": "text_blocks 23 > 6"
+  },
+  {
+   "slide": 42,
+   "level": "beyond reference max",
+   "detail": "panels 3 > 0"
+  },
+  {
+   "slide": 42,
+   "level": "beyond reference max",
+   "detail": "boxes 15 > 0"
+  },
+  {
+   "slide": 42,
+   "level": "above reference p95",
+   "detail": "salient 5 > 4.0"
+  },
+  {
+   "slide": 43,
+   "level": "beyond reference max",
+   "detail": "words 86 > 46"
+  },
+  {
+   "slide": 43,
+   "level": "beyond reference max",
+   "detail": "words_small 4 > 0"
+  },
+  {
+   "slide": 43,
+   "level": "beyond reference max",
+   "detail": "text_blocks 11 > 6"
+  },
+  {
+   "slide": 43,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 43,
+   "level": "beyond reference max",
+   "detail": "panels 2 > 0"
+  },
+  {
+   "slide": 44,
+   "level": "beyond reference max",
+   "detail": "words 61 > 46"
+  },
+  {
+   "slide": 44,
+   "level": "beyond reference max",
+   "detail": "words_small 7 > 0"
+  },
+  {
+   "slide": 44,
+   "level": "beyond reference max",
+   "detail": "text_blocks 7 > 6"
+  },
+  {
+   "slide": 44,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 1 > 0"
+  },
+  {
+   "slide": 45,
+   "level": "beyond reference max",
+   "detail": "words 92 > 46"
+  },
+  {
+   "slide": 45,
+   "level": "above reference p95",
+   "detail": "text_blocks 6 > 5.0"
+  },
+  {
+   "slide": 45,
+   "level": "above reference p95",
+   "detail": "longest_block 36 > 28.2"
+  },
+  {
+   "slide": 46,
+   "level": "beyond reference max",
+   "detail": "words 101 > 46"
+  },
+  {
+   "slide": 46,
+   "level": "above reference p95",
+   "detail": "text_blocks 6 > 5.0"
+  },
+  {
+   "slide": 46,
+   "level": "beyond reference max",
+   "detail": "prose_paragraphs 3 > 0"
+  },
+  {
+   "slide": 46,
+   "level": "beyond reference max",
+   "detail": "panels 3 > 0"
+  },
+  {
+   "slide": 46,
+   "level": "above reference p95",
+   "detail": "salient 6 > 4.0"
+  }
+ ],
+ "slides": [
+  {
+   "number": 1,
+   "title": "Homeostasis-at-homeW11 · Closing the Human Loop",
+   "kind": "cover",
+   "backup": false,
+   "declared_role": "cover",
+   "beat": null,
+   "composition": "statement",
+   "words": 7,
+   "words_small": 0,
+   "text_blocks": 1,
+   "longest_block": 7,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 0,
+   "notes_words": 86,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 24.0
+  },
+  {
+   "number": 2,
+   "title": "I · What we built",
+   "kind": "divider",
+   "backup": false,
+   "declared_role": "section",
+   "beat": "recap",
+   "composition": "statement",
+   "words": 4,
+   "words_small": 0,
+   "text_blocks": 1,
+   "longest_block": 4,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 0,
+   "notes_words": 9,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 20.0
+  },
+  {
+   "number": 3,
+   "title": "Where we left off",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "science",
+   "beat": "recap",
+   "composition": "text",
+   "words": 96,
+   "words_small": 13,
+   "text_blocks": 4,
+   "longest_block": 43,
+   "prose_paragraphs": 1,
+   "symbolic_words": 8,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 2,
+   "notes_words": 270,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 17.0
+  },
+  {
+   "number": 4,
+   "title": "Today's loop (scripted resident, probe)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "gif",
+   "beat": "loop",
+   "composition": "animation-led",
+   "words": 0,
+   "words_small": 0,
+   "text_blocks": 0,
+   "longest_block": 0,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 1,
+   "media_area": 0.66,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 1,
+   "notes_words": 468,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [
+    {
+     "width": 1600,
+     "height": 900,
+     "frames": 587,
+     "loop_s": 58.7,
+     "fps_median": 10.0,
+     "zero_delay_frames": 0,
+     "target": "image1.gif",
+     "area": 0.66
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "What happened in that clip",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "loop",
+   "composition": "text-panels",
+   "words": 107,
+   "words_small": 77,
+   "text_blocks": 24,
+   "longest_block": 19,
+   "prose_paragraphs": 0,
+   "symbolic_words": 18,
+   "panels": 4,
+   "boxes": 3,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 1,
+   "connectors": 0,
+   "offstage": 31,
+   "salient": 5,
+   "notes_words": 576,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 6,
+   "title": "One closed loop, two sides",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "architecture",
+   "composition": "text-panels",
+   "words": 99,
+   "words_small": 51,
+   "text_blocks": 17,
+   "longest_block": 21,
+   "prose_paragraphs": 1,
+   "symbolic_words": 31,
+   "panels": 6,
+   "boxes": 6,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 3,
+   "offstage": 9,
+   "salient": 7,
+   "notes_words": 360,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 7 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 7,
+   "title": "The robot cannot read the resident",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "morph",
+   "beat": "architecture",
+   "composition": "text-panels",
+   "words": 88,
+   "words_small": 51,
+   "text_blocks": 18,
+   "longest_block": 14,
+   "prose_paragraphs": 0,
+   "symbolic_words": 10,
+   "panels": 5,
+   "boxes": 7,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 3,
+   "offstage": 10,
+   "salient": 5,
+   "notes_words": 209,
+   "layout_repeats": [
+    6
+   ],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 8,
+   "title": "A household = sets of acceptable places",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "box-diagram",
+   "words": 121,
+   "words_small": 45,
+   "text_blocks": 12,
+   "longest_block": 34,
+   "prose_paragraphs": 1,
+   "symbolic_words": 86,
+   "panels": 1,
+   "boxes": 6,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 3,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 4,
+   "notes_words": 290,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.0
+  },
+  {
+   "number": 9,
+   "title": "Four authored households (2 × 2)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "text-panels",
+   "words": 100,
+   "words_small": 13,
+   "text_blocks": 10,
+   "longest_block": 28,
+   "prose_paragraphs": 1,
+   "symbolic_words": 51,
+   "panels": 4,
+   "boxes": 4,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 284,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 10,
+   "title": "From household profile to behaviour",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "text-panels",
+   "words": 88,
+   "words_small": 7,
+   "text_blocks": 9,
+   "longest_block": 14,
+   "prose_paragraphs": 0,
+   "symbolic_words": 15,
+   "panels": 5,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 10,
+   "salient": 5,
+   "notes_words": 235,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.5
+  },
+  {
+   "number": 11,
+   "title": "Interrupted Cooking: scripted structure",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "text-panels",
+   "words": 166,
+   "words_small": 30,
+   "text_blocks": 6,
+   "longest_block": 103,
+   "prose_paragraphs": 1,
+   "symbolic_words": 103,
+   "panels": 4,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 2,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 484,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 12,
+   "title": "Consequences are generated by the world",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "box-diagram",
+   "words": 125,
+   "words_small": 25,
+   "text_blocks": 14,
+   "longest_block": 25,
+   "prose_paragraphs": 3,
+   "symbolic_words": 22,
+   "panels": 1,
+   "boxes": 6,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 5,
+   "salient": 4,
+   "notes_words": 344,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 14.0
+  },
+  {
+   "number": 13,
+   "title": "Where does the resident look first?",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "box-diagram",
+   "words": 96,
+   "words_small": 38,
+   "text_blocks": 15,
+   "longest_block": 22,
+   "prose_paragraphs": 0,
+   "symbolic_words": 39,
+   "panels": 0,
+   "boxes": 8,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 1,
+   "connectors": 3,
+   "offstage": 1,
+   "salient": 3,
+   "notes_words": 214,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 14,
+   "title": "Where does the resident look first?",
+   "kind": "build",
+   "backup": false,
+   "declared_role": "morph",
+   "beat": "human-model",
+   "composition": "box-diagram",
+   "words": 87,
+   "words_small": 36,
+   "text_blocks": 14,
+   "longest_block": 17,
+   "prose_paragraphs": 0,
+   "symbolic_words": 41,
+   "panels": 0,
+   "boxes": 7,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 1,
+   "connectors": 2,
+   "offstage": 1,
+   "salient": 3,
+   "notes_words": 231,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 15,
+   "title": "What the resident knows: memory",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "text-panels",
+   "words": 101,
+   "words_small": 14,
+   "text_blocks": 8,
+   "longest_block": 33,
+   "prose_paragraphs": 0,
+   "symbolic_words": 40,
+   "panels": 6,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 4,
+   "offstage": 0,
+   "salient": 7,
+   "notes_words": 304,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 7 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 16,
+   "title": "Adding an activity: tea",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "human-model",
+   "composition": "symbolic-text",
+   "words": 170,
+   "words_small": 30,
+   "text_blocks": 5,
+   "longest_block": 95,
+   "prose_paragraphs": 1,
+   "symbolic_words": 95,
+   "panels": 1,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 4,
+   "notes_words": 267,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 17,
+   "title": "From a household decision to motion",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "perception-execution",
+   "composition": "box-diagram",
+   "words": 100,
+   "words_small": 32,
+   "text_blocks": 26,
+   "longest_block": 18,
+   "prose_paragraphs": 0,
+   "symbolic_words": 4,
+   "panels": 1,
+   "boxes": 9,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 4,
+   "connectors": 0,
+   "offstage": 8,
+   "salient": 3,
+   "notes_words": 207,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 18,
+   "title": "Detecting two boxes ≠ knowing the spice",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "perception-execution",
+   "composition": "box-diagram",
+   "words": 137,
+   "words_small": 52,
+   "text_blocks": 22,
+   "longest_block": 31,
+   "prose_paragraphs": 0,
+   "symbolic_words": 28,
+   "panels": 0,
+   "boxes": 3,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 11,
+   "connectors": 2,
+   "offstage": 0,
+   "salient": 3,
+   "notes_words": 337,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 19,
+   "title": "Execution world vs planning world",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "perception-execution",
+   "composition": "table/chart",
+   "words": 124,
+   "words_small": 75,
+   "text_blocks": 7,
+   "longest_block": 46,
+   "prose_paragraphs": 0,
+   "symbolic_words": 41,
+   "panels": 1,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 2,
+   "salient": 4,
+   "notes_words": 428,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 20,
+   "title": "Plan in the model, act in the world",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "perception-execution",
+   "composition": "box-diagram",
+   "words": 119,
+   "words_small": 53,
+   "text_blocks": 17,
+   "longest_block": 31,
+   "prose_paragraphs": 1,
+   "symbolic_words": 4,
+   "panels": 1,
+   "boxes": 10,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 1,
+   "connectors": 3,
+   "offstage": 4,
+   "salient": 5,
+   "notes_words": 332,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 21,
+   "title": "Sensor-derived MOVEs: what we verified",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "perception-execution",
+   "composition": "big-number",
+   "words": 118,
+   "words_small": 20,
+   "text_blocks": 11,
+   "longest_block": 52,
+   "prose_paragraphs": 1,
+   "symbolic_words": 9,
+   "panels": 1,
+   "boxes": 0,
+   "big_numbers": 3,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 369,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 3 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 22,
+   "title": "II · What we discovered",
+   "kind": "divider",
+   "backup": false,
+   "declared_role": "section",
+   "beat": "same-move",
+   "composition": "statement",
+   "words": 5,
+   "words_small": 0,
+   "text_blocks": 1,
+   "longest_block": 5,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 0,
+   "notes_words": 25,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 20.0
+  },
+  {
+   "number": 23,
+   "title": "Correct placement ≠ help",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "science",
+   "beat": "same-move",
+   "composition": "text-panels",
+   "words": 71,
+   "words_small": 0,
+   "text_blocks": 6,
+   "longest_block": 14,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 5,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 4,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 136,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.5
+  },
+  {
+   "number": 24,
+   "title": "Same MOVE, two futures (panels unsynced)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "gif",
+   "beat": "same-move",
+   "composition": "animation-led",
+   "words": 0,
+   "words_small": 0,
+   "text_blocks": 0,
+   "longest_block": 0,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 1,
+   "media_area": 0.66,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 1,
+   "notes_words": 169,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [
+    {
+     "width": 1600,
+     "height": 900,
+     "frames": 620,
+     "loop_s": 62.0,
+     "fps_median": 10.0,
+     "zero_delay_frames": 0,
+     "target": "image2.gif",
+     "area": 0.66
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "One relocation: −7 s in A, +2 s in B",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "same-move",
+   "composition": "text",
+   "words": 112,
+   "words_small": 26,
+   "text_blocks": 9,
+   "longest_block": 41,
+   "prose_paragraphs": 1,
+   "symbolic_words": 37,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 2,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 3,
+   "notes_words": 365,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 26,
+   "title": "Two outcomes, never one score",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "metrics",
+   "composition": "text-panels",
+   "words": 141,
+   "words_small": 10,
+   "text_blocks": 10,
+   "longest_block": 31,
+   "prose_paragraphs": 0,
+   "symbolic_words": 93,
+   "panels": 2,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 4,
+   "notes_words": 386,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.5
+  },
+  {
+   "number": 27,
+   "title": "Burden counts only resting objects",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "metrics",
+   "composition": "text-panels",
+   "words": 124,
+   "words_small": 64,
+   "text_blocks": 18,
+   "longest_block": 35,
+   "prose_paragraphs": 1,
+   "symbolic_words": 68,
+   "panels": 2,
+   "boxes": 2,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 2,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 3,
+   "notes_words": 364,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram"
+   ],
+   "gifs": [],
+   "size_median": 11.0
+  },
+  {
+   "number": 28,
+   "title": "Controlled probe study: design",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "metrics",
+   "composition": "table/chart",
+   "words": 112,
+   "words_small": 33,
+   "text_blocks": 8,
+   "longest_block": 24,
+   "prose_paragraphs": 2,
+   "symbolic_words": 16,
+   "panels": 3,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 2,
+   "salient": 7,
+   "notes_words": 313,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 7 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 29,
+   "title": "Effort sees WHEN; burden sees WHERE",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "metrics",
+   "composition": "text",
+   "words": 104,
+   "words_small": 75,
+   "text_blocks": 16,
+   "longest_block": 29,
+   "prose_paragraphs": 1,
+   "symbolic_words": 45,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 3,
+   "connectors": 0,
+   "offstage": 11,
+   "salient": 2,
+   "notes_words": 354,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram"
+   ],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 30,
+   "title": "Resident assumptions flip the sign",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "comparison",
+   "beat": "metrics",
+   "composition": "text",
+   "words": 104,
+   "words_small": 41,
+   "text_blocks": 14,
+   "longest_block": 29,
+   "prose_paragraphs": 1,
+   "symbolic_words": 29,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 2,
+   "connectors": 0,
+   "offstage": 5,
+   "salient": 2,
+   "notes_words": 298,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared comparison but no picture, chart, table, big number or drawn diagram"
+   ],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 31,
+   "title": "What the metrics cannot see (yet)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "limitations",
+   "beat": "metrics",
+   "composition": "text",
+   "words": 129,
+   "words_small": 10,
+   "text_blocks": 3,
+   "longest_block": 103,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 2,
+   "notes_words": 185,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 14.5
+  },
+  {
+   "number": 32,
+   "title": "Seeing a person ≠ seeing what they did",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "science",
+   "beat": "observation",
+   "composition": "text-panels",
+   "words": 92,
+   "words_small": 21,
+   "text_blocks": 5,
+   "longest_block": 21,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 3,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 257,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 1 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.0
+  },
+  {
+   "number": 33,
+   "title": "Four cameras, one instant (replay)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "gif",
+   "beat": "observation",
+   "composition": "animation-led",
+   "words": 0,
+   "words_small": 0,
+   "text_blocks": 0,
+   "longest_block": 0,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 1,
+   "media_area": 0.66,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 1,
+   "notes_words": 204,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [
+    {
+     "width": 1600,
+     "height": 900,
+     "frames": 10,
+     "loop_s": 30.0,
+     "fps_median": 0.3,
+     "zero_delay_frames": 0,
+     "target": "image3.gif",
+     "area": 0.66
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Why onboard views fail at the counter",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "observation",
+   "composition": "drawn-diagram",
+   "words": 104,
+   "words_small": 35,
+   "text_blocks": 8,
+   "longest_block": 68,
+   "prose_paragraphs": 0,
+   "symbolic_words": 7,
+   "panels": 0,
+   "boxes": 2,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 5,
+   "connectors": 5,
+   "offstage": 2,
+   "salient": 1,
+   "notes_words": 292,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 35,
+   "title": "Observation configurations (replay)",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "observation",
+   "composition": "drawn-diagram",
+   "words": 102,
+   "words_small": 46,
+   "text_blocks": 23,
+   "longest_block": 37,
+   "prose_paragraphs": 1,
+   "symbolic_words": 10,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 6,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 1,
+   "notes_words": 458,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 36,
+   "title": "A 20 s interaction between two snapshots",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "observation",
+   "composition": "box-diagram",
+   "words": 83,
+   "words_small": 44,
+   "text_blocks": 18,
+   "longest_block": 28,
+   "prose_paragraphs": 1,
+   "symbolic_words": 23,
+   "panels": 0,
+   "boxes": 4,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 4,
+   "connectors": 0,
+   "offstage": 25,
+   "salient": 2,
+   "notes_words": 221,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 11.0
+  },
+  {
+   "number": 37,
+   "title": "III · Where we should go",
+   "kind": "divider",
+   "backup": false,
+   "declared_role": "section",
+   "beat": "bounded-setting",
+   "composition": "statement",
+   "words": 5,
+   "words_small": 0,
+   "text_blocks": 1,
+   "longest_block": 5,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 0,
+   "notes_words": 12,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 20.0
+  },
+  {
+   "number": 38,
+   "title": "Proposed: a bounded kitchen workspace",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "next",
+   "beat": "bounded-setting",
+   "composition": "box-diagram",
+   "words": 74,
+   "words_small": 43,
+   "text_blocks": 13,
+   "longest_block": 30,
+   "prose_paragraphs": 1,
+   "symbolic_words": 3,
+   "panels": 0,
+   "boxes": 8,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 1,
+   "connectors": 3,
+   "offstage": 1,
+   "salient": 2,
+   "notes_words": 324,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 39,
+   "title": "Proposed scope: what it keeps, defers",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "next",
+   "beat": "bounded-setting",
+   "composition": "text",
+   "words": 83,
+   "words_small": 15,
+   "text_blocks": 4,
+   "longest_block": 31,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 1,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 4,
+   "notes_words": 231,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 2 focal points; 4 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.0
+  },
+  {
+   "number": 40,
+   "title": "Three channels the robot can learn from",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "channels",
+   "composition": "box-diagram",
+   "words": 102,
+   "words_small": 0,
+   "text_blocks": 8,
+   "longest_block": 21,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 3,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 5,
+   "notes_words": 204,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 13.0
+  },
+  {
+   "number": 41,
+   "title": "Feedback comes from resident experience",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "channels",
+   "composition": "text-panels",
+   "words": 125,
+   "words_small": 42,
+   "text_blocks": 9,
+   "longest_block": 26,
+   "prose_paragraphs": 1,
+   "symbolic_words": 44,
+   "panels": 5,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 3,
+   "salient": 7,
+   "notes_words": 415,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 7 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 42,
+   "title": "Days, not reset episodes",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "finding",
+   "beat": "deployment",
+   "composition": "text-panels",
+   "words": 113,
+   "words_small": 4,
+   "text_blocks": 23,
+   "longest_block": 20,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 3,
+   "boxes": 15,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 5,
+   "notes_words": 410,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram",
+    "declared 2 focal points; 5 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 43,
+   "title": "Robot actions censor WHEN evidence",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "science",
+   "beat": "question-decisions",
+   "composition": "text-panels",
+   "words": 86,
+   "words_small": 4,
+   "text_blocks": 11,
+   "longest_block": 24,
+   "prose_paragraphs": 1,
+   "symbolic_words": 16,
+   "panels": 2,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 4,
+   "connectors": 0,
+   "offstage": 3,
+   "salient": 3,
+   "notes_words": 415,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.5
+  },
+  {
+   "number": 44,
+   "title": "The next research question",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "science",
+   "beat": "question-decisions",
+   "composition": "text",
+   "words": 61,
+   "words_small": 7,
+   "text_blocks": 7,
+   "longest_block": 20,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 1,
+   "salient": 1,
+   "notes_words": 131,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 13.5
+  },
+  {
+   "number": 45,
+   "title": "Verified · scoped · open",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "limitations",
+   "beat": "question-decisions",
+   "composition": "text",
+   "words": 92,
+   "words_small": 0,
+   "text_blocks": 6,
+   "longest_block": 36,
+   "prose_paragraphs": 0,
+   "symbolic_words": 5,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 3,
+   "salient": 3,
+   "notes_words": 174,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 14.0
+  },
+  {
+   "number": 46,
+   "title": "Three decisions for today",
+   "kind": "message",
+   "backup": false,
+   "declared_role": "next",
+   "beat": "question-decisions",
+   "composition": "text-panels",
+   "words": 101,
+   "words_small": 0,
+   "text_blocks": 6,
+   "longest_block": 24,
+   "prose_paragraphs": 3,
+   "symbolic_words": 0,
+   "panels": 3,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 6,
+   "notes_words": 318,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared 3 focal points; 6 salient objects estimated"
+   ],
+   "gifs": [],
+   "size_median": 14.0
+  },
+  {
+   "number": 47,
+   "title": "Backup",
+   "kind": "divider",
+   "backup": true,
+   "declared_role": "section",
+   "beat": null,
+   "composition": "statement",
+   "words": 0,
+   "words_small": 0,
+   "text_blocks": 0,
+   "longest_block": 0,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 0,
+   "notes_words": 2,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": []
+  },
+  {
+   "number": 48,
+   "title": "Backup: what 'strict' means",
+   "kind": "message",
+   "backup": true,
+   "declared_role": "finding",
+   "beat": null,
+   "composition": "text",
+   "words": 86,
+   "words_small": 6,
+   "text_blocks": 5,
+   "longest_block": 42,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 0,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 2,
+   "notes_words": 111,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [
+    "declared finding but no picture, chart, table, big number or drawn diagram"
+   ],
+   "gifs": [],
+   "size_median": 14.0
+  },
+  {
+   "number": 49,
+   "title": "Backup: identity continuity v1 → v2.2",
+   "kind": "message",
+   "backup": true,
+   "declared_role": "finding",
+   "beat": null,
+   "composition": "table/chart",
+   "words": 142,
+   "words_small": 16,
+   "text_blocks": 3,
+   "longest_block": 88,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 3,
+   "notes_words": 155,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 50,
+   "title": "Backup: all observation configurations",
+   "kind": "message",
+   "backup": true,
+   "declared_role": "finding",
+   "beat": null,
+   "composition": "table/chart",
+   "words": 122,
+   "words_small": 11,
+   "text_blocks": 3,
+   "longest_block": 81,
+   "prose_paragraphs": 1,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 2,
+   "notes_words": 68,
+   "layout_repeats": [
+    49
+   ],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.0
+  },
+  {
+   "number": 51,
+   "title": "Backup: probe cells used in the deck",
+   "kind": "message",
+   "backup": true,
+   "declared_role": "finding",
+   "beat": null,
+   "composition": "table/chart",
+   "words": 111,
+   "words_small": 111,
+   "text_blocks": 2,
+   "longest_block": 93,
+   "prose_paragraphs": 0,
+   "symbolic_words": 0,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 2,
+   "notes_words": 66,
+   "layout_repeats": [],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 11.5
+  },
+  {
+   "number": 52,
+   "title": "Backup: search orders in detail",
+   "kind": "message",
+   "backup": true,
+   "declared_role": "finding",
+   "beat": null,
+   "composition": "table/chart",
+   "words": 106,
+   "words_small": 14,
+   "text_blocks": 3,
+   "longest_block": 64,
+   "prose_paragraphs": 1,
+   "symbolic_words": 78,
+   "panels": 0,
+   "boxes": 0,
+   "big_numbers": 0,
+   "pictures": 0,
+   "media_area": 0.0,
+   "charts": 0,
+   "tables": 1,
+   "drawn": 0,
+   "connectors": 0,
+   "offstage": 0,
+   "salient": 2,
+   "notes_words": 50,
+   "layout_repeats": [
+    49,
+    50
+   ],
+   "content_overlaps": [],
+   "role_concerns": [],
+   "gifs": [],
+   "size_median": 12.0
+  }
+ ]
+}

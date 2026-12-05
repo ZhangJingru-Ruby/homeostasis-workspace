@@ -1,4 +1,26 @@
-# v0.2 validation record
+# v0.3 validation record
+
+Date: 2026-12-05 (prpl-ws-0). Template unchanged from v0.2: SHA-256 `a66c3b38…c7605`; v0.2 is recoverable at git tag `ruby-research-slides-v0.2` (= a8e06076).
+
+| Check | Result |
+|---|---|
+| Inspector + audit regression (`self_test.py`) | Passed: 50 cases (34 v0.2 cases unchanged + V01–V07 + A01–A05) |
+| Template inspector `--strict` (v0.3) | Passed: 0 errors, 0 warnings |
+| Template rebuild from W09 | Passed: byte-identical to the asset, leak scan 68 probes / 0 leaks |
+| E2E smoke (`e2e_smoke.sh`, v0.2 manifest) | Passed: validate.py, inspector `--strict`, placeholder grep |
+| Real-deck evaluation A (7 approved decks) | Done: profile in `references/reference-profile.json`; table in `evals/real-decks/README.md` |
+| Real-deck evaluation B (W11 v1) | Passed with limits: 6 of 8 known failure modes flagged, 1 partly (repetition visible in composition classes, while the layout-signature detector found only 1 repeat), 1 needs a human (style resemblance); no hard-coded counts |
+| Evaluation C (long brief → Gates A+B) | Done by the skill's author (bias noted); independent run not done (needs Ruby's approval) |
+| Evaluation D (4 Gate C samples) | Inspector `--strict` 0 errors; `validate.py` passed; grep 0; LibreOffice render at 150 dpi, all slides inspected, 3 fix rounds; audit: 0 panels / 0 boxes, median 38.5 words per slide (above W09 p95) |
+| Claude Code discovery | Passed: harness lists the v0.3 description |
+| Ruby's design review of the samples | **Not run** (pending) |
+| Microsoft PowerPoint render, Morph, GIF playback, sketched outline | **Not run** |
+
+Morph and GIF playback were not verified in Microsoft PowerPoint.
+
+---
+
+# v0.2 validation record (kept)
 
 Date: 2026-12-04 (prpl-ws-0, local EST). Template SHA-256 `a66c3b38a611e55fd58a3f970ba6657b1ce0d1574ac38af0c4f6c439d3a7c605`; pptx skill `anthropics/skills@c82f95bc9d46711013adb11f692bcd915f559ce0`.
 

@@ -1,0 +1,13 @@
+{
+ "created": "2026-12-05",
+ "gif": "media/V1_four_cameras_1080p_3s.gif",
+ "gif_sha256": "eb8d3bf6f80d19165084dfc958a664949baba3afae6c9ee9a3f0e632c793bb17",
+ "source": "weeks/W11_2026-12-07_closing-the-human-loop/experiments/P4/media/V1_observation_comparison.mp4",
+ "source_sha256": "8ebdb15b83a703ced25ef71acd8dae8cd838f7107a680f67ea862d68e65c31b2",
+ "source_probe": "1920x1080, 30 fps, 900 frames, 30.0 s",
+ "finding": "the source is a slideshow of 10 renders, each held 3 s: within each 3 s window no pixel differs by > 40 grey levels (codec noise), consecutive windows differ by 8k-68k pixels",
+ "conversion": "frames extracted at t = 3k + 1.5 s (k = 0..9) at 1920x1080; ffmpeg -framerate 1/3 ... palettegen=stats_mode=full:max_colors=256, paletteuse=dither=sierra2_4a, -loop 0",
+ "result": "1920x1080, 10 frames, 300 cs each = 30.0 s loop: resolution and cadence preserved, no temporal compression, frame order unchanged",
+ "slides_crop": "slides 3-4 crop two of the four bottom-strip views with srcRect (non-destructive): onboard P_back wrist x 8-478, external corner x 964-1434, y 812-1063 px",
+ "inspected": "frame 3 strip viewed after conversion (labels legible, colours intact); playback not verified in PowerPoint"
+}

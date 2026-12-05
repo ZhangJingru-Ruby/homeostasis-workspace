@@ -1,32 +1,22 @@
-# Minimal reproducible test plan (v0.2)
+# Minimal reproducible test plan (v0.3)
 
-## Workstation (static)
+## Workstation (static, structural)
 
-1. `python3 -I scripts/self_test.py` — inspector regression tests built by mutating the template; must print `Inspector regression tests passed`.
-2. `python3 -I scripts/inspect_pptx.py assets/ruby-template.pptx --strict` — must report zero errors and zero warnings.
-3. `bash evals/e2e_smoke.sh <empty dir>` — builds a 6-slide synthetic TEST deck through the documented workflow (unpack → `add_slide.py` ×3 → text and position edits → zip). It then runs `validate.py --original`, the inspector with a manifest under `--strict`, and the placeholder grep. All must pass. The deck is clearly labelled TEST and contains no experimental claims.
-4. `bash scripts/render_deck.sh <dir>/test-deck.pptx <dir>/render` — must produce one PNG per slide and a receipt; inspect every PNG.
-5. Template reproducibility: `python3 -I scripts/build_template.py "<W09 source pptx>" <dir>/ruby-template.pptx` must reproduce `assets/ruby-template.pptx` byte-for-byte (compare against `template_sha256` in `assets/provenance.json`), with the leak scan reporting 0 leaks.
+1. `python3 -I scripts/self_test.py` → `Inspector regression tests passed` (50 cases: the 34 from v0.2 plus V01–V07 manifest/media rules and A01–A05 audit).
+2. `python3 -I scripts/inspect_pptx.py assets/ruby-template.pptx --strict` → 0 errors, 0 warnings.
+3. `bash evals/e2e_smoke.sh <empty dir>`: the 6-slide synthetic TEST deck passes `validate.py --original`, inspector `--strict` and the placeholder grep (v0.2 manifest still valid).
+4. Template reproducibility: `python3 -I scripts/build_template.py "<W09 source pptx>" <dir>/t.pptx` equals `assets/ruby-template.pptx` byte for byte (`template_sha256` in `assets/provenance.json`), leak scan 0.
+5. `bash scripts/render_deck.sh <deck> <dir>` → one PNG per slide plus a receipt; inspect every PNG.
 
-## Ruby's Mac (render and playback)
+## Real decks (presentation quality)
 
-6. Copy the e2e test deck (or the first real deck) to the Mac and follow "Render and playback on Ruby's Mac" in `references/morph-media-qa.md`. Record PowerPoint/macOS versions, the PNG folder, and pass/fail for the Morph pair (slides 3→4) and for a GIF hero slide.
+6. **A. Calibration.** `python3 -I scripts/audit_deck.py --calibrate weeks/W0{1,2,3,4,5,7,9}_*/slides/*Homeostasis*.pptx --out references/reference-profile.json`. Re-run after Ruby approves a new deck, and record which decks are in the profile.
+7. **B. Negative example.** Audit W11 draft v1 with its manifest and `evals/real-decks/w11-draft-v1-overlay.json`. The known failures in `evals/real-decks/README.md` must still be flagged: length, text burden, panels and boxes, evidence share, beat placement, GIF cadence.
+8. **C. Long brief.** Apply Gates A and B to a substantial content brief. Check that selection (an omitted list exists), beat order and budget, the visual mechanism per row, and build states are all present. A run by an independent agent is preferred; it needs Ruby's approval.
+9. **D. Samples.** Build 2–3 Gate C slides from real content, then render them, audit them, compose a sheet against W09, and get Ruby's verdict.
 
-## Acceptance cases
+## Ruby's Mac
 
-| Case | What | Where checked |
-|---|---|---|
-| T01 | Cover composition, Times New Roman | inspector (font) + Mac render |
-| T02 | Consolas everywhere else, including inherited text; declared font exceptions | `self_test.py` + Mac render |
-| T03 | Fixed background; unique session colors; rendered title color = declared; subsections | `self_test.py` |
-| T04 | Focal and message limits (declared) | `self_test.py` + human review |
-| T05 | GIF hero: one GIF, at most a title, aspect, size | `self_test.py` + Mac playback |
-| T06 | 2-second byObject Morph, declared exceptions, continuity candidates | `self_test.py` + Mac Slide Show |
-| T07 | Editability (native text/shapes) | human review on the Mac |
-| T08 | Evidence provenance; verified needs evidence; unproven claims visibly labelled | `self_test.py` + storyboard review |
-| T09 | Visual QA of every slide | `render_deck.sh` on prpl-ws-0 (conservative width) + Mac PNG export (exact typography) |
-| T10 | Actual PowerPoint playback | Mac Slide Show |
-| T11 | Mentor Lens: science slide, limitations/next slide, Lens 2 info source, verdicts, BLOCKER fails | `self_test.py` |
-| T12 | Workflow interoperability with the pinned pptx skill | `e2e_smoke.sh` |
+10. Render and Slide Show per `references/morph-media-qa.md`: fonts, sketched red outline, Morph pairs, a full GIF loop. Record pass or fail.
 
-Mark any case not performed as **not run**, never passed. The static tests validate the utilities and the workflow, not PowerPoint rendering or playback.
+Mark anything not performed as **not run**, never passed. Passing structural tests and diagnostics never shows that a deck communicates well.
