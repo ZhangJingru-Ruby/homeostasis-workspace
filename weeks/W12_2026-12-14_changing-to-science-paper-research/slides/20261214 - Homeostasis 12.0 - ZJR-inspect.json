@@ -1,0 +1,343 @@
+{
+  "inspector_version": "0.3.1",
+  "file": "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/20261214 - Homeostasis 12.0 - ZJR.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "part": "ppt/slides/slide1.xml",
+      "text": "Where Next for Homeostasis?Revisiting Proactive AssistanceThree Candidate Research DirectionsPreliminary Literature Review · W12Jingru Zhang2026-12-14",
+      "fonts": [
+        "Times New Roman"
+      ],
+      "objects": [
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": null
+    },
+    {
+      "number": 2,
+      "part": "ppt/slides/slide3.xml",
+      "text": "1. Patel's Proactive Assistance FrameworkPatel & Chernova, 2026 · Robots That Take InitiativeHuman:     a_h = π_h(s, g)Robot:     a_r = π_r(g, π_h, s, ξ)           # unprompted:  π_r(s, ξ)Joint:     h",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": [
+        "F49BA1"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "ppt/slides/slide10.xml",
+      "text": "2. What Existing Work OptimizesTask-Centered AssistanceAnticipate human needsSupport ongoing / future tasksPatel et al., 2023Patel & Chernova, 2026Zhang et al., 2026Lee et al., 2026Placement-Centered ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "ppt/slides/slide11.xml",
+      "text": "2. A State Worth MaintainingPersistent Household-State MaintenanceWHERE     ·  Household-specific preferencesWHEN      ·  Unfinished activities & future needsOVER TIME ·  Desirable states without expl",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 5,
+      "part": "ppt/slides/slide12.xml",
+      "text": "2. Candidate Claim: Household HomeostasisType 2 · Problem VariationPersistent State Value+ Latent Activity NeedsTestTask-oriented baselines vs. state-aware interventionsTask-oriented assistance may be",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!central phrase",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 6,
+      "part": "ppt/slides/slide13.xml",
+      "text": "3. How Do Humans Adapt to Assistance?Patel & Chernova, 2026Closed-loop human adaptationLLM response:  accept · undo · redirectZhang et al., 2026           · Non-interruptionLee et al., 2026           ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 7,
+      "part": "ppt/slides/slide14.xml",
+      "text": "Proposed human-response model3. Encounter-Conditioned Human AdaptationRobot changes the environmentResident continues their activitiesResident encounters the changed stateAccept · Search · Correct · A",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "connector",
+        "text",
+        "connector",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 8,
+      "part": "ppt/slides/slide15.xml",
+      "text": "3. Human Cost in the Decision ProcessFrom Measuring Effort to Anticipating EffortSearch · Retrieve · Clear · RecoverUnequal placement costsFuture human encountersChoose interventions for better expect",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 9,
+      "part": "ppt/slides/slide16.xml",
+      "text": "3. Two Possible Scientific ClaimsType 2 · Closed-Loop Human ModelEncounter-conditioned adaptationDo different human models change policy evaluation?Type 1 · Assistance PolicyHuman-cost-aware intervent",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 10,
+      "part": "ppt/slides/slide17.xml",
+      "text": "4. Learning More Through QueriesPatel et al., 2023 · SLaTe-PRO1  Predict future object usage2  Estimate uncertainty3  Select an informative query4  Update predictions from the answerExpected Informati",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 11,
+      "part": "ppt/slides/slide18.xml",
+      "text": "4. Three Sources of InformationPassive ObservationObserve routines · WAIT for evidence   (current)Active SensingChoose when / where to LOOK   (proposed)Active QueryingChoose when / what to ASK   (prop",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 12,
+      "part": "ppt/slides/slide19.xml",
+      "text": "4. From Information Gain to Decision ValuePassive ObservationActive SensingActive QueryingInformation Gain → Decision ValueWill this information change our action?Will it improve human outcomes?Is it ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "connector",
+        "connector",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!mode passive",
+        "!!mode querying",
+        "!!mode sensing",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 13,
+      "part": "ppt/slides/slide20.xml",
+      "text": "5. Next Week: Research and Grounding1 · Line 2 LiteratureAnticipatory planning · Future human costs2 · Datasets & SimulatorsHousehold routines · Preferences · Human interaction3 · Further Investigatio",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F49BA1"
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "Deck: Mentor Lens 8 CONCERN: Limitations and novelty risks live in the notes (LIMITS), per Ruby's instruction; s7 overlaps Patel's scripted point-of-need user, and the circularity of an authored resident model (s8) needs a misspecification test or real data before any claim is made."
+  ],
+  "playback_verified": false,
+  "not_checked": [
+    "scientific truth of claims and figure provenance against raw data",
+    "focal grouping and one-message judgment (manifest values are human-declared)",
+    "text fit, overlap, crop and contrast (requires full-resolution render)",
+    "Morph interpolation and GIF playback (requires Microsoft PowerPoint Slide Show)"
+  ]
+}

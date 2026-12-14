@@ -1,0 +1,328 @@
+{
+ "deck": "20261214 - Homeostasis 12.0 - ZJR.pptx",
+ "status": "Draft for Ruby's review (not frozen). Content contract: slides/Slides Instruction.md (Ruby, 2026-12-14); Gates A-E pre-authorised.",
+ "notes": [
+  "Text-only deck by Ruby's instruction: no visualisations, media or cards.",
+  "Session 'Framing' (pink) covers slides 1-2 and 13: Ruby asked the closing slide to return to the introductory pink, which the skill's colour-uniqueness rule would otherwise forbid.",
+  "info_source 'declared prior' on literature slides = the cited paper's own declared formalism or method (Mentor Lens 2 has no literature category)."
+ ],
+ "narrative": {
+  "main_slide_budget": 13,
+  "beats": [
+   {
+    "id": "opening",
+    "slide_budget": 1
+   },
+   {
+    "id": "framework",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea1-landscape",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea1-setting",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea1-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea2-literature",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-mechanism",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-decision",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-claims",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea3-baseline",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea3-sources",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea3-decision-value",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "next",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "No evidence figures. Literature slides cite paper + year; every literature claim has a section-level receipt in the source register. Proposed elements are labelled (s5 Hypothesis, s7 Proposed, s11 current/proposed)."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning-world or simulation result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Slides 4, 5, 8, 9 and 12 state the Homeostasis questions; each idea names its Type 1/2 comparison to a specific paper."
+  },
+  "8": {
+   "verdict": "CONCERN",
+   "note": "Limitations and novelty risks live in the notes (LIMITS), per Ruby's instruction; s7 overlaps Patel's scripted point-of-need user, and the circularity of an authored resident model (s8) needs a misspecification test or real data before any claim is made."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "id": "1",
+   "role": "cover",
+   "visual": "statement",
+   "beat": "opening",
+   "focal_points": 1,
+   "message": "Three candidate research directions from a preliminary literature review",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md"
+   ],
+   "deck_slide": 1
+  },
+  {
+   "number": 2,
+   "id": "2",
+   "title": "1. Patel's Proactive Assistance Framework",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "mechanism",
+   "visual": "code",
+   "beat": "framework",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel and Chernova's formalism of human, robot, joint interaction and net effect is the reference frame for typed claims",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (arXiv 2609.28910 §II-A Eqs. 1-6, §III-A3)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md 2026-12-09 (Type 1/2)"
+   ],
+   "deck_slide": 2
+  },
+  {
+   "number": 3,
+   "id": "3",
+   "title": "2. What Existing Work Optimizes",
+   "session": "Idea 1 · Homeostasis",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "idea1-landscape",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Existing work mainly emphasizes task-centered assistance or placement-centered organization",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md rows L1-1..3, L3-1, L3-3, R-1..R-4"
+   ],
+   "deck_slide": 3
+  },
+  {
+   "number": 4,
+   "id": "4",
+   "title": "2. A State Worth Maintaining",
+   "session": "Idea 1 · Homeostasis",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "idea1-setting",
+   "focal_points": 1,
+   "message": "Homeostasis is persistent household-state maintenance across WHERE, WHEN and OVER TIME",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md sections 1-3",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md"
+   ],
+   "deck_slide": 4
+  },
+  {
+   "number": 5,
+   "id": "5",
+   "title": "2. Candidate Claim: Household Homeostasis",
+   "session": "Idea 1 · Homeostasis",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "idea1-claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Idea 1 is a Type 2 variation in which task-oriented assistance may be insufficient for long-term maintenance",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md section 2",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3"
+   ],
+   "deck_slide": 5
+  },
+  {
+   "number": 6,
+   "id": "6",
+   "title": "3. How Do Humans Adapt to Assistance?",
+   "session": "Idea 2 · Human consequences",
+   "session_color": "F4B183",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "idea2-literature",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel's closed-loop LLM user accepts, undoes or redirects robot moves while related work models other human factors",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md rows L1-3 (§IV-A1, App. D-B2), L3-1, L3-3, L2-4"
+   ],
+   "deck_slide": 6
+  },
+  {
+   "number": 7,
+   "id": "7",
+   "title": "3. Encounter-Conditioned Human Adaptation",
+   "session": "Idea 2 · Human consequences",
+   "session_color": "F4B183",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "idea2-mechanism",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "In the proposed model human consequences arise later when the resident encounters the changed state",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/act1_build/act1_notes.md === 1-6",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (scripted user overlap)"
+   ],
+   "deck_slide": 7
+  },
+  {
+   "number": 8,
+   "id": "8",
+   "title": "3. Human Cost in the Decision Process",
+   "session": "Idea 2 · Human consequences",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "statement",
+   "beat": "idea2-decision",
+   "focal_points": 1,
+   "message": "Placement-dependent delayed human costs could be anticipated to choose WAIT or MOVE",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md eq. 1-2, 4, 6",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md 2026-12-09 seeds a, b"
+   ],
+   "deck_slide": 8
+  },
+  {
+   "number": 9,
+   "id": "9",
+   "title": "3. Two Possible Scientific Claims",
+   "session": "Idea 2 · Human consequences",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "comparison",
+   "beat": "idea2-claims",
+   "focal_points": 2,
+   "message": "Idea 2 yields a Type 2 human-model claim and a Type 1 cost-aware policy claim",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (baselines: GAP, oracle)"
+   ],
+   "deck_slide": 9
+  },
+  {
+   "number": 10,
+   "id": "10",
+   "title": "4. Learning More Through Queries",
+   "session": "Idea 3 · Information acquisition",
+   "session_color": "A9D18E",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "idea3-baseline",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "SLaTe-PRO asks the user the query with the highest expected information gain about its predictions",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-2 (arXiv 2309.06252 §5.2, §7.3)"
+   ],
+   "deck_slide": 10
+  },
+  {
+   "number": 11,
+   "id": "11",
+   "title": "4. Three Sources of Information",
+   "session": "Idea 3 · Information acquisition",
+   "session_color": "A9D18E",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "idea3-sources",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Passive observation, active sensing and active querying are acquisition modes with different costs",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (Fig. 1, App. B-C)"
+   ],
+   "deck_slide": 11
+  },
+  {
+   "number": 12,
+   "id": "12",
+   "title": "4. From Information Gain to Decision Value",
+   "session": "Idea 3 · Information acquisition",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "statement",
+   "beat": "idea3-decision-value",
+   "focal_points": 1,
+   "message": "Information should be acquired for its decision value rather than for entropy reduction alone",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md rows R-6..R-9"
+   ],
+   "deck_slide": 12
+  },
+  {
+   "number": 13,
+   "id": "13",
+   "title": "5. Next Week: Research and Grounding",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "next",
+   "visual": "statement",
+   "beat": "next",
+   "focal_points": 1,
+   "message": "Next week reads Line 2, searches datasets and simulators, and sharpens one concrete claim",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md 2026-12-11",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md rows L2-1..L2-4"
+   ],
+   "deck_slide": 13
+  }
+ ]
+}

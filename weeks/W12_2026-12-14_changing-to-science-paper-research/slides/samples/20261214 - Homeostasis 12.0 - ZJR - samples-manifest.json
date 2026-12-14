@@ -1,0 +1,171 @@
+{
+ "deck": "20261214 - Homeostasis 12.0 - ZJR - samples.pptx",
+ "status": "Draft for Ruby's review (not frozen). Content contract: slides/Slides Instruction.md (Ruby, 2026-12-14); Gates A-E pre-authorised.",
+ "notes": [
+  "Text-only deck by Ruby's instruction: no visualisations, media or cards.",
+  "Session 'Framing' (pink) covers slides 1-2 and 13: Ruby asked the closing slide to return to the introductory pink, which the skill's colour-uniqueness rule would otherwise forbid.",
+  "info_source 'declared prior' on literature slides = the cited paper's own declared formalism or method (Mentor Lens 2 has no literature category)."
+ ],
+ "narrative": {
+  "main_slide_budget": 13,
+  "beats": [
+   {
+    "id": "opening",
+    "slide_budget": 1
+   },
+   {
+    "id": "framework",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea1-landscape",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea1-setting",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea1-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea2-literature",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-mechanism",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-decision",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea2-claims",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "idea3-baseline",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea3-sources",
+    "slide_budget": 1
+   },
+   {
+    "id": "idea3-decision-value",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "next",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "No evidence figures. Literature slides cite paper + year; every literature claim has a section-level receipt in the source register. Proposed elements are labelled (s5 Hypothesis, s7 Proposed, s11 current/proposed)."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning-world or simulation result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Slides 4, 5, 8, 9 and 12 state the Homeostasis questions; each idea names its Type 1/2 comparison to a specific paper."
+  },
+  "8": {
+   "verdict": "CONCERN",
+   "note": "Limitations and novelty risks live in the notes (LIMITS), per Ruby's instruction; s7 overlaps Patel's scripted point-of-need user, and the circularity of an authored resident model (s8) needs a misspecification test or real data before any claim is made."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "id": "2",
+   "title": "1. Patel's Proactive Assistance Framework",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "mechanism",
+   "visual": "code",
+   "beat": "framework",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel and Chernova's formalism of human, robot, joint interaction and net effect is the reference frame for typed claims",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (arXiv 2609.28910 §II-A Eqs. 1-6, §III-A3)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md 2026-12-09 (Type 1/2)"
+   ],
+   "deck_slide": 2
+  },
+  {
+   "number": 2,
+   "id": "7",
+   "title": "3. Encounter-Conditioned Human Adaptation",
+   "session": "Idea 2 · Human consequences",
+   "session_color": "F4B183",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "idea2-mechanism",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "In the proposed model human consequences arise later when the resident encounters the changed state",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/act1_build/act1_notes.md === 1-6",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (scripted user overlap)"
+   ],
+   "deck_slide": 7
+  },
+  {
+   "number": 3,
+   "id": "11",
+   "title": "4. Three Sources of Information",
+   "session": "Idea 3 · Information acquisition",
+   "session_color": "A9D18E",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "idea3-sources",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Passive observation, active sensing and active querying are acquisition modes with different costs",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md row L1-3 (Fig. 1, App. B-C)"
+   ],
+   "deck_slide": 11
+  },
+  {
+   "number": 4,
+   "id": "12",
+   "title": "4. From Information Gain to Decision Value",
+   "session": "Idea 3 · Information acquisition",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "statement",
+   "beat": "idea3-decision-value",
+   "focal_points": 1,
+   "message": "Information should be acquired for its decision value rather than for entropy reduction alone",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md rows R-6..R-9"
+   ],
+   "deck_slide": 12
+  }
+ ],
+ "scope": "sample"
+}

@@ -4,7 +4,7 @@
 **Reading:** L1 Patel & Chernova (2211.15501, 2309.06252, **2609.28910** ← read closely: closed-loop reacting simulated human + user effort, may overlap our W07/W11 framing). L2 Stein anticipatory planning (Dhakal et al., 2407.13694, 2411.12837, 2607.20289). L3 when-to-act 2026 (2605.01368, 2610.08344, 2610.21211).
 **Seed claims (Tom: "don't pursue all"):** (a) variable recovery cost per placement vs L1 · (b) minimize the user's search cost vs L1 · (c) human as the other agent vs L2 (Greg collaboration) · book-vs-mug next-need priority · L3 no-interruption constraint vs the hotel reset case.
 **Also (12-11, group post):** "start in the real world": a real multi-day dataset of where/when people put things away. How it relates to the paper plan is unclear.
-**Done:** — (no W12 work recorded as of the 2026-12-14 session start)
+**Done 12-14:** intake (STATE + README). W12 deck built from Ruby's content contract (`slides/Slides Instruction.md`, Gates A–E pre-authorised): 13 text-only slides, 3 candidate directions (Household Homeostasis → human-consequence-aware intervention → decision-relevant information acquisition). Literature verified ($0, `slides/2026-12-14_source-register.md`). 6 flagged deviations, including slide 2 objective = ΔV − ΔC (`slides/2026-12-14_W12-deck_QA-report.md`). Mac check pending (`sessions/2026-12-14_w12-deck-build.md`).
 **Feedback:** W11 meeting summary in `CONTEXT/STATE.md`; transcript `../W11_2026-12-07_closing-the-human-loop/meetings/20261208 - meeting with Tom & Yixuan.txt`.
 **Outcome:** —
-**Key files:** `meetings/Tom_Suggestion_in_Slack.md`.
+**Key files:** `meetings/Tom_Suggestion_in_Slack.md` · `slides/20261214 - Homeostasis 12.0 - ZJR.pptx` · `slides/2026-12-14_source-register.md`.

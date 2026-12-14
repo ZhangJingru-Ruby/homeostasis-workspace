@@ -1,0 +1,126 @@
+{
+  "inspector_version": "0.3.1",
+  "file": "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/samples/20261214 - Homeostasis 12.0 - ZJR - samples.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "part": "ppt/slides/slide3.xml",
+      "text": "1. Patel's Proactive Assistance FrameworkPatel & Chernova, 2026 · Robots That Take InitiativeHuman:     a_h = π_h(s, g)Robot:     a_r = π_r(g, π_h, s, ξ)           # unprompted:  π_r(s, ξ)Joint:     h",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": [
+        "F49BA1"
+      ]
+    },
+    {
+      "number": 2,
+      "part": "ppt/slides/slide10.xml",
+      "text": "Proposed human-response model3. Encounter-Conditioned Human AdaptationRobot changes the environmentResident continues their activitiesResident encounters the changed stateAccept · Search · Correct · A",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text",
+        "connector",
+        "text",
+        "connector",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "ppt/slides/slide11.xml",
+      "text": "4. Three Sources of InformationPassive ObservationObserve routines · WAIT for evidence   (current)Active SensingChoose when / where to LOOK   (proposed)Active QueryingChoose when / what to ASK   (prop",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "ppt/slides/slide12.xml",
+      "text": "4. From Information Gain to Decision ValuePassive ObservationActive SensingActive QueryingInformation Gain → Decision ValueWill this information change our action?Will it improve human outcomes?Is it ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "connector",
+        "connector",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!mode passive",
+        "!!mode querying",
+        "!!mode sensing",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "Deck: Mentor Lens 8 CONCERN: Limitations and novelty risks live in the notes (LIMITS), per Ruby's instruction; s7 overlaps Patel's scripted point-of-need user, and the circularity of an authored resident model (s8) needs a misspecification test or real data before any claim is made.",
+    "Deck: no 'limitations' or 'next' slide (Mentor Lens 8: limitations and evidence-based next steps) [sample scope: not enforced]"
+  ],
+  "playback_verified": false,
+  "not_checked": [
+    "scientific truth of claims and figure provenance against raw data",
+    "focal grouping and one-message judgment (manifest values are human-declared)",
+    "text fit, overlap, crop and contrast (requires full-resolution render)",
+    "Morph interpolation and GIF playback (requires Microsoft PowerPoint Slide Show)"
+  ]
+}
