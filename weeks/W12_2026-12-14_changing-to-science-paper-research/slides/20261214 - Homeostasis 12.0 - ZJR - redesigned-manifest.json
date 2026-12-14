@@ -1,0 +1,465 @@
+{
+ "deck": "20261214 - Homeostasis 12.0 - ZJR - redesigned.pptx",
+ "status": "Redesign draft for Ruby's review (not frozen); content contract = Ruby's redesign handoff (Work chat, 2026-12-14); Gates A-E pre-authorised; original deck untouched.",
+ "notes": [
+  "Text-only by Ruby's instruction.",
+  "Session 'Framing' (pink) = Part 1 (slides 2-3) and the closing slide 20 (bookend).",
+  "info_source 'declared prior' on literature slides = the cited paper's own formalism or method."
+ ],
+ "narrative": {
+  "main_slide_budget": 20,
+  "beats": [
+   {
+    "id": "cover",
+    "slide_budget": 1
+   },
+   {
+    "id": "p1-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "p1-formulation",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i1-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-existing",
+    "slide_budget": 2
+   },
+   {
+    "id": "i2-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i2-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i3-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "next",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "Literature slides cite paper + year with section receipts in both registers; proposed elements are tagged (s6 W07 formulation, s12/s17 proposed); claim slides carry the visible 'Hypothesis' label."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning-world or simulation result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Each idea names one Type 1/2 claim against a specific paper (Patel 2026 / GAP / SLaTe-PRO) with a discriminating test."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "Each idea ends with a Potential Risk slide naming the strongest counterargument and a critical test; confounders and falsifiers are in the notes."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "deck_slide": 1,
+   "role": "cover",
+   "visual": "statement",
+   "beat": "cover",
+   "focal_points": 1,
+   "message": "Three candidate research directions from a preliminary literature review",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md"
+   ]
+  },
+  {
+   "number": 2,
+   "deck_slide": 2,
+   "title": "Part 1: Basic formulation",
+   "module": "Overview",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "section",
+   "visual": "statement",
+   "beat": "p1-overview",
+   "focal_points": 1,
+   "message": "Patel and Chernova 2026 is the common framework for all three ideas",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3"
+   ],
+   "subsection": "Part 1: Basic formulation"
+  },
+  {
+   "number": 3,
+   "deck_slide": 3,
+   "title": "Part 1: Basic formulation",
+   "module": "Existing Work: Patel's Formulation",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "mechanism",
+   "visual": "code",
+   "beat": "p1-formulation",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel's formalism scores the robot by E[dV - dC] against a no-robot trajectory and defines Type 1 and Type 2 claims",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (§II-A Eqs. 1-6, §III-A3)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md"
+   ],
+   "subsection": "Part 1: Basic formulation"
+  },
+  {
+   "number": 4,
+   "deck_slide": 4,
+   "title": "Part 2: Idea 1 From Task Assistance / to Household Homeo",
+   "module": "Overview",
+   "session": "Part 2",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i1-overview",
+   "focal_points": 1,
+   "message": "Idea 1 asks what a proactive household robot should maintain over time",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md §1-3"
+   ]
+  },
+  {
+   "number": 5,
+   "deck_slide": 5,
+   "title": "Part 2: Idea 1 From Task Assistance / to Household Homeo",
+   "module": "Existing Work",
+   "session": "Part 2",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "i1-existing",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Existing work emphasizes task-centered assistance or placement-centered organization",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-1..3, L3-1, R-1..R-3"
+   ]
+  },
+  {
+   "number": 6,
+   "deck_slide": 6,
+   "title": "Part 2: Idea 1 From Task Assistance / to Household Homeo",
+   "module": "What We Do",
+   "session": "Part 2",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i1-what",
+   "focal_points": 1,
+   "message": "Our formulation covers WHERE, WHEN and OVER TIME with two separate human outcomes",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md eq. 1-7",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md"
+   ]
+  },
+  {
+   "number": 7,
+   "deck_slide": 7,
+   "title": "Part 2: Idea 1 From Task Assistance / to Household Homeo",
+   "module": "Our Claim: Type 2",
+   "session": "Part 2",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "comparison",
+   "beat": "i1-claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Idea 1 extends Patel's goal-value setting with persistent household-state value as a Type 2 claim",
+   "evidence": [
+    "weeks/W07_2026-11-09_from-tidying-to-helping/docs/2026-11-06_MEDOC.md eq. 4, 6",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (§II-A, §IV-A2)"
+   ]
+  },
+  {
+   "number": 8,
+   "deck_slide": 8,
+   "title": "Part 2: Idea 1 From Task Assistance / to Household Homeo",
+   "module": "Potential Risk",
+   "session": "Part 2",
+   "session_color": "A8C4DA",
+   "role": "limitations",
+   "visual": "statement",
+   "beat": "i1-risk",
+   "focal_points": 1,
+   "message": "Homeostasis may reduce to another goal that an adapted GAP-style policy handles",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3"
+   ]
+  },
+  {
+   "number": 9,
+   "deck_slide": 9,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Overview",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i2-overview",
+   "focal_points": 1,
+   "message": "Idea 2 predicts the human consequences that arise when the resident later encounters a change",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/act1_build/act1_notes.md === 1-6"
+   ]
+  },
+  {
+   "number": 10,
+   "deck_slide": 10,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Existing Work: Closed-Loop Human Response",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "i2-existing",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel's LLM and scripted users and Mangin's POMDP already model human responses and consequences",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (§IV-A1, App. D-B2)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-3"
+   ]
+  },
+  {
+   "number": 11,
+   "deck_slide": 11,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Existing Work: Human Beliefs & Encounters",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "i2-existing",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Belief divergence, false-belief inference about object locations and mutual adaptation have strong precedents",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-1, H-2, H-4"
+   ]
+  },
+  {
+   "number": 12,
+   "deck_slide": 12,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "What We Do",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i2-what",
+   "focal_points": 1,
+   "message": "The proposed model predicts encounters, expectation mismatch, search and recovery, and delayed cost",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/slides/ACT I/act1_build/act1_notes.md === 1-6"
+   ]
+  },
+  {
+   "number": 13,
+   "deck_slide": 13,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Our Claim: Type 1",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "comparison",
+   "beat": "i2-claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Idea 2 claims encounter-grounded cost prediction beats Patel's human models and GAP in the same setting",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-2, H-3"
+   ]
+  },
+  {
+   "number": 14,
+   "deck_slide": 14,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Potential Risk",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "limitations",
+   "visual": "statement",
+   "beat": "i2-risk",
+   "focal_points": 1,
+   "message": "Encounter reactions and belief models already exist and an authored resident risks circular evaluation",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-1, H-2"
+   ]
+  },
+  {
+   "number": 15,
+   "deck_slide": 15,
+   "title": "Part 4: Information Acquisition System / for Proactive Assistance",
+   "module": "Overview",
+   "session": "Part 4",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i3-overview",
+   "focal_points": 1,
+   "message": "Idea 3 asks which information is worth acquiring by observing, looking or asking",
+   "evidence": [
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md"
+   ]
+  },
+  {
+   "number": 16,
+   "deck_slide": 16,
+   "title": "Part 4: Information Acquisition System / for Proactive Assistance",
+   "module": "Existing Work",
+   "session": "Part 4",
+   "session_color": "A9D18E",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "i3-existing",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "EIG queries, task-oriented sensing and decision-context observation are established prior art",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-2",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md I-1, I-2"
+   ]
+  },
+  {
+   "number": 17,
+   "deck_slide": 17,
+   "title": "Part 4: Information Acquisition System / for Proactive Assistance",
+   "module": "What We Do",
+   "session": "Part 4",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "statement",
+   "beat": "i3-what",
+   "focal_points": 1,
+   "message": "The proposed system chooses among passive observation, sensing and querying for one assistance decision",
+   "evidence": [
+    "CONTEXT/STATE.md canonical formulation (WAIT/MOVE only)",
+    "weeks/W11_2026-12-07_closing-the-human-loop/docs/2026-12-03_formulation-addendum-F1_when-censoring.md"
+   ]
+  },
+  {
+   "number": 18,
+   "deck_slide": 18,
+   "title": "Part 4: Information Acquisition System / for Proactive Assistance",
+   "module": "Our Claim: Type 2",
+   "session": "Part 4",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "comparison",
+   "beat": "i3-claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Idea 3 extends Patel's routine observations and optional queries to costly multimodal acquisition",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-2, L1-3 (Fig. 1, App. B-C)"
+   ]
+  },
+  {
+   "number": 19,
+   "deck_slide": 19,
+   "title": "Part 4: Information Acquisition System / for Proactive Assistance",
+   "module": "Potential Risk",
+   "session": "Part 4",
+   "session_color": "A9D18E",
+   "role": "limitations",
+   "visual": "statement",
+   "beat": "i3-risk",
+   "focal_points": 1,
+   "message": "Decision-aware sensing exists and gains may come from extra information rather than better choices",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md I-1, I-2",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md R-6, R-7"
+   ]
+  },
+  {
+   "number": 20,
+   "deck_slide": 20,
+   "title": "Next Week: Research and Grounding",
+   "module": null,
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "next",
+   "visual": "statement",
+   "beat": "next",
+   "focal_points": 1,
+   "message": "Next week reads Line 2, searches household datasets and simulators, and sharpens the claims",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md 2026-12-11",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L2-1..L2-4"
+   ],
+   "subsection": "Closing"
+  }
+ ]
+}

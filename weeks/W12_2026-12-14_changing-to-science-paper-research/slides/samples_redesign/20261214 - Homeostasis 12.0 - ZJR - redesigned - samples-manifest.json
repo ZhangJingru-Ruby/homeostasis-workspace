@@ -1,0 +1,191 @@
+{
+ "deck": "20261214 - Homeostasis 12.0 - ZJR - redesigned - samples.pptx",
+ "status": "Redesign draft for Ruby's review (not frozen); content contract = Ruby's redesign handoff (Work chat, 2026-12-14); Gates A-E pre-authorised; original deck untouched.",
+ "notes": [
+  "Text-only by Ruby's instruction.",
+  "Session 'Framing' (pink) = Part 1 (slides 2-3) and the closing slide 20 (bookend).",
+  "info_source 'declared prior' on literature slides = the cited paper's own formalism or method."
+ ],
+ "narrative": {
+  "main_slide_budget": 20,
+  "beats": [
+   {
+    "id": "cover",
+    "slide_budget": 1
+   },
+   {
+    "id": "p1-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "p1-formulation",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i1-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i1-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-existing",
+    "slide_budget": 2
+   },
+   {
+    "id": "i2-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i2-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i2-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-overview",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-what",
+    "slide_budget": 1
+   },
+   {
+    "id": "i3-claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "i3-risk",
+    "slide_budget": 1
+   },
+   {
+    "id": "next",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "Literature slides cite paper + year with section receipts in both registers; proposed elements are tagged (s6 W07 formulation, s12/s17 proposed); claim slides carry the visible 'Hypothesis' label."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning-world or simulation result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Each idea names one Type 1/2 claim against a specific paper (Patel 2026 / GAP / SLaTe-PRO) with a discriminating test."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "Each idea ends with a Potential Risk slide naming the strongest counterargument and a critical test; confounders and falsifiers are in the notes."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "deck_slide": 3,
+   "title": "Part 1: Basic formulation",
+   "module": "Existing Work: Patel's Formulation",
+   "session": "Framing",
+   "session_color": "F49BA1",
+   "role": "mechanism",
+   "visual": "code",
+   "beat": "p1-formulation",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel's formalism scores the robot by E[dV - dC] against a no-robot trajectory and defines Type 1 and Type 2 claims",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (§II-A Eqs. 1-6, §III-A3)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/meetings/Tom_Suggestion_in_Slack.md"
+   ],
+   "subsection": "Part 1: Basic formulation"
+  },
+  {
+   "number": 2,
+   "deck_slide": 11,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Existing Work: Human Beliefs & Encounters",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "evidence",
+   "visual": "statement",
+   "beat": "i2-existing",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Belief divergence, false-belief inference about object locations and mutual adaptation have strong precedents",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-1, H-2, H-4"
+   ]
+  },
+  {
+   "number": 3,
+   "deck_slide": 13,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Our Claim: Type 1",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "science",
+   "visual": "comparison",
+   "beat": "i2-claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Idea 2 claims encounter-grounded cost prediction beats Patel's human models and GAP in the same setting",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-2, H-3"
+   ]
+  },
+  {
+   "number": 4,
+   "deck_slide": 14,
+   "title": "Part 3: Idea 2 Encounter-aware Human / Adaptation & Human-cost-driven Proactive",
+   "module": "Potential Risk",
+   "session": "Part 3",
+   "session_color": "F4B183",
+   "role": "limitations",
+   "visual": "statement",
+   "beat": "i2-risk",
+   "focal_points": 1,
+   "message": "Encounter reactions and belief models already exist and an authored resident risks circular evaluation",
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md H-1, H-2"
+   ]
+  }
+ ],
+ "scope": "sample"
+}

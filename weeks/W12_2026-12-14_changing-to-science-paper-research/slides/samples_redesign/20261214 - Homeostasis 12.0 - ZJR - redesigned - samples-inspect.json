@@ -1,0 +1,118 @@
+{
+  "inspector_version": "0.3.1",
+  "file": "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/samples_redesign/20261214 - Homeostasis 12.0 - ZJR - redesigned - samples.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "part": "ppt/slides/slide3.xml",
+      "text": "Part 1: Basic formulationExisting Work: Patel's FormulationHuman:       a_h = π_h(s, g)Robot:       a_r = π_r(s, history)Interaction: ξ = (s₀, a₀ʳ, a₀ʰ, s₁, ...)Objective:   max E[ΔV(ξ) − ΔC(ξ)]      ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": [
+        "F49BA1"
+      ]
+    },
+    {
+      "number": 2,
+      "part": "ppt/slides/slide10.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveExisting Work: Human Beliefs & EncountersShekhar et al., 2024Belief divergence after human absenceKolb et al., 2026Inferring",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "ppt/slides/slide11.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveOur Claim: Type 1TYPE 1 · Better Approach, Same SettingBaseline:Patel's closed-loop human models / GAPOur approach:Encounter",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "ppt/slides/slide12.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactivePotential RiskEncounter-based reactions already existPatel's scripted user reacts at the point of need.Human belief modeling",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "playback_verified": false,
+  "not_checked": [
+    "scientific truth of claims and figure provenance against raw data",
+    "focal grouping and one-message judgment (manifest values are human-declared)",
+    "text fit, overlap, crop and contrast (requires full-resolution render)",
+    "Morph interpolation and GIF playback (requires Microsoft PowerPoint Slide Show)"
+  ]
+}

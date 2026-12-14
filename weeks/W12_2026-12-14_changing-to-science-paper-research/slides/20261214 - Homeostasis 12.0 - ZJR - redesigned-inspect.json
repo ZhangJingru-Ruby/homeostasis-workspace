@@ -1,0 +1,533 @@
+{
+  "inspector_version": "0.3.1",
+  "file": "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/20261214 - Homeostasis 12.0 - ZJR - redesigned.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "part": "ppt/slides/slide1.xml",
+      "text": "Where Next for Homeostasis?Revisiting Proactive AssistanceThree Candidate Research DirectionsW12 · Preliminary Literature ReviewJingru Zhang · December 14, 2026",
+      "fonts": [
+        "Times New Roman"
+      ],
+      "objects": [
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": null
+    },
+    {
+      "number": 2,
+      "part": "ppt/slides/slide3.xml",
+      "text": "Part 1: Basic formulationOverviewPatel & Chernova, 2026Robots That Take InitiativeA common framework for proactive assistanceHuman goals · Robot initiative · Human outcomes",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "shape",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [],
+      "title_color": [
+        "F49BA1"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "ppt/slides/slide10.xml",
+      "text": "Part 1: Basic formulationExisting Work: Patel's FormulationHuman:       a_h = π_h(s, g)Robot:       a_r = π_r(s, history)Interaction: ξ = (s₀, a₀ʳ, a₀ʰ, s₁, ...)Objective:   max E[ΔV(ξ) − ΔC(ξ)]      ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F49BA1"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "ppt/slides/slide11.xml",
+      "text": "Part 2: Idea 1 From Task Assistanceto Household HomeoOverviewPersistent Household-State MaintenanceBeyond immediate task completionHousehold preferences · Unfinished activities · Long-term stateMain q",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 5,
+      "part": "ppt/slides/slide12.xml",
+      "text": "Part 2: Idea 1 From Task Assistanceto Household HomeoExisting WorkTask-Centered AssistanceAnticipate needs · Support activitiesPatel et al., 2023Patel & Chernova, 2026Zhang et al., 2026Placement-Cente",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 6,
+      "part": "ppt/slides/slide13.xml",
+      "text": "Part 2: Idea 1 From Task Assistanceto Household HomeoWhat We Do   (W07 formulation)WHERE          ·  Household-specific acceptable placementsWHEN           ·  Hidden activity continuationOVER TIME    ",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 7,
+      "part": "ppt/slides/slide14.xml",
+      "text": "Part 2: Idea 1 From Task Assistanceto Household HomeoOur Claim: Type 2TYPE 2 · Problem-Setting ExtensionPatel:Goal value and human action costsOur extension:Persistent household-state value over timeG",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 8,
+      "part": "ppt/slides/slide15.xml",
+      "text": "Part 2: Idea 1 From Task Assistanceto Household HomeoPotential RiskCould homeostasis simply be another goal?A state objective may be easy to add.Do household preferences create a meaningful trade-off?",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A8C4DA"
+      ]
+    },
+    {
+      "number": 9,
+      "part": "ppt/slides/slide16.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveOverviewWhat happens after the robot intervenes?Environment changesHuman encounters the change laterSearch · Retrieve · Corr",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 10,
+      "part": "ppt/slides/slide17.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveExisting Work: Closed-Loop Human ResponsePatel & Chernova, 2026LLM response: accept / undo / redirectScripted response at po",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 11,
+      "part": "ppt/slides/slide18.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveExisting Work: Human Beliefs & EncountersShekhar et al., 2024Belief divergence after human absenceKolb et al., 2026Inferring",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 12,
+      "part": "ppt/slides/slide19.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveWhat We Do   (proposed)Encounter-Conditioned Human Consequences1  Predict when the human encounters a change2  Model remembe",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 13,
+      "part": "ppt/slides/slide20.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactiveOur Claim: Type 1TYPE 1 · Better Approach, Same SettingBaseline:Patel's closed-loop human models / GAPOur approach:Encounter",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 14,
+      "part": "ppt/slides/slide21.xml",
+      "text": "Part 3: Idea 2 Encounter-aware HumanAdaptation & Human-cost-driven ProactivePotential RiskEncounter-based reactions already existPatel's scripted user reacts at the point of need.Human belief modeling",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F4B183"
+      ]
+    },
+    {
+      "number": 15,
+      "part": "ppt/slides/slide22.xml",
+      "text": "Part 4: Information Acquisition Systemfor Proactive AssistanceOverviewA robot cannot always know enough from passive observationThree possibilitiesOBSERVE · Passive monitoringLOOK    · Active sensingA",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 16,
+      "part": "ppt/slides/slide23.xml",
+      "text": "Part 4: Information Acquisition Systemfor Proactive AssistanceExisting WorkPatel et al., 2023 · SLaTe-PROUser queries selected by Expected Information GainGreigarn et al., 2019Task-oriented active sen",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 17,
+      "part": "ppt/slides/slide24.xml",
+      "text": "Part 4: Information Acquisition Systemfor Proactive AssistanceWhat We Do   (proposed)One Information Acquisition SystemPassive observationActive sensingActive queryingDifferent costs · Different infor",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "connector",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 18,
+      "part": "ppt/slides/slide25.xml",
+      "text": "Part 4: Information Acquisition Systemfor Proactive AssistanceOur Claim: Type 2TYPE 2 · Problem-Setting ExtensionPatel:Routine observations + optional user queriesOur extension:Costly, multimodal acqu",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 19,
+      "part": "ppt/slides/slide26.xml",
+      "text": "Part 4: Information Acquisition Systemfor Proactive AssistancePotential RiskDecision-aware sensing already existsInformation may not change the intervention.Extra observations may explain all the gain",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "!!module heading",
+        "TextBox 8"
+      ],
+      "title_color": [
+        "A9D18E"
+      ]
+    },
+    {
+      "number": 20,
+      "part": "ppt/slides/slide27.xml",
+      "text": "Next Week: Research and Grounding1. Line 2 LiteratureAnticipatory Planning · Future Costs2. Datasets & SimulatorsHousehold Routines · Human Behavior3. Further InvestigationClaims · Baselines · Real-Wo",
+      "fonts": [
+        "Consolas"
+      ],
+      "objects": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "gif_targets": [],
+      "morph": "byObject/2000",
+      "shared_names_with_previous": [
+        "TextBox 8"
+      ],
+      "title_color": [
+        "F49BA1"
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "playback_verified": false,
+  "not_checked": [
+    "scientific truth of claims and figure provenance against raw data",
+    "focal grouping and one-message judgment (manifest values are human-declared)",
+    "text fit, overlap, crop and contrast (requires full-resolution render)",
+    "Morph interpolation and GIF playback (requires Microsoft PowerPoint Slide Show)"
+  ]
+}

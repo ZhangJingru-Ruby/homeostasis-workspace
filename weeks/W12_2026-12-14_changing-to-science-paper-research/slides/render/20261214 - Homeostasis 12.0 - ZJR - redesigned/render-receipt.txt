@@ -1,0 +1,8 @@
+deck: /home/robin/Ruby/homeostasis-workspace/weeks/W12_2026-12-14_changing-to-science-paper-research/slides/20261214 - Homeostasis 12.0 - ZJR - redesigned.pptx
+deck_sha256: c0b79141546627e86f44bf18dd1225b8c1885ecebaff754272a774568dcd59c2
+renderer: LibreOffice 24.2.7.2 420(Build:2)
+host: prpl-ws-0  dpi: 150  slides: 20
+embedded_fonts: DejaVuSansMono DejaVuSansMono-Bold DejaVuSansMono-Oblique LiberationSerif 
+body_typography: APPROXIMATE - Consolas substituted by DejaVu Sans Mono (0.602 em vs ~0.550 em advance, ~9.5% wider): horizontal fit is conservative; line breaks and line heights differ. Exact typography needs PowerPoint.
+cover_typography: Times New Roman substituted by metric-compatible Liberation Serif
+not_shown: Morph interpolation, GIF animation (a PDF shows one static frame)
