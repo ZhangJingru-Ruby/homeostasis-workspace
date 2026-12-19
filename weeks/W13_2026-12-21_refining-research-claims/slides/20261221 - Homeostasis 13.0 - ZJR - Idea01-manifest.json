@@ -1,0 +1,196 @@
+{
+ "deck": "20261221 - Homeostasis 13.0 - ZJR - Idea01.pptx",
+ "scope": "module",
+ "status": "Module draft for Ruby's review (not frozen). Content authority: spec v1.0 + research checkpoint 2026-12-19 (presentation framing APPROVED; scientific claim PROPOSED). Gates A-E run autonomously on Ruby's 2026-12-19 request.",
+ "notes": [
+  "Standalone module of 4 logical slides to merge into the W13 deck; no cover by spec.",
+  "Deck-level completeness (limitations/next slide) belongs to the merged W13 deck.",
+  "Slides 3-5 are Morph control states of slide 2 (spec: extra physical slides only for reveals).",
+  "info_source 'declared prior' = the cited paper's formalism or an authored illustrative example."
+ ],
+ "narrative": {
+  "main_slide_budget": 7,
+  "beats": [
+   {
+    "id": "existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "example",
+    "slide_budget": 4,
+    "key": true
+   },
+   {
+    "id": "what",
+    "slide_budget": 1
+   },
+   {
+    "id": "claim",
+    "slide_budget": 1,
+    "key": true
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "Paper equations verified against arXiv PDF text (register P-1, D-1, D-2), renamed symbols stated in notes; example tagged '(illustrative)', formulation '(proposed)', claim '(hypothesis)'."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning world, simulation or experimental result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Slide 4 states one Type 2 science claim against Patel & Chernova / Dhakal et al. with a discriminating test in the notes."
+  },
+  "8": {
+   "verdict": "CONCERN",
+   "note": "One-sentence mechanism present (same goals, different state occupancy), but the module has no visible limitations / potential-risk slide; the strongest alternatives live only in notes. The merged W13 deck must carry it."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "key": "1",
+   "title": "Maintain the Home, Not Just the Next Task",
+   "module": "Existing Work",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "existing",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Patel values completed goals and Dhakal reduces expected future task costs, leaving open whether the environment itself is valued",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1, D-1, D-2"
+   ]
+  },
+  {
+   "number": 2,
+   "key": "2a",
+   "title": "The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "spatial",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "One finished book: GAP-style leaves it, task-cost preparation uses the sideboard, state-aware maintenance uses the shelf",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Example / formulation)"
+   ]
+  },
+  {
+   "number": 3,
+   "key": "2b",
+   "title": "The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 2,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Without the future task, only state-aware maintenance still acts",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 4,
+   "key": "2c",
+   "title": "The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 2,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Another household with equal task and search costs changes WHERE the book goes",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 5,
+   "key": "2d",
+   "title": "The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 2,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Unfinished reading changes WHEN: waiting may be appropriate",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 6,
+   "key": "3",
+   "title": "From Goal Achievement to State Maintenance",
+   "module": "What We Do",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "mechanism",
+   "visual": "statement",
+   "beat": "what",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Keep Patel's task objective and add a state-value objective whose deviation factors into WHEN and WHERE",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Example / formulation)",
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1"
+   ]
+  },
+  {
+   "number": 7,
+   "key": "4",
+   "title": "Maintain the Home, Not Just the Next Task",
+   "module": "Type of Claim",
+   "session": "Idea 1",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "claim",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "Type 2: persistent, personalized, activity-conditioned household-state value calls for joint reasoning",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_spec_idea01-slides-v1.md (Slide 4)",
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+deck: /home/robin/Ruby/homeostasis-workspace/weeks/W13_2026-12-21_refining-research-claims/slides/20261221 - Homeostasis 13.0 - ZJR - Idea01.pptx
+deck_sha256: 9e654172bb70f90d459118dd37a81e4adcaa418c6fd8c0b3cb2ff3538c106c08
+renderer: LibreOffice 24.2.7.2 420(Build:2)
+host: prpl-ws-0  dpi: 150  slides: 7
+embedded_fonts: DejaVuSansMono DejaVuSansMono-Bold NotoMono 
+body_typography: APPROXIMATE - Consolas substituted by DejaVu Sans Mono (0.602 em vs ~0.550 em advance, ~9.5% wider): horizontal fit is conservative; line breaks and line heights differ. Exact typography needs PowerPoint.
+not_shown: Morph interpolation, GIF animation (a PDF shows one static frame)
