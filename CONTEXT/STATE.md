@@ -1,40 +1,36 @@
-# STATE as of 2026-12-14 (session end, W12 deck built): engineering science per Tom; 3 candidate directions in the deck; no claim chosen
-## Direction (W12): Tom's Slack, PROPOSED; Ruby's deck framing implemented, but no claim decision yet
-- **Tom 12-09:** "shift into science mode". Pick one paper line and make a concrete claim: Type 1 (same setting, better method) or Type 2 (a variation where their method fails, plus a better method). Stay close to one or a few papers.
-- **Tom 12-10:** he means "engineering science". **12-11:** "start in the real world"; a real multi-day put-away dataset would be "extremely valuable".
-- **Seeds:** (a) recovery cost per placement; (b) user search cost; (c) the human as the other agent (vs Line 2); plus book-vs-mug and the no-interruption constraint. Source: `W12/meetings/Tom_Suggestion_in_Slack.md`.
-- **Ruby's W12 deck narrative** (`W12/slides/Slides Instruction.md`): Patel & Chernova 2026 is the principal frame. Three candidates:
-  - Idea 1: Household Homeostasis, persistent state value + latent activity needs (Type 2).
-  - Idea 2: encounter-conditioned human model (Type 2) → human-cost-aware WAIT/MOVE (Type 1).
-  - Idea 3: decision-relevant information acquisition, WAIT/LOOK/ASK by decision value, not entropy (Type 2 → 1).
-  - All three are [hypothesis]; nothing is tested.
-## Literature (verified 2026-12-14, $0; register `W12/slides/2026-12-14_source-register.md`)
-- **Patel & Chernova 2609.28910**
-  - Formalism: a_h = π_h(s, g); a_r = π_r(g, π_h, s, ξ); the robot maximises E[ΔV − ΔC] vs the no-robot ξ′; L2 (unprompted) = π_r(s, ξ).
-  - GAP: Grounding / Anticipation / Planning, learned from passive relocation logs.
-  - Closed-loop user: VirtualHome + HOMER+. A gpt-4o-mini user accepts, undoes or redirects when it *notices* a move (~2 h future-plan window). A scripted user corrects at the point of need.
-  - Uniform action cost except for perturbations. Fully observed world. The LLM proxy is not validated on real users (§VII).
-- **SLaTe-PRO (CoRL'23):** query selection is a heuristic EIG over relocation predictions (threshold 0.5); it is not a learned query policy.
-- **Zhang et al. 2605.01368:** known, fixed human plan; non-interruption is a hard rule; effort = HumanStepSaved. **Courteous Anticipation 2607.20289:** robots only; each learns the cost of its own future tasks, and the planner sums them. No humans.
-## Critical risks [interpretation]
-- **Idea 2 novelty vs Patel's scripted point-of-need user:** the delta must be shown against both of their user models.
-- **Circularity:** an authored resident search/recovery model favours a search-aware robot, which needs a misspecification test or real data. This is Mentor Lens 8 CONCERN on the deck.
-- **Idea 3:** "decision value" with two outcomes (ΔE_H, M_h) needs a non-scalar rule.
+# STATE as of 2026-12-19 (W13 started): Idea 01 presentation framing frozen and slide module built; the claim is still a hypothesis
+## W12 meeting 2026-12-14 (`W12/meetings/Meeting with Tom and Yixuan.txt`; ASR, speakers unlabelled)
+- **No idea chosen.** Idea 1 is "potentially most concrete … revisit after line two" (L132). Aim: commit to one direction and its paper line by the end of the next meeting (L150). The deck format was praised (L132).
+- **Idea 1:** Tom wants an example the extension covers that Patel does not (L57). Read Stein's preparation line: "no goal, but preparing for possible future human given goals" (L63). Patel's dataset is welcome (L57).
+- **Idea 2:** present as one unified idea (L132). **Idea 3:** show partial observability entangled with proactivity, not "stapling" (L135–138), and define the information-gain objective (L144–153).
+## Idea 01: APPROVED for presentation framing only (Ruby 2026-12-19; `W13/sessions/2026-12-19_research_idea01-freeze.md`)
+- **Framing:** "Maintain the home, not just the next task". Existing Work (Patel V_goal / Dhakal C_ant) → book example → What We Do → Type 2 claim.
+- **PROPOSED, untested:** persistent, personalised, activity-conditioned household-state value.
+  - V_state(ξ;θ) = −(1/T)∫D_θ(s_t,z_t)dt, with D_θ = mean_o q_t(o)·1[ℓ_t(o)∉Θ_θ(o)] (WHEN × WHERE).
+  - Report the pair (E[ΔV_goal − ΔC], E[ΔV_state]); no scalar.
+- **NOT approved:** weights, burden constraint, scalar reward, dominance/monotonicity, a new canonical formulation. Policy rule and learning algorithm deferred.
+- **Strongest alternatives:** a recurring/time-sensitive tidying goal; a task-cost planner with resident search cost. Preference evaluation must be independent (no circular evaluator).
+## Idea 01 slide module (built 2026-12-19; EVIDENCE_READY draft, not frozen)
+- **Deck:** `W13/slides/20261221 - Homeostasis 13.0 - ZJR - Idea01.pptx`, 4 logical / 7 physical slides (2a + Morph controls 2b–2d). QA: `W13/slides/2026-12-19_Idea01_QA-report.md`.
+- **Checks:** OOXML PASS. Inspector: 0 slide-level errors; 1 expected deck-level error (a module has no risk/next slide). 7 renders reviewed. Equations verified against the arXiv PDFs (`W13/slides/2026-12-19_source-register-idea01.md`).
+- **Open:** Ruby's Gate A–C review and 7 flagged deviations; Mac check (Morph, Consolas, glyph fallback); Lens 8 CONCERN (no visible risk slide); 43–62 visible words/slide vs W09 max 46.
+## Literature [verified]
+- **Patel & Chernova 2609.28910:** Eq. 2 V(ξ) = Σ_{G_c} v(g_t,s_t,h_t); Eq. 5–6 ΔV, ΔC vs the no-robot ξ′; §III-A3 π_r = argmax E[ΔV−ΔC]. GAP proposes candidates from the current and predicted future goals. The LLM user is not validated on real users.
+- **Dhakal 2305.04692:** Eq. 3 V*_A.P. = Σ P(τ)V*_τ; Eq. 4 preparation. **AntTAMP 2407.13694** §3.2. Earlier register: `W12/slides/2026-12-14_source-register.md`.
+- SLaTe-PRO: heuristic EIG query. Zhang 2605.01368: known human plan. Courteous Anticipation: robots only.
 ## Canonical formulation (W07 + F1, unchanged)
-WAIT/MOVE one object to maintain hidden household-specific placements without disrupting unfinished activities, using public history only. Outcomes are the pair ΔE_H + M_h, never a scalar. F1: robot MOVEs right-censor WHEN evidence. LOOK and ASK are NOT canonical; they are proposed in Idea 3 only.
-## W12 deck (built 2026-12-14, draft, not frozen)
-- **Deck:** `W12/slides/20261214 - Homeostasis 12.0 - ZJR.pptx`. 13 slides, text-only (Ruby: no visualisations), with notes. Artefacts are in the same folder; QA is in `2026-12-14_W12-deck_QA-report.md`.
-- **Checks:** inspector strict 0 errors; OOXML valid; 13 renders reviewed. **NOT verified:** Morph playback, real-Consolas fit, cover autofit (needs Ruby's Mac).
-- **Flagged deviations (6):** slide 2 objective = ΔV − ΔC; the cover keeps name and date; "Proposed"/"(proposed)" labels on slides 7 and 11; pink on slide 13 = "Framing" session; title box widened; shape order on slides 5 and 7 (an inspector quirk: `text_of` has no separators).
-## W11 evidence base (unchanged; EVIDENCE_READY, none REVIEWED)
-- **App and reports:** `w11-p4-observation-interaction` @ `0dca140` (pytest 325/325). Phase reports are listed in the W11 README.
-- **Open discrepancies:** WP1 use events 14 vs 16; stale dossier §5; WP5 "embodied NOT run" outdated. **Confounders:** simulated seconds; scripted resident; authored households; cube proxies.
+- WAIT/MOVE one object to maintain hidden household-specific placements without disrupting unfinished activities, using public history only.
+- Outcomes are ΔE_H and M_h, never a scalar. F1: robot MOVEs right-censor WHEN evidence. LOOK/ASK are not canonical.
+- Idea 01's V_state is a proposal beside this formulation, not a replacement.
+## Critical risks [interpretation]
+- **Idea 1 vs Stein preparation (Tom L63):** the delta must survive an explicit tidying goal and a task-cost planner with search cost.
+- **Circularity:** authored preferences or residents favour a state-aware robot. Needs independent preference evaluation or real data.
+- **W11 evidence:** Phases I–IV EVIDENCE_READY, none REVIEWED. Confounders: simulated seconds, scripted resident, authored households, cube proxies.
 ## Next steps (in order)
-1. **Ruby:** Mac check of the deck, then accept or reject the 6 deviations. Present at W12 (Mon 2026-12-14 ~22:30 CST, ASSUMED) and record the feedback.
-2. **After the meeting:** Line 2 close reading (Dhakal 2023, Anticipatory TAMP RA-L 2026, Talukder ICRA'25, Courteous Anticipation). Run a dataset/simulator search (relocations, routines, preferences, responses, longitudinal, observation limits). Ruby decides who reads and whether to delegate.
-3. **Ruby picks ONE claim** (consequential) → `/spec` the minimum informative experiment. Optionally contact Maithili Patel or Greg.
+1. **Ruby:** review the module (QA deviations 1–7), run the Mac check, decide on a Lens 8 risk/backup slide and density trims, and merge into the W13 deck.
+2. **Line 2 close reading** (Dhakal 2023, AntTAMP, Talukder ICRA'25, Courteous Anticipation). This is Tom's precondition for Idea 1 (L63, L132).
+3. **Dataset/simulator search** (Patel's dataset welcome, L57). Ruby decides scope and delegation.
+4. **Ruby picks ONE claim** → `/spec` the minimum informative experiment (not authorised yet).
 ## Code / env (prpl-ws-0)
-- Worktrees `code/homeostasis_p{2,3,4}_worktree`, `homeostasis_int_worktree`, `homeostasis_dev_worktree`. W11 tags: `w11-p3-2026-12-03`, `w11-p2-2026-12-03`, `w11-e0-frozen`, `w11-g1-frozen`.
-- **Slides:** skill `ruby-research-slides` v0.3.1. W12 build: `W12/slides/build/build_w12.py` (pptx venv python). Render with LibreOffice 24.2.7 (no Consolas; DejaVu substitute ~9.5 % wider).
-## Pointers
-`W12/sessions/2026-12-14_w12-deck-build.md` · `W12/sessions/2026-12-14_w11-feedback-w12-direction-intake.md` · `W12/meetings/Tom_Suggestion_in_Slack.md` · `CONTEXT/MENTOR_LENS.md` · W11 README.
+- W11 app `w11-p4-observation-interaction` @ `0dca140` (worktrees `code/homeostasis_p{2,3,4}_worktree`). No code change in W12–W13.
+- Slides: skill `ruby-research-slides` v0.3.1; LibreOffice 24.2.7 render (no Consolas). Build: `W13/slides/build_idea01/build_idea01.py`.
