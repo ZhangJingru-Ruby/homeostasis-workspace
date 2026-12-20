@@ -1,0 +1,536 @@
+{
+ "deck": "20261221 - Homeostasis 13.0 - ZJR.pptx",
+ "scope": "deck",
+ "status": "Deck draft for Ruby's review. Content authority: fill-in v2.1 (APPROVED logic skeleton) and the Idea 01 module (framing frozen 2026-12-19). Scientific claims PROPOSED. Gates A-E run autonomously on Ruby's 2026-12-20 authorisation.",
+ "notes": [
+  "Slides 6-8 are Morph control states of slide 5 (Idea 01 spec); slide 20 builds on 19.",
+  "Slides 2, 14 and 23 are one logic-line map whose red outline moves (W09 map + highlight).",
+  "info_source 'declared prior' = the cited paper's formalism or an authored illustrative example."
+ ],
+ "narrative": {
+  "main_slide_budget": 23,
+  "beats": [
+   {
+    "id": "logic",
+    "slide_budget": 3
+   },
+   {
+    "id": "existing",
+    "slide_budget": 1
+   },
+   {
+    "id": "gap",
+    "slide_budget": 1
+   },
+   {
+    "id": "example",
+    "slide_budget": 4,
+    "key": true
+   },
+   {
+    "id": "design-goal",
+    "slide_budget": 1
+   },
+   {
+    "id": "reference",
+    "slide_budget": 1
+   },
+   {
+    "id": "ref-gap",
+    "slide_budget": 1
+   },
+   {
+    "id": "change",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "claim",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "approaches",
+    "slide_budget": 1
+   },
+   {
+    "id": "missing",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "fail-random",
+    "slide_budget": 1
+   },
+   {
+    "id": "fail-example",
+    "slide_budget": 1,
+    "key": true
+   },
+   {
+    "id": "approach",
+    "slide_budget": 2,
+    "key": true
+   },
+   {
+    "id": "why",
+    "slide_budget": 1
+   },
+   {
+    "id": "lose",
+    "slide_budget": 1
+   },
+   {
+    "id": "next",
+    "slide_budget": 1
+   }
+  ]
+ },
+ "mentor_lens": {
+  "2": {
+   "verdict": "PASS",
+   "note": "Equations verified against arXiv PDF text (Idea 01 register P-1, D-1, D-2; W12 register L1-2, L1-3, L3-1). Renamed symbols stated in notes. Every unproven slide carries a visible tag (illustrative / proposed / hypothesis)."
+  },
+  "3": {
+   "verdict": "NA",
+   "note": "No planning world, simulation or experimental result is shown."
+  },
+  "7": {
+   "verdict": "PASS",
+   "note": "Slide 13 states one Type 2 claim against Patel & Chernova 2026; slides 19-22 state the approach hypothesis with its baselines (slide 22)."
+  },
+  "8": {
+   "verdict": "PASS",
+   "note": "Mechanism in one sentence (same goals, different state occupancy; mental facts must be asked). Slide 22 is the limitations slide: the hypothesis against four opponents, tagged not tested; slide 21 names the losable test. Strongest alternatives for Idea 01 remain in the notes of slides 12-13."
+  }
+ },
+ "slides": [
+  {
+   "number": 1,
+   "key": "cover",
+   "role": "cover",
+   "visual": "statement",
+   "focal_points": 1,
+   "message": "One idea, from problem to approach"
+  },
+  {
+   "number": 2,
+   "key": "L1",
+   "title": "One Idea, One Line of Argument",
+   "module": "Logic Line",
+   "session": "logic",
+   "session_color": "F49BA1",
+   "role": "recap",
+   "visual": "map",
+   "beat": "logic",
+   "focal_points": 1,
+   "message": "One idea runs from problem to claim to approach to next steps"
+  },
+  {
+   "number": 3,
+   "key": "1.1",
+   "title": "1. What Existing Work Considers",
+   "module": "Existing Work",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "comparison",
+   "beat": "existing",
+   "focal_points": 0,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1, D-1, D-2",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register-redesign.md (tidying lines)"
+   ],
+   "message": "Patel scores completed goals, Stein cuts future task cost, tidying lines learn placement once"
+  },
+  {
+   "number": 4,
+   "key": "1.2",
+   "title": "1. What They Do Not Consider",
+   "module": "The Gap",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "gap",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1a"
+   ],
+   "message": "The state of the home between two tasks has value that accumulates over time, per household and per activity"
+  },
+  {
+   "number": 5,
+   "key": "2a",
+   "title": "1. The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "comparison",
+   "visual": "spatial",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "One finished book: GAP-style leaves it, task-cost preparation uses the sideboard, state-aware maintenance uses the shelf",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Example / formulation)"
+   ]
+  },
+  {
+   "number": 6,
+   "key": "2b",
+   "title": "1. The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 5,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Without the future task, only state-aware maintenance still acts",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 7,
+   "key": "2c",
+   "title": "1. The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 5,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Another household with equal task and search costs changes WHERE the book goes",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 8,
+   "key": "2d",
+   "title": "1. The Book Nobody Plans to Put Away",
+   "module": "Motivating Example",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "morph",
+   "build_of": 5,
+   "visual": "build",
+   "beat": "example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Unfinished reading changes WHEN: waiting may be appropriate",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Controls)"
+   ]
+  },
+  {
+   "number": 9,
+   "key": "1.4",
+   "title": "1. What We Want to Design",
+   "module": "Design Goal",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "section",
+   "visual": "statement",
+   "beat": "design-goal",
+   "focal_points": 1,
+   "message": "One decision weighs task benefit and household state as a pair, never a sum"
+  },
+  {
+   "number": 10,
+   "key": "2.1",
+   "title": "2. The Reference Formulation",
+   "module": "Robots That Take Initiative · Patel & Chernova 2026",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "mechanism",
+   "visual": "statement",
+   "beat": "reference",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1 (Eq. 2, 5-6, §III-A3)"
+   ],
+   "message": "Patel's objective sums value over completed goals and compares against the no-robot trajectory"
+  },
+  {
+   "number": 11,
+   "key": "2.2",
+   "title": "2. What It Does Not Score",
+   "module": "The Gap, in Their Terms",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "ref-gap",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1 (Eq. 2)",
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1a"
+   ],
+   "message": "Between two completions V_goal is constant, so duration, household and activity are not scored"
+  },
+  {
+   "number": 12,
+   "key": "2.3",
+   "title": "2. Our Key Change: Add State Value",
+   "module": "What We Do · only the value term changes",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "mechanism",
+   "visual": "statement",
+   "beat": "change",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "message": "Keep Patel's task objective and add a state-value objective whose deviation factors into WHEN and WHERE",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md (Example / formulation)",
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md P-1"
+   ]
+  },
+  {
+   "number": 13,
+   "key": "2.4",
+   "title": "2. Our Claim",
+   "module": "Type of Claim",
+   "session": "problem",
+   "session_color": "A8C4DA",
+   "role": "science",
+   "visual": "statement",
+   "beat": "claim",
+   "focal_points": 0,
+   "claim_status": "hypothesis",
+   "message": "Type 2: task-driven assistance overlooks maintenance even with perfect prediction, and state-aware reasoning helps where the two diverge",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1a",
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-19_research_idea01-freeze.md"
+   ]
+  },
+  {
+   "number": 14,
+   "key": "L2",
+   "title": "One Idea, One Line of Argument",
+   "module": "Logic Line",
+   "session": "logic",
+   "session_color": "F49BA1",
+   "role": "recap",
+   "visual": "map",
+   "beat": "logic",
+   "focal_points": 1,
+   "message": "Idea 02 is not a second claim but the way Idea 01 decides"
+  },
+  {
+   "number": 15,
+   "key": "3.1",
+   "title": "3. Existing Approaches",
+   "module": "Existing Approaches",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "comparison",
+   "visual": "flow",
+   "beat": "approaches",
+   "focal_points": 1,
+   "claim_status": "verified",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-2, L1-3, L3-1",
+    "weeks/W13_2026-12-21_refining-research-claims/slides/2026-12-19_source-register-idea01.md D-1, D-2"
+   ],
+   "message": "GAP acts from passive logs, SLaTe-PRO asks by entropy, anticipation uses future cost, Line 3 never interrupts"
+  },
+  {
+   "number": 16,
+   "key": "3.2",
+   "title": "3. What They Miss",
+   "module": "The hidden quantities moved into the human's head",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "missing",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b table",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (Fig. 1 fully observed)"
+   ],
+   "message": "The quantities our extension needs live in the human's head, not in the scene"
+  },
+  {
+   "number": 17,
+   "key": "3.3",
+   "title": "3. Why Routine Is Not Enough",
+   "module": "Why they fail · randomness got expensive",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "mechanism",
+   "visual": "temporal",
+   "beat": "fail-random",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-3 (§IV-A1 closed-loop user)"
+   ],
+   "message": "Routine predicts usually rather than today, and our scoring penalises early and late per hour"
+  },
+  {
+   "number": 18,
+   "key": "3.4",
+   "title": "3. Same Entropy, Different Value",
+   "module": "Why they fail · the book and the glasses",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "comparison",
+   "visual": "spatial",
+   "beat": "fail-example",
+   "focal_points": 1,
+   "claim_status": "interpretation",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b example"
+   ],
+   "message": "Book and glasses share one bit of entropy but only the book's answer changes the decision"
+  },
+  {
+   "number": 19,
+   "key": "3.5",
+   "title": "3. Our Approach: Decision-Value Asking",
+   "module": "What We Propose",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "mechanism",
+   "visual": "comparison",
+   "beat": "approach",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md L1-2 (§5.2 queries)",
+    "weeks/W12_2026-12-14_changing-to-science-paper-research/slides/2026-12-14_source-register.md R-6 (Howard 1966)"
+   ],
+   "message": "Ask about z or θ when the answer flips WAIT/MOVE and the stake exceeds one interruption"
+  },
+  {
+   "number": 20,
+   "key": "3.5b",
+   "title": "3. Our Approach: Decision-Value Asking",
+   "module": "What We Propose",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "morph",
+   "visual": "build",
+   "beat": "approach",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b"
+   ],
+   "message": "One-time questions are asked once, recurring WHEN questions are rationed, timing follows transitions",
+   "build_of": 19
+  },
+  {
+   "number": 21,
+   "key": "3.6",
+   "title": "3. Why This Approach",
+   "module": "Why it fits Idea 01",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "science",
+   "visual": "statement",
+   "beat": "why",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "message": "The approach continues Idea 01, contains the first baseline, avoids circularity and can lose a test",
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b"
+   ]
+  },
+  {
+   "number": 22,
+   "key": "3.7",
+   "title": "3. Why Existing Methods Should Lose",
+   "module": "Expected Outcome",
+   "session": "approach",
+   "session_color": "A9D18E",
+   "role": "limitations",
+   "visual": "comparison",
+   "beat": "lose",
+   "focal_points": 1,
+   "claim_status": "hypothesis",
+   "info_source": [
+    "declared prior"
+   ],
+   "evidence": [
+    "weeks/W13_2026-12-21_refining-research-claims/sessions/2026-12-20_research_idea02-approach-logic.md §1b table"
+   ],
+   "message": "Against never-ask, entropy, always-ask and timer, decision-value asking should gain state value at equal or fewer questions"
+  },
+  {
+   "number": 23,
+   "key": "L3",
+   "title": "One Idea, One Line of Argument",
+   "module": "Next",
+   "session": "logic",
+   "session_color": "F49BA1",
+   "role": "next",
+   "visual": "map",
+   "beat": "next",
+   "focal_points": 1,
+   "message": "Three questions: commit, which paper, which policy rule"
+  }
+ ]
+}
